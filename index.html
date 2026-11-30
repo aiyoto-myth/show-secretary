@@ -833,13 +833,15 @@ var GC_CODE = 'showsecretary';
 var VIA_EV = '', UNSHARE = '';
 /* r1 (11-25): a browser that opened ssNNN-s first and ssNNN later was the recipient after all (an editor checking the newsletter link
    before pasting it): it fires unshare-ssNNN once, and the ledger takes those off the via-ssNNN-s count. */
-function viaGroup(v){ var m = /^ss(\d{3})(-s)?$/.exec(v); return m ? (m[2] ? 'ssshare' : 'ssmail') : v; }
+/* 11-30: bulk-list letters have codes ssbNNNN (and ssbNNNN-s). Same treatment, their own group (.ssbmail / .ssbshare). */
+var LETTER_CODE = /^(ss\d{3}|ssb\d{4})(-s)?$/;
+function viaGroup(v){ var m = LETTER_CODE.exec(v); return m ? (m[1].length > 5 ? 'ssb' : 'ss') + (m[2] ? 'share' : 'mail') : v; }
 var SRC = (function(){
   var v = '';
   try{ v = (new URLSearchParams(location.search).get('via') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 20); }catch(e){}
   VIA_EV = v;
   try{
-    var m = /^ss(\d{3})(-s)?$/.exec(v), seen = JSON.parse(localStorage.getItem('sss.vias') || '[]'), sent = JSON.parse(localStorage.getItem('sss.vias_s') || '[]');
+    var m = LETTER_CODE.exec(v), seen = JSON.parse(localStorage.getItem('sss.vias') || '[]'), sent = JSON.parse(localStorage.getItem('sss.vias_s') || '[]');
     if(!Array.isArray(seen)) seen = [];
     if(!Array.isArray(sent)) sent = [];
     if(/^selftest/.test(v)) localStorage.setItem('sss.selftest', String(Date.now()));   // a test browser stays a test browser (60 days)
@@ -847,7 +849,7 @@ var SRC = (function(){
       seen = seen.filter(function(x){ return x !== v; }); seen.push(v); localStorage.setItem('sss.vias', JSON.stringify(seen.slice(-20)));   // latest opened last
       if(sent.indexOf(v + '-s') >= 0){ UNSHARE = v; localStorage.setItem('sss.vias_s', JSON.stringify(sent.filter(function(x){ return x !== v + '-s'; }))); }
     }
-    if(m && m[2] && seen.indexOf('ss' + m[1]) >= 0){ VIA_EV = ''; v = 'ss' + m[1]; }   // their own pass-on link: still their own visit
+    if(m && m[2] && seen.indexOf(m[1]) >= 0){ VIA_EV = ''; v = m[1]; }   // their own pass-on link: still their own visit
     else if(m && m[2] && sent.indexOf(v) < 0){ sent.push(v); localStorage.setItem('sss.vias_s', JSON.stringify(sent.slice(-20))); }
   }catch(e){}
   try{
@@ -860,8 +862,8 @@ var SRC = (function(){
 /* the link someone passes on carries their own letter code + "-s", so the ledger can see who spread it */
 function shareLink(){
   var own = ''; try{ var seen = JSON.parse(localStorage.getItem('sss.vias') || '[]'); if(Array.isArray(seen) && seen.length) own = String(seen[seen.length - 1]); }catch(e){}
-  if(!/^ss\d{3}$/.test(own) && /^ss\d{3}$/.test(VIA_EV)) own = VIA_EV;   // storage blocked: the code on this page's own URL
-  return SITE + '?via=' + (/^ss\d{3}$/.test(own) ? own + '-s' : 'share');
+  var mine = /^(ss\d{3}|ssb\d{4})$/; if(!mine.test(own) && mine.test(VIA_EV)) own = VIA_EV;   // storage blocked: the code on this page's own URL
+  return SITE + '?via=' + (mine.test(own) ? own + '-s' : 'share');
 }
 var FUNNEL_EV = {'tool-start':1, 'example':1, 'schedule-read':1, 'exhibitor-added':1, 'ten-entries':1, 'print-cards':1, 'real-cards':1, 'print-receipts':1, 'print-sheets':1,
                  'result-entered':1, 'print-envelopes':1, 'print-payout':1, 'copy-results':1, 'print-results':1, 'cup-added':1, 'return-visit':1,
