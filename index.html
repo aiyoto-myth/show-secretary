@@ -893,6 +893,33 @@ function trackOnce(name){ if(HUSH || ONCE[name]) return; ONCE[name] = 1; track(n
 function trackSession(name){ try{ var k = 'sss.ev.' + name; if(sessionStorage.getItem(k)) return; sessionStorage.setItem(k, '1'); }catch(e){} trackOnce(name); }
 /* once per browser, ever (e.g. a show reaching ten entries) */
 function trackEver(name){ if(HUSH) return; try{ var k = 'sss.ever.' + name; if(localStorage.getItem(k)) return; localStorage.setItem(k, '1'); }catch(e){} trackOnce(name); }
+/* ---------- unified funnel events (12-06, marketing/FUNNEL_STANDARD.md; added on top, the events above are unchanged) ----------
+   u-start / u-result / u-export / u-wall / u-return / u-size-<tier>, each at most once per tab, each also sent as <event>.mail (this tab came
+   in on a letter's ?via= code, ssNNN / ssbNNNN and their -s pass-on codes) or <event>.web. Self-tests send only <event>.selftest, like track().
+   Here: u-size counts the entries in the visitor's own show (what the free line of 60 counts); the example show never counts. */
+var U_TIERS = ['1', '2', '3-5', '6-10', '11-20', '21-50', '51+'], U_DONE = {};
+var U_EV = ['u-start', 'u-result', 'u-export', 'u-wall', 'u-return'].concat(U_TIERS.map(function(t){ return 'u-size-' + t; }));
+var U_MAIL = (function(){
+  try{ if(LETTER_CODE.test((new URLSearchParams(location.search).get('via') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 20))) sessionStorage.setItem('sss.u.mail', '1');
+    return sessionStorage.getItem('sss.u.mail') === '1'; }catch(e){ return false; }
+})();
+function uTrack(name){
+  if(HUSH || U_DONE[name]) return; U_DONE[name] = 1;
+  try{
+    if(SELFTEST){ track(name); return; }
+    track(name); track(name + '.' + (U_MAIL ? 'mail' : 'web'));
+  }catch(e){}
+}
+function uTier(n){ return n >= 51 ? 6 : n >= 21 ? 5 : n >= 11 ? 4 : n >= 6 ? 3 : n >= 3 ? 2 : n >= 2 ? 1 : n >= 1 ? 0 : -1; }
+function uSize(n){   // every tier from the last one sent in this browser up to this one, once each (so u-size-X counts browsers that ever reached X)
+  if(HUSH) return;
+  var t = uTier(n), had = lsGet('sss.u.size', -1); if(typeof had !== 'number') had = -1;
+  for(var i = had + 1; i <= t; i++) uTrack('u-size-' + U_TIERS[i]);
+  if(t > had) lsSet('sss.u.size', t);
+}
+function uDay(){ return new Date().toISOString().slice(0, 10); }
+function uOwn(){ if(HUSH) return; uTrack('u-start'); if(!lsGet('sss.u.day', '')) lsSet('sss.u.day', uDay()); }   // the day their own show was first saved, for u-return
+function uSizeNow(){ if(!S.example) uSize(C.entryCount(S)); }
 
 /* ---------- state ---------- */
 function lsGet(k, d){ try{ var t = localStorage.getItem(k); return t ? JSON.parse(t) : d; }catch(e){ return d; } }
@@ -985,7 +1012,7 @@ function money(m){ return C.fmt(m, cur()); }
 function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
 var toastT;
 function say(t){ var el = $('toast'); el.textContent = t; el.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(function(){ el.classList.remove('on'); }, 3200); }
-function touched(){ if(!S.example) trackOnce('tool-start'); }
+function touched(){ if(!S.example){ trackOnce('tool-start'); uOwn(); } }
 function secName(id){ var s = S.sections.filter(function(x){ return x.id === id; })[0]; return s ? s.name : ''; }
 function sortedClasses(){
   var order = {}; S.sections.forEach(function(s, i){ order[s.id] = i; });
@@ -1018,6 +1045,7 @@ function renderTop(){
     ((S.exhibitors.length || S.classes.length) && !S.example ? '<span title="Saved in this browser. Save a file to keep a copy.">' + (lastFile ? 'file saved ' + new Date(lastFile).toLocaleDateString('en-US', {day: 'numeric', month: 'short'}) : 'no file saved yet') + '</span>' : '');
   $('exampleBar').hidden = !S.example;
   if(n >= 10 && !S.example) trackEver('ten-entries');
+  uSizeNow();   // 12-06 unified funnel
 }
 /* Re-rendering a table while one of its inputs has focus makes the browser fire change during removal; commit it first. */
 function flush(id){ var a = document.activeElement, el = $(id); if(a && el && el.contains(a) && a.blur) a.blur(); }
@@ -1333,6 +1361,7 @@ function cardList(){
 function renderCards(){
   $('cOneL').hidden = $('cWhich').value !== 'one';
   var l = cardList();
+  if(l.length && !S.example) uTrack('u-result');   // 12-06 unified funnel: exhibit cards for their own entries
   var first = l[0];
   $('cardPreview').innerHTML = first ? cardHTML({show: S.show.name, code: first.c.code, title: first.c.title, no: first.e.no, name: first.e.name, showName: $('cName').checked})
                                      : cardHTML({show: S.show.name || 'Your show', code: '12', title: 'Vase of sweet peas', no: 37, name: 'Exhibitor', showName: false});
@@ -1343,7 +1372,7 @@ function renderCards(){
 $('cOne').addEventListener('input', renderCards);
 function gate(what){
   if(!overFree()) return true;
-  track('pro-limit');
+  track('pro-limit'); uTrack('u-wall');
   say(what + ': your show has ' + C.entryCount(S) + ' entries. Free covers ' + FREE_ENTRIES + '. Pro is ' + PRICE + ' once.');
   showTab('prizes'); setTimeout(function(){ $('proSec').scrollIntoView({behavior:'smooth'}); }, 50);
   return false;
@@ -1355,6 +1384,7 @@ function doPrint(html, paper, ev){
   var st = '<style>@page{size:' + size + ';margin:' + (paper === 'Letter' ? '0.35in' : '8mm') + '}</style>';
   a.innerHTML = st + html;
   if(ev) track(ev);
+  if(!S.example) uTrack('u-export');
   setTimeout(function(){ window.print(); }, 60);
 }
 $('pCards').addEventListener('click', function(){
@@ -1465,6 +1495,7 @@ $('rGo').addEventListener('change', function(){
 function renderPrizes(){
   flush('cupList');
   var o = C.compute(S), locked = overFree();
+  if(locked && !S.example) uTrack('u-wall');   // 12-06 unified funnel: step 5 shows "Pro shows ..." for a show over the free line
   $('payNote').textContent = o.maxPrize === 0 ? 'This show pays no prize money (all places are set to 0). Cups and results still work.' :
     o.rounded > 0 ? 'Equal places: each share was rounded up to the nearest ' + money(C.step(cur())) + ' so it can be paid in coins. That adds ' + money(o.rounded) + ' in total.' : '';
   $('payTotal').textContent = money(o.payout); $('payEnv').textContent = o.envelopes.length; $('payDon').textContent = money(o.donated); $('payMax').textContent = money(o.maxPrize);
@@ -1575,7 +1606,7 @@ $('copyRes').addEventListener('click', function(){
   if(!gate('Results')) return;
   var t = $('resText').value;
   (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function(){ say('Copied. Paste it into your newsletter or website.'); }, function(){ $('resText').select(); document.execCommand('copy'); say('Copied.'); });
-  track('copy-results');
+  track('copy-results'); if(!S.example) uTrack('u-export');
 });
 $('pRes').addEventListener('click', function(){
   if(!gate('Results')) return;
@@ -1626,7 +1657,7 @@ $('csvEx').addEventListener('click', function(){
     rows.push([e.no, e.name, C.entriesText(S, e.id), q.entries, (q.fee / 100).toFixed(2), e.paid ? 'yes' : '', e.junior ? 'yes' : '', e.member !== false ? 'yes' : '', e.tags || '', (q.prize / 100).toFixed(2), e.donate ? 'yes' : '', C.fmtPts(q.pts),
       q.places.map(function(n, i){ return n ? n + 'x' + S.show.places[i].label : ''; }).filter(Boolean).join(' ')]);
   });
-  download(csv(rows), fileName('-exhibitors.csv'), 'text/csv'); track('csv-export');
+  download(csv(rows), fileName('-exhibitors.csv'), 'text/csv'); track('csv-export'); if(!S.example) uTrack('u-export');
 });
 $('csvRes').addEventListener('click', function(){
   if(!gate('Excel export')) return;
@@ -1641,7 +1672,7 @@ $('csvRes').addEventListener('click', function(){
   });
   rows.push([]); rows.push(['Cup', 'Winner', 'Score']);
   o.trophies.forEach(function(t){ rows.push([t.t.name, cupWinText(t), t.table.length ? (t.t.kind === 'money' ? (t.table[0].score / 100).toFixed(2) : C.fmtPts(t.table[0].score)) : '']); });
-  download(csv(rows), fileName('-results.csv'), 'text/csv'); track('csv-export');
+  download(csv(rows), fileName('-results.csv'), 'text/csv'); track('csv-export'); if(!S.example) uTrack('u-export');
 });
 $('loadFile').addEventListener('change', function(){
   var f = this.files && this.files[0]; if(!f) return;
@@ -1654,7 +1685,7 @@ $('loadFile').addEventListener('change', function(){
       next = clean(o); C.compute(next);
     }catch(e){ say('That file is not a Show Secretary file.'); return; }
     if(hasWork() && !confirm('Replace the show in this browser with "' + (next.show.name || 'the file') + '"? ' + whatGoes())) return;
-    S = next; save(); track('backup-load'); showTab('schedule'); say('Show opened.');
+    S = next; save(); track('backup-load'); if(!S.example && (S.exhibitors.length || S.classes.length)) uOwn(); showTab('schedule'); say('Show opened.');
   };
   rd.readAsText(f); this.value = '';
 });
@@ -1778,8 +1809,10 @@ if(GC_CODE && !SKIPGC){ var gs = document.createElement('script'); gs.async = tr
   if(af) trackSession('aff-' + af);
   if(q0.get('bought') === '1') trackSession('bought-return');
   if(hadData && (S.exhibitors.length || S.classes.length) && !S.example) trackSession('return-visit');
+  if(hadData && (S.exhibitors.length || S.classes.length) && !S.example){ var uD = lsGet('sss.u.day', ''); if(!uD){ uD = '0000-before-1206'; lsSet('sss.u.day', uD); } if(uD < uDay()) uTrack('u-return'); }   // 12-06 unified funnel: their own show, saved on an earlier day (or before these events existed)
   if(SELFTEST && q0.get('fire') === 'all'){
     Object.keys(FUNNEL_EV).concat(['pro-notfound', 'backup-save', 'backup-load', 'gift-selftest']).forEach(function(n){ track(n); });
+    U_EV.forEach(function(n){ uTrack(n); });   // 12-06 unified funnel
   }
 })();
 /* ---------- paid pass-on links (11-30; the same block in 15 tools, only its last line differs) ----------
