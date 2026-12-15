@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Show entry form</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+/* 12-15 media-a: the exhibitors' side of Show Secretary's online entries. The secretary's tool makes the form
+   (entries-api.samsbench.com /s/<id>); entries wait there until the secretary presses Fetch. */
+:root{--paper:#f6f0e1;--card:#fffdf6;--ink:#1b2a20;--soft:#3c4a3f;--rule:#d6c9a8;--rule2:#e8dec5;--tent:#21452f;--cream:#efe4c8;
+  --first:#b3261e;--second:#1d4f9c;--ok:#1e6b34;--bad:#a3261b;--focus:#c99a00;--r:10px}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 "Public Sans",system-ui,sans-serif}
+h1,h2{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+a{color:var(--second)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.canopy{background:repeating-linear-gradient(90deg,var(--tent) 0 44px,var(--cream) 44px 88px);height:24px}
+.scallop{height:14px;background:radial-gradient(circle at 22px -6px,var(--tent) 21px,transparent 22px) 0 0/88px 14px repeat-x,
+  radial-gradient(circle at 66px -6px,var(--cream) 21px,transparent 22px) 0 0/88px 14px repeat-x}
+main{max-width:760px;margin:0 auto;padding:18px 16px 50px}
+h1{font-size:32px;margin:6px 0 4px}
+.sub{color:var(--soft);margin:0 0 16px}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:18px;margin:0 0 16px}
+.panel h2{font-size:22px;margin-bottom:10px}
+label.f{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:15px;margin-bottom:12px}
+label.f small{font-weight:400;color:var(--soft)}
+input[type=text],input[type=email],input[type=tel],input[type=search],textarea{width:100%;border:1px solid var(--rule);border-radius:8px;padding:9px 11px;background:#fff;font-weight:400;font-size:17px}
+textarea{min-height:70px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:6px 0}
+.chk input{width:22px;height:22px;margin-top:2px;flex:none}
+.sec{margin:14px 0 4px;font-family:"Young Serif",Georgia,serif;font-size:19px}
+.cls{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:8px 6px;border-bottom:1px solid var(--rule2);cursor:pointer}
+.cls:hover{background:#fbf6e7}
+.cls input[type=checkbox]{width:22px;height:22px}
+.cls input[type=number]{width:62px;border:1px solid var(--rule);border-radius:8px;padding:6px;font-size:17px}
+.cls .code{font-weight:700;margin-right:6px}
+.cls .fee{color:var(--soft);font-size:15px;white-space:nowrap}
+.cls .jr{font-size:13px;background:var(--rule2);border-radius:999px;padding:1px 8px;margin-left:6px;white-space:nowrap}
+.total{position:sticky;bottom:0;background:var(--tent);color:#fff;border-radius:var(--r);padding:12px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.total b{font-size:20px}
+.btn{border:none;border-radius:8px;background:var(--first);color:#fff;font-weight:700;padding:11px 18px;cursor:pointer;font-size:17px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--rule)}
+.total .btn{margin-left:auto}
+.err{color:var(--bad);font-weight:700}
+.ok{color:var(--ok);font-weight:700}
+.note{white-space:pre-wrap;border-left:5px solid var(--first);padding:4px 0 4px 12px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+table{border-collapse:collapse;width:100%}
+td{border-bottom:1px solid var(--rule2);padding:6px 4px;vertical-align:top}
+td.n{text-align:right;white-space:nowrap}
+footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--soft);font-size:14px}
+@media print{.canopy,.scallop,footer,.noprint{display:none!important}body{background:#fff}.panel{border:none}}
+</style>
+</head>
+<body>
+<div class="canopy" aria-hidden="true"></div><div class="scallop" aria-hidden="true"></div>
+<main>
+  <p id="loading">Loading the entry form…</p>
+  <div id="fail" hidden><h1>Entry form</h1><p id="failMsg" class="err"></p></div>
+
+  <div id="formWrap" hidden>
+    <h1 id="showName"></h1>
+    <p class="sub" id="showWhen"></p>
+    <form id="f" novalidate autocomplete="on">
+      <div class="panel">
+        <h2>Your details</h2>
+        <p class="sub" style="font-size:15px">This form never asks for a password or card details. If it does, don't send it.</p>
+        <label class="f">Name <small>as it should go on your cards and in the results</small><input type="text" id="name" name="name" autocomplete="name" required maxlength="120"></label>
+        <label class="f">Email <small>optional, so the secretary can reach you</small><input type="email" id="email" name="email" autocomplete="email" maxlength="160"></label>
+        <label class="f">Phone <small>optional</small><input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="40"></label>
+        <label class="chk" id="jrRow" hidden><input type="checkbox" id="junior"><span>This entry is for a child (junior)</span></label>
+        <label class="chk" id="memRow" hidden><input type="checkbox" id="member" checked><span>I'm a member of the society</span></label>
+        <div class="hp" aria-hidden="true"><label>Website <input type="text" id="website" tabindex="-1" autocomplete="off"></label></div>
+      </div>
+      <div class="panel">
+        <h2>Classes</h2>
+        <p id="multiHint" class="sub" hidden>You can enter a class more than once: type how many.</p>
+        <input type="search" id="find" placeholder="Find a class by number or name" hidden aria-label="Find a class">
+        <div id="classes"></div>
+        <label class="f" style="margin-top:14px">Anything the secretary should know <small>optional</small><textarea id="note" maxlength="300"></textarea></label>
+        <div class="total"><span><b id="tCount">0 entries</b> · <span id="tFee"></span></span><button class="btn" type="submit" id="send">Send my entry</button></div>
+        <p id="sendMsg" aria-live="polite"></p>
+      </div>
+    </form>
+  </div>
+
+  <div id="done" hidden>
+    <h1>Entry sent</h1>
+    <p class="sub" id="doneShow"></p>
+    <div class="panel">
+      <p class="ok">The secretary has your entry. Reference <span id="ref"></span>.</p>
+      <table><tbody id="doneList"></tbody></table>
+      <p id="doneFee" style="margin-top:10px"></p>
+      <div id="doneNoteWrap" hidden><h2 style="font-size:19px;margin-top:6px">From the secretary</h2><p class="note" id="doneNote"></p></div>
+      <p class="sub">Your exhibitor number comes from the secretary. Changes or a mistake? Tell the secretary; a new form sent now arrives as a second entry.</p>
+      <p class="noprint"><button class="btn ghost" type="button" id="print">Print this page</button> <button class="btn ghost" type="button" id="again">Enter someone else</button></p>
+    </div>
+  </div>
+</main>
+<footer>Entry form made with <a href="/show-secretary/">Show Secretary</a> (samsbench). What you send goes to this show's secretary. samsbench keeps it on its server until the secretary adds it to the show or deletes it, a year at most, and uses it for nothing else. <a href="/privacy/">Privacy</a></footer>
+<script>
+(function(){
+  'use strict';
+  var API = 'https://entries-api.samsbench.com';
+  var SYM = {GBP: '£', USD: '$', CAD: '$', AUD: '$', NZD: '$', EUR: '€'};
+  var q = new URLSearchParams(location.search), id = (q.get('s') || '').toLowerCase();
+  var F = null;
+  function $(x){ return document.getElementById(x); }
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function money(n){ var s = SYM[F.cur] || ''; n = Math.round(n || 0); if(s === '£' && n > 0 && n < 100) return n + 'p'; return s + Math.floor(n / 100) + (n % 100 ? '.' + ('0' + n % 100).slice(-2) : ''); }
+  function dateText(d){ return d ? new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', {weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC'}) : ''; }
+  function fail(t){ $('loading').hidden = true; $('formWrap').hidden = true; $('fail').hidden = false; $('failMsg').textContent = t; }
+  // same as Show Secretary's entryFee: the class's own fee, else junior fee for a junior class, else the non-member fee, else the usual fee
+  function feeOf(c, member){
+    if(c.fee != null) return c.fee;
+    if(c.junior) return F.fees.juniorFee || 0;
+    if(!member && F.fees.nonMemberFee != null) return F.fees.nonMemberFee;
+    return F.fees.fee || 0;
+  }
+  function picked(){
+    var out = [];
+    F.classes.forEach(function(c, i){
+      var el = $('c' + i); if(!el) return;
+      var n = F.multi ? Math.max(0, Math.min(9, parseInt(el.value, 10) || 0)) : (el.checked ? 1 : 0);
+      for(var k = 0; k < n; k++) out.push(c);
+    });
+    return out;
+  }
+  function total(list){
+    var member = !$('memRow').hidden ? $('member').checked : true, fee = 0;
+    list.forEach(function(c){ fee += feeOf(c, member); });
+    if(F.fees.feeCap != null && fee > F.fees.feeCap) fee = F.fees.feeCap;
+    return fee;
+  }
+  function update(){
+    var list = picked(), fee = total(list);
+    $('tCount').textContent = list.length + (list.length === 1 ? ' entry' : ' entries');
+    $('tFee').textContent = fee ? money(fee) + ' in fees' : 'no fee';
+  }
+  function render(){
+    document.title = F.name ? F.name + ' · entry form' : 'Show entry form';
+    $('showName').textContent = F.name || 'Show entry form';
+    var when = [];
+    if(F.date) when.push(dateText(F.date));
+    if(F.closes) when.push('Entries close ' + dateText(F.closes));
+    $('showWhen').textContent = when.join(' · ');
+    $('jrRow').hidden = !(F.fees.juniorFee || F.classes.some(function(c){ return c.junior; }));
+    $('memRow').hidden = F.fees.nonMemberFee == null;
+    $('multiHint').hidden = !F.multi;
+    $('find').hidden = F.classes.length < 25;
+    var secName = {}; F.sections.forEach(function(s){ secName[s.id] = s.name; });
+    var html = '', last = null, member = true;
+    F.classes.forEach(function(c, i){
+      if(c.sec !== last){ last = c.sec; if(secName[c.sec]) html += '<div class="sec" data-sec="' + esc(c.sec) + '">' + esc(secName[c.sec]) + '</div>'; }
+      var f = feeOf(c, member), inp = F.multi ? '<input type="number" id="c' + i + '" min="0" max="9" value="0" aria-label="How many in class ' + esc(c.code) + '">' : '<input type="checkbox" id="c' + i + '">';
+      html += '<label class="cls" data-find="' + esc((c.code + ' ' + c.title).toLowerCase()) + '">' + inp + '<span><span class="code">' + esc(c.code) + '</span>' + esc(c.title) + (c.junior ? '<span class="jr">junior</span>' : '') + '</span><span class="fee">' + (f ? money(f) : '') + '</span></label>';
+    });
+    $('classes').innerHTML = html;
+    $('loading').hidden = true; $('formWrap').hidden = false;
+    update();
+  }
+  $('classes').addEventListener('change', update);
+  $('classes').addEventListener('input', update);
+  $('member').addEventListener('change', function(){ update(); });
+  $('find').addEventListener('input', function(){
+    var t = this.value.trim().toLowerCase();
+    Array.prototype.forEach.call(document.querySelectorAll('#classes .cls'), function(el){ el.hidden = !!t && el.getAttribute('data-find').indexOf(t) < 0; });
+    Array.prototype.forEach.call(document.querySelectorAll('#classes .sec'), function(el){ el.hidden = !!t; });
+  });
+  var busy = false, NONCE = '', NONCE_FOR = '';   // one id per entry: pressing Send again after a lost answer replaces it on the server, never doubles it
+  function newNonce(){ var a = new Uint8Array(14), t = ''; crypto.getRandomValues(a); for(var i = 0; i < a.length; i++) t += 'abcdefghijklmnopqrstuvwxyz0123456789'.charAt(a[i] % 36); return t; }
+  $('f').addEventListener('submit', function(ev){
+    ev.preventDefault(); if(busy) return;
+    var name = $('name').value.trim(), email = $('email').value.trim(), list = picked(), msg = $('sendMsg');
+    msg.className = 'err';
+    if(name.length < 2){ msg.textContent = 'Type your name.'; $('name').focus(); return; }
+    if(email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ msg.textContent = 'That email doesn\'t look right. Leave it empty if you like.'; $('email').focus(); return; }
+    if(!list.length){ msg.textContent = 'Tick at least one class.'; return; }
+    busy = true; $('send').disabled = true; msg.className = ''; msg.textContent = 'Sending…';
+    var body = {name: name, email: email, phone: $('phone').value.trim(), junior: $('junior').checked, member: $('memRow').hidden ? true : $('member').checked,
+                classes: list.map(function(c){ return c.code; }), note: $('note').value.trim(), website: $('website').value};
+    var same = JSON.stringify(body);   // r2: the same entry sent again keeps its id (never doubled); a changed one is a new entry
+    if(!NONCE || same !== NONCE_FOR){ NONCE = newNonce(); NONCE_FOR = same; }
+    body.nonce = NONCE;
+    fetch(API + '/s/' + id + '/e', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)})
+      .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return {s: r.status, j: j}; }); })
+      .then(function(r){
+        busy = false; $('send').disabled = false;
+        if(r.s === 200 && r.j.ok){ NONCE = ''; done(r.j.ref, body, list); return; }
+        msg.className = 'err';
+        msg.textContent = r.s === 409 ? 'Entries for this show have closed. Contact the secretary.'
+          : r.s === 429 ? (r.j && r.j.error === 'busy' ? 'The form is busy right now. Try again later today, or contact the secretary.' : 'Too many entries from this connection today. Try tomorrow or contact the secretary.')
+          : r.j && r.j.error === 'classes' ? 'The secretary changed the classes since this page opened (' + (r.j.bad || []).join(', ') + '). Reload the page and tick them again.'
+          : 'That didn\'t go through. Check your connection and press Send again (it won\'t be entered twice).';
+      })
+      .catch(function(){ busy = false; $('send').disabled = false; msg.className = 'err'; msg.textContent = 'That didn\'t go through. Check your connection and press Send again (it won\'t be entered twice).'; });
+  });
+  function done(ref, body, list){
+    $('formWrap').hidden = true; $('done').hidden = false;
+    $('ref').textContent = ref; $('doneShow').textContent = F.name || '';
+    var member = body.member;
+    $('doneList').innerHTML = list.map(function(c){ var f = feeOf(c, member); return '<tr><td><b>' + esc(c.code) + '</b> ' + esc(c.title) + '</td><td class="n">' + (f ? money(f) : '') + '</td></tr>'; }).join('');
+    var fee = total(list);
+    $('doneFee').innerHTML = '<b>' + esc(body.name) + '</b>: ' + list.length + (list.length === 1 ? ' entry' : ' entries') + (fee ? ', ' + esc(money(fee)) + ' in fees' : '') + '.';
+    $('doneNoteWrap').hidden = !F.note; $('doneNote').textContent = F.note || '';
+    window.scrollTo(0, 0);
+    try{ var img = new Image(); img.src = 'https://showsecretary.goatcounter.com/count?p=enter-sent&t=enter-sent&e=true&rnd=' + Math.random().toString(36).slice(2); }catch(e){}
+  }
+  $('print').addEventListener('click', function(){ window.print(); });
+  $('again').addEventListener('click', function(){
+    $('f').reset(); $('member').checked = true; $('sendMsg').textContent = ''; NONCE = '';
+    $('find').dispatchEvent(new Event('input')); update();
+    $('done').hidden = true; $('formWrap').hidden = false; window.scrollTo(0, 0); $('name').focus();
+  });
+  if(!/^[a-z0-9]{10}$/.test(id)){ fail('This link is missing a part. Ask the show secretary for the entry form link again.'); return; }
+  fetch(API + '/s/' + id).then(function(r){ return r.json().then(function(j){ return {s: r.status, j: j}; }); }).then(function(r){
+    if(r.s === 404){ fail('This entry form isn\'t there any more. The secretary may have closed it; ask them.'); return; }
+    if(r.s !== 200){ fail('The entry form didn\'t load. Reload the page in a minute.'); return; }
+    F = r.j;
+    if(F.closed){ $('loading').hidden = true; $('fail').hidden = false; $('fail').querySelector('h1').textContent = F.name || 'Entry form'; $('failMsg').textContent = 'Entries for this show are closed. Contact the secretary.'; return; }
+    render();
+  }).catch(function(){ fail('The entry form didn\'t load. Check your connection and reload the page.'); });
+})();
+</script>
+</body>
+</html>

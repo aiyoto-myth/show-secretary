@@ -208,7 +208,7 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
       <h2>Your show's paperwork, done the evening you get the entries.</h2>
       <ol>
         <li>Paste the class list from your schedule.</li>
-        <li>Type each exhibitor's classes: <b>1, 4, 12-14</b>. They get a number.</li>
+        <li>Type each exhibitor's classes: <b>1, 4, 12-14</b>, or send exhibitors an online entry form. They get a number.</li>
         <li>Print every exhibit card, the receipts and the judges' sheets.</li>
         <li>On the day, type the placings. Prize money for each exhibitor, the cup winners, the coins you need and the newsletter results are done.</li>
       </ol>
@@ -259,6 +259,35 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
 
 <!-- 2 ENTRIES -->
 <section class="tab" id="t-entries" hidden>
+  <div class="panel" id="onPanel">
+    <h2>Take entries online</h2>
+    <div id="onSetup">
+      <p style="margin:0 0 10px">Exhibitors fill in a form on their phone or computer. Their entries wait here for you to check; press <b>Add</b> and they go on the list below with a number, like the ones you type in.</p>
+      <div class="row">
+        <label class="f" style="flex:0 1 190px">Entries close<input type="date" id="onCloses"></label>
+        <label class="f" style="flex:3 1 320px">How to pay, shown after they send <input type="text" id="onNote" maxlength="600" placeholder="Pay at the entry tent on show morning, cash or cheque"></label>
+        <button class="btn" id="onStart">Make the entry form</button>
+      </div>
+      <p style="font-size:14px;margin:8px 0 0">What exhibitors send waits on samsbench's server until you add or reject it here, or delete the form; a year at most. The rest of your show stays in this browser.</p>
+      <div id="onOld"></div>
+    </div>
+    <div id="onLive" hidden>
+      <div class="row">
+        <label class="f" style="flex:3 1 320px">Send this link to exhibitors, or put it in your schedule<input type="text" id="onLink" readonly></label>
+        <button class="btn small ghost" id="onCopy">Copy link</button><a class="btn small ghost" id="onOpen" target="_blank" rel="noopener">Open the form</a>
+      </div>
+      <p id="onState" style="margin:10px 0"></p>
+      <div id="onInbox"></div>
+      <div class="row">
+        <button class="btn" id="onFetch">Fetch new entries</button>
+        <label class="f" style="flex:0 1 190px">Entries close<input type="date" id="onCloses2"></label>
+        <label class="f" style="flex:3 1 280px">How to pay<input type="text" id="onNote2" maxlength="600"></label>
+        <button class="btn small ghost" id="onUpdate">Update the form</button>
+      </div>
+      <div class="row" style="margin-top:10px"><button class="btn small ghost" id="onToggle">Close the form</button><button class="btn small ghost" id="onDelete">Delete the form and its entries from samsbench</button></div>
+    </div>
+    <p id="onMsg" aria-live="polite" style="margin:8px 0 0;min-height:22px"></p>
+  </div>
   <div class="panel">
     <h2>Add an exhibitor</h2>
     <div class="row">
@@ -373,7 +402,7 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
   </div>
 </section>
 <section class="share" id="shareSec">
-  <p><b>Know the secretary of another show?</b> Send them the tool. It works the same for their show, and their exhibitors' names stay on their computer.</p>
+  <p><b>Know the secretary of another show?</b> Send them the tool. It works the same for their show, and their exhibitors' names stay on their computer unless they turn on online entries.</p>
   <button class="btn ghost" id="bShare">Copy a link to send them</button> <span id="shareMsg" class="muted"></span>
 </section>
 </main>
@@ -954,7 +983,8 @@ function clean(o){
   var nos = {};
   S.exhibitors = arr(o.exhibitors).filter(function(e){ return e && IDRE.test(e.id) && num(e.no, 0) >= 1; }).map(function(e){
     return {id: e.id, no: Math.round(+e.no), name: String(e.name || '').slice(0, 120), junior: !!e.junior, member: e.member !== false, paid: !!e.paid, donate: !!e.donate, tags: String(e.tags || '').slice(0, 80),
-            printed: Array.isArray(e.printed) ? e.printed.filter(function(x){ return typeof x === 'string' && /^[a-z][a-z0-9]{0,6}:.{1,8}$/.test(x); }) : null, printedNo: num(e.printedNo, null)};
+            printed: Array.isArray(e.printed) ? e.printed.filter(function(x){ return typeof x === 'string' && /^[a-z][a-z0-9]{0,6}:.{1,8}$/.test(x); }) : null, printedNo: num(e.printedNo, null),
+            email: String(e.email || '').slice(0, 160), phone: String(e.phone || '').slice(0, 40), note: String(e.note || '').slice(0, 300)};
   }).filter(function(e){ if(nos[e.no]) return false; nos[e.no] = 1; return true; });
   var exOk = {}; S.exhibitors.forEach(function(e){ exOk[e.id] = 1; });
   var en = obj(o.entries); for(var k in en) if(exOk[k] && Array.isArray(en[k])){ var seenC = {}; S.entries[k] = en[k].filter(function(c){ if(!clsOk[c] || (!S.show.multi && seenC[c])) return false; seenC[c] = 1; return true; }); }
@@ -981,6 +1011,11 @@ function clean(o){
   });
   S.retired = arr(o.retired).map(function(x){ return Math.round(num(x, 0)); }).filter(function(x){ return x > 0; });
   S.seq = Math.max(1, Math.min(1e9, Math.round(num(o.seq, 1)))); S.example = !!o.example;
+  var on = obj(o.online);   // 12-15 online entries: the form's id and the secretary's key (made in this browser), refs already fetched
+  S.online = /^[a-z0-9]{10}$/.test(on.id || '') && /^[A-Za-z0-9_-]{24,64}$/.test(on.key || '') ? {id: on.id, key: on.key, open: on.open !== false,
+    closes: /^\d{4}-\d\d-\d\d$/.test(on.closes || '') ? on.closes : '', note: String(on.note || '').slice(0, 600), pub: String(on.pub || '').slice(0, 20),
+    seen: arr(on.seen).filter(function(x){ return typeof x === 'string' && /^[a-z0-9]{6,16}$/.test(x); }).slice(-5000), last: num(on.last, 0)} : null;
+  if(S.online) S.online.inbox = arr(on.inbox).map(cleanEntry).filter(Boolean).slice(-3000);
   var maxSeq = 1; [S.sections, S.classes, S.exhibitors, S.trophies].forEach(function(l){ l.forEach(function(x){ var n = parseInt(x.id.slice(1), 36); if(n > maxSeq && n < 1e9) maxSeq = n; }); });
   if(S.seq < maxSeq) S.seq = maxSeq;
   return S;
@@ -1031,7 +1066,7 @@ function showTab(t){
 }
 function renderTab(){
   if(TAB === 'schedule') renderSchedule();
-  if(TAB === 'entries') renderEntries();
+  if(TAB === 'entries'){ renderEntries(); if(S.online && !S.example && Date.now() - (S.online.last || 0) > 60000) fetchOnline(true); }
   if(TAB === 'cards') renderCards();
   if(TAB === 'results') renderResults();
   if(TAB === 'prizes') renderPrizes();
@@ -1134,7 +1169,7 @@ $('readSched').addEventListener('click', function(){
 $('classBody').addEventListener('change', function(e){
   var t = e.target, tr = t.closest('tr'), id = tr && tr.getAttribute('data-c'), c = S.classes.filter(function(x){ return x.id === id; })[0]; if(!c) return;
   var k = t.getAttribute('data-cf');
-  if(k === 'code'){ var v = t.value.trim(); if(!v || S.classes.some(function(x){ return x !== c && String(x.code).toLowerCase() === v.toLowerCase(); })){ say('Class ' + v + ' is already used.'); t.value = c.code; return; } c.code = v; }
+  if(k === 'code'){ var v = t.value.trim().slice(0, 8); if(!v || S.classes.some(function(x){ return x !== c && String(x.code).toLowerCase() === v.toLowerCase(); })){ say('Class ' + v + ' is already used.'); t.value = c.code; return; } c.code = v; }
   if(k === 'title') c.title = t.value.trim();
   if(k === 'sec') c.sec = t.value;
   if(k === 'money'){ var m = parseMoneyList(t.value); if(m !== m || (typeof m === 'number' && isNaN(m))){ say('Type amounts like 5, 3, 1'); return; } c.money = m; }
@@ -1284,7 +1319,7 @@ function renderEntries(){
   $('exBody').innerHTML = list.map(function(e){
     var p = o.per[e.id];
     return '<tr data-e="' + e.id + '"><td class="n" data-l="No."><input type="number" class="num" data-ef="no" value="' + e.no + '" style="width:72px"></td>' +
-      '<td data-l="Name"><input type="text" data-ef="name" value="' + esc(e.name) + '"></td>' +
+      '<td data-l="Name"><input type="text" data-ef="name" value="' + esc(e.name) + '"' + (e.email || e.phone || e.note ? ' title="' + esc([e.email, e.phone, e.note].filter(Boolean).join(' · ')) + '"' : '') + '></td>' +
       '<td class="wide" data-l="Classes"><input type="text" data-ef="cls" value="' + esc(C.entriesText(S, e.id)) + '"></td>' +
       '<td class="n" data-l="Entries">' + p.entries + '</td><td class="n" data-l="Fee">' + money(p.fee) + '</td>' +
       '<td data-l="Paid"><input type="checkbox" data-ef="paid"' + (e.paid ? ' checked' : '') + ' aria-label="Paid"></td>' +
@@ -1296,6 +1331,7 @@ function renderEntries(){
   }).join('');
   $('noEx').hidden = !!S.exhibitors.length;
   entriesHead(o);
+  renderOnline();
 }
 function entriesHead(o){
   var unpaid = 0; S.exhibitors.forEach(function(e){ if(!e.paid) unpaid += o.per[e.id].fee; });
@@ -1329,6 +1365,229 @@ $('exBody').addEventListener('click', function(e){
   save(); renderEntries(); renderTop();
 });
 function hasResults(){ for(var k in S.results){ var r = S.results[k]; if(r && r.p && r.p.some(function(v){ return C.placeNos(v).length; })) return true; } return false; }
+
+/* ---------- 2b online entries (12-15) ----------
+   The secretary's browser makes a form id and a secret key (S.online); the form (show name, classes, fees) goes to
+   entries-api.samsbench.com, exhibitors send entries there. "Fetch" (also on opening this step) only fills a waiting list
+   (S.online.inbox); nothing reaches the exhibitor list until the secretary presses Add (r1: a public link can bring fakes, or a
+   stranger using a real exhibitor's name). Added or rejected entries are deleted from the server by ref and never come back
+   (S.online.seen). Every form this browser makes is also kept in "sss.forms", so opening an older show file or the example
+   doesn't lose the key: the form can be connected again. */
+var ENTRY_API = 'https://entries-api.samsbench.com', FORM_URL = 'https://samsbench.com/show-secretary/enter/?s=', FORMS_KEY = 'sss.forms';
+function rndStr(n, abc){ var a = new Uint8Array(n), s = ''; crypto.getRandomValues(a); for(var i = 0; i < n; i++) s += abc.charAt(a[i] % abc.length); return s; }
+function formPayload(){
+  return {name: S.show.name, date: S.show.date, cur: S.show.cur, closes: S.online.closes, note: S.online.note, open: S.online.open, multi: !!S.show.multi,
+    fees: {fee: S.show.fee, juniorFee: S.show.juniorFee, nonMemberFee: S.show.nonMemberFee, feeCap: S.show.feeCap},
+    sections: S.sections.map(function(s){ return {id: s.id, name: s.name}; }),
+    classes: sortedClasses().map(function(c){ return {code: c.code, title: c.title, sec: c.sec, junior: c.junior, fee: c.fee}; })};
+}
+function sig(o){ var t = JSON.stringify(o), h = 5381; for(var i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; return h.toString(36) + '.' + t.length.toString(36); }
+function formSig(){ var p = formPayload(); delete p.open; return sig(p); }
+function entryApi(method, path, body){
+  return fetch(ENTRY_API + path, {method: method, headers: {'Content-Type': 'application/json'}, body: body ? JSON.stringify(body) : undefined})
+    .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return {s: r.status, j: j}; }); });
+}
+function onMsg(html){ $('onMsg').innerHTML = html; }
+function forms(){ var f = lsGet(FORMS_KEY, []); return Array.isArray(f) ? f.filter(function(x){ return x && /^[a-z0-9]{10}$/.test(x.id) && /^[A-Za-z0-9_-]{24,64}$/.test(x.key); }) : []; }
+function keepForm(on){ var f = forms().filter(function(x){ return x.id !== on.id; }); f.push({id: on.id, key: on.key, name: S.show.name || 'Show', t: Date.now()}); lsSet(FORMS_KEY, f.slice(-20)); }
+function dropForm(id){ lsSet(FORMS_KEY, forms().filter(function(x){ return x.id !== id; })); }
+function publishForm(done){
+  var on = S.online, body = {key: on.key, show: formPayload()}, want = formSig();
+  return entryApi('PUT', '/s/' + on.id, body).then(function(r){
+    if(r.s === 200){ if(S.online === on){ on.pub = want; save(); } done(true); }
+    else { onMsg('<span class="err">' + (r.s === 429 ? 'Too many new forms from this connection today. Try tomorrow.' : r.s === 403 ? 'samsbench didn\'t accept this browser\'s key for the form.' : 'The form didn\'t save on samsbench. Try again.') + '</span>'); done(false); }
+  }).catch(function(){ onMsg('<span class="err">No connection to samsbench. Try again when you\'re online.</span>'); done(false); });
+}
+/* Matching classes for one waiting entry, and what doesn't match (classes renumbered since the form was saved). */
+function inboxMatch(x){
+  var map = {}; S.classes.forEach(function(c){ map[c.code.toLowerCase()] = c; });
+  var ok = [], bad = []; x.classes.forEach(function(code){ var c = map[String(code).toLowerCase()]; if(c) ok.push(c.code); else bad.push(code); });
+  return {ok: ok, bad: bad, same: C.findByName(S, x.name)[0] || null};
+}
+function renderInbox(){
+  var on = S.online, box = $('onInbox');
+  if(!on || !on.inbox.length){ box.innerHTML = ''; return; }
+  var clean = 0;
+  var rows = on.inbox.map(function(x){
+    var m = inboxMatch(x); if(!m.same && !m.bad.length && m.ok.length) clean++;
+    var warn = [];
+    if(m.same) warn.push('Same name as exhibitor <b>' + m.same.no + '</b>: Add puts these classes on their row.');
+    if(m.bad.length) warn.push('<span class="err">Not in your classes: ' + esc(m.bad.join(', ')) + '</span>');
+    return '<tr data-r="' + x.ref + '"><td data-l="Sent">' + esc(new Date(x.t).toLocaleString('en-US', {day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit'})) + '</td>' +
+      '<td data-l="Name"><b>' + esc(x.name) + '</b>' + (x.junior ? ' (junior)' : '') + (x.member === false ? ' (not a member)' : '') + '</td>' +
+      '<td data-l="Classes">' + esc(x.classes.join(', ')) + '</td>' +
+      '<td class="wide" data-l="Contact, note">' + esc([x.email, x.phone].filter(Boolean).join(' · ')) + (x.note ? '<br><i>' + esc(x.note) + '</i>' : '') + (warn.length ? '<br>' + warn.join('<br>') : '') + '</td>' +
+      '<td><button class="btn small" data-oadd="' + x.ref + '"' + (m.ok.length ? '' : ' disabled') + '>Add</button> <button class="btn small ghost" data-orej="' + x.ref + '">Reject</button></td></tr>';
+  }).join('');
+  box.innerHTML = '<h3 style="margin:14px 0 6px;font-family:inherit;font-size:18px">' + on.inbox.length + ' online entr' + (on.inbox.length === 1 ? 'y' : 'ies') + ' waiting</h3>' +
+    '<p style="margin:0 0 8px;font-size:15px">Check them, then Add (they get a number) or Reject (spam, a mistake, a second copy).' + (clean > 1 ? ' <button class="btn small" id="onAddAll">Add the ' + clean + ' with no questions</button>' : '') + '</p>' +
+    '<div class="scroll"><table class="tbl stack"><thead><tr><th>Sent</th><th>Name</th><th>Classes</th><th>Contact, note</th><th></th></tr></thead><tbody>' + rows + '</tbody></table></div>';
+}
+function onDate(d){ return d ? niceDate(d) : ''; }
+function renderOnline(){
+  var on = S.online;
+  $('onSetup').hidden = !!on; $('onLive').hidden = !on;
+  if(!on){
+    var old = forms();
+    $('onOld').innerHTML = old.length ? '<p style="margin:10px 0 4px"><b>Entry forms made in this browser before:</b></p>' + old.slice().reverse().map(function(x){
+      return '<div class="row" style="align-items:center;margin:4px 0">' + esc(x.name) + ' <span style="font-size:14px">(made ' + esc(new Date(x.t || 0).toLocaleDateString('en-US', {day: 'numeric', month: 'short', year: 'numeric'})) + ')</span>' +
+        ' <button class="btn small ghost" data-ouse="' + x.id + '">Use it with this show</button> <button class="btn small ghost" data-odel="' + x.id + '">Delete it from samsbench</button></div>';
+    }).join('') : '';
+    return;
+  }
+  $('onLink').value = FORM_URL + on.id; $('onOpen').href = FORM_URL + on.id;
+  if(document.activeElement !== $('onCloses2')) $('onCloses2').value = on.closes;
+  if(document.activeElement !== $('onNote2')) $('onNote2').value = on.note;
+  var past = on.closes && Date.now() > Date.parse(on.closes + 'T23:59:59-12:00');
+  $('onState').innerHTML = (on.open && !past ? '<span class="ok">The form is open</span>' + (on.closes ? ' until the end of ' + esc(onDate(on.closes)) : '') : '<b>The form is closed</b>' + (past && on.open ? ' (the closing date has passed)' : '')) + '.' +
+    (on.last ? ' Last fetched ' + new Date(on.last).toLocaleString('en-US', {day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit'}) + '; ' + on.seen.length + ' added or rejected so far.' : '') +
+    (on.pub !== formSig() ? ' <span class="err">The classes, fees or show details changed since the form was last saved. Press Update the form.</span>' : '');
+  $('onToggle').textContent = on.open ? 'Close the form' : 'Reopen the form';
+  renderInbox();
+}
+function newOnline(id, key){ return {id: id, key: key, open: true, closes: '', note: '', pub: '', seen: [], inbox: [], last: 0}; }
+$('onStart').addEventListener('click', function(){
+  if(S.example){ say('This is the example show. Click "Start my own show" first.'); return; }
+  if(!S.classes.length){ say('Add the classes on step 1 first.'); return; }
+  if(!S.show.name && !confirm('Your show has no name yet (step 1), so the form will just say "Show entry form". Make it anyway?')) return;
+  var b = this; b.disabled = true; onMsg('Making the form…');
+  S.online = newOnline(rndStr(10, 'abcdefghijklmnopqrstuvwxyz0123456789'), rndStr(32, 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_-'));
+  S.online.closes = $('onCloses').value || ''; S.online.note = $('onNote').value.trim().slice(0, 600);
+  var on = S.online; keepForm(on);   // kept before the request: another tab saving meanwhile can't lose the key
+  publishForm(function(ok){
+    b.disabled = false;
+    if(!ok){ if(S.online === on) S.online = null; dropForm(on.id); renderOnline(); return; }
+    if(S.online !== on && !S.online){ S.online = on; }
+    touched(); trackOnce('online-form'); save(); renderOnline();
+    onMsg('<span class="ok">The form is ready.</span> Copy the link and send it to exhibitors. A saved show file now carries the key to this form and any entries waiting: give it only to someone who may see them.');
+  });
+});
+$('onOld').addEventListener('click', function(e){
+  var t = e.target, use = t.getAttribute && t.getAttribute('data-ouse'), del = t.getAttribute && t.getAttribute('data-odel'), f = forms().filter(function(x){ return x.id === (use || del); })[0];
+  if(!f) return;
+  if(use){
+    if(S.example){ say('This is the example show. Click "Start my own show" first.'); return; }
+    entryApi('GET', '/s/' + f.id).then(function(r){
+      if(r.s === 404){ dropForm(f.id); renderOnline(); onMsg('That form isn\'t on samsbench any more.'); return; }
+      if(r.s !== 200){ onMsg('<span class="err">Couldn\'t reach samsbench (' + r.s + '). Try again.</span>'); return; }
+      S.online = newOnline(f.id, f.key); S.online.pub = '-'; S.online.open = r.j.open !== false; S.online.closes = r.j.closes || ''; S.online.note = r.j.note || '';
+      save(); renderOnline(); onMsg('Connected. Press <b>Update the form</b> to put this show\'s classes on it, then Fetch.');
+    }).catch(function(){ onMsg('<span class="err">No connection to samsbench. Try again when you\'re online.</span>'); });
+    return;
+  }
+  if(!confirm('Delete the entry form "' + f.name + '" and every entry on it from samsbench? Entries not added yet are lost. The link stops working.')) return;
+  deleteForm(f, function(ok){ if(ok){ dropForm(f.id); renderOnline(); onMsg('<span class="ok">Deleted from samsbench.</span>'); } });
+});
+$('onUpdate').addEventListener('click', function(){
+  if(!S.online) return;
+  S.online.closes = $('onCloses2').value || ''; S.online.note = $('onNote2').value.trim().slice(0, 600); save();
+  var b = this, on = S.online; b.disabled = true; onMsg('Saving the form…');
+  publishForm(function(ok){ b.disabled = false; if(ok) keepForm(on); renderOnline(); if(ok) onMsg('<span class="ok">The form is up to date.</span>'); });
+});
+$('onToggle').addEventListener('click', function(){
+  if(!S.online) return;
+  var on = S.online, b = this; on.open = !on.open; b.disabled = true; save();
+  publishForm(function(ok){ b.disabled = false; if(!ok) on.open = !on.open; if(S.online && S.online !== on && S.online.id === on.id) S.online.open = on.open; save(); renderOnline(); if(ok) onMsg('<span class="ok">' + (on.open ? 'The form is open again.' : 'The form is closed. Exhibitors who open it see "Entries for this show are closed".') + '</span>'); });
+});
+$('onCopy').addEventListener('click', function(){
+  var t = $('onLink').value;
+  function fallback(){ $('onLink').select(); try{ document.execCommand('copy'); say('Link copied.'); }catch(e){ say('Select the link and copy it.'); } }
+  if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){ say('Link copied.'); }, fallback); else fallback();
+});
+/* Delete a form and all its entries; the server does it a page at a time. */
+function deleteForm(f, done, again){
+  onMsg('Deleting…');
+  entryApi('POST', '/s/' + f.id + '/del', {key: f.key, all: true, again: !!again}).then(function(r){
+    if(r.s === 200 && r.j.more){ setTimeout(function(){ deleteForm(f, done, true); }, 4000); return; }
+    if(r.s === 200 || r.s === 404){ done(true); return; }
+    onMsg('<span class="err">samsbench didn\'t finish deleting it (' + r.s + '). Try again' + (r.s === 429 || r.s === 400 ? ' tomorrow' : '') + '. The form is closed already.</span>'); done(false);
+  }).catch(function(){ onMsg('<span class="err">No connection to samsbench. Try again when you\'re online.</span>'); done(false); });
+}
+$('onDelete').addEventListener('click', function(){
+  if(!S.online) return;
+  var on = S.online;
+  if(!confirm('Delete the entry form and every entry on samsbench?\n\nExhibitors already on your list stay. Entries still waiting to be added are lost. The link stops working.')) return;
+  deleteForm(on, function(ok){ if(!ok) return; dropForm(on.id); if(S.online === on) S.online = null; save(); renderOnline(); onMsg('<span class="ok">Deleted from samsbench.</span>'); });
+});
+function cleanEntry(x){
+  if(!x || typeof x !== 'object' || typeof x.ref !== 'string' || !/^[a-z0-9]{6,16}$/.test(x.ref)) return null;
+  var name = String(x.name || '').trim().slice(0, 120); if(!name) return null;
+  return {ref: x.ref, t: String(x.t || '').slice(0, 30), name: name, email: String(x.email || '').slice(0, 160), phone: String(x.phone || '').slice(0, 40), junior: !!x.junior, member: x.member !== false,
+          classes: arr(x.classes).map(function(c){ return String(c).slice(0, 8); }).filter(Boolean).slice(0, 100), note: String(x.note || '').slice(0, 300)};
+}
+var FETCHING = false;
+function fetchOnline(quiet){
+  var on = S.online; if(!on || FETCHING) return;
+  if(S.example){ say('This is the example show. Click "Start my own show" first.'); return; }
+  FETCHING = true; $('onFetch').disabled = true; if(!quiet) onMsg('Fetching…');
+  var got = [];
+  function page(cursor){
+    entryApi('POST', '/s/' + on.id + '/list', {key: on.key, cursor: cursor || ''}).then(function(r){
+      if(r.s === 200 && Array.isArray(r.j.entries)){ got = got.concat(r.j.entries); if(r.j.cursor) return page(r.j.cursor); return finish(r); }
+      finish(r);
+    }).catch(function(){ FETCHING = false; $('onFetch').disabled = false; if(!quiet) onMsg('<span class="err">No connection to samsbench. Try again when you\'re online.</span>'); });
+  }
+  function finish(r){
+    FETCHING = false; $('onFetch').disabled = false;
+    if(S.online !== on) return;
+    if(r.s === 404){ onMsg('<span class="err">This form isn\'t on samsbench any more.</span> Make a new one if you still need it.'); return; }
+    if(r.s !== 200){ if(!quiet) onMsg('<span class="err">' + (r.s === 429 ? 'Fetched too often today; try again tomorrow.' : 'Couldn\'t fetch (' + r.s + '). Try again.') + '</span>'); return; }
+    var have = {}; on.seen.forEach(function(x){ have[x] = 1; }); on.inbox.forEach(function(x){ have[x.ref] = 1; });
+    var fresh = got.map(cleanEntry).filter(function(x){ return x && !have[x.ref]; }).sort(function(a, b){ return a.t.localeCompare(b.t); });
+    var seenSet = {}; on.seen.forEach(function(x){ seenSet[x] = 1; });
+    forget(on, got.filter(function(x){ return x && seenSet[x.ref]; }).map(function(x){ return x.ref; }));   // r2: a delete that failed, or a copy sent again after it was added
+    on.inbox = on.inbox.concat(fresh).slice(-3000); on.last = Date.now();
+    save(); renderOnline();
+    if(fresh.length){ onMsg('<span class="ok">' + fresh.length + ' new online entr' + (fresh.length === 1 ? 'y' : 'ies') + ' waiting below.</span>'); trackOnce('online-fetch'); }
+    else if(!quiet) onMsg('No new entries since the last fetch.');
+  }
+  page('');
+}
+$('onFetch').addEventListener('click', function(){ fetchOnline(false); });
+/* Server copies of added/rejected entries are deleted in the background; if that fails, "seen" still keeps them out. */
+function forget(on, refs){ for(var i = 0; i < refs.length; i += 200) entryApi('POST', '/s/' + on.id + '/del', {key: on.key, refs: refs.slice(i, i + 200)}).catch(function(){}); }
+function addOnline(x){
+  var m = inboxMatch(x), map = {}, e;   // r2: by class id; codes like "J 1" or "#4" would be split by parseList
+  S.classes.forEach(function(c){ map[c.code.toLowerCase()] = c; });
+  var ids = m.ok.map(function(code){ return map[code.toLowerCase()].id; });
+  if(!S.show.multi) ids = ids.filter(function(id, i){ return ids.indexOf(id) === i; });
+  if(m.same){
+    e = m.same; var list = (S.entries[e.id] || []).slice(), have = {}, add = {};
+    list.forEach(function(id){ have[id] = (have[id] || 0) + 1; }); ids.forEach(function(id){ add[id] = (add[id] || 0) + 1; });
+    for(var id in add) for(var n = have[id] || 0; n < add[id]; n++) list.push(id);   // like mergeInto: a re-sent form doesn't double entries
+    S.entries[e.id] = list;
+  } else {
+    e = {id: C.nid(S, 'e'), no: C.nextNo(S), name: x.name, junior: !!x.junior, member: x.member !== false, paid: false, donate: false};
+    S.exhibitors.push(e); S.entries[e.id] = ids;
+    if(!e.junior && ids.length && ids.every(function(id){ var c = C.byId(S.classes)[id]; return c && c.junior; })) e.junior = true;
+  }
+  if(x.email && !e.email) e.email = x.email;
+  if(x.phone && !e.phone) e.phone = x.phone;
+  var note = [x.note, m.bad.length ? 'online entry also asked for ' + m.bad.join(', ') : ''].filter(Boolean).join('; ');
+  if(note) e.note = ((e.note ? e.note + ' / ' : '') + note).slice(0, 300);
+  return e;
+}
+function takeFromInbox(refs, add){
+  var on = S.online; if(!on) return;
+  var set = {}; refs.forEach(function(r){ set[r] = 1; });
+  var done = [], names = [];
+  on.inbox = on.inbox.filter(function(x){
+    if(!set[x.ref]) return true;
+    if(add){ var e = addOnline(x); names.push(e.name + ' (' + e.no + ')'); }
+    done.push(x.ref); return false;
+  });
+  on.seen = on.seen.concat(done).slice(-5000);
+  if(add && names.length){ touched(); trackOnce('exhibitor-added'); }
+  save(); renderEntries(); renderTop(); forget(on, done);
+  onMsg(add ? '<span class="ok">Added: ' + esc(names.join(', ')) + '.</span>' : 'Rejected ' + done.length + '.');
+}
+$('onInbox').addEventListener('click', function(e){
+  var t = e.target; if(!t.getAttribute) return;
+  var a = t.getAttribute('data-oadd'), r = t.getAttribute('data-orej');
+  if(a) takeFromInbox([a], true);
+  if(r) takeFromInbox([r], false);
+  if(t.id === 'onAddAll' && S.online) takeFromInbox(S.online.inbox.filter(function(x){ var m = inboxMatch(x); return !m.same && !m.bad.length && m.ok.length; }).map(function(x){ return x.ref; }), true);
+});
 
 /* ---------- 3 cards & sheets ---------- */
 function cardHTML(c){
@@ -1651,11 +1910,11 @@ function csvCell(v){ v = String(v == null ? '' : v); if(/^[=+\-@\t\r]/.test(v)) 
 function csv(rows){ return '﻿' + rows.map(function(r){ return r.map(csvCell).join(','); }).join('\r\n'); }
 $('csvEx').addEventListener('click', function(){
   if(!gate('Excel export')) return;
-  var o = C.compute(S), rows = [['No.', 'Name', 'Classes', 'Entries', 'Fee', 'Paid', 'Junior', 'Member', 'Groups', 'Prize money', 'Donates', 'Points', 'Places']];
+  var o = C.compute(S), rows = [['No.', 'Name', 'Classes', 'Entries', 'Fee', 'Paid', 'Junior', 'Member', 'Groups', 'Prize money', 'Donates', 'Points', 'Places', 'Email', 'Phone', 'Note']];
   S.exhibitors.slice().sort(function(a, b){ return a.no - b.no; }).forEach(function(e){
     var q = o.per[e.id];
     rows.push([e.no, e.name, C.entriesText(S, e.id), q.entries, (q.fee / 100).toFixed(2), e.paid ? 'yes' : '', e.junior ? 'yes' : '', e.member !== false ? 'yes' : '', e.tags || '', (q.prize / 100).toFixed(2), e.donate ? 'yes' : '', C.fmtPts(q.pts),
-      q.places.map(function(n, i){ return n ? n + 'x' + S.show.places[i].label : ''; }).filter(Boolean).join(' ')]);
+      q.places.map(function(n, i){ return n ? n + 'x' + S.show.places[i].label : ''; }).filter(Boolean).join(' '), e.email || '', e.phone || '', e.note || '']);
   });
   download(csv(rows), fileName('-exhibitors.csv'), 'text/csv'); track('csv-export'); if(!S.example) uTrack('u-export');
 });
@@ -1693,7 +1952,13 @@ $('nextYear').addEventListener('click', function(){
   if(S.example){ S = C.blankShow(); save(); showTab('schedule'); return; }
   if(!confirm('Keep the classes, prize money and cups, and clear all exhibitors, entries and placings? Each cup remembers this year\'s winner. Save a show file first if you want to keep this year.')) return;
   var keep = confirm('Keep last year\'s exhibitor names and numbers (with no entries), so regulars only need their classes typed?\n\nOK = keep names. Cancel = start with an empty list.');
-  C.nextYear(S, keep); save(); showTab('entries'); say('Ready for next year.');
+  C.nextYear(S, keep);
+  if(S.online){   // last year's form stops taking entries (reopen it after Update); entries still waiting were last year's: dropped and deleted
+    var gone = S.online.inbox.map(function(x){ return x.ref; });
+    S.online.seen = S.online.seen.concat(gone).slice(-5000); S.online.inbox = []; forget(S.online, gone);
+    if(S.online.open){ S.online.open = false; publishForm(function(){}); }
+  }
+  save(); showTab('entries'); say('Ready for next year.' + (S.online ? ' Last year\'s entry form is closed; update and reopen it when the new schedule is in.' : ''));
 });
 
 /* ---------- Pro ---------- */
