@@ -390,12 +390,12 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
   <div class="panel pro" id="proSec">
     <h2>Show Secretary Pro</h2>
     <div id="proBuy">
-      <p>Free covers a show with up to <b class="freeN2">60</b> entries. A bigger show needs Pro for the printouts, prize money and cups. <span class="price" id="proPrice"></span> once, for every show you run, not a subscription. Checkout shows the price in your own currency and emails a receipt you can hand to your treasurer.</p>
-      <div class="row"><a class="btn red" id="buyLink" href="#" target="_blank" rel="noopener">Buy Pro</a></div>
+      <p>Free covers a show with up to <b class="freeN2">60</b> entries. A bigger show needs Pro for the printouts, prize money and cups. First month free, then <span class="price" id="proPrice"></span> a month, for every show you run. Cancel any time. Checkout shows the price in your own currency and emails a receipt you can hand to your treasurer.</p>
+      <div class="row"><a class="btn red" id="buyLink" href="#" target="_blank" rel="noopener">Start your free month</a></div>
     </div>
     <div id="proState"></div>
     <div class="row" style="margin-top:12px">
-      <label class="f" style="flex:1 1 260px" for="proKey" id="proLbl">Already bought? The email you paid with, or a gift code<input type="text" id="proKey" autocomplete="email"></label>
+      <label class="f" style="flex:1 1 260px" for="proKey" id="proLbl">Already have Pro? The email you used at checkout, or a gift code<input type="text" id="proKey" autocomplete="email"></label>
       <button class="btn ghost" id="proGo">Unlock</button>
     </div>
     <div id="proMsg" style="margin-top:6px"></div>
@@ -842,9 +842,9 @@ var C = SSCore;
 var SITE = 'https://samsbench.com/show-secretary/';
 var APP_KEY = 'show-secretary';
 var VERIFY_URL = 'https://app-bizz-api.whop.site/api/verify';
-var CHECKOUT_HOME = 'https://whop.com/checkout/ch_1J9MIpBHNtFyxtm/';
-var CHECKOUT_PLAN = 'https://whop.com/checkout/plan_AP2gUS0RuTt6c';
-var PRICE = '$29';
+var CHECKOUT_HOME = 'https://whop.com/checkout/ch_ezzUz61EOSId4fn/';
+var CHECKOUT_PLAN = 'https://whop.com/checkout/plan_16dAWZnNGMRok';
+var PRICE = '$5';
 /* 11-25 (attack fix #6, user approved): gift codes are checked by app-bizz-api; their fingerprints are no longer in this
    page, so they can't be cracked offline. build.py writes them to gift_hashes.json for the server (apps/_whop-api/sync_gifts.py).
    giftAsk(h) asks the server once; GIFT keeps the old call sites working. */
@@ -1041,6 +1041,17 @@ function save(){
   if(UNSAVED && !saveFailed){ saveFailed = true; say('This browser is not saving. Use "Save show file" on step 5 to keep your work.'); }
 }
 function isPro(){ return !!(PRO && (PRO.email || PRO.gift)); }
+/* 12-17 (user 12-16): Pro is now monthly, so an email unlock is re-checked once a week; a cancelled or lapsed plan stops being Pro.
+   A failed check (offline, server down) keeps Pro. Gift codes are not re-checked. Old one-time buyers stay valid on the server. */
+function recheckPro(){
+  if(!PRO || !PRO.email || Date.now() - (+PRO.checked || 0) < 7 * 864e5) return;
+  try{ fetch(VERIFY_URL, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({app: APP_KEY, email: PRO.email})})
+    .then(function(r){ return r.ok ? r.json() : null; }).then(function(j){
+      if(!j || !j.ok || !PRO || !PRO.email) return;
+      if(j.valid){ PRO.checked = Date.now(); lsSet(PROKEY, PRO); }
+      else { PRO = {}; try{ localStorage.removeItem(PROKEY); }catch(e){} track('pro-lapsed'); renderPro(); renderTab(); }
+    }).catch(function(){}); }catch(e){}
+}
 function overFree(){ return C.entryCount(S) > FREE_ENTRIES && !isPro(); }
 function cur(){ return S.show.cur; }
 function money(m){ return C.fmt(m, cur()); }
@@ -1632,7 +1643,7 @@ $('cOne').addEventListener('input', renderCards);
 function gate(what){
   if(!overFree()) return true;
   track('pro-limit'); uTrack('u-wall');
-  say(what + ': your show has ' + C.entryCount(S) + ' entries. Free covers ' + FREE_ENTRIES + '. Pro is ' + PRICE + ' once.');
+  say(what + ': your show has ' + C.entryCount(S) + ' entries. Free covers ' + FREE_ENTRIES + '. Pro is free for the first month, then ' + PRICE + ' a month.');
   showTab('prizes'); setTimeout(function(){ $('proSec').scrollIntoView({behavior:'smooth'}); }, 50);
   return false;
 }
@@ -1970,7 +1981,7 @@ function buyUrl(){
 function renderPro(){
   $('buyLink').href = buyUrl(); $('proPrice').textContent = PRICE;
   if(isPro()){ $('proBuy').hidden = true; $('proState').innerHTML = '<p class="ok">Pro is on in this browser' + (PRO.email ? ' (' + esc(PRO.email) + ')' : '') + '. Thank you.</p><p>On another computer, enter the same email or code.</p>'; }
-  else { $('proBuy').hidden = false; $('proState').innerHTML = /[?&]bought=1/.test(location.search) ? '<p class="ok">Thanks for buying! Enter the email you paid with to unlock.</p>' : ''; }
+  else { $('proBuy').hidden = false; $('proState').innerHTML = /[?&]bought=1/.test(location.search) ? '<p class="ok">Thanks! Enter the email you used at checkout to unlock.</p>' : ''; }
 }
 $('buyLink').addEventListener('click', function(){ track('buy-click'); });
 function sha256hex(s){ return crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)).then(function(buf){ return Array.prototype.map.call(new Uint8Array(buf), function(b){ return ('0' + b.toString(16)).slice(-2); }).join(''); }); }
@@ -1978,12 +1989,12 @@ var unlocking = false;
 function unlock(){
   var v = $('proKey').value.trim(), msg = $('proMsg');
   if(unlocking) return;
-  if(!v){ msg.innerHTML = '<span class="err">Type the email you paid with, or your gift code.</span>'; return; }
+  if(!v){ msg.innerHTML = '<span class="err">Type the email you used at checkout, or your gift code.</span>'; return; }
   if(v.indexOf('@') < 0){
     if(!window.crypto || !crypto.subtle){ msg.innerHTML = '<span class="err">This browser can\'t check codes. Try another browser.</span>'; return; }
     sha256hex(v.toUpperCase().replace(/[^A-Z0-9]/g, '')).then(function(hx){ return giftAsk(hx).then(function(){ return hx; }); }).then(function(hx){
       if(GIFT.indexOf(hx) >= 0){ PRO = {gift: hx.slice(0, 12)}; lsSet(PROKEY, PRO); track('pro-gift'); track('gift-' + hx.slice(0, 8)); msg.textContent = ''; renderTab(); say('Pro unlocked. Enjoy the show!'); }
-      else msg.innerHTML = '<span class="err">That code didn\'t match. Check the letters, or use the email you paid with.</span>';
+      else msg.innerHTML = '<span class="err">That code didn\'t match. Check the letters, or use the email you used at checkout.</span>';
     }, function(){ msg.innerHTML = '<span class="err">Couldn\'t check that code right now. It may be fine: wait a few minutes and try again.</span>'; });
     return;
   }
@@ -1992,8 +2003,8 @@ function unlock(){
     .then(function(r){ if(!r.ok) throw new Error('http ' + r.status); return r.json(); })
     .then(function(j){
       unlocking = false;
-      if(j && j.ok && j.valid){ PRO = {email: v.toLowerCase()}; lsSet(PROKEY, PRO); track('pro-unlocked'); msg.textContent = ''; renderTab(); say('Pro unlocked. Thank you!'); }
-      else if(j && j.ok){ track('pro-notfound'); msg.innerHTML = '<span class="err">No purchase found for that email. Use the email you typed at checkout. Just paid? Wait a minute and try again.</span>'; }
+      if(j && j.ok && j.valid){ PRO = {email: v.toLowerCase(), checked: Date.now()}; lsSet(PROKEY, PRO); track('pro-unlocked'); msg.textContent = ''; renderTab(); say('Pro unlocked. Thank you!'); }
+      else if(j && j.ok){ track('pro-notfound'); msg.innerHTML = '<span class="err">No Pro found for that email. Use the email you typed at checkout. Just paid? Wait a minute and try again.</span>'; }
       else throw new Error('bad reply');
     }).catch(function(){ unlocking = false; msg.innerHTML = '<span class="err">Couldn\'t reach the checker right now. Check your connection, or wait a few minutes and try again.</span>'; });
 }
@@ -2064,6 +2075,7 @@ $('bShare').addEventListener('click', function(){
   trackEver('share-copy');
 });
 $('footPro').addEventListener('click', function(e){ e.preventDefault(); track('footer-pro'); showTab('prizes'); $('proSec').scrollIntoView({behavior: 'smooth'}); });
+recheckPro();
 if(q0.get('bought') === '1' && !isPro()) setTimeout(function(){ $('proSec').scrollIntoView(); $('proKey').focus(); }, 400);
 try{ var seenPro = false; new IntersectionObserver(function(es){ es.forEach(function(x){ if(x.isIntersecting && !seenPro && !isPro()){ seenPro = true; track('pro-view'); } }); }).observe($('proSec')); }catch(e){}
 if(GC_CODE && !SKIPGC){ var gs = document.createElement('script'); gs.async = true; gs.src = '//gc.zgo.at/count.js'; gs.setAttribute('data-goatcounter', 'https://' + GC_CODE + '.goatcounter.com/count'); document.head.appendChild(gs); }
