@@ -224,7 +224,7 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
   <div class="panel">
     <h2>The show</h2>
     <div class="row">
-      <label class="f" style="flex:2 1 240px">Show name<input type="text" id="sName" placeholder="Little Wapping Summer Show"></label>
+      <label class="f" style="flex:2 1 240px">Show name<input type="text" id="sName" placeholder="e.g. Maple County Fair"></label>
       <label class="f">Date<input type="date" id="sDate"></label>
       <label class="f">Money<select id="sCur"><option value="GBP">£ pounds</option><option value="USD">$ US dollars</option><option value="CAD">$ Canadian</option><option value="AUD">$ Australian</option><option value="NZD">$ New Zealand</option><option value="EUR">€ euro</option></select></label>
       <label class="f">Entry fee per class<input type="text" class="money" id="sFee" inputmode="decimal"></label>
@@ -356,9 +356,9 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
   <div class="panel">
     <h2>Prize money</h2>
     <div class="row" style="gap:28px">
-      <div><div class="big" id="payTotal">£0</div><div>to pay out in <b id="payEnv">0</b> envelopes</div></div>
-      <div><div class="big" id="payDon">£0</div><div>given back by donors</div></div>
-      <div><div class="big" id="payMax">£0</div><div>most it could be (every place awarded)</div></div>
+      <div><div class="big" id="payTotal">$0</div><div>to pay out in <b id="payEnv">0</b> envelopes</div></div>
+      <div><div class="big" id="payDon">$0</div><div>given back by donors</div></div>
+      <div><div class="big" id="payMax">$0</div><div>most it could be (every place awarded)</div></div>
     </div>
     <p id="payNote" style="font-size:15px;margin:8px 0 0"></p>
     <h3>Coins and notes to fill the envelopes exactly</h3>
@@ -964,9 +964,33 @@ function lsSet(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); return tr
 var IDRE = /^[a-z][a-z0-9]{0,6}$/;   // nid() makes a letter + base 36 of a counter kept under 1e9
 function num(x, d){ x = +x; return isFinite(x) ? x : d; }
 function moneyArr(a){ if(!Array.isArray(a)) return null; var o = a.map(function(x){ return x == null || x === '' ? null : Math.max(0, Math.round(num(x, 0))); }); return o.length ? o.slice(0, 6) : null; }
+/* 12-20 funnel fix: default currency, paper size and example show to the visitor's region (85% of recipients use $).
+   Existing saved shows and backups keep whatever cur/paper they saved. Timezone wins over language; language is fallback. */
+function guessLocale(){
+  var tz = '', lang = '';
+  try{ tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; }catch(e){}
+  try{ lang = (navigator.language || '').toLowerCase(); }catch(e){}
+  if(/^Australia\//.test(tz)) return {cur: 'AUD', paper: 'A4', region: 'au'};
+  if(/^Pacific\/(Auckland|Chatham)$/.test(tz)) return {cur: 'NZD', paper: 'A4', region: 'nz'};
+  if(/^America\/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Yellowknife|Iqaluit|Dawson|Thunder_Bay|Nipigon|Rainy_River|Swift_Current|Atikokan|Blanc-Sablon|Cambridge_Bay|Creston|Dawson_Creek|Fort_Nelson|Inuvik|Pangnirtung|Rankin_Inlet|Resolute)/.test(tz)) return {cur: 'CAD', paper: 'Letter', region: 'ca'};
+  if(/^America\//.test(tz) || tz === 'Pacific/Honolulu') return {cur: 'USD', paper: 'Letter', region: 'us'};
+  if(tz === 'Europe/London') return {cur: 'GBP', paper: 'A4', region: 'uk'};
+  if(/^Europe\//.test(tz)) return {cur: 'EUR', paper: 'A4', region: 'eu'};
+  if(lang === 'en-au') return {cur: 'AUD', paper: 'A4', region: 'au'};
+  if(lang === 'en-nz') return {cur: 'NZD', paper: 'A4', region: 'nz'};
+  if(lang === 'en-ca' || lang === 'fr-ca') return {cur: 'CAD', paper: 'Letter', region: 'ca'};
+  if(lang === 'en-gb') return {cur: 'GBP', paper: 'A4', region: 'uk'};
+  return {cur: 'USD', paper: 'Letter', region: 'us'};
+}
+function freshShow(){
+  var b = C.blankShow(), loc = guessLocale();
+  b.show.cur = loc.cur; b.show.paper = loc.paper;
+  return b;
+}
+var curManual = false;
 function clean(o){
   var b = C.blankShow(), d = C.blankShow().show;
-  if(!o || typeof o !== 'object' || !o.show || typeof o.show !== 'object') return b;
+  if(!o || typeof o !== 'object' || !o.show || typeof o.show !== 'object') return freshShow();
   var sh = o.show, S = b;
   S.show.name = String(sh.name || '').slice(0, 120); S.show.date = /^\d{4}-\d\d-\d\d$/.test(sh.date || '') ? sh.date : '';
   S.show.cur = C.CUR[sh.cur] ? sh.cur : 'GBP';
@@ -1035,9 +1059,10 @@ function adopt(){
   var raw = rawNow(), st = null; if(raw === RAW || raw === null || UNSAVED) return;   // nothing new, or cleared elsewhere: keep what is here
   RAW = raw; try{ st = JSON.parse(raw); }catch(e){}
   if(!st || !st.show) return;
-  S = clean(st); STALE = true;
+  S = clean(st); if(!S.example && S.show.cur !== guessLocale().cur) curManual = true; STALE = true;
 }
 var S = clean(lsGet(KEY, null));
+if(hadData && !S.example && S.show.cur !== guessLocale().cur) curManual = true;
 var PRO = lsGet(PROKEY, null);
 var TAB = 'schedule';
 var saveFailed = false;
@@ -1113,7 +1138,12 @@ function renderSchedule(){
   flush('t-schedule');
   var empty = !S.classes.length && !S.exhibitors.length;
   $('welcome').hidden = !empty;
-  if(empty) $('miniCard').innerHTML = cardHTML({show: 'Little Wapping Summer Show', code: '12', title: 'Vase of sweet peas, 9 stems', no: 37, name: 'Mrs J. Smith', showName: true});
+  if(empty){
+    var isUKc = S.show.cur === 'GBP', locc = guessLocale();
+    var mShow = isUKc ? 'Little Wapping Summer Show' : ((locc.region === 'au' || locc.region === 'nz') ? 'Maple District Show' : 'Maple County Fair');
+    $('miniCard').innerHTML = cardHTML({show: mShow, code: '12', title: isUKc ? 'Vase of sweet peas, 9 stems' : 'Three sunflowers', no: 37, name: isUKc ? 'Mrs J. Smith' : 'Jane Smith', showName: true});
+    $('sName').placeholder = mShow;
+  }
   $('sName').value = S.show.name; $('sDate').value = S.show.date; $('sCur').value = S.show.cur;
   $('sFee').value = (S.show.fee / 100).toFixed(2); $('sJFee').value = (S.show.juniorFee / 100).toFixed(2); $('sFirst').value = S.show.firstNo;
   $('sPaper').value = S.show.paper; $('sEqual').value = S.show.equal; $('sMulti').checked = !!S.show.multi;
@@ -1149,7 +1179,7 @@ function onShowField(e){
   var id = e.target.id;   // only the box that changed: the others may be older than what another tab saved
   if(id === 'sName') S.show.name = $('sName').value.trim();
   if(id === 'sDate') S.show.date = $('sDate').value;
-  if(id === 'sCur') S.show.cur = $('sCur').value;
+  if(id === 'sCur'){ S.show.cur = $('sCur').value; curManual = true; }
   var f = C.parseMoney($('sFee').value), j = C.parseMoney($('sJFee').value), first = parseInt($('sFirst').value, 10);
   if(f != null && !isNaN(f)){ if(id === 'sFee') S.show.fee = f; } else if(f !== null || $('sFee').value.trim()) say('Entry fee: type an amount like 0.50');
   if(id === 'sJFee' && j != null && !isNaN(j)) S.show.juniorFee = j;
@@ -1172,9 +1202,16 @@ $('placesBody').addEventListener('change', function(e){
   touched(); save(); renderSchedule(); renderTop();
 });
 $('readSched').addEventListener('click', function(){
-  var p = C.parseSchedule($('pasteBox').value);
+  var rawSched = $('pasteBox').value, p = C.parseSchedule(rawSched);
   if(!p.classes.length){ $('readMsg').innerHTML = '<span class="err">No classes found. Each class line should start with its number, like "12. Vase of sweet peas".</span>'; return; }
-  if(S.example){ S = C.blankShow(); }
+  var wasEmpty = !S.classes.length;
+  if(S.example){ S = freshShow(); curManual = false; wasEmpty = true; }
+  if(wasEmpty && !curManual){
+    var hasP = /£/.test(rawSched), hasD = /\$/.test(rawSched), hasE = /€/.test(rawSched);
+    if(hasP && !hasD && !hasE) S.show.cur = 'GBP';
+    else if(hasE && !hasP && !hasD) S.show.cur = 'EUR';
+    else if(hasD && !hasP && !hasE && (S.show.cur === 'GBP' || S.show.cur === 'EUR')) S.show.cur = 'USD';
+  }
   var r = C.applySchedule(S, p);
   touched(); track('schedule-read'); trackEver('schedule-read-first'); save();
   var twice = p.skipped.filter(function(l){ return /used twice/.test(l); });
@@ -1222,12 +1259,12 @@ $('secMoney').addEventListener('click', function(e){
   save(); renderSchedule();
 });
 $('addSec').addEventListener('click', function(){
-  if(S.example) S = C.blankShow();
+  if(S.example){ S = freshShow(); curManual = false; }
   S.sections.push({id: C.nid(S, 's'), code: '', name: 'New section', money: null}); touched(); save(); renderSchedule();
   var ins = document.querySelectorAll('#secMoney [data-sn]'); if(ins.length){ ins[ins.length - 1].focus(); ins[ins.length - 1].select(); }
 });
 $('addClass').addEventListener('click', function(){
-  if(S.example) S = C.blankShow();
+  if(S.example){ S = freshShow(); curManual = false; }
   var codes = S.classes.map(function(c){ return parseInt(c.code, 10) || 0; }), next = String((codes.length ? Math.max.apply(null, codes) : 0) + 1);
   S.classes.push({id: C.nid(S, 'c'), code: next, title: '', sec: S.sections.length ? S.sections[S.sections.length - 1].id : '', money: null, fee: null, junior: false});
   touched(); save(); renderSchedule(); renderTop();
@@ -1235,16 +1272,22 @@ $('addClass').addEventListener('click', function(){
 });
 $('goPaste').addEventListener('click', function(){ $('pastePanel').scrollIntoView({behavior:'smooth'}); $('pasteBox').focus(); });
 /* anything typed that a load would replace: compared with an empty show, ids aside */
-function hasWork(){ if(S.example) return false; var x = clean(JSON.parse(JSON.stringify(S))), y = clean(C.blankShow()); x.seq = y.seq = 0; return JSON.stringify(x) !== JSON.stringify(y); }
+function hasWork(){
+  if(S.example) return false;
+  var x = clean(JSON.parse(JSON.stringify(S))), y1 = clean(freshShow()), y2 = clean(C.blankShow());
+  x.seq = y1.seq = y2.seq = 0;
+  var sx = JSON.stringify(x);
+  return sx !== JSON.stringify(y1) && sx !== JSON.stringify(y2);
+}
 function whatGoes(){
   function n(k, w, p){ return k + ' ' + (k === 1 ? w : p); }
   return (S.show.name ? '"' + S.show.name + '"' : 'What you typed') + ' (' + n(S.classes.length, 'class', 'classes') + ', ' + n(S.exhibitors.length, 'exhibitor', 'exhibitors') + ', ' + n(C.entryCount(S), 'entry', 'entries') + ') will be gone from this browser unless you saved a show file.';
 }
 $('loadExample').addEventListener('click', function(){ if(hasWork() && !confirm('Load the example show? ' + whatGoes())) return; S = exampleShow(); save(); track('example'); showTab('cards'); toMain(); say('Example show loaded. Have a look round.'); });
-$('exampleClear').addEventListener('click', function(){ S = C.blankShow(); save(); showTab('schedule'); });
+$('exampleClear').addEventListener('click', function(){ S = freshShow(); curManual = false; save(); showTab('schedule'); });
 /* 12-19 funnel F1: "Now try it with your own show" under the example's cards and before Pro: what Start my own show does, then the paste box */
 Array.prototype.forEach.call(document.querySelectorAll('[data-own]'), function(b){ b.addEventListener('click', function(){
-  if(S.example){ track('example-own'); S = C.blankShow(); save(); }   // never clears a real show another tab saved meanwhile
+  if(S.example){ track('example-own'); S = freshShow(); curManual = false; save(); }   // never clears a real show another tab saved meanwhile
   showTab('schedule'); $('pastePanel').scrollIntoView(); $('pasteBox').focus();
 }); });
 
@@ -1972,12 +2015,12 @@ $('loadFile').addEventListener('change', function(){
       next = clean(o); C.compute(next);
     }catch(e){ say('That file is not a Show Secretary file.'); return; }
     if(hasWork() && !confirm('Replace the show in this browser with "' + (next.show.name || 'the file') + '"? ' + whatGoes())) return;
-    S = next; save(); track('backup-load'); if(!S.example && (S.exhibitors.length || S.classes.length)) uOwn(); showTab('schedule'); say('Show opened.');
+    S = next; curManual = !S.example; save(); track('backup-load'); if(!S.example && (S.exhibitors.length || S.classes.length)) uOwn(); showTab('schedule'); say('Show opened.');
   };
   rd.readAsText(f); this.value = '';
 });
 $('nextYear').addEventListener('click', function(){
-  if(S.example){ S = C.blankShow(); save(); showTab('schedule'); return; }
+  if(S.example){ S = freshShow(); curManual = false; save(); showTab('schedule'); return; }
   if(!confirm('Keep the classes, prize money and cups, and clear all exhibitors, entries and placings? Each cup remembers this year\'s winner. Save a show file first if you want to keep this year.')) return;
   var keep = confirm('Keep last year\'s exhibitor names and numbers (with no entries), so regulars only need their classes typed?\n\nOK = keep names. Cancel = start with an empty list.');
   C.nextYear(S, keep);
@@ -2030,19 +2073,30 @@ $('proKey').addEventListener('keydown', function(e){ if(e.key === 'Enter') unloc
 
 /* ---------- example show (clearly marked; can't be mixed with real entries) ---------- */
 function exampleShow(){
-  var X = C.blankShow(); X.example = true;
-  X.show.name = 'Little Wapping Summer Show'; X.show.date = new Date().getFullYear() + '-08-30';
-  C.applySchedule(X, C.parseSchedule('SECTION A – VEGETABLES\n1. Three potatoes, one variety\n2. Five runner beans\n3. Heaviest marrow\n4. Collection of three kinds of vegetable\nSECTION B – FLOWERS\n5. Vase of sweet peas, 9 stems\n6. Three dahlias, any type\n7. One rose, specimen bloom\nSECTION C – COOKERY\n8. Victoria sandwich\n9. Jar of strawberry jam\nJUNIOR SECTION\n10. Animal made from vegetables\n11. Decorated biscuit'));
-  X.classes.filter(function(c){ return c.code === '4'; })[0].money = [400, 300, 200];
-  var people = [['Mrs J. Smith', '1, 2, 5, 8'], ['Tom Allcock', '1-4'], ['Rita Patel', '5, 6, 7, 9'], ['Bill Hartley', '1, 3, 4, 6'], ['Ann Pike', '8, 9, 2'], ['Sam Pike', '10, 11', 1], ['Jean Moss', '5, 7, 8, 9']];
+  var loc = guessLocale(), isUK = loc.cur === 'GBP';
+  var X = freshShow(); X.example = true;
+  if(isUK){
+    X.show.name = 'Little Wapping Summer Show'; X.show.date = new Date().getFullYear() + '-08-30';
+    C.applySchedule(X, C.parseSchedule('SECTION A – VEGETABLES\n1. Three potatoes, one variety\n2. Five runner beans\n3. Heaviest marrow\n4. Collection of three kinds of vegetable\nSECTION B – FLOWERS\n5. Vase of sweet peas, 9 stems\n6. Three dahlias, any type\n7. One rose, specimen bloom\nSECTION C – COOKERY\n8. Victoria sandwich\n9. Jar of strawberry jam\nJUNIOR SECTION\n10. Animal made from vegetables\n11. Decorated biscuit'));
+  } else {
+    X.show.name = (loc.region === 'au' || loc.region === 'nz') ? 'Maple District Show' : 'Maple County Fair';
+    X.show.date = new Date().getFullYear() + '-08-30';
+    X.show.fee = 100;
+    X.show.places[0].money = 500; X.show.places[1].money = 300; X.show.places[2].money = 200;
+    C.applySchedule(X, C.parseSchedule('SECTION A – VEGETABLES\n1. Three potatoes, one variety\n2. Three tomatoes, ripe\n3. Largest pumpkin\n4. Basket of three kinds of vegetables\nSECTION B – FLOWERS\n5. Three sunflowers\n6. Three dahlias, any type\n7. One rose, specimen bloom\nSECTION C – BAKING & PRESERVES\n8. Apple pie\n9. Jar of strawberry jam\nJUNIOR SECTION\n10. Vegetable critter\n11. Decorated cupcake'));
+  }
+  X.classes.filter(function(c){ return c.code === '4'; })[0].money = isUK ? [400, 300, 200] : [1000, 700, 500];
+  var people = isUK
+    ? [['Mrs J. Smith', '1, 2, 5, 8'], ['Tom Allcock', '1-4'], ['Rita Patel', '5, 6, 7, 9'], ['Bill Hartley', '1, 3, 4, 6'], ['Ann Pike', '8, 9, 2'], ['Sam Pike', '10, 11', 1], ['Jean Moss', '5, 7, 8, 9']]
+    : [['Jane Smith', '1, 2, 5, 8'], ['Tom Miller', '1-4'], ['Rita Patel', '5, 6, 7, 9'], ['Bill Hartley', '1, 3, 4, 6'], ['Ann Pike', '8, 9, 2'], ['Sam Pike', '10, 11', 1], ['Jean Moss', '5, 7, 8, 9']];
   people.forEach(function(p){ var e = {id: C.nid(X, 'e'), no: C.nextNo(X), name: p[0], junior: !!p[2], member: true, paid: true}; X.exhibitors.push(e); C.setEntries(X, e.id, p[1]); });
   var res = {'1': [2, 4, 1], '2': [5, 1, 2], '3': [4, 2], '4': [2, 4], '5': [3, 7, 1], '6': [4, 3], '7': [7, 3], '8': [7, 1, 5], '9': [5, 3, 7], '10': [6], '11': [6]};
   X.classes.forEach(function(c){ if(res[c.code]) X.results[c.id] = {p: res[c.code]}; });
   var sec = function(n){ return X.sections.filter(function(s){ return s.name === n; })[0].id; };
   X.trophies = [
-    {id: C.nid(X, 't'), name: 'Hartley Vegetable Cup', kind: 'points', sections: [sec('Vegetables')], tie: 'firsts'},
-    {id: C.nid(X, 't'), name: 'Rose Bowl (flowers)', kind: 'points', sections: [sec('Flowers')], tie: 'firsts'},
-    {id: C.nid(X, 't'), name: 'RHS Banksian Medal', kind: 'points', sections: [sec('Vegetables'), sec('Flowers')], tie: 'firsts', noRepeat: 2, history: [{year: new Date().getFullYear() - 1, names: ['Rita Patel']}]},
+    {id: C.nid(X, 't'), name: isUK ? 'Hartley Vegetable Cup' : 'Vegetable Division Cup', kind: 'points', sections: [sec('Vegetables')], tie: 'firsts'},
+    {id: C.nid(X, 't'), name: isUK ? 'Rose Bowl (flowers)' : 'Floral Award', kind: 'points', sections: [sec('Flowers')], tie: 'firsts'},
+    {id: C.nid(X, 't'), name: isUK ? 'RHS Banksian Medal' : 'Horticulture Sweepstakes', kind: 'points', sections: [sec('Vegetables'), sec('Flowers')], tie: 'firsts', noRepeat: 2, history: [{year: new Date().getFullYear() - 1, names: ['Rita Patel']}]},
     {id: C.nid(X, 't'), name: 'Junior Shield', kind: 'points', junior: true, tie: 'share'},
     {id: C.nid(X, 't'), name: 'Best in Show', kind: 'class', judgePick: true, cls: X.classes.filter(function(c){ return c.code === '7'; })[0].id, note: 'rose'}
   ];
