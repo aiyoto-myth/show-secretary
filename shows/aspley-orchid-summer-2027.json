@@ -1,0 +1,479 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Aspley Orchid Society Summer Show",
+  "date": "2027-02-13",
+  "cur": "AUD",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 2000,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 1500,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 1000,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Cattleya Alliance Section",
+   "money": null
+  },
+  {
+   "id": "s9",
+   "code": "",
+   "name": "Dendrobium Section",
+   "money": null
+  },
+  {
+   "id": "sg",
+   "code": "",
+   "name": "Paphiopedilum Section",
+   "money": null
+  },
+  {
+   "id": "sk",
+   "code": "",
+   "name": "Vanda Alliance Section",
+   "money": null
+  },
+  {
+   "id": "sq",
+   "code": "",
+   "name": "Phalaenopsis Section",
+   "money": null
+  },
+  {
+   "id": "su",
+   "code": "",
+   "name": "Oncidium Section",
+   "money": null
+  },
+  {
+   "id": "sz",
+   "code": "",
+   "name": "Any Other Genus Section",
+   "money": null
+  },
+  {
+   "id": "s13",
+   "code": "",
+   "name": "Australian Native Section",
+   "money": null
+  },
+  {
+   "id": "s16",
+   "code": "",
+   "name": "Novice Section (Aspley Orchid Society Members only)",
+   "money": null
+  },
+  {
+   "id": "s19",
+   "code": "",
+   "name": "Other Sections",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "A1",
+   "title": "Cattleya Alliance Hybrid Standard Type – under 100mm any colour",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "A2",
+   "title": "Cattleya Alliance Hybrid Standard Type – over 100mm any colour",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "A3",
+   "title": "Cattleya Alliance Hybrid - Any Cluster of at least 5 flowers",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "A4",
+   "title": "Cattleya Alliance Hybrid Non-Standard Type – up to 75mm",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "A5",
+   "title": "Cattleya Alliance Hybrid Non-Standard Type – over 75mm",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "A6",
+   "title": "Cattleya Alliance Species",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "B1",
+   "title": "Dendrobium Hybrid – Spatulata (*predominantly from Spatulata parentage)",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "B2",
+   "title": "Dendrobium Hybrid– Intermediate (tending towards Spatulata shape)",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "B3",
+   "title": "Dendrobium Hybrid– Intermediate (tending towards Phalaenanthe shape)",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "B4",
+   "title": "Dendrobium Hybrid – Phalaenanthe (*predominantly from Phalaenanthe parentage)",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "B5",
+   "title": "Dendrobium Hybrid– Any Other",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "B6",
+   "title": "Dendrobium Species (other than Native)",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "C1",
+   "title": "Paphiopedilum Primary Hybrid",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "C2",
+   "title": "Paphiopedilum Any Other Hybrid",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "C3",
+   "title": "Paphiopedilum Species",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "D1",
+   "title": "Vanda Hybrid (includes formerly Ascocenda) – up to 55mm",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "D2",
+   "title": "Vanda Hybrid (includes formerly Ascocenda) – over 55mm",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "D3",
+   "title": "Vandachostylis Hybrid",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "D4",
+   "title": "Vandaceous Any Other Hybrid",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "D5",
+   "title": "Vandaceous Species",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "E1",
+   "title": "Phalaenopsis – Standard Type Hybrid",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "E2",
+   "title": "Phalaenopsis - Novelty Type Hybrids",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "E3",
+   "title": "Phalaenopsis – Harlequin Type Hybrids",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "F1",
+   "title": "Tolumnia and their Hybrids",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "F2",
+   "title": "Oncidium or Gomesa Hybrid",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "F3",
+   "title": "Any Other Oncidiinae Hybrid (other than Class F1 or F2)",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "F4",
+   "title": "Oncidiinae Species",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "H1",
+   "title": "Any Other Hybrid other than Native",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "H2",
+   "title": "Any Other Species other than Native – up to 25mm",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "H3",
+   "title": "Any Other Species other than Native – over 25mm",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "J1",
+   "title": "Australian Native Hybrid",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "J2",
+   "title": "Australian Native Species",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "K1",
+   "title": "Novice Any Hybrid",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "K2",
+   "title": "Novice Any Species",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "M1",
+   "title": "Ferns (including Fern allies)",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "M2",
+   "title": "Foliage (plants with decorative leaves)",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "M3",
+   "title": "Bromeliads",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "M4",
+   "title": "Anthuriums",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 49,
+ "preset": {
+  "id": "aspley-orchid-summer-2027",
+  "year": 2027,
+  "scope": "Whole Summer Show Schedule 2027, all 38 general classes A1-M4 (Cattleya Alliance, Dendrobium, Paphiopedilum, Vanda Alliance, Phalaenopsis, Oncidium, Any Other Genus, Australian Native, Novice, Other Sections); champion/best-of awards not set up as classes",
+  "src": [
+   "https://aspleyorchidsociety.com/uploads/4/9/9/3/49934865/aspley_orchid_society_inc_schedule4.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss4-ss583",
+  "utc": "2026-12-24T10:23Z"
+ }
+}

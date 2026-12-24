@@ -1,0 +1,618 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Yeovil & District Chrysanthemum & Dahlia Society 80th Open Late Chrysanthemum Show",
+  "date": "2026-11-14",
+  "cur": "GBP",
+  "fee": 30,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 4,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-11-12"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Late Show: Chrysanthemums",
+   "money": null
+  },
+  {
+   "id": "s4",
+   "code": "",
+   "name": "Large & Medium Exhibition",
+   "money": null
+  },
+  {
+   "id": "sb",
+   "code": "",
+   "name": "Incurved",
+   "money": null
+  },
+  {
+   "id": "sg",
+   "code": "",
+   "name": "Reflexed/Intermediate",
+   "money": null
+  },
+  {
+   "id": "sp",
+   "code": "",
+   "name": "Singles",
+   "money": null
+  },
+  {
+   "id": "sw",
+   "code": "",
+   "name": "Sprays",
+   "money": null
+  },
+  {
+   "id": "sz",
+   "code": "",
+   "name": "Anemone",
+   "money": null
+  },
+  {
+   "id": "s12",
+   "code": "",
+   "name": "Fantasies",
+   "money": null
+  },
+  {
+   "id": "s15",
+   "code": "",
+   "name": "Improvers",
+   "money": null
+  },
+  {
+   "id": "s17",
+   "code": "",
+   "name": "All Round Effect",
+   "money": null
+  },
+  {
+   "id": "s19",
+   "code": "",
+   "name": "Pot Plant",
+   "money": null
+  },
+  {
+   "id": "s1b",
+   "code": "",
+   "name": "Single Bloom or Stem (prize cards only)",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "SUPREME CHAMPIONSHIP LUSH CUP Any three vases, only one cultivar in each Vase from: 1 Vase 1 Bloom – Sections 1 or 2; 1 Vase 3 Blooms – Sections 3, 4, 5, 6, 7 or 10; 1 Vase 3 Stems – Section 9",
+   "sec": "s2",
+   "money": [
+    2000,
+    800,
+    400
+   ],
+   "fee": 50,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "2",
+   "title": "ALDON CUP 6 Blooms LARGE EXHIBITION To be staged singly.",
+   "sec": "s4",
+   "money": [
+    1500,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "3",
+   "title": "DENING CUP 6 Blooms MEDIUM EXHIBITION To be staged single",
+   "sec": "s4",
+   "money": [
+    1500,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "4",
+   "title": "3 Blooms LARGE EXHIBITION To be staged singly",
+   "sec": "s4",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "5",
+   "title": "3 Blooms MEDIUM EXHIBITION To be staged singly",
+   "sec": "s4",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "6",
+   "title": "1 Bloom LARGE EXHIBITION",
+   "sec": "s4",
+   "money": [
+    100,
+    75,
+    50
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "7",
+   "title": "1 Bloom MEDIUM EXHIBITION",
+   "sec": "s4",
+   "money": [
+    100,
+    75,
+    50
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "8",
+   "title": "DIMENT ROSE BOWL 3 Vases 3 blooms per vase INCURVED one cultivar per vase",
+   "sec": "sb",
+   "money": [
+    1500,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "9",
+   "title": "1 Vase 5 Blooms INCURVED.",
+   "sec": "sb",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "10",
+   "title": "1 Vase 3 Blooms INCURVED White, Cream or yellow",
+   "sec": "sb",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "11",
+   "title": "1 Vase 3 Blooms INCURVED excluding white, cream or yellow, not less than two cultivars.",
+   "sec": "sb",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "12",
+   "title": "BRIGHAM CUP 3 Vases 3 Blooms per vase, REFLEXED or INTERMEDIATE, one cultivar per vase Large, Medium or Small",
+   "sec": "sg",
+   "money": [
+    1500,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "13",
+   "title": "1 Vase 5 blooms REFLEXED",
+   "sec": "sg",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "14",
+   "title": "1 Vase 3 blooms REFLEXED",
+   "sec": "sg",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "15",
+   "title": "1 Vase 5 blooms INTERMEDIATE",
+   "sec": "sg",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "16",
+   "title": "1 Vase 3 blooms INTERMEDIATE Large",
+   "sec": "sg",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "17",
+   "title": "1 Vase 3 blooms INTERMEDIATE Medium",
+   "sec": "sg",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "18",
+   "title": "1 Vase 5 Blooms INTERMEDIATE excluding white, cream or yellow, not less than two cultivars.",
+   "sec": "sg",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "19",
+   "title": "ARTHUR BICKNELL MEMORIAL TROPHY 2 Vases 3 Blooms in each Vase, from incurved, reflexed, intermediate and single. Not more than one vase from any one Section.",
+   "sec": "sg",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "20",
+   "title": "BATTEN CUP 3 Vases SINGLES, 3 Blooms of one cultivar in each vase. Large Flowered",
+   "sec": "sp",
+   "money": [
+    1500,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "21",
+   "title": "O. A. WILES BUILDERS TROPHY 3 Vases SINGLES. 3 Blooms of one cultivar in each vase. Medium flowered and/or Small flowered.",
+   "sec": "sp",
+   "money": [
+    1500,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "22",
+   "title": "1 Vase 5 Blooms SINGLES. Any one colour. Large flowered.",
+   "sec": "sp",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "23",
+   "title": "1 Vase 5 Blooms SINGLES. Not less than two cultivars. Large flowered.",
+   "sec": "sp",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "24",
+   "title": "1 Vase 5 Blooms SINGLES. Any one colour Medium or small flowered.",
+   "sec": "sp",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "25",
+   "title": "1 Vase 5 Blooms SINGLES. Not less than two cultivars. Medium or Small flowered.",
+   "sec": "sp",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "26",
+   "title": "VINCENT CUP 3 Vases EXHIBITION SPRAYS 3 Stems of one cultivar in each vase.",
+   "sec": "sw",
+   "money": [
+    1500,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "27",
+   "title": "1 Vase 3 Stems EXHIBITION SPRAYS",
+   "sec": "sw",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "28",
+   "title": "3 Vases ANEMONE, 3 Blooms of one cultivar in each vase",
+   "sec": "sz",
+   "money": [
+    1500,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "29",
+   "title": "1 Vase 5 Blooms ANEMONE, Any cultivar or cultivars.",
+   "sec": "sz",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "30",
+   "title": "DERICK HOOPER MEMORIAL TROPHY 6 Blooms FANTASIES Any cultivar or cultivars to be staged singly.",
+   "sec": "s12",
+   "money": [
+    1000,
+    400,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "31",
+   "title": "3 Blooms FANTASIES Any Cultivar or Cultivars to be staged singly",
+   "sec": "s12",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "32",
+   "title": "1 Vase 3 blooms or 3 stems exhibition sprays. One cultivar. Open to any exhibitor who has not won more than three first prizes in any Late Chrysanthemum Show judged under N.C.S. Rules before this year",
+   "sec": "s15",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "33",
+   "title": "Container of Chrysanthemums Arranged for all round affect. Quality of blooms taken into account.",
+   "sec": "s17",
+   "money": [
+    400,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "34",
+   "title": "1 Charm, Cascade or Specimen Chrysanthemum Pot Plant",
+   "sec": "s19",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "35",
+   "title": "1 Vase any cultivar or cultivars from: 1 Bloom – sections 1, 2 or 10; 3 Blooms – sections 3 to 7; 3 Stems – section 9",
+   "sec": "s1b",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "36",
+   "title": "1 Vase 1 bloom or 1 stem exhibition spray Excluding sections 1 & 2",
+   "sec": "s1b",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 49,
+ "preset": {
+  "id": "yeovil-late-2026",
+  "year": 2026,
+  "scope": "Whole Late Show schedule 2026: Chrysanthemum classes 1-36",
+  "src": [
+   "https://www.ydcds.org/_files/ugd/a0a2fc_b84a13a6161b48008995fda15bdcee0d.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss2-ss229",
+  "utc": "2026-12-24T10:26Z"
+ }
+}

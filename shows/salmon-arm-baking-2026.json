@@ -1,0 +1,667 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Salmon Arm Fair",
+  "date": "",
+  "cur": "CAD",
+  "fee": 50,
+  "juniorFee": 50,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "Letter",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 600,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 400,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 200,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-08-15"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Category I Yeast Bread - to weigh 1-1.5 lbs.",
+   "money": null
+  },
+  {
+   "id": "s6",
+   "code": "",
+   "name": "Category II Biscuits/Scones",
+   "money": null
+  },
+  {
+   "id": "sc",
+   "code": "",
+   "name": "Category III Gluten Free",
+   "money": null
+  },
+  {
+   "id": "sh",
+   "code": "",
+   "name": "Category IV Loaf",
+   "money": null
+  },
+  {
+   "id": "sk",
+   "code": "",
+   "name": "Category V Squares",
+   "money": null
+  },
+  {
+   "id": "so",
+   "code": "",
+   "name": "Category VI Muffins",
+   "money": null
+  },
+  {
+   "id": "sr",
+   "code": "",
+   "name": "Category VII Cookies",
+   "money": null
+  },
+  {
+   "id": "sz",
+   "code": "",
+   "name": "Category VIII Spirited Baking - Display the Bottle",
+   "money": null
+  },
+  {
+   "id": "s13",
+   "code": "",
+   "name": "Category IX Pies - Max 9\" diameter",
+   "money": null
+  },
+  {
+   "id": "s17",
+   "code": "",
+   "name": "Category X Nutritious Foods",
+   "money": null
+  },
+  {
+   "id": "s1a",
+   "code": "",
+   "name": "Category XI Baking by Students - Ages 9 & Under",
+   "money": null
+  },
+  {
+   "id": "s1j",
+   "code": "",
+   "name": "Category XII Baking by Students - Ages 10 - 18",
+   "money": null
+  },
+  {
+   "id": "s1s",
+   "code": "",
+   "name": "Category XIII International Baking",
+   "money": null
+  },
+  {
+   "id": "s1u",
+   "code": "",
+   "name": "Category XIV Decorated Cake",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "Loaf - Bread maker Bread White or Brown",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "Loaf - Traditional Bread White or Brown",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "Loaf - Free Style Bread",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "4",
+   "title": "4 - Cheese Baking Powder Biscuits",
+   "sec": "s6",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "5",
+   "title": "4 - Plain Baking Powder Biscuits.",
+   "sec": "s6",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "6",
+   "title": "4 - Any type other than cheese & plain Biscuits or Scones",
+   "sec": "s6",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "7",
+   "title": "4 - Dinner rolls any type/ flavor",
+   "sec": "s6",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "8",
+   "title": "4 - Cinnamon Buns",
+   "sec": "s6",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "9",
+   "title": "4- Cookies any type/flavor",
+   "sec": "sc",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "10",
+   "title": "4- Squares any type/flavor",
+   "sec": "sc",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "11",
+   "title": "1 Loaf - Bread - specify flour",
+   "sec": "sc",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "12",
+   "title": "4 - Muffins any type flavor",
+   "sec": "sc",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "13",
+   "title": "1 Loaf - Any type/ flavor with nuts",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "14",
+   "title": "1 Loaf - Any type/ flavor without nuts.",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "15",
+   "title": "4 - Squares any type",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "16",
+   "title": "4 - Brownies - no frosting",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "17",
+   "title": "4 - Nanaimo Bars",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "18",
+   "title": "4 - Muffins any type/ flavor with Nuts",
+   "sec": "so",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "19",
+   "title": "4 - Muffins any type/ flavor No Nuts",
+   "sec": "so",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "20",
+   "title": "4 - Shortbread Cookies",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "21",
+   "title": "4 - Gingersnap Cookies",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "22",
+   "title": "4 - Chocolate Chip Cookies",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "23",
+   "title": "4 - Plain sugar Cookies",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "24",
+   "title": "4 - No Bake Cookies",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "25",
+   "title": "4 - Oatmeal Drop Cookies",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "26",
+   "title": "4 - Peanut butter Cookies",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "27",
+   "title": "Bread made with Ale",
+   "sec": "sz",
+   "money": [
+    2000,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "28",
+   "title": "Baking made with Wine or cider",
+   "sec": "sz",
+   "money": [
+    2000,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "29",
+   "title": "Baking made with Ceram liquor",
+   "sec": "sz",
+   "money": [
+    2000,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "30",
+   "title": "Fruit Pie any type",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "31",
+   "title": "Non-Fruit Pie any type",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "32",
+   "title": "Meat Pie any type",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "33",
+   "title": "4 - Granola Bars",
+   "sec": "s17",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "34",
+   "title": "4 - Protein Bars or Balls - 1.5\" - 2\" diameter",
+   "sec": "s17",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "35",
+   "title": "4 - Muffins - any kind",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1c",
+   "code": "36",
+   "title": "4 - Brownies - No icing",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1d",
+   "code": "37",
+   "title": "4 - No-Bake Cookies",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1e",
+   "code": "38",
+   "title": "4 - Chocolate Chip Cookies",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1f",
+   "code": "39",
+   "title": "4 - Decorated Cupcakes",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1g",
+   "code": "40",
+   "title": "1 - Apple Crisp (small) in foil pan",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1h",
+   "code": "41",
+   "title": "1 - Small Decorated Graham Cracker House (base 6\" x 6\")",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1i",
+   "code": "42",
+   "title": "1 - Crispy Creations - Rice Krispies or Popcorn",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1k",
+   "code": "43",
+   "title": "4 - Muffins any kind",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1l",
+   "code": "44",
+   "title": "4 - Brownies - No icing",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1m",
+   "code": "45",
+   "title": "4 - No Bake Cookies",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1n",
+   "code": "46",
+   "title": "4 - Chocolate Chip Cookies",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1o",
+   "code": "47",
+   "title": "4 - Decorated Cupcakes",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1p",
+   "code": "48",
+   "title": "4 - Pieces of Baked Square - any kind",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1q",
+   "code": "49",
+   "title": "1 - all Graham Cracker House (base 6\" x 6\" Decorated)",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1r",
+   "code": "50",
+   "title": "1 - Crispy Creations - Rice Krispies or Popcorn",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1t",
+   "code": "51",
+   "title": "Assorted International baking All ages",
+   "sec": "s1s",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "52",
+   "title": "Decorated Cake All Ages - any flavor",
+   "sec": "s1u",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 67,
+ "preset": {
+  "id": "salmon-arm-baking-2026",
+  "year": 2026,
+  "scope": "2026 Division A02 Baking only, classes 1-52 in 14 categories (yeast bread to decorated cake, incl. student baking)",
+  "src": [
+   "https://www.salmonarmfair.ca/s/2026-Entry-Fair-Book-4.pdf",
+   "https://www.salmonarmfair.ca/s/Rules-and-Regulations-2026-pzay.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss2-ss282",
+  "utc": "2026-12-24T10:18Z"
+ }
+}

@@ -1,0 +1,1704 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Fishguard Show",
+  "date": "2026-08-07",
+  "cur": "GBP",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 300,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 200,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 100,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Division 1 - Vegetables & Fruit",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s10",
+   "code": "",
+   "name": "Division 2 - Flowers",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s1s",
+   "code": "",
+   "name": "Division 3 - Floral Art",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s20",
+   "code": "",
+   "name": "Division 3 - Floral Art - Children's Classes",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s27",
+   "code": "",
+   "name": "Division 4 - Cookery",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s2u",
+   "code": "",
+   "name": "Division 5 - Cookery for children in Primary School",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s31",
+   "code": "",
+   "name": "Division 5 - Cookery for children in Secondary School",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s38",
+   "code": "",
+   "name": "Wines & Beer",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s3h",
+   "code": "",
+   "name": "Division 6 - Needlework",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s3v",
+   "code": "",
+   "name": "Division 6 - Needlework - Children's Classes (16 years of age and under)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s42",
+   "code": "",
+   "name": "Division 7 - Art & Craft - Adult Classes - Art",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s45",
+   "code": "",
+   "name": "Division 7 - Art & Craft - Children's Classes - Art",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s4d",
+   "code": "",
+   "name": "Division 7 - Art & Craft - Adult Classes - Craft",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s4i",
+   "code": "",
+   "name": "Division 7 - Art & Craft - Children's Classes - Craft",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s4q",
+   "code": "",
+   "name": "Photography - adults",
+   "money": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "s4u",
+   "code": "",
+   "name": "Photography - children under 16",
+   "money": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "s4y",
+   "code": "",
+   "name": "Division 8 - Co-operative Class for Women's Institutes",
+   "money": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1.1",
+   "title": "Display of 5 different kinds of salad vegetables.",
+   "sec": "s2",
+   "money": [
+    400,
+    300,
+    150
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "1.2",
+   "title": "Box of mixed vegetables (4 items). Entries from persons living in the Parishes of Goodwick and Fishguard.",
+   "sec": "s2",
+   "money": [
+    400,
+    300,
+    150
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "1.3",
+   "title": "A basket of herbs with a list of herbs included",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "1.4",
+   "title": "Runner beans. 6 pods",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "1.5",
+   "title": "Dwarf/French beans. 6 pods",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "1.6",
+   "title": "Broad beans. 6 pods",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "1.7",
+   "title": "Beetroot. globe. 3",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "1.8",
+   "title": "Cabbages. 2",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "1.9",
+   "title": "Carrots. long. 3",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "1.10",
+   "title": "Courgettes. 2 (under 6\" long)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "1.11",
+   "title": "Cauliflowers. 2",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "1.12",
+   "title": "Carrots. other than long. 3",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "1.13",
+   "title": "Cucumbers. 2",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "1.14",
+   "title": "Leeks. blanched. 3",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "1.15",
+   "title": "Lettuces. 2 any variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "1.16",
+   "title": "Display of 4 different varieties of soft Fruit",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "1.17",
+   "title": "Marrows. 2",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "1.18",
+   "title": "Potatoes. 3. white. round",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "1.19",
+   "title": "Potatoes. 3. coloured. round",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "1.20",
+   "title": "Onions. 3. from sets",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "1.21",
+   "title": "Potatoes. 3. white. other than round",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "1.22",
+   "title": "One unusual shaped vegetable.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "1.23",
+   "title": "Pickling onions 6 (30mm maximum)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "1.24",
+   "title": "Shallots. large. 6",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "1.25",
+   "title": "Shallots. pickling. 6 (30mm maximum)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "1.26",
+   "title": "Potatoes. 3. coloured. other than round",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "1.27",
+   "title": "Potato. 1. - the heaviest potato",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "1.28",
+   "title": "Parsnips. 3",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "1.29",
+   "title": "Peas. 6 pods",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "1.30",
+   "title": "Tomatoes. 4",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "1.31",
+   "title": "Tomatoes - the heaviest truss",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "1.32",
+   "title": "Parsley. 6 stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "1.33",
+   "title": "Rhubarb. 3 stick",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "2.1",
+   "title": "Antirrhinums. 3",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "2.2",
+   "title": "Carnations. 3",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "2.3",
+   "title": "Dahlias. 9 blooms",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "2.4",
+   "title": "Dahlias. cactus. 3",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "2.5",
+   "title": "Dahlias. decorative. 3",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "2.6",
+   "title": "Dahlias. pom-pom. 3",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "2.7",
+   "title": "Gladioli. 3 specimens",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "2.8",
+   "title": "Hydrangea. 1 head",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "2.9",
+   "title": "Marigold, French. 3",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "2.10",
+   "title": "Marigold, African, 3",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "2.11",
+   "title": "Marigold, Calendula, 3",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "2.12",
+   "title": "Pansies, 3",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "2.13",
+   "title": "Pinks, 3 stems",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "2.14",
+   "title": "Any other variety of cut flower - 3 stems",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "2.15",
+   "title": "Sweet peas, 6 stems",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "2.16",
+   "title": "Begonia, 1 tuber per pot",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "2.17",
+   "title": "1 Cactus",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "2.18",
+   "title": "Pot plant flowering, pot under 6\"",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "2.19",
+   "title": "Pot plant non-flowering, pot under 6\"",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "2.20",
+   "title": "Rose, 1 specimen",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "2.21",
+   "title": "Rose, 3 blooms",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "2.22",
+   "title": "Pot plant flowering, pot 6\" and over",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "2.23",
+   "title": "Pot plant non flowering. pot 6\" and over",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "2.24",
+   "title": "Fuchsia, standard",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "2.25",
+   "title": "A Succulent",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "2.26",
+   "title": "Hanging Basket",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "2.27",
+   "title": "The best flowering plant grown by a child (under 16 years of age)",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1t",
+   "code": "3.1",
+   "title": "A miniature arrangement - not exceeding a 4\" cube",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "3.2",
+   "title": "A petite arrangement - not exceeding a 9\" cube",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "3.3",
+   "title": "Modern Exhibit",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "3.4",
+   "title": "All foliage arrangements.",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "3.5",
+   "title": "Arrangement on the theme \"Y Garreg Las\"",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "3.6",
+   "title": "Ladies' Corsage.",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "3.7",
+   "title": "Gents Buttonhole.",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "3.8",
+   "title": "Children's Class (7 years and under). Arrangement of flowers in a jug.",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c22",
+   "code": "3.9",
+   "title": "Children's Class (8 - 11 years). An arrangement of named flowers in a Wellington Boot.",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c23",
+   "code": "3.10",
+   "title": "Children's Class (12 - 16 years). An arrangement of flowers in a teapot.",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c24",
+   "code": "3.11",
+   "title": "A Miniature Garden, approx. 9\" x 15\" (11 years and under)",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c25",
+   "code": "3.12",
+   "title": "A bird, animal or any creature from plant material. (11 years and under).",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c26",
+   "code": "3.13",
+   "title": "A collage using plant material and natural materials (12-16 years).",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c28",
+   "code": "4.1",
+   "title": "Jam",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "4.2",
+   "title": "Jelly",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "4.3",
+   "title": "Marmalade",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "4.4",
+   "title": "Pickled onions",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "4.5",
+   "title": "Chutney / Relish",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "4.6",
+   "title": "Homemade bread white",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "4.7",
+   "title": "Homemade bread brown",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "4.8",
+   "title": "Homemade 2 white bread rolls.",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "4.9",
+   "title": "4 Scones savoury",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "4.10",
+   "title": "Bara brith",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "4.11",
+   "title": "4 Welsh cakes",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "4.12",
+   "title": "Savoury quiche",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "4.13",
+   "title": "4 Scones sweet plain or fruit",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "4.14",
+   "title": "4 Sweet muffins",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "4.15",
+   "title": "Citrus Drizzle cake",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "4.16",
+   "title": "Rich fruit cake",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "4.17",
+   "title": "4 Tray Bake slices",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "4.18",
+   "title": "A Showstopper cake",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "4.19",
+   "title": "Cake using a vegetable ingredient",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "4.20",
+   "title": "Victoria sponge",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "4.21",
+   "title": "6 Hen eggs",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "4.22",
+   "title": "6 Duck eggs",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "5.1",
+   "title": "4 Decorated Fairy cakes - judged on decoration only",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2w",
+   "code": "5.2",
+   "title": "Decorated pizza - judged on decoration only - 20cm max",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2x",
+   "code": "5.3",
+   "title": "4 No bake / fridge cakes",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2y",
+   "code": "5.4",
+   "title": "Design your own sandwich. (2 slices of bread)",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2z",
+   "code": "5.5",
+   "title": "4 decorated Chocolate rice crispy cakes",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c30",
+   "code": "5.6",
+   "title": "2 Fruit Kebabs",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c32",
+   "code": "5.7",
+   "title": "Dessert for One",
+   "sec": "s31",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c33",
+   "code": "5.8",
+   "title": "4 Decorated Cupcakes",
+   "sec": "s31",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c34",
+   "code": "5.9",
+   "title": "A Crustless Quiche",
+   "sec": "s31",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c35",
+   "code": "5.10",
+   "title": "4 Sausage Rolls",
+   "sec": "s31",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c36",
+   "code": "5.11",
+   "title": "4 Brownies",
+   "sec": "s31",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c37",
+   "code": "5.12",
+   "title": "4 Welsh cakes",
+   "sec": "s31",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c39",
+   "code": "W1",
+   "title": "Homemade Wine, Red, Sweet",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "W2",
+   "title": "Homemade Wine, Red, Dry",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "W3",
+   "title": "Homemade Wine, White, Sweet",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "W4",
+   "title": "Homemade Wine, White, Dry",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "W5",
+   "title": "Home-brewed Beer - in brown or clear beer bottles only with resealable stoppers or crown corks",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "W6",
+   "title": "Liqueur - e.g. sloe gin in clear bottles with screw cap",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "W7",
+   "title": "Homemade Elderflower Champagne - in clear bottles only with resealable stoppers or crown corks.",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "W8",
+   "title": "Homemade Non-Alcoholic Drink - in brown or clear beer bottles only with resealable stoppers or crown corks.",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "6.1",
+   "title": "A home-made garment",
+   "sec": "s3h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "6.2",
+   "title": "A knitted toy",
+   "sec": "s3h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "6.3",
+   "title": "A hand-knitted item",
+   "sec": "s3h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "6.4",
+   "title": "A patch-work article",
+   "sec": "s3h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "6.5",
+   "title": "A cross stitch picture - from a kit or pattern",
+   "sec": "s3h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "6.6",
+   "title": "An embroidered picture",
+   "sec": "s3h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "6.7",
+   "title": "A home-made crochet article in wool",
+   "sec": "s3h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "6.8",
+   "title": "A home-made crochet article in cotton",
+   "sec": "s3h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "6.9",
+   "title": "A brooch made of fabric",
+   "sec": "s3h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "6.10",
+   "title": "An article made in lace (1)",
+   "sec": "s3h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "6.11",
+   "title": "A quilted article",
+   "sec": "s3h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "6.12",
+   "title": "A homemade article",
+   "sec": "s3h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "6.13",
+   "title": "A homemade cushion",
+   "sec": "s3h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3w",
+   "code": "6.14",
+   "title": "'Dress a teddy-bear' - for children 10 years of age and under. Max 2 per child",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3x",
+   "code": "6.15",
+   "title": "An item made from recycled fabrics, e.g. jeans",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3y",
+   "code": "6.16",
+   "title": "An item of embroidery or cross stitch",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3z",
+   "code": "6.17",
+   "title": "A soft toy",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c40",
+   "code": "6.18",
+   "title": "A home-made article",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c41",
+   "code": "6.19",
+   "title": "A knitted or crochet article.",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c43",
+   "code": "7.1",
+   "title": "A sculpture in any medium",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c44",
+   "code": "7.2",
+   "title": "A picture in any medium",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c46",
+   "code": "7.3",
+   "title": "A decorated wellington boot (11-16 years - Secondary School)",
+   "sec": "s45",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c47",
+   "code": "7.4",
+   "title": "A drawing or painting - any medium, depicting \"Dreams for our Future\" (11-16 years - Secondary School)",
+   "sec": "s45",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c48",
+   "code": "7.5",
+   "title": "A drawing or painting - any medium, depicting \"My Dream World\" (8-11 years - Primary School)",
+   "sec": "s45",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c49",
+   "code": "7.6",
+   "title": "A decorated wooden spoon (8-11 years - Primary School)",
+   "sec": "s45",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4a",
+   "code": "7.7",
+   "title": "A decorated egg (4-7 years - Infant school)",
+   "sec": "s45",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4b",
+   "code": "7.8",
+   "title": "A drawing or painting in any medium depicting \"My Happy Place\". (4-7 years - Infant school)",
+   "sec": "s45",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4c",
+   "code": "7.9",
+   "title": "A picture made from hand prints. A4 size (Pre-school)",
+   "sec": "s45",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4e",
+   "code": "7.10",
+   "title": "An article made out of wood",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4f",
+   "code": "7.11",
+   "title": "An item of handmade jewellery",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4g",
+   "code": "7.12",
+   "title": "A craft item made in any medium other than wood",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4h",
+   "code": "7.13",
+   "title": "Calligraphy",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4j",
+   "code": "7.14",
+   "title": "Handwriting (11-16 years - Secondary School)",
+   "sec": "s4i",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4k",
+   "code": "7.15",
+   "title": "Decorated Parcel (11-16 years - Secondary School)",
+   "sec": "s4i",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4l",
+   "code": "7.16",
+   "title": "An article made from a construction kit (max. size 30cmx30cm) (8-11 years - Primary School)",
+   "sec": "s4i",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4m",
+   "code": "7.17",
+   "title": "An article made from a plastic container (8-11 years - Primary School)",
+   "sec": "s4i",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4n",
+   "code": "7.18",
+   "title": "Handwriting (8-11 years - Primary School)",
+   "sec": "s4i",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4o",
+   "code": "7.19",
+   "title": "A farm yard (not exceeding 30cmx30cm) (8-11 years - Primary School)",
+   "sec": "s4i",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4p",
+   "code": "7.20",
+   "title": "A Superhero Mask. (Any medium) (4-7 years - Infant School)",
+   "sec": "s4i",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4r",
+   "code": "P1",
+   "title": "Wildlife",
+   "sec": "s4q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4s",
+   "code": "P2",
+   "title": "Open Class, Colour",
+   "sec": "s4q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4t",
+   "code": "P3",
+   "title": "Open Class, Black & White",
+   "sec": "s4q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4v",
+   "code": "P4",
+   "title": "'Nature'",
+   "sec": "s4u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4w",
+   "code": "P5",
+   "title": "Open Class, Colour",
+   "sec": "s4u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4x",
+   "code": "P6",
+   "title": "Open Class, Black & White",
+   "sec": "s4u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4z",
+   "code": "8.1",
+   "title": "Four items exhibiting distinct handicraft, sewing, knitting, craft or art. Display not exceeding 30' square.",
+   "sec": "s4y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 179,
+ "preset": {
+  "id": "fishguard-2026",
+  "year": 2026,
+  "scope": "Open Horticulture Section only (Divisions 1-8 plus Wines & Beer and Photography): vegetables & fruit, flowers, floral art, cookery, children's cookery, wines & beer, needlework, art & craft, photography, WI co-operative class; livestock, horses and other show sections not included",
+  "src": [
+   "https://fishguardshow.co.uk/wp-content/uploads/2026/06/Horticulture-schedule-26-3-2.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss2-ss254",
+  "utc": "2026-12-24T10:25Z"
+ }
+}

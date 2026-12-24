@@ -1,0 +1,1135 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Egham Royal Show Home & Garden Competition",
+  "date": "2026-08-29",
+  "cur": "GBP",
+  "fee": 50,
+  "juniorFee": 30,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 300,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 200,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 100,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-08-26"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Vegetable Section",
+   "money": null
+  },
+  {
+   "id": "si",
+   "code": "",
+   "name": "Fruit Section",
+   "money": null
+  },
+  {
+   "id": "so",
+   "code": "",
+   "name": "Pot Plants",
+   "money": null
+  },
+  {
+   "id": "sw",
+   "code": "",
+   "name": "From the Garden",
+   "money": null
+  },
+  {
+   "id": "s14",
+   "code": "",
+   "name": "Flower Arranging",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s19",
+   "code": "",
+   "name": "Culinary Art - Baking Classes",
+   "money": null
+  },
+  {
+   "id": "s1q",
+   "code": "",
+   "name": "Culinary Art - Jam and Preserve Classes",
+   "money": null
+  },
+  {
+   "id": "s1w",
+   "code": "",
+   "name": "Craft Section - Handmade Crafts",
+   "money": null
+  },
+  {
+   "id": "s26",
+   "code": "",
+   "name": "Photography",
+   "money": null
+  },
+  {
+   "id": "s2d",
+   "code": "",
+   "name": "Scarecrow Competition",
+   "money": null
+  },
+  {
+   "id": "s2f",
+   "code": "",
+   "name": "Junior - Toddlers Age 2yrs to 3yrs",
+   "money": [
+    100,
+    70,
+    30
+   ]
+  },
+  {
+   "id": "s2j",
+   "code": "",
+   "name": "Junior - Juniors Age 4yrs to 7yrs",
+   "money": [
+    100,
+    70,
+    30
+   ]
+  },
+  {
+   "id": "s2q",
+   "code": "",
+   "name": "Junior - Juniors Age 8yrs to 12yrs",
+   "money": [
+    100,
+    70,
+    30
+   ]
+  },
+  {
+   "id": "s32",
+   "code": "",
+   "name": "Junior - Juniors Age 13yrs to 16yrs",
+   "money": [
+    100,
+    70,
+    30
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "2",
+   "title": "SHOWCASE COLLECTION FROM THE GARDEN - Collection of FIVE different kinds of items grown as a group or individual",
+   "sec": "s2",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "3",
+   "title": "3 BEETROOT – globe or cylindrical, trimmed to 75mm",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "4",
+   "title": "3 CARROTS trimmed to 75mm",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "5",
+   "title": "6 RUNNER BEANS",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "6",
+   "title": "LONGEST BEAN",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "7",
+   "title": "3 ONIONS trimmed for harvest",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "8",
+   "title": "2 CUCUMBERS",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "9",
+   "title": "3 COURGETTES (10 – 20cm long) with or without flowers attached",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "10",
+   "title": "5 TOMATOES displayed with calyces",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "11",
+   "title": "10 TOMATOES Cherry variety, under 35mm diameter, displayed with calyces",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "12",
+   "title": "TRUSS OF TOMATOES at least one to be ripe",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "13",
+   "title": "ANY OTHER VEGETABLE not listed in classes 3 to 12, please label – see RHS guidance on quantity needed",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "14",
+   "title": "HERBS - 3 DIFFERENT KINDS OF HERBS displayed in a vase",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "15",
+   "title": "STRANGEST SHAPED VEGETABLE",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "16",
+   "title": "LARGEST VEGETABLE",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "21",
+   "title": "3 APPLES, Dessert or Cooking",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "22",
+   "title": "5 PEARS, Dessert or Cooking",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "23",
+   "title": "10 BLACKBERRIES with stalks",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "24",
+   "title": "COLLECTION OF ASSORTED FRUITS – 4 kinds, two of each kind",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "25",
+   "title": "ANY OTHER FRUIT not listed in classes 21 to 24, please label – see RHS guidance on quantity needed",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "31",
+   "title": "ONE POT PELARGONIUM GERANIUM Zonal Regal or Ivy Leaf",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "32",
+   "title": "ONE POT BEGONIA",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "33",
+   "title": "ONE POT FLOWERED FUCHSIA, max 12 inch pot",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "34",
+   "title": "ONE CACTUS or SUCCULENT, any size",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "35",
+   "title": "ONE COLEUS",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "36",
+   "title": "ONE POT PLANT – in flower",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "37",
+   "title": "ONE POT PLANT – foliage",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "41",
+   "title": "ONE ROSE BLOOM, any kind/variety",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "42",
+   "title": "FOUR ASTERS, Single or Double, in one vase",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "43",
+   "title": "THREE GLADIOLI SPIKES, in one vase",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "44",
+   "title": "ONE DAHLIA BLOOM, any kind/variety",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "45",
+   "title": "THREE DAHLIA BLOOMS, in one vase, any kind/variety",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "46",
+   "title": "THREE HYDRANGEA BLOOMS, in one vase, any variety",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "47",
+   "title": "VASE OF GARDEN FLOWERS, mix of flowers and foliage found in your Garden, vase height max 12”",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "51",
+   "title": "Easter- an exhibit incorporating a basket. Space allowed width 75cm, depth 75cm, height optional.",
+   "sec": "s14",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "52",
+   "title": "Spring - an exhibit. Space allowed width 75cm, depth 75cm, height optional.",
+   "sec": "s14",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "53",
+   "title": "Winter - an exhibit featuring foliage. Space allowed width 75cm, depth 75cm, height optional.",
+   "sec": "s14",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "54",
+   "title": "Summer – a bookmark decorated with NPM, can also include drawings etc. for emphasis as needed. Maximum size of bookmark 21cm (8”) in length by 5cm (2”) in width",
+   "sec": "s14",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "61",
+   "title": "Victoria Sponge, approx. 8” using the following recipe: 170g (6ozs) Butter, 170g (6ozs) caster Sugar, 170g (6ozs) Self Raising Flour, 3 Hens Eggs, Red jam. Dusting of icing Sugar and Essence as desire",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "62",
+   "title": "Favourite cake – please specify type on label, 3 slices to be displayed.",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "63",
+   "title": "Fruit or Vegetable cake (e.g. carrot, beetroot, apple etc) – please specify type on label, 3 slices to be displayed.",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "64",
+   "title": "Your favourite Loaf (e.g. Tea, Fruit, Banana Loaf), please specify type on label.",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "65",
+   "title": "3 handmade biscuits (e.g. gingerbread, shortbread etc, Decoration optional), please specify type on label.",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "66",
+   "title": "2 sweet muffins (e.g. chocolate, caramel, orange, strawberry etc), please specify type on label.",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "67",
+   "title": "2 sweet scones",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "68",
+   "title": "2 savoury scones",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "70",
+   "title": "Fruit Pie – plate (6” to 8”) (e.g. Apple, Blackberry etc), please specify type on label.",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "71",
+   "title": "Any Savoury Tart, please specify type on label.",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "72",
+   "title": "Any Sweet Tart, please specify type on label.",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "73",
+   "title": "3 Shaped Rolls, (e.g. Platted, animal, flower etc)",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "74",
+   "title": "Loaf of bread, any shape or size",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "75",
+   "title": "Any other savoury item (not listed in this section, please specify on label)",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "76",
+   "title": "Any other dessert (not listed in this section, please specify on label)",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "77",
+   "title": "6 Eggs – all same type, one to be cracked for judging. Any type of eggs (e.g. Blue, brown, white, hen, duck etc.)",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "81",
+   "title": "jar of soft fruit jam",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "82",
+   "title": "jar of stoned fruit jam, Stones to be removed",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "83",
+   "title": "small jar of curd, lemon, orange or blackberry – use a wax disc and cellophane cover only",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "84",
+   "title": "jar of Honey",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "85",
+   "title": "jar of your choice not listed in classes 81 – 84 (e.g. compote, pickled veg, fruit or sweet sauces)",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "90",
+   "title": "AN ITEM OF NEEDLEWORK (i.e. EMBROIDERY, CROSS STITCH, etc)",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "91",
+   "title": "CROCHETED ITEM, any weight yarn",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "92",
+   "title": "A HAND KNITTED ARTICLE",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "93",
+   "title": "A HAND MADE STUFFED TOY, suitable for a child to play with, this can be knitted, crocheted or sewn.",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "94",
+   "title": "AN ITEM OF QUILTING, any style. Max size 120cm x 140cm",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "95",
+   "title": "SCRAPBOOK PAGE, can be any median, e.g. Digitally designed, embellished, stitched, photo, painted etc.",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "96",
+   "title": "PAINTING, can be any median, Theme: Changing Seasons (e.g. Autumn to winter with leaves falling)",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "97",
+   "title": "ANY OTHER CRAFTS, not listed above such as: woodwork, felting, pottery, model making etc.",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "98",
+   "title": "An item or collection of items made by someone with a learning disability – please specify disability, if 16 or under please fill in age on the entry form.",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "101",
+   "title": "Single Photograph PORTRAIT, people or person.",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "102",
+   "title": "Single Photograph A picture of BIRDS, e.g. pet birds, wildlife, captive birds etc.",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "103",
+   "title": "Single Photograph A picture of an Animal or Animals, e.g. pets, farm animals, wildlife etc.",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "104",
+   "title": "Single Photograph A Picture depicting Nature, e.g. plants/flowers etc.",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "105",
+   "title": "Single Photograph Incorporating a SILHOUETTE",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "106",
+   "title": "Set of Three Photographs SHOWCASE OF SEASONS three photos that link together to showcase the different seasons",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "110",
+   "title": "Scarecrow made by an Individual, Group or Family",
+   "sec": "s2d",
+   "money": [
+    500,
+    250,
+    100
+   ],
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "111",
+   "title": "2 Decorated Biscuits",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2h",
+   "code": "121",
+   "title": "Self Portrait, drawn, collage or any mix of medians",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2i",
+   "code": "131",
+   "title": "Flowers displayed in a shoe or boot",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2k",
+   "code": "112",
+   "title": "2 decorated small cakes - Theme: Nature",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2l",
+   "code": "113",
+   "title": "2 jam tarts",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2m",
+   "code": "122",
+   "title": "Model, using any materials",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2n",
+   "code": "123",
+   "title": "Drawing or Painting of a Flower or Vegetable",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2o",
+   "code": "132",
+   "title": "Miniature Fairy Garden in a recycled container, max size 18” x 12”",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2p",
+   "code": "133",
+   "title": "6 different weeds/flowers in a decorated container",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2r",
+   "code": "114",
+   "title": "3 decorated sweets (eg Chocolates, Fudge, Marzipan etc)",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2s",
+   "code": "115",
+   "title": "2 Flapjacks",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2t",
+   "code": "116",
+   "title": "2 shaped bread rolls",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2u",
+   "code": "124",
+   "title": "A Knitted, Crotched or Sewn item",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2v",
+   "code": "125",
+   "title": "Drawing or Painting of Nature or a Garden displayed as a card or picture",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2w",
+   "code": "126",
+   "title": "Build a model from any materials",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2x",
+   "code": "127",
+   "title": "1 Photograph, Garden, max size 18cm x 20cm",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2y",
+   "code": "134",
+   "title": "Any plant grown in a pot, max pot size 8”",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2z",
+   "code": "135",
+   "title": "Any Vegetable or fruit you have grown yourself",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c30",
+   "code": "136",
+   "title": "Miniature Seasonal Garden in seed tray or box, max size 18” x 12”",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c31",
+   "code": "137",
+   "title": "Imaginary Creature made from Vegetables & plant material",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c33",
+   "code": "117",
+   "title": "2 Favourite cupcakes (please specify) decoration optional",
+   "sec": "s32",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c34",
+   "code": "118",
+   "title": "2 Handmade biscuits",
+   "sec": "s32",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c35",
+   "code": "119",
+   "title": "2 Favourite shaped bread rolls (please specify)",
+   "sec": "s32",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c36",
+   "code": "120",
+   "title": "Any Favourite dish, sweet or savoury",
+   "sec": "s32",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c37",
+   "code": "128",
+   "title": "1 Photograph, Friendship, max size 18cm x 20cm",
+   "sec": "s32",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c38",
+   "code": "129",
+   "title": "Knitted, Crocheted or Sewn item",
+   "sec": "s32",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c39",
+   "code": "130",
+   "title": "1 to 3 handmade craft item(s) with description of how made if possible",
+   "sec": "s32",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3a",
+   "code": "138",
+   "title": "Display of 3 vegetables/fruit you have grown yourself",
+   "sec": "s32",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3b",
+   "code": "139",
+   "title": "Any plant grown in a pot, max pot size 8”",
+   "sec": "s32",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3c",
+   "code": "140",
+   "title": "Model made from Vegetables & plant material",
+   "sec": "s32",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 120,
+ "preset": {
+  "id": "egham-hgc-2026",
+  "year": 2026,
+  "scope": "Whole 2026 Home & Garden Competition schedule: classes 2-140 (Vegetables, Fruit, Pot Plants, From the Garden, Flower Arranging, Baking, Jams & Preserves, Handmade Crafts, Photography, Scarecrow, Junior Section). Trade pitch not included.",
+  "src": [
+   "https://eghamroyalshow.org.uk/wp-content/uploads/2026/05/HGCSchedule2026.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss2-ss226",
+  "utc": "2026-12-24T10:25Z"
+ }
+}

@@ -1,0 +1,790 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Yeovil & District Chrysanthemum & Dahlia Society 63rd Open Early Chrysanthemum & Dahlia Show",
+  "date": "2026-09-19",
+  "cur": "GBP",
+  "fee": 30,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 4,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-09-17"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Early Show: Chrysanthemums",
+   "money": null
+  },
+  {
+   "id": "sh",
+   "code": "",
+   "name": "Early Show: Chrysanthemum Sprays",
+   "money": null
+  },
+  {
+   "id": "so",
+   "code": "",
+   "name": "Early Show: Chrysanthemum Single Bloom or Stem (prize cards only)",
+   "money": null
+  },
+  {
+   "id": "sq",
+   "code": "",
+   "name": "Early Show: Chrysanthemum Novice Class",
+   "money": null
+  },
+  {
+   "id": "ss",
+   "code": "",
+   "name": "Early Show: Dahlias",
+   "money": null
+  },
+  {
+   "id": "s1i",
+   "code": "",
+   "name": "Early Show: Dahlia Single Bloom Classes (prize cards only)",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "ROUS CUP SOUTH WEST OF ENGLAND CHAMPIONSHIP 3 Vases 5 blooms Medium or Large, one cultivar per vase.",
+   "sec": "s2",
+   "money": [
+    2000,
+    1000,
+    500
+   ],
+   "fee": 50,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "STEPHENS TROPHY SUPREME CHAMPIONSHIP 3 Vases 3 Large blooms per vase, one cultivar per vase.",
+   "sec": "s2",
+   "money": [
+    2000,
+    1000,
+    500
+   ],
+   "fee": 50,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "COOK TROPHY MEDIUM CHAMPIONSHIP 3 Vases 3 Medium blooms per vase, one cultivar per vase.",
+   "sec": "s2",
+   "money": [
+    2000,
+    1000,
+    500
+   ],
+   "fee": 50,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "2 Vases 3 blooms per vase, one vase medium, one vase large 1 cultivar per vase.",
+   "sec": "s2",
+   "money": [
+    500,
+    300,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "5",
+   "title": "1 Vase 5 blooms INCURVED",
+   "sec": "s2",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "6",
+   "title": "1 Vase 3 blooms INCURVED",
+   "sec": "s2",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "7",
+   "title": "1 Vase 5 blooms INTERMEDIATE",
+   "sec": "s2",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "8",
+   "title": "1 Vase 3 blooms INTERMEDIATE Large",
+   "sec": "s2",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "9",
+   "title": "1 Vase 3 blooms INTERMEDIATE Medium or Small",
+   "sec": "s2",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "10",
+   "title": "1 Vase 5 blooms REFLEXED",
+   "sec": "s2",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "11",
+   "title": "1 Vase 3 blooms REFLEXED Large",
+   "sec": "s2",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "12",
+   "title": "1 Vase 3 blooms REFLEXED Medium or Small",
+   "sec": "s2",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "13",
+   "title": "1 Vase 5 blooms INTERMEDIATE not less than 2 cultivars",
+   "sec": "s2",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "14",
+   "title": "1 Vase 5 blooms REFLEXED Not less than 2 cultivars.",
+   "sec": "s2",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "15",
+   "title": "WESTLAND TROPHY SPRAY CHAMPIONSHIP 3 Vases Exhibition Sprays, 3 sprays per vase one cultivar per vase",
+   "sec": "sh",
+   "money": [
+    2000,
+    1000,
+    500
+   ],
+   "fee": 50,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "16",
+   "title": "1 Vase 5 stems Exhibition Sprays – single or anemone",
+   "sec": "sh",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "17",
+   "title": "1 Vase 5 stems Exhibition Sprays – doubles",
+   "sec": "sh",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "18",
+   "title": "1 Vase 3 Stems Exhibition Sprays",
+   "sec": "sh",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "19",
+   "title": "2 Vases 3 blooms or 3 Exhibition sprays in each. Only one Vase from any one section to be staged tiered, one in front of the other.",
+   "sec": "sh",
+   "money": [
+    500,
+    300,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "20",
+   "title": "1 Vase 3 blooms any one cultivar",
+   "sec": "sh",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "21",
+   "title": "1 vase 1 bloom or 1 stem exhibition spray",
+   "sec": "so",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "22",
+   "title": "1 Vase 3 Blooms or 3 Stems of Sprays. Any Cultivar or Cultivars. Open to any exhibitor who has not won a First Prize in any Early Chrysanthemum Show judged under N.C.S.Rules before this year.",
+   "sec": "sq",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "38",
+   "title": "LEN ALLEN MEMORIAL TROPHY: SOUTH WEST OF ENGLAND DAHLIA CHAMPIONSHIP 3 Vases. Only one vase allowed from each N.D.S Subgroup. Giants may be staged singly.",
+   "sec": "ss",
+   "money": [
+    2000,
+    1000,
+    500
+   ],
+   "fee": 50,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "39",
+   "title": "CHRIS BURNETT TROPHY 3 Vases. One vase from each of: Small or Miniature Decorative; Small or Miniature Ball; Small or Miniature Cactus/Semi-Cactus",
+   "sec": "ss",
+   "money": [
+    1500,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "40",
+   "title": "WALTER BURROUGHES MEMORIAL SHIELD 2 Vases from those described in Class 38. Two vases the same allowed.",
+   "sec": "ss",
+   "money": [
+    500,
+    300,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "41",
+   "title": "SHASTON POMPON CUP 3 Vases Pompon. 3 Distinct varieties. 6 blooms of one variety in each vase. Pompon vases only please.",
+   "sec": "ss",
+   "money": [
+    500,
+    300,
+    100
+   ],
+   "fee": 50,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "42",
+   "title": "THE RED CHALLENGE 2 Vases. RED coloured only. One variety per vase. Giants may be staged singly.",
+   "sec": "ss",
+   "money": [
+    500,
+    300,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "43",
+   "title": "THE TWO VASE CHALLENGE 2 Vases. Choose two of: 5 blooms Small or Miniature Decorative; 5 blooms Small or Miniature Cactus/Semi-cactus; 5 blooms Small or Miniature Ball",
+   "sec": "ss",
+   "money": [
+    500,
+    300,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "44",
+   "title": "CONTAINER OF MIXED DAHLIAS Any cultivars, number of blooms optional. Quality of blooms taken into account.",
+   "sec": "ss",
+   "money": [
+    400,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "45",
+   "title": "THE BOND NOVICE CUP 1 Vase 3 Blooms. Any variety or varieties. Open to any exhibitor who has not won a FIRST PRIZE in any show judged under N.D.S. rules prior to this year.",
+   "sec": "ss",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "46",
+   "title": "BEGINNERS CLASS 1 Vase 3 Blooms. Any variety or varieties. Open to any person who has not shown at a show judged under N.D.S rules.",
+   "sec": "ss",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "47",
+   "title": "3 GIANT/LARGE CACTUS/SEMI-CACTUS, to be staged singly please",
+   "sec": "ss",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "48",
+   "title": "1 Vase 3 Blooms MEDIUM CACTUS/SEMI-CACTUS",
+   "sec": "ss",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "49",
+   "title": "1 Vase 3 Blooms SMALL CACTUS/SEMI-CACTUS",
+   "sec": "ss",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "50",
+   "title": "1 Vase 3 Blooms MINIATURE CACTUS/SEMI-CACTUS",
+   "sec": "ss",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "51",
+   "title": "3 GIANT/LARGE DECORATIVE, to be staged singly please",
+   "sec": "ss",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "52",
+   "title": "1 Vase 3 Blooms MEDIUM DECORATIVE",
+   "sec": "ss",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "53",
+   "title": "1 Vase 3 Blooms SMALL DECORATIVE",
+   "sec": "ss",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "54",
+   "title": "1 Vase 3 Blooms MINIATURE DECORATIVE",
+   "sec": "ss",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "55",
+   "title": "1 Vase 3 Blooms SMALL BALL",
+   "sec": "ss",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "56",
+   "title": "1 Vase 3 Blooms MINIATURE BALL",
+   "sec": "ss",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "57",
+   "title": "1 Vase 6 Blooms POMPON, pompon vase only",
+   "sec": "ss",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "58",
+   "title": "1 Vase 3 Blooms COLLERETTE",
+   "sec": "ss",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "59",
+   "title": "1 Vase 3 Blooms WATERLILY",
+   "sec": "ss",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "60",
+   "title": "1 Vase 3 Blooms FIMBRIATED",
+   "sec": "ss",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "61",
+   "title": "I Vase 3 Blooms ANY OTHER TYPE",
+   "sec": "ss",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "62",
+   "title": "1 Vase 1 Bloom SEEDLING – any variety not previously shown at a YDCDS Show",
+   "sec": "ss",
+   "money": [
+    200,
+    100,
+    50
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "63",
+   "title": "1 Bloom GIANT or LARGE",
+   "sec": "s1i",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "64",
+   "title": "1 Bloom MEDIUM",
+   "sec": "s1i",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "65",
+   "title": "1 Bloom SMALL or MINIATURE.",
+   "sec": "s1i",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "66",
+   "title": "1 Bloom POMPON",
+   "sec": "s1i",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "67",
+   "title": "1 Bloom ANY OTHER TYPE (eg WATERLILY etc)",
+   "sec": "s1i",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 59,
+ "preset": {
+  "id": "yeovil-early-2026",
+  "year": 2026,
+  "scope": "Whole Early Show schedule 2026: Chrysanthemum classes 1-22 and Dahlia classes 38-67",
+  "src": [
+   "https://www.ydcds.org/_files/ugd/a0a2fc_b84a13a6161b48008995fda15bdcee0d.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss2-ss229",
+  "utc": "2026-12-24T10:26Z"
+ }
+}

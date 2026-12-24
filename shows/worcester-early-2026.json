@@ -1,0 +1,794 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Worcester & District Chrysanthemum & Dahlia Society Early Show",
+  "date": "2026-09-13",
+  "cur": "GBP",
+  "fee": 30,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 150,
+    "pts": 5,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 100,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 50,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-09-10"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Section A Early Flowering Chrysanthemums",
+   "money": [
+    150,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "si",
+   "code": "",
+   "name": "Section B Early Flowering Chrysanthemums Novice Section",
+   "money": [
+    150,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "sm",
+   "code": "",
+   "name": "Section C Dahlias",
+   "money": [
+    150,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s1b",
+   "code": "",
+   "name": "Section D Dahlias Novice Section",
+   "money": [
+    150,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s1i",
+   "code": "",
+   "name": "Section E Special Section",
+   "money": [
+    150,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s1p",
+   "code": "",
+   "name": "Section F Vegetables",
+   "money": [
+    150,
+    100,
+    50
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "CHAMPIONSHIP CLASS - CHAMPIONSHIP CHALLENGE CUP - Three vases of Chrysanthemums Three Distinct varieties disbudded. Three Blooms of one variety in each vase",
+   "sec": "s2",
+   "money": [
+    1000,
+    500,
+    300
+   ],
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "One Vase Incurved (23a/b) - 3 blooms",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "One Vase Large Reflexed (24a) - 3 blooms",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "One Vase Medium Reflexed (24b) - 3 blooms",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "5",
+   "title": "One Vase Large Intermediate (25a) - 3 blooms",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "6",
+   "title": "One Vase Medium Intermediate (25b) - 3 blooms",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "7",
+   "title": "One Vase FIVE Blooms Large (23a, 24a, 25a)",
+   "sec": "s2",
+   "money": [
+    250,
+    150,
+    75
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "8",
+   "title": "One Vase FIVE Blooms - Medium (23b, 24b, 25b)",
+   "sec": "s2",
+   "money": [
+    250,
+    150,
+    75
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "9",
+   "title": "One specimen bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "10",
+   "title": "One Vases – Three Blooms per vase – Mixed Varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "11",
+   "title": "Two Vases Large - 3 blooms in each vase - Two distinct varieties",
+   "sec": "s2",
+   "money": [
+    250,
+    150,
+    75
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "12",
+   "title": "TED JEW CUP - TWO Vases of Mediums - 3 blooms in each vase - Two Distinct varieties (23b, 24b, 25b)",
+   "sec": "s2",
+   "money": [
+    250,
+    150,
+    75
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "13",
+   "title": "One Vase Early Flowering Sprays - 3 sprays per vase.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "14",
+   "title": "Two Vases Early Flowering Sprays - 3 sprays per vase.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "15",
+   "title": "One Vase Early Flowering Sprays - 1 Stem per vase",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "16",
+   "title": "One Vase - 3 blooms",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "17",
+   "title": "One Vase – 1 bloom",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "18",
+   "title": "One Vase Early Flowering Sprays - 3 sprays per vase",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "19",
+   "title": "CHAMPIONSHIP CLASS - PREMIER DAHLIA CUP - Any Three Vases from the following Seven: (One Variety per Vase)",
+   "sec": "sm",
+   "money": [
+    1000,
+    500,
+    300
+   ],
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "20",
+   "title": "PETER BLANE SHIELD - Any Two Vases from the following Four: (One Variety per Vase)",
+   "sec": "sm",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": 50,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "21",
+   "title": "JOAN DAVIES MEMORIAL CUP - Two Vases Pompon - Five blooms per vase Two distinct varieties.",
+   "sec": "sm",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "22",
+   "title": "One Vase Pompon - Five blooms",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "23",
+   "title": "One Vase Large Pompon – Three blooms",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "24",
+   "title": "Three Blooms - Giant Decorative - One bloom in a vase",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "25",
+   "title": "Three Blooms - Large Decorative - Three blooms in a vase",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "26",
+   "title": "Three Blooms - Giant Cactus or Semi-Cactus - One bloom in a vase",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "27",
+   "title": "Three Blooms - Large Cactus or Semi-Cactus - Three blooms in a vase",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "28",
+   "title": "One Vase - Medium Decorative - Three blooms",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "29",
+   "title": "One Vase - Small Decorative - Three blooms",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "30",
+   "title": "One Vase - Miniature Decorative - Three blooms",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "31",
+   "title": "One Vase - Medium Cactus - or One Vase Medium Semi-Cactus - Three blooms",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "32",
+   "title": "One Vase - Small Cactus or Semi-Cactus - Three blooms",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "33",
+   "title": "One Vase - Miniature Cactus or Semi-Cactus - Three blooms",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "34",
+   "title": "One Vase - Small Ball - Three blooms",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "35",
+   "title": "One Vase - Miniature Ball - Three blooms",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "36",
+   "title": "One Vase - Waterlily - Three blooms",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "37",
+   "title": "One Vase - Collarette - Three blooms",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "38",
+   "title": "One Vase - Bi-Colour - Three blooms",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "39",
+   "title": "One Vase - Fimbriated - Three blooms",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "40",
+   "title": "One Vase - Any classification not mentioned above - Three blooms",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "41",
+   "title": "One Specimen Bloom",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "42",
+   "title": "PETER WALKER PLATE - ONE Vase or Container of Dahlias - not less than 12 blooms but not exceeding 24 blooms - to be judged for effect.",
+   "sec": "sm",
+   "money": [
+    250,
+    150,
+    75
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "43",
+   "title": "SPECIAL CHALLENGE CUP – One Vase - Pompon or large Pompon - Three blooms",
+   "sec": "s1b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "44",
+   "title": "One Vase - Decorative - Three blooms",
+   "sec": "s1b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "45",
+   "title": "One Vase - Cactus or Semi-Cactus - Three blooms",
+   "sec": "s1b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "46",
+   "title": "One Vase - Ball - Three blooms",
+   "sec": "s1b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "47",
+   "title": "One Vase – Any other classification not mentioned above – Three blooms",
+   "sec": "s1b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "48",
+   "title": "One Vase – Any Cultivar – Five Blooms",
+   "sec": "s1b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "49",
+   "title": "CHATTERTON CUP - SIX Roses - judged for quality - displayed at the discretion of the exhibitor.",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "50",
+   "title": "Three spikes - Gladioli in One Vase",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "51",
+   "title": "One single spike - Gladioli",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "52",
+   "title": "One Pot Plant (Flowering) (Pots not to exceed 9\")",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "53",
+   "title": "One Pot Plant (Foliage) (Pots not to exceed 9\")",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "54",
+   "title": "Flower arrangement not to exceed 24” wide, height unlimited, to incorporate Dahlia and / or Chrysanthemum.",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "55",
+   "title": "The Harry Banner Master Gardener Competition - An arrangement of one vase of Flowers and Three Vegetables",
+   "sec": "s1p",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": 50,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "56",
+   "title": "Nine Runner Beans",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "57",
+   "title": "Two Parsnips",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "58",
+   "title": "Four Potatoes",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "59",
+   "title": "Three Beetroot - Globe",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "60",
+   "title": "Three Onions",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "61",
+   "title": "Nine Shallots",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "62",
+   "title": "Three Carrots",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "63",
+   "title": "Two Leeks",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "64",
+   "title": "Five Tomatoes - Ordinary cultivars",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "65",
+   "title": "Five Tomatoes - Small fruited & Novelty cultivars",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "66",
+   "title": "One Dish Any other vegetable",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "67",
+   "title": "Longest Runner Bean",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "68",
+   "title": "Charlie Hodges Challenge Class - Five different types of vegetables and/or fruits; one of each (5 berries that are the same, to count as one type).",
+   "sec": "s1p",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": 50,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 75,
+ "preset": {
+  "id": "worcester-early-2026",
+  "year": 2026,
+  "scope": "Whole 2026 Early Show schedule: Sections A-F, classes 1-68 (Early Chrysanthemums, Novice Chrysanthemums, Dahlias, Novice Dahlias, Special Section, Vegetables)",
+  "src": [
+   "https://www.chrysanthemum-dahlia-worcester.co.uk/Show%20Schedules/Early%20Schedule%202026%20.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss2-ss224",
+  "utc": "2026-12-24T10:25Z"
+ }
+}

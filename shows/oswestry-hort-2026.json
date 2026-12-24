@@ -1,0 +1,975 @@
+{
+ "v": 2,
+ "show": {
+  "name": "139th Oswestry Show - Horticultural Section",
+  "date": "2026-08-01",
+  "cur": "GBP",
+  "fee": 100,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "4th",
+    "money": 0,
+    "pts": 0,
+    "off": false
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-07-17"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Section 1 - Floral Art: Annual British Events",
+   "money": [
+    1000,
+    800,
+    600,
+    400
+   ]
+  },
+  {
+   "id": "sb",
+   "code": "",
+   "name": "Section 2 - Children's Classes (12 years & under)",
+   "money": [
+    200,
+    150,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "sl",
+   "code": "",
+   "name": "Section 3 - Class for those 13 - 18 years",
+   "money": [
+    200,
+    150,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "sn",
+   "code": "",
+   "name": "Section 4 - Homemade Wine",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "ss",
+   "code": "",
+   "name": "Section 5 - Photography",
+   "money": [
+    400,
+    350,
+    200
+   ]
+  },
+  {
+   "id": "sx",
+   "code": "",
+   "name": "Section 6 - Soft Fruit",
+   "money": [
+    800,
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s13",
+   "code": "",
+   "name": "Section 7 - Home Grown Flowers",
+   "money": [
+    800,
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s1x",
+   "code": "",
+   "name": "Section 8 - Vegetables",
+   "money": [
+    800,
+    500,
+    300
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "H1",
+   "title": "BONFIRE NIGHT … A tabletop exhibit to be viewed all round. Height unlimited. Table provided 72 cms in height and 100 cms in diameter. To be staged by a maximum of 2 people. No cutlery permitted.",
+   "sec": "s2",
+   "money": [
+    3500,
+    3000,
+    2500,
+    2000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "H2",
+   "title": "REMEMBRANCE DAY … Space allowed width 3 ft x depth 2 ft 3 ins (91.5 x 68.5 cms) Height unlimited. An exhibit that can include some artificial, painted or dyed materials, but this should not predominat",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "H3",
+   "title": "WIMBLEDON … A general exhibit. Space allowed width 3ft x depth 2ft 3ins (91.5 x 68.5 cms). Height unlimited.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "H4",
+   "title": "EASTER DAY … A petite exhibit. Space allowed width 10ins x depth 10ins x height 14.5ins (25cms x 25cms x 37cms).",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "H5",
+   "title": "CHELSEA FLOWER SHOW Space allowed width 2ft x depth 2ft 3ins (61cms x 68.5 cms). Height unlimited. An exhibit using Roses.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "H6",
+   "title": "LAST NIGHT OF THE PROMS … A sustainable exhibit - NO FLORAL FOAM OR SINGLE USE PLASTIC TO BE USED. Space allowed width 2ft x 2ft 3ins (61 x 68.5 cms). Height unlimited.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "H7",
+   "title": "SUPERMARKET BUNCH Space allowed width 2ft x 2ft 3ins (61 x 68.5 cms). Height unlimited. A supermarket bunch/bunches of flowers plus additional foliage. Total cost no more than £15.00 and price label t",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "H8",
+   "title": "PANDORA'S BOX Space allowed width 2ft x depth 2ft 3ins (61 x 68.5 cms). All materials and flowers will be provided. Bring your own container, oasis, scissors or secateurs.",
+   "sec": "s2",
+   "money": [
+    400,
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "H9",
+   "title": "FAVOURITE FARM ANIMAL made from vegetables/fruit for children 5 and under",
+   "sec": "sb",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "cd",
+   "code": "H10",
+   "title": "FAVOURITE FARM ANIMAL made from vegetables/fruit for children aged 6 - 8",
+   "sec": "sb",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "ce",
+   "code": "H11",
+   "title": "FAVOURITE FARM ANIMAL made from vegetables/fruit for children aged 9 - 12",
+   "sec": "sb",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "cf",
+   "code": "H12",
+   "title": "A DECORATED WOODEN SPOON for children aged 5 years and under",
+   "sec": "sb",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "cg",
+   "code": "H13",
+   "title": "A DECORATED WOODEN SPOON for children aged 6 - 8",
+   "sec": "sb",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "ch",
+   "code": "H14",
+   "title": "A DECORATED WOODEN SPOON for children aged 9 - 12",
+   "sec": "sb",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "ci",
+   "code": "H15",
+   "title": "A GARDEN IN A SEED TRAY for children 5 years and under. Maximum size for seed tray 38 x 24 cms.",
+   "sec": "sb",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "cj",
+   "code": "H16",
+   "title": "A GARDEN IN A SEED TRAY for children 6 - 8 years. Maximum size for seed tray 38 x 24 cms.",
+   "sec": "sb",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "ck",
+   "code": "H17",
+   "title": "A GARDEN IN A SEED TRAY for children 9 - 12 years. Maximum size for seed tray 38 x 24 cms.",
+   "sec": "sb",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "cm",
+   "code": "H18",
+   "title": "A FLOATING FLOWER ARRANGEMENT",
+   "sec": "sl",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "co",
+   "code": "H19",
+   "title": "BOTTLE OF WHITE WINE",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "H20",
+   "title": "BOTTLE OF RED WINE",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "H21",
+   "title": "BOTTLE OF ROSE WINE",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "H22",
+   "title": "BOTTLE OF HOME-MADE LIQUEUR",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "H23",
+   "title": "A PHOTOGRAPH ENTITLED \"A SPORTING EVENT\"",
+   "sec": "ss",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "H24",
+   "title": "A PHOTOGRAPH ENTITLED \"LIFE ON A FARM\"",
+   "sec": "ss",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "H25",
+   "title": "A PHOTOGRAPH ENTITLED \"A SKY SCENE\"",
+   "sec": "ss",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "H26",
+   "title": "A PHOTOGRAPH ENTITLED “A CELEBRATION”",
+   "sec": "ss",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "H27",
+   "title": "3 EATING APPLES",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "H28",
+   "title": "3 COOKING APPLES",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "H29",
+   "title": "8 RASPBERRIES",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "H30",
+   "title": "5 PLUMS",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "H31",
+   "title": "A PLATE OF MIXED SOFT FRUIT",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "H32",
+   "title": "1 SPECIMEN H.T. ROSE",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "H33",
+   "title": "1 VASE FLORIBUNDA ROSES 1 stem to vase",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "H34",
+   "title": "1 VASE HERBACEOUS PERENNIALS 5 different kinds, 5 stems to vase",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "H35",
+   "title": "1 VASE MEDIUM DECORATIVE DAHLIAS 3 to a vase, any varieties",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "H36",
+   "title": "1 VASE SMALL OR MINATURE DECORATIVE DAHLIAS 3 to a vase, any varieties",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "H37",
+   "title": "1 VASE MEDIUM CACTUS OR SEMI-CACTUS DAHLIAS 3 to a vase, any varieties",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "H38",
+   "title": "1 VASE SMALL CACTUS OR SEMI-CACTUS DAHLIAS 3 to a vase, any varieties",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "H39",
+   "title": "1 VASE POM DAHLIAS not exceeding 55mm diameter, 3 to a vase",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "H40",
+   "title": "1 VASE BALL DAHLIAS 3 to a vase",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "H41",
+   "title": "1 VASE COLLARETTE DAHLIAS 3 to a vase, any varieties",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "H42",
+   "title": "1 VASE GIANT, LARGE OR MEDIUM GLADIOLI 1 spike, any variety",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "H43",
+   "title": "1 VASE SMALL OR MINATURE GLADIOLI 1 spike, any variety",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "H44",
+   "title": "1 VASE ANNUALS 5 different kinds with 5 stems to a vase",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "H45",
+   "title": "1 VASE MIXED GARDEN FLOWERS 5 different kinds, 5 stems to a vase",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "H46",
+   "title": "1 VASE PERENNIALS 5 stems of the same variety",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "H47",
+   "title": "1 SINGLE SWEET PEA",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "H48",
+   "title": "1 VASE SWEET PEAS 9 sprays",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "H49",
+   "title": "6 PANSIES/VIOLAS of any variety",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "H50",
+   "title": "5 FRENCH MARIGOLDS of any variety",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "H51",
+   "title": "6 FUSCHIA HEADS of any variety, to be displayed on a board",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "H52",
+   "title": "1 HOSTA in pot, diameter of pot not to exceed 12 inches (30 cms)",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "H53",
+   "title": "1 FOLIAGE PLANT in pot, diameter of pot not to exceed 8 inches (20 cms)",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "H54",
+   "title": "FLOWERING PLANT in pot, diameter of pot not to exceed 8 inches (20 cms)",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "H55",
+   "title": "1 FLOWERING GERANIUM any variety, diameter of pot not to exceed 8 inches (20 cms)",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "H56",
+   "title": "FUCHSIA bush of any variety, diameter of pot not to exceed 8 inches (20 cms)",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "H57",
+   "title": "1 CACTUS OR SUCCULENT",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "H58",
+   "title": "A SINGLE PLANTED GARDEN CONTAINER diameter of pot not to exceed 18 inches (46 cms)",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "H59",
+   "title": "HONEYBEE PASTURE. A basket of common flowers (and their foliage and fruit) from which the Honeybee gathers nectar and pollen. Within a space not larger than 40 x 40 cms. A list of the species used mus",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "H60",
+   "title": "HONEYBEE PASTURE Junior class up to the age of 16 years. An arrangement of common, NOT RARE, flowers (and their foliage and fruit) from which the Honeybee gathers nectar and pollen.",
+   "sec": "s13",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c1y",
+   "code": "H61",
+   "title": "3 POTATOES White",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "H62",
+   "title": "3 POTATOES coloured",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "H63",
+   "title": "6 CHERRY TOMATOES not to exceed 30 mm in diameter",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "H64",
+   "title": "3 TOMATOES",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "H65",
+   "title": "6 PODS OF PEAS",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "H66",
+   "title": "6 PODS OF FRENCH BEANS",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "H67",
+   "title": "6 PODS OF BROAD BEANS",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "H68",
+   "title": "6 PODS OF RUNNER BEANS",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "H69",
+   "title": "3 ONIONS grown from seed over 250 grams",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "H70",
+   "title": "3 ONIONS grown from seed under 250 grams",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "H71",
+   "title": "3 ONIONS grown from set",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "H72",
+   "title": "9 LARGE SHALLOTS",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "H73",
+   "title": "9 SMALL SHALLOTS not to exceed 30 mm in diameter",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "H74",
+   "title": "2 COURGETTES not to exceed 15.2 cms in length",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "H75",
+   "title": "2 COURGETTES round, any colour",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "H76",
+   "title": "3 BEETROOT",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "H77",
+   "title": "3 CARROTS other than long",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "H78",
+   "title": "A BUNCH OF SPRING ONIONS",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "H79",
+   "title": "2 CUCUMBERS",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "H80",
+   "title": "3 STICKS OF RHUBARB",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "H81",
+   "title": "1 CABBAGE any colour",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "H82",
+   "title": "1 CAULIFLOWER any colour",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "H83",
+   "title": "1 MARROW",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "H84",
+   "title": "A FREAK VEGETABLE",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "H85",
+   "title": "CUT CULINARY HERBS 4 different named, arranged in a jug",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "H86",
+   "title": "3 DISTINCT VEGETABLES 2 of each kind (total of 6). Space allowed 18 x 12 inches (45 x 30 cms). Only boards and rings provided by the Society are to be used.",
+   "sec": "s1x",
+   "money": [
+    1000,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "H87",
+   "title": "BASKET OF GARDEN PRODUCE Space allowed 18 x 12 inches (45 x 30 cms).",
+   "sec": "s1x",
+   "money": [
+    1000,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "H88",
+   "title": "ERNIE'S MASTERCLASS Display to include a pot plant, a specimen flower and a vegetable. Space allowed 2ft x 2ft (61 x 61 cms)",
+   "sec": "s1x",
+   "money": [
+    1000,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 97,
+ "preset": {
+  "id": "oswestry-hort-2026",
+  "year": 2026,
+  "scope": "Whole 2026 Horticultural Section prize schedule: classes H1-H88 (Floral Art, Children's, 13-18 years, Homemade Wine, Photography, Soft Fruit, Home Grown Flowers, Vegetables); livestock and horse schedules not included",
+  "src": [
+   "https://oswestryshow.co.uk/wp-content/uploads/2026/05/Hort26.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss-clare_oswestryshow_co_uk",
+  "utc": "2026-12-24T10:26Z"
+ }
+}

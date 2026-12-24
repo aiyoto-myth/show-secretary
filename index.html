@@ -206,6 +206,7 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
 
 <!-- 1 SCHEDULE -->
 <section class="tab" id="t-schedule">
+  <div class="warnbox" id="presetNote" hidden></div>
   <div class="panel welcome" id="welcome" hidden>
     <div>
       <h2>Your show's paperwork, done the evening you get the entries.</h2>
@@ -396,7 +397,7 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
   <div class="panel pro" id="proSec">
     <h2>Show Secretary Pro</h2>
     <div id="proBuy">
-      <p>Free covers a show with up to <b class="freeN2">60</b> entries. A bigger show needs Pro for the printouts, prize money and cups. First month free, then <span class="price" id="proPrice"></span> a month, for every show you run. Cancel any time. Checkout shows the price in your own currency and emails a receipt you can hand to your treasurer.</p>
+      <p>Free covers a show with up to <b class="freeN2">60</b> entries. A bigger show needs Pro for the printouts, prize money and cups. <span id="proTermsMonth">First month free, then <span class="price" id="proPrice"></span> a month, for every show you run. Cancel any time.</span><span id="proTermsShow" hidden><span class="price" id="proPriceShow"></span> once for this show, full refund within 30 days. No subscription.</span> Checkout shows the price in your own currency and emails a receipt you can hand to your treasurer.</p>
       <div class="row"><a class="btn red" id="buyLink" href="#" target="_blank" rel="noopener">Start your free month</a></div>
     </div>
     <div id="proState"></div>
@@ -851,6 +852,10 @@ var VERIFY_URL = 'https://app-bizz-api.whop.site/api/verify';
 var CHECKOUT_HOME = 'https://whop.com/checkout/ch_ezzUz61EOSId4fn/';
 var CHECKOUT_PLAN = 'https://whop.com/checkout/plan_16dAWZnNGMRok';
 var PRICE = '$5';
+/* 12-24 (user): a browser that opened a ready-made show link (?show=<id>) is offered SHOW_PRICE once for that show, full refund within
+   30 days. It is a one-time Whop plan on the same product, so the email unlock and the weekly re-check below work for it unchanged.
+   Remembered in sss.showlink; everyone else sees the monthly plan. */
+var SHOW_PRICE = 'US$29', SHOW_CHECKOUT = 'https://whop.com/checkout/plan_AP2gUS0RuTt6c', SHOW_DEAL = false;
 /* 11-25 (attack fix #6, user approved): gift codes are checked by app-bizz-api; their fingerprints are no longer in this
    page, so they can't be cracked offline. build.py writes them to gift_hashes.json for the server (apps/_whop-api/sync_gifts.py).
    giftAsk(h) asks the server once; GIFT keeps the old call sites working. */
@@ -1039,6 +1044,10 @@ function clean(o){
             junior: !!t.junior, members: !!t.members, group: String(t.group || '').slice(0, 40), noNames: noNames.slice(0, 400), noRepeat: Math.max(0, Math.min(5, Math.round(num(t.noRepeat, 0)))),
             history: arr(t.history).filter(function(h){ return h && num(h.year, 0) > 1900; }).slice(-10).map(function(h){ return {year: Math.round(+h.year), names: arr(h.names).map(function(n){ return String(n).slice(0, 120); }).slice(0, 6)}; })};
   });
+  S.show.closes = /^\d{4}-\d\d-\d\d$/.test(sh.closes || '') ? sh.closes : '';   // 12-24 ready-made shows: entries close (prefills the online form)
+  var pr = obj(o.preset);   // 12-24: a show set up for them from their published schedule (?show=<id>); where it came from, shown on step 1
+  S.preset = /^[a-z0-9][a-z0-9-]{1,59}$/.test(pr.id || '') ? {id: pr.id, year: Math.round(num(pr.year, 0)) || null, scope: String(pr.scope || '').slice(0, 300),
+    src: arr(pr.src).filter(function(u){ return typeof u === 'string' && /^https?:\/\/[^\s"'<>]{4,400}$/.test(u); }).slice(0, 20)} : null;
   S.retired = arr(o.retired).map(function(x){ return Math.round(num(x, 0)); }).filter(function(x){ return x > 0; });
   S.seq = Math.max(1, Math.min(1e9, Math.round(num(o.seq, 1)))); S.example = !!o.example;
   var on = obj(o.online);   // 12-15 online entries: the form's id and the secretary's key (made in this browser), refs already fetched
@@ -1083,6 +1092,8 @@ function recheckPro(){
       else { PRO = {}; try{ localStorage.removeItem(PROKEY); }catch(e){} track('pro-lapsed'); renderPro(); renderTab(); }
     }).catch(function(){}); }catch(e){}
 }
+function showDeal(){ return SHOW_DEAL || !!lsGet('sss.showlink', null); }
+function proTerms(){ return showDeal() ? 'Pro is ' + SHOW_PRICE + ' once for this show, full refund within 30 days.' : 'Pro is free for the first month, then ' + PRICE + ' a month.'; }
 function overFree(){ return C.entryCount(S) > FREE_ENTRIES && !isPro(); }
 function cur(){ return S.show.cur; }
 function money(m){ return C.fmt(m, cur()); }
@@ -1136,6 +1147,11 @@ function niceDate(d){ try{ return new Date(d + 'T12:00:00').toLocaleDateString('
 /* ---------- 1 schedule ---------- */
 function renderSchedule(){
   flush('t-schedule');
+  var pr = S.preset;
+  $('presetNote').hidden = !pr || !!S.example;
+  if(pr && !S.example) $('presetNote').innerHTML = '<b>We set this up from your ' + (pr.year ? pr.year + ' ' : '') + 'schedule</b>' + (pr.scope ? ' (' + esc(pr.scope) + ')' : '') + '. ' +
+    'Check the classes, fees and prize money against it before you take entries; anything your schedule didn\'t say is left at 0.' +
+    (pr.src.length ? (pr.src.length > 1 ? ' Source files: ' : ' Source: ') + pr.src.map(function(u, i){ return '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + (pr.src.length > 1 ? (i + 1) : 'your schedule') + '</a>'; }).join(', ') + '.' : '');
   var empty = !S.classes.length && !S.exhibitors.length;
   $('welcome').hidden = !empty;
   if(empty){
@@ -1499,6 +1515,7 @@ function renderOnline(){
   $('onSetup').hidden = !!on; $('onLive').hidden = !on;
   $('onForm').hidden = !!S.example; $('onExample').hidden = !S.example;   // 12-19 funnel F4: no dead form fields in the example
   if(!on){
+    if(S.show.closes && !$('onCloses').value && document.activeElement !== $('onCloses')) $('onCloses').value = S.show.closes;
     var old = forms();
     $('onOld').innerHTML = old.length ? '<p style="margin:10px 0 4px"><b>Entry forms made in this browser before:</b></p>' + old.slice().reverse().map(function(x){
       return '<div class="row" style="align-items:center;margin:4px 0">' + esc(x.name) + ' <span style="font-size:14px">(made ' + esc(new Date(x.t || 0).toLocaleDateString('en-US', {day: 'numeric', month: 'short', year: 'numeric'})) + ')</span>' +
@@ -1703,7 +1720,7 @@ $('cOne').addEventListener('input', renderCards);
 function gate(what){
   if(!overFree()) return true;
   track('pro-limit'); uTrack('u-wall');
-  say(what + ': your show has ' + C.entryCount(S) + ' entries. Free covers ' + FREE_ENTRIES + '. Pro is free for the first month, then ' + PRICE + ' a month.');
+  say(what + ': your show has ' + C.entryCount(S) + ' entries. Free covers ' + FREE_ENTRIES + '. ' + proTerms());
   showTab('prizes'); setTimeout(function(){ $('proSec').scrollIntoView({behavior:'smooth'}); }, 50);
   return false;
 }
@@ -2023,7 +2040,7 @@ $('nextYear').addEventListener('click', function(){
   if(S.example){ S = freshShow(); curManual = false; save(); showTab('schedule'); return; }
   if(!confirm('Keep the classes, prize money and cups, and clear all exhibitors, entries and placings? Each cup remembers this year\'s winner. Save a show file first if you want to keep this year.')) return;
   var keep = confirm('Keep last year\'s exhibitor names and numbers (with no entries), so regulars only need their classes typed?\n\nOK = keep names. Cancel = start with an empty list.');
-  C.nextYear(S, keep);
+  C.nextYear(S, keep); S.preset = null; S.show.closes = '';   // 12-24: the "set up from your schedule" note and closing date were for that year
   if(S.online){   // last year's form stops taking entries (reopen it after Update); entries still waiting were last year's: dropped and deleted
     var gone = S.online.inbox.map(function(x){ return x.ref; });
     S.online.seen = S.online.seen.concat(gone).slice(-5000); S.online.inbox = []; forget(S.online, gone);
@@ -2036,10 +2053,13 @@ $('nextYear').addEventListener('click', function(){
 function buyUrl(){
   var a = ''; try{ a = (new URLSearchParams(location.search).get('a') || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40);
     if(a) lsSet('sss.aff', {a: a, t: Date.now()}); else { var s = lsGet('sss.aff', null); if(s && s.a && Date.now() - s.t < 60 * 864e5) a = String(s.a).replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40); } }catch(e){}   // 11-30: kept 60 days
+  if(showDeal()) return a ? SHOW_CHECKOUT + '?a=' + encodeURIComponent(a) : SHOW_CHECKOUT;   // 12-24: never CHECKOUT_HOME, so the paid pass-on swap below leaves it alone
   return a ? CHECKOUT_PLAN + '?a=' + encodeURIComponent(a) : CHECKOUT_HOME;
 }
 function renderPro(){
-  $('buyLink').href = buyUrl(); $('proPrice').textContent = PRICE;
+  var sd = showDeal();
+  $('buyLink').href = buyUrl(); $('proPrice').textContent = PRICE; $('proPriceShow').textContent = SHOW_PRICE;
+  $('proTermsMonth').hidden = sd; $('proTermsShow').hidden = !sd; $('buyLink').textContent = sd ? 'Buy for ' + SHOW_PRICE : 'Start your free month';
   if(isPro()){ $('proBuy').hidden = true; $('proState').innerHTML = '<p class="ok">Pro is on in this browser' + (PRO.email ? ' (' + esc(PRO.email) + ')' : '') + '. Thank you.</p><p>On another computer, enter the same email or code.</p>'; }
   else { $('proBuy').hidden = false; $('proState').innerHTML = /[?&]bought=1/.test(location.search) ? '<p class="ok">Thanks! Enter the email you used at checkout to unlock.</p>' : ''; }
 }
@@ -2148,6 +2168,24 @@ $('bShare').addEventListener('click', function(){
 });
 $('footPro').addEventListener('click', function(e){ e.preventDefault(); track('footer-pro'); showTab('prizes'); $('proSec').scrollIntoView({behavior: 'smooth'}); });
 recheckPro();
+/* 12-24 "set up before we ask": ?show=<id> opens shows/<id>.json, a show file made from that show's own published schedule.
+   Opened once: coming back to the link keeps whatever they changed. Their own work in this browser is replaced only if they say so. */
+(function(){
+  var id = (q0.get('show') || '').toLowerCase();
+  if(!/^[a-z0-9][a-z0-9-]{1,59}$/.test(id) || (S.preset && S.preset.id === id && !S.example)) return;
+  fetch('shows/' + id + '.json', {cache: 'no-cache'}).then(function(r){ if(!r.ok) throw new Error('http ' + r.status); return r.json(); }).then(function(o){
+    if(!o || !o.show || !Array.isArray(o.classes)) throw new Error('not a show');
+    var next = clean(o); C.compute(next);
+    next.example = false; next.exhibitors = []; next.entries = {}; next.results = {}; next.retired = []; next.online = null;   // a ready-made show carries the schedule only
+    if(!next.preset) next.preset = {id: id, year: null, scope: '', src: []};
+    next.preset.id = id;
+    if(S.preset && S.preset.id === id && !S.example) return;   // another tab opened it meanwhile
+    if(hasWork() && !confirm('Open "' + (next.show.name || 'your show') + '", set up from your schedule? ' + whatGoes())) return;
+    S = next; curManual = true; save(); track('preset-open');
+    SHOW_DEAL = true; lsSet('sss.showlink', {id: id, t: Date.now()}); renderPro();   // 12-24: this browser came in on a show link, so it is offered the one-show price
+    showTab('schedule'); say('Your show is set up. Check it against your schedule.');
+  }).catch(function(){ say('That show link didn\'t open. You can still paste your schedule.'); });
+})();
 if(q0.get('bought') === '1' && !isPro()) setTimeout(function(){ $('proSec').scrollIntoView(); $('proKey').focus(); }, 400);
 try{ var seenPro = false; new IntersectionObserver(function(es){ es.forEach(function(x){ if(x.isIntersecting && !seenPro && !isPro()){ seenPro = true; track('pro-view'); } }); }).observe($('proSec')); }catch(e){}
 if(GC_CODE && !SKIPGC){ var gs = document.createElement('script'); gs.async = true; gs.src = '//gc.zgo.at/count.js'; gs.setAttribute('data-goatcounter', 'https://' + GC_CODE + '.goatcounter.com/count'); document.head.appendChild(gs); }

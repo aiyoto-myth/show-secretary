@@ -1,0 +1,468 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Kelowna Garden Club Flower & Garden Show",
+  "date": "2026-06-27",
+  "cur": "CAD",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "Letter",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Category 1 - Cut Flowers (Bench Division)",
+   "money": null
+  },
+  {
+   "id": "sh",
+   "code": "",
+   "name": "Category 2 - Floral Arts (Exhibits Division)",
+   "money": null
+  },
+  {
+   "id": "su",
+   "code": "",
+   "name": "Category 3 - Bounty of Your Garden (Veggies, Fruits and Herbs)",
+   "money": null
+  },
+  {
+   "id": "sz",
+   "code": "",
+   "name": "Category 4 - Potted Plants and Container",
+   "money": null
+  },
+  {
+   "id": "s17",
+   "code": "",
+   "name": "Category 5 - Children's Category - up to twelve years of age",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "Hybrid Tea Rose - one bloom, two thirds to three quarters open, with own foliage - red or white.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "Hybrid Tea Rose - one bloom, two thirds to three quarters open, with own foliage - any colour except red or white.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "Floribunda Rose - one spray, any colour.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "Miniature Rose - one bloom, any colour.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "5",
+   "title": "Miniature Roses - three miniature blooms, may be different colours.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "6",
+   "title": "Most Fragrant Rose - a single rose in a bowl that has been covered with plastic to hold the aroma.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "7",
+   "title": "Perennials - three different perennials with their own foliage.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "8",
+   "title": "Pelargonium (Geranium) - three stems, any type, any colour.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "9",
+   "title": "Clematis - one single bloom, any colour, with its own foliage.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "10",
+   "title": "Shasta Daisies - any type, five stems of same variety.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "11",
+   "title": "Lavender - ten stems in a suitable container which allows the flowers to be seen individually.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "12",
+   "title": "Open Class - any flower not included in any of the Classes in Category 1 with or without its own foliage.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "13",
+   "title": "Delphinium - one stem, any colour, in a sturdy container for the Jill Reid Cup for Best Delphinium.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "14",
+   "title": "Lilium - one stem (true Lily), multiple blooms, any colour, placed in a sturdy container for the Kelowna Garden Club Lily Award",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "15",
+   "title": "Lake Breezes - an exhibit of different varieties of foliage and grasses.",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "16",
+   "title": "Dancing Among the Clouds - an exhibit of white flowers accented with delphinium(s).",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "17",
+   "title": "A Bouquet of Roses - an exhibit of various roses with foliage of your choice.",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "18",
+   "title": "Teatime - an exhibit of flowers and greenery in a teacup and saucer.",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "19",
+   "title": "Tiny Twins - two, side by side, identical exhibits with a variety of flowers and greenery. Each exhibit not to exceed 12.5 cm (5 inches) in height and width.",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "20",
+   "title": "Name that Song - an exhibit representing a song title. Accessories allowed. Please name the song.",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "21",
+   "title": "Born to Thrive - an exhibit of drought tolerant flowers displayed in a recycled container.",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "22",
+   "title": "Hydrangea Bouquet - an exhibit featuring white hydrangeas with a variety of greenery.",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "23",
+   "title": "Oriental Simplicity - an exhibit of up to three flowers with greenery, all of which may be purchased. Accessories allowed.",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "24",
+   "title": "Let's Get Started - an exhibit of summer flowers and greenery by a Novice Exhibitor.",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "25",
+   "title": "Buzzing Bees - an exhibit of five (5) different pollinator friendly flowers.",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "26",
+   "title": "Oh Canada! - an exhibit of red and white flowers and greenery celebrating our country. Accessories allowed.",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "27",
+   "title": "Veggie Victory - A collection of three (3) different vegetables from your garden displayed on a plate no larger than 23 cm (9 inches) in diameter.",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "28",
+   "title": "Fruitastic - a display of three (3) different fruits from your garden arranged in groups of three on a plate no larger than 23 cm (9 inches) in diameter.",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "29",
+   "title": "Just in Thyme - an exhibit of three (3) different herbs in a small container. Herbs must be named on entry card.",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "30",
+   "title": "Floral Feast - an exhibit of three to five (3 to 5) different edible flowers in a suitable container.",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "31",
+   "title": "Tasty Herbs - three to six (3 to 6) different individually labelled culinary herbs planted in a container.",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "32",
+   "title": "Enchanted Garden - a miniature garden of small plants in a shallow container. May include small figures and accessories.",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "33",
+   "title": "Can be Prickly - an assortment of cacti and/or succulents of any kind in a shallow planter. Accessories allowed.",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "34",
+   "title": "Patio Party - a lightweight patio container featuring the colour white. Accessories allowed. Must not weigh more than 9 kgs (20 pounds)",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "35",
+   "title": "Look What I Found - small objects found in nature displayed together with small plants in a shallow container.",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "36",
+   "title": "Home Sweet Home - your favourite house plant, small to medium.",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "37",
+   "title": "Dreaming of the Tropics - an arrangement of small tropical plants which may be purchased, potted in a container. Accessories allowed.",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "38",
+   "title": "Child's Creation - a variety of plants grown by a child planted in a toy.",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c19",
+   "code": "39",
+   "title": "Favourite Character - an exhibit inspired by a child's favourite story, movie or video game. The child to create the arrangement of flowers and/or greenery and/or plants. Accessories allowed.",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1a",
+   "code": "40",
+   "title": "Bring Our Bees Back - an exhibit of three to five (3 to 5) pollinator friendly flowers displayed in a suitable container.",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 46,
+ "preset": {
+  "id": "kelowna-flower-show-2026",
+  "year": 2026,
+  "scope": "Whole 2026 schedule: 40 classes in 5 categories (Cut Flowers, Floral Arts, Bounty of Your Garden, Potted Plants and Container, Children's)",
+  "src": [
+   "https://kelownagardenclub.ca/wp-content/uploads/2026/04/Flower-Show-2026.pdf",
+   "https://kelownagardenclub.ca/annual-flower-show/"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss2-ss326",
+  "utc": "2026-12-24T10:20Z"
+ }
+}

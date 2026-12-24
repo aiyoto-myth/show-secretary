@@ -1,0 +1,785 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Bollington & District Gardening Club 60th Spring Show",
+  "date": "2027-03-13",
+  "cur": "GBP",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Spring Collection",
+   "money": null
+  },
+  {
+   "id": "s4",
+   "code": "",
+   "name": "Hyacinths",
+   "money": null
+  },
+  {
+   "id": "s8",
+   "code": "",
+   "name": "Hellebores",
+   "money": null
+  },
+  {
+   "id": "sa",
+   "code": "",
+   "name": "Cut Blooms",
+   "money": null
+  },
+  {
+   "id": "sg",
+   "code": "",
+   "name": "Narcissus (Daffodils)",
+   "money": null
+  },
+  {
+   "id": "sl",
+   "code": "",
+   "name": "Any Other Variety of Bulbs",
+   "money": null
+  },
+  {
+   "id": "sq",
+   "code": "",
+   "name": "Indoor Potted Plants",
+   "money": null
+  },
+  {
+   "id": "sz",
+   "code": "",
+   "name": "Outdoor Potted Plants",
+   "money": null
+  },
+  {
+   "id": "s15",
+   "code": "",
+   "name": "Cookery",
+   "money": null
+  },
+  {
+   "id": "s1j",
+   "code": "",
+   "name": "Handicrafts",
+   "money": null
+  },
+  {
+   "id": "s1w",
+   "code": "",
+   "name": "Photography",
+   "money": null
+  },
+  {
+   "id": "s1y",
+   "code": "",
+   "name": "Bonsai",
+   "money": null
+  },
+  {
+   "id": "s20",
+   "code": "",
+   "name": "Children's Classes",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "An outdoor patio tub to give spring interest and colour using hardy plants and bulbs",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "2",
+   "title": "One bulb in any container",
+   "sec": "s4",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "3",
+   "title": "Three bulbs in any pot or container",
+   "sec": "s4",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "4",
+   "title": "No fewer than four bulbs in any pot or container",
+   "sec": "s4",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "5",
+   "title": "Any pot or container of Hellebores",
+   "sec": "s8",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "6",
+   "title": "Three specimen blooms, miniature Narcissus (daffodils)",
+   "sec": "sa",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "7",
+   "title": "Three specimen blooms, yellow petal Narcissus (daffodils)",
+   "sec": "sa",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "8",
+   "title": "Three specimen blooms, white petal Narcissus (daffodils)",
+   "sec": "sa",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "9",
+   "title": "A small vase of a wide variety of spring flowers excluding Narcissi (daffodils)",
+   "sec": "sa",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "10",
+   "title": "An arrangement of spring flowers",
+   "sec": "sa",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "11",
+   "title": "One pot up to 25cm (10”) of miniature daffodils",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "12",
+   "title": "One pot up to 25cm (10”) of yellow petal daffodils",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "13",
+   "title": "One pot up to 25cm (10”) of white petal daffodils",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "14",
+   "title": "One pot up to 18cm (7”) of daffodil bulbs, any colour",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "15",
+   "title": "One pot up to 25cm (10”) of Tulips, any colour",
+   "sec": "sl",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "16",
+   "title": "One Amaryllis in any container",
+   "sec": "sl",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "17",
+   "title": "Over ten bulbs of Iris reticulata in any container",
+   "sec": "sl",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "18",
+   "title": "Over ten bulbs of one variety (excluding those in classes 2-18) in any container",
+   "sec": "sl",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "19",
+   "title": "One Cacti in a pot up to 15cm (6”)",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "20",
+   "title": "One floral plant of any variety in a pot up to 15cm (6”)",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "21",
+   "title": "One floral plant of any variety in pot over 15cm (6”)",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "22",
+   "title": "One foliage plant in a pot up to 15cm (6”)",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "23",
+   "title": "One foliage plant in a pot over 15cm (6”)",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "24",
+   "title": "One orchid in a pot up to 15cm (6”)",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "25",
+   "title": "One orchid in a pot over 15cm (6”)",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "26",
+   "title": "One small, closed terrarium",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "27",
+   "title": "Three alpines in a small pot or container",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "28",
+   "title": "One Polyanthus plant in flower",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "29",
+   "title": "One Primrose plant in flower",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "30",
+   "title": "One conifer in a pot",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "31",
+   "title": "One hardy plant in a pot over 15cm (6”)",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "32",
+   "title": "A cake of your choice",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "33",
+   "title": "Five chocolate brownies",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "34",
+   "title": "A lemon drizzle cake",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "35",
+   "title": "A Victoria sponge cake",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "36",
+   "title": "An item of homemade bread of any description",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "37",
+   "title": "A tea loaf",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "38",
+   "title": "Five pieces of a tray bake",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "39",
+   "title": "A selection of homemade fudge",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "40",
+   "title": "One jar of fruit jam (clear cover, correctly labelled, filled to top)",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "41",
+   "title": "One jar of marmalade (clear cover, correctly labelled, filled to top)",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "42",
+   "title": "One jar of lemon curd (clear cover, correctly labelled, filled to top)",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "43",
+   "title": "One jar of chutney (screw top lid, correctly labelled, filled to top)",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "44",
+   "title": "A bottle of fruit liqueur",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "45",
+   "title": "A gift-wrapped parcel",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "46",
+   "title": "One item of textile art",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "47",
+   "title": "One knitted garment in any ply or weight",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "48",
+   "title": "An upcycled item (and state what it was in a previous life)",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "49",
+   "title": "An Easter decoration",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "50",
+   "title": "One fashion accessory in any medium",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "51",
+   "title": "One patchwork article",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "52",
+   "title": "One creative embroidery including cross-stitch",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "53",
+   "title": "A vase of homemade artificial flowers",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "54",
+   "title": "One painting in any medium no larger than 35 x 40cm (14” x 16”)",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "55",
+   "title": "One article created from wood",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "56",
+   "title": "One child’s toy in any medium",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "57",
+   "title": "An original photograph of a garden ornament (7” x 5” or 10” x 8”)",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "58",
+   "title": "The best presentation of bonsai",
+   "sec": "s1y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "59",
+   "title": "A gingerbread character (3-6 years)",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c22",
+   "code": "60",
+   "title": "A gingerbread character (7-11 years)",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c23",
+   "code": "61",
+   "title": "An animal or insect made from recycled materials (3-6 years)",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c24",
+   "code": "62",
+   "title": "An animal or insect made from recycled materials (7-11 years)",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c25",
+   "code": "63",
+   "title": "A miniature garden in a box or seed tray (3-6 years)",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c26",
+   "code": "64",
+   "title": "A miniature garden in a box or seed tray (7-11 years)",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c27",
+   "code": "65",
+   "title": "A bug house suitable for the garden (3-6 years)",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c28",
+   "code": "66",
+   "title": "A bug house suitable for the garden (7-11 years)",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c29",
+   "code": "67",
+   "title": "A picture inspired by the natural world (3-6 years)",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2a",
+   "code": "68",
+   "title": "A picture inspired by the natural world (7-11 years)",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2b",
+   "code": "69",
+   "title": "A puppet made from any materials (3-6 years)",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2c",
+   "code": "70",
+   "title": "A puppet made from any materials (7-11 years)",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 84,
+ "preset": {
+  "id": "bollington-spring-2027",
+  "year": 2027,
+  "scope": "Whole schedule: all 13 sections, classes 1-70 (Spring Collection to Children's Classes)",
+  "src": [
+   "https://happyvalley.org.uk/wp-content/uploads/2026/12/schedule-for-web.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss-bollingtonspringshow_outlook_com",
+  "utc": "2026-12-24T10:28Z"
+ }
+}

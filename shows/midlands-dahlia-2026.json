@@ -1,0 +1,657 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Midlands Dahlia Society 68th Annual Show",
+  "date": "2026-08-29",
+  "cur": "GBP",
+  "fee": 30,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 4,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "4th",
+    "money": 0,
+    "pts": 0,
+    "off": false
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Open to All - Trophy Classes",
+   "money": [
+    700,
+    500,
+    300,
+    0
+   ]
+  },
+  {
+   "id": "si",
+   "code": "",
+   "name": "Section B - Intermediate Section (members only)",
+   "money": [
+    300,
+    200,
+    100,
+    0
+   ]
+  },
+  {
+   "id": "so",
+   "code": "",
+   "name": "Section C - Members' Classes (members only)",
+   "money": [
+    500,
+    300,
+    200,
+    0
+   ]
+  },
+  {
+   "id": "s17",
+   "code": "",
+   "name": "Section D - Novice Classes (members only, free entry)",
+   "money": [
+    300,
+    200,
+    100,
+    0
+   ]
+  },
+  {
+   "id": "s1e",
+   "code": "",
+   "name": "Section E - Special Classes Open",
+   "money": [
+    500,
+    300,
+    200,
+    0
+   ]
+  },
+  {
+   "id": "s1n",
+   "code": "",
+   "name": "Midlands Dahlia Society Seedling and Sports Class (entered in name of raiser)",
+   "money": [
+    300,
+    200,
+    100,
+    0
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "The Midlands Championship for The Mawby Trophy - This class must contain one selection from section ‘A’ Plus three vases: a choice of One vase only from sections ‘B’ ‘C’ ‘D’ ‘E’ or “F”.",
+   "sec": "s2",
+   "money": [
+    3500,
+    2000,
+    1000,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "Four vases: One vase Three Blooms Medium Decorative Dahlias, One vase Three Blooms M.C and/or Semi-cactus, One vase Five Small Decorative Dahlias, One vase Five Blooms S.C and/or Semi-cactus",
+   "sec": "s2",
+   "money": [
+    2500,
+    1000,
+    400,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "Phillip Damp Trophy - Six Blooms Giant Decorative Dahlias, six vases, one bloom per vase, not less than three varieties.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "The Leicester Challenge Cup - Three Giant Cactus and/or Semi-Cactus Dahlias, in Three vases One bloom per vase, any variety or varieties.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "5",
+   "title": "The Irish Challenge Trophy. Three Large Decorative Dahlias, one bloom per vase, any variety or varieties.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "6",
+   "title": "The Christy Brookes Challenge Cup - Six Large cactus and or Semi-Cactus Dahlias Two vases, three blooms per vase, any variety or varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "7",
+   "title": "The Gordon Steel Trophy - Six Medium Decorative Dahlias, in two vases, three blooms per vase, any variety or varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "8",
+   "title": "The Dennis Watson Challenge Cup - Two vases of Medium Cactus and/or Semi Cactus Dahlias, three blooms per vase, any variety or varieties.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "9",
+   "title": "Pauline Eales Award - Two vases of Small Decorative Dahlias, five blooms per vase, any variety or varieties.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "10",
+   "title": "The Styvechale Trophy - Two vases of Small Cactus and/or Semi-Cactus Dahlias, five blooms per vase, any variety or varieties.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "11",
+   "title": "The John Griffiths Senior Cup - Two vases of Small Ball Dahlias, five blooms per vase, any variety or varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "12",
+   "title": "The Pam Parsons Challenge Cup - Two vases of miniature Decorative Dahlias, five blooms per vase, any variety or varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "13",
+   "title": "The Friendship Trophy - Two vases of Miniature Ball Dahlias, five blooms per vase, any variety or varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "14",
+   "title": "The George Irvine Perpetual Challenge Cup - Three vases of Pompon Dahlias, not less than Two Varieties, one variety to each vase, five Blooms per vase",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "15",
+   "title": "The Stella Trophy - Two vases, 5 blooms per vase using one classification per vase, One vase each section A - E",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "16",
+   "title": "Three blooms Giant or Large Dahlias one bloom per vase, excluding large Pompon.",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "17",
+   "title": "Two vases Medium Dahlias 3 blooms in each vase.",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "18",
+   "title": "Two vases Three blooms per vase of Small Dahlias - One Variety per vase",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "19",
+   "title": "Two vases 3 blooms per vase miniature or Pompon or Large Pompon.",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "20",
+   "title": "Two vases 3 blooms per vase, one vase medium one vase small dahlias",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "21",
+   "title": "Three Blooms Giant Decorative Dahlias.",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "22",
+   "title": "Three Blooms Giant Cactus and /or Semi-Cactus Dahlias.",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "23",
+   "title": "Three Blooms Large Decorative Dahlias.",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "24",
+   "title": "Three Blooms Large Cactus and/or Semi-Cactus Dahlias.",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "25",
+   "title": "Three Blooms Medium Decorative Dahlias.",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "26",
+   "title": "Three Blooms Medium Cactus and/or Semi-Cactus Dahlias.",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "27",
+   "title": "Three Blooms Small Decorative Dahlias.",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "28",
+   "title": "Three Blooms Small Cactus and/or Semi-Cactus Dahlias.",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "29",
+   "title": "Three Blooms Miniature Decorative Dahlias.",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "30",
+   "title": "Three Blooms Miniature Cactus and/or Semi-Cactus Dahlias",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "31",
+   "title": "Three Blooms Small Ball Dahlias",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "32",
+   "title": "Three Blooms Miniature Ball Dahlias.",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "33",
+   "title": "Five Blooms Pompon Dahlias",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "34",
+   "title": "Three Blooms Collerette Dahlias",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "35",
+   "title": "Three Blooms Water Lily Dahlias",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "36",
+   "title": "Three Blooms Bi-Coloured Dahlias",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "37",
+   "title": "Three Blooms Large Pompon",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "37A",
+   "title": "Three Blooms Any classification not already listed.",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "38",
+   "title": "One Bloom Giant or Large Dahlia - excluding Large Pompon.",
+   "sec": "s17",
+   "money": null,
+   "fee": 0,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "39",
+   "title": "One Bloom Medium Dahlias.",
+   "sec": "s17",
+   "money": null,
+   "fee": 0,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "40",
+   "title": "Three Bloom Small Dahlias",
+   "sec": "s17",
+   "money": null,
+   "fee": 0,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "41",
+   "title": "Three Bloom Miniature Dahlias.",
+   "sec": "s17",
+   "money": null,
+   "fee": 0,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "42",
+   "title": "Three Blooms Pompon or Large Pompon",
+   "sec": "s17",
+   "money": null,
+   "fee": 0,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "42A",
+   "title": "Three Blooms any other Classification not already listed",
+   "sec": "s17",
+   "money": null,
+   "fee": 0,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "43",
+   "title": "Special Class for the Bruce Watson Trophy - 20 Blooms from 20 Varieties, a minimum of four vases to be used.",
+   "sec": "s1e",
+   "money": [
+    2000,
+    1500,
+    1000,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "44",
+   "title": "The Elaine Fenton Trophy - Nine Blooms: Three Varieties Three Blooms of each Variety.",
+   "sec": "s1e",
+   "money": [
+    1000,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "45",
+   "title": "Three Vases of Dahlias, One Bloom per Vase, each vase to contain a separate classification group (groups 1-16) two sub groups from the same group is not permitted.",
+   "sec": "s1e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "46",
+   "title": "Two Vases Waterlily Three blooms per vase.",
+   "sec": "s1e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "47",
+   "title": "Two Vases Collerette Three blooms per vase.",
+   "sec": "s1e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "48",
+   "title": "Two Vases Miniature Cactus or Semi Cactus Three blooms per vase.",
+   "sec": "s1e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "49",
+   "title": "Basket Class. FOR THE LILIAN HALL ROSE BOWL - Exhibit to contain not less than 12 blooms, to be arranged for frontal effect. Dahlia foliage only may be used.",
+   "sec": "s1e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "50",
+   "title": "Floral Art – An arrangement of Dahlias depicting ‘Soccer World Cup’ Any foliage and accessories may be used. Space allowed 18” x 18”",
+   "sec": "s1e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "51",
+   "title": "Three Blooms one variety of Small or Miniature Dahlias.",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "52",
+   "title": "Three Blooms one variety of Medium, Large or Giant Dahlias.",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "53",
+   "title": "Three Blooms one variety any other Variety of Dahlias.",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 62,
+ "preset": {
+  "id": "midlands-dahlia-2026",
+  "year": 2026,
+  "scope": "Whole 2026 Annual Show schedule: classes 1-53 incl. 37A and 42A (Open trophy classes, Intermediate, Members, Novice, Special Open classes, Seedling and Sports). Single Bloom Show and One Day Show not included.",
+  "src": [
+   "http://www.dahlia-mds.co.uk/library/schedules2026/mds%20schedule_2026.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss2-ss225",
+  "utc": "2026-12-24T10:25Z"
+ }
+}

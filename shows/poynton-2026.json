@@ -1,0 +1,1652 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Poynton Show",
+  "date": "2026-08-29",
+  "cur": "GBP",
+  "fee": 50,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 300,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 200,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 100,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Open Classes - Dahlia Classes",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "sd",
+   "code": "",
+   "name": "Open Classes - Gladiolus Classes",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "sl",
+   "code": "",
+   "name": "Open Classes - Sweet Pea Classes",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "sp",
+   "code": "",
+   "name": "Open Classes - Chrysanthemum Classes",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "sz",
+   "code": "",
+   "name": "Open Classes - Pot Plants",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s1c",
+   "code": "",
+   "name": "Open Classes - Arranged Cut Flowers",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s1m",
+   "code": "",
+   "name": "Open Classes - Cacti and Succulent Classes",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s1v",
+   "code": "",
+   "name": "Open Classes - Fruit Classes",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s24",
+   "code": "",
+   "name": "Open Classes - Vegetable Classes",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s39",
+   "code": "",
+   "name": "Novice Section (not having won more than 6 x 1st prizes in any horticultural sho",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s3p",
+   "code": "",
+   "name": "Local Classes (residing within the Parish of Poynton-with-Worth, SK12 postcode)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s43",
+   "code": "",
+   "name": "Junior Classes (children up to and including 14 years of age - free entry)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "Giant or large decorative, 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "Giant and/or large decorative, 3 blooms any variety or varieties each in separate vase",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "Medium decorative, 3 blooms any variety or varieties, 1 vase",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "Small and/or miniature decorative, 5 blooms, any variety or varieties in 1 vase",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "5",
+   "title": "Pompom, 5 blooms in 1 vase",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "6",
+   "title": "Giant or large Cactus or Semi-Cactus 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "7",
+   "title": "Medium Cactus and/or Semi-Cactus 3 blooms in 1 vase",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "8",
+   "title": "Small and/or miniature Cactus and/or Semi-Cactus, 5 blooms in 1 vase",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "9",
+   "title": "1 vase, 3 ball or miniature ball",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "10",
+   "title": "The Cheshire Dahlia Championship - Any four vases from the following six categories. One variety only in a vase.",
+   "sec": "s2",
+   "money": [
+    5000,
+    3000,
+    2000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "11",
+   "title": "The Cheshire Gladiolus Championship - 2 Vases, 3 spikes per vase, any variety or varieties Grandiflorus Gladioli, Medium and/or Large and/or Giant flowered 300 and/or 400 and/or 500 sizes",
+   "sec": "sd",
+   "money": [
+    5000,
+    3000,
+    2000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "12",
+   "title": "3 spikes, Grandiflorus Gladioli, Medium and/or Large and/or Giant flowered 300 and/or 400 and/or 500 sizes any variety or varieties in 1 vase",
+   "sec": "sd",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "13",
+   "title": "2 spikes as Class 12",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "14",
+   "title": "1 spike of Gladioli",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "15",
+   "title": "3 spikes Primulinus Gladioli",
+   "sec": "sd",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "16",
+   "title": "3 spikes Gladioli (colour 24 - 98)",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "17",
+   "title": "1 spike Primulinus Gladioli",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "18",
+   "title": "3 Vases, 6 spikes per vase, each vase a distinct variety",
+   "sec": "sl",
+   "money": [
+    800,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "19",
+   "title": "1 Vase, 6 spikes, 1 variety",
+   "sec": "sl",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "20",
+   "title": "1 Vase, 6 spikes, mixed varieties",
+   "sec": "sl",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "21",
+   "title": "Chrysanthemums, 3 blooms, large, incurved section 23A or 25A one distinct cultivar",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "22",
+   "title": "Chrysanthemums, 3 blooms, medium, incurved section 23B or 25B one distinct cultivar",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "23",
+   "title": "Chrysanthemums, 3 blooms, large, reflex section 24A one distinct cultivar",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "24",
+   "title": "Chrysanthemums, 3 blooms, medium, reflex section 24B one distinct cultivar",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "25",
+   "title": "Chrysanthemums, 5 blooms, large",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "26",
+   "title": "Chrysanthemums, 5 blooms, medium",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "27",
+   "title": "2 Vases, early flowering Chrysanthemum Sprays, 3 stems, any cultivar terminal or compound section 29",
+   "sec": "sp",
+   "money": [
+    1000,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "28",
+   "title": "1 Vase, early flowering Chrysanthemum Sprays, 3 stems, any cultivar terminal or compound section 29",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "29",
+   "title": "2 Vases of 5 blooms per vase, 1 cultivar per vase, 2 distinct cultivars",
+   "sec": "sp",
+   "money": [
+    1000,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "30",
+   "title": "1 specimen Fuchsia, single or double in a pot not exceeding 250mm (10\")",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "31",
+   "title": "1 specimen Plant of Double tuberous Begonia",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "32",
+   "title": "3 specimen Plants of tuberous Begonia, any variety or varieties",
+   "sec": "sz",
+   "money": [
+    1000,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "33",
+   "title": "1 specimen Gloxinia",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "34",
+   "title": "1 flowering Pot Plant in a pot not exceeding 250mm (10\")",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "35",
+   "title": "1 foliage Pot Plant in a pot not exceeding 250mm (10\")",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "36",
+   "title": "1 plant, Angel Pelargonium in pot not exceeding 150mm (6\")",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "37",
+   "title": "2 plants, Zonal Pelargonium, in pots not exceeding 150mm (6\")",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "38",
+   "title": "1 plant, Regal Pelargonium in pot not exceeding 150mm (6\")",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "39",
+   "title": "1 plant, Zonal Pelargonium having variegated foliage in pot not exceeding 150mm (6\")",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "40",
+   "title": "1 plant, miniature Zonal Pelargonium in pot not exceeding 90mm (3 ½\")",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "41",
+   "title": "A hanging basket (max. 355mm (14\") diameter) and plant(s) or variety of plants to be staged on a large plant pot or similar support",
+   "sec": "sz",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "42",
+   "title": "Vase of 6 Pot Marigolds (Calendula only, not Tagetes spp.)",
+   "sec": "s1c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "43",
+   "title": "5 Asters, any variety any colour",
+   "sec": "s1c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "44",
+   "title": "5 Phlox, any variety",
+   "sec": "s1c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "45",
+   "title": "Pansies, 6 blooms",
+   "sec": "s1c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "46",
+   "title": "Vase of arranged Cut Flowers, any foliage",
+   "sec": "s1c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "47",
+   "title": "Gentleman's Button Hole (flowers or foliage are not to be dyed)",
+   "sec": "s1c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "48",
+   "title": "Lady's Corsage, (flowers or foliage are not to be dyed)",
+   "sec": "s1c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "49",
+   "title": "Vase of 3 stems of pinks any cultivar",
+   "sec": "s1c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "50",
+   "title": "Vase of 3 blooms of perpetual flowering carnations any cultivar",
+   "sec": "s1c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "51",
+   "title": "1 Cactus",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "52",
+   "title": "1 Cactus, 18cm pot limit",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "53",
+   "title": "1 Succulent",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "54",
+   "title": "1 Succulent, 18cm pot limit",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "55",
+   "title": "3 Cacti of any Genera 9cms pot limit",
+   "sec": "s1m",
+   "money": [
+    400,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "56",
+   "title": "3 Succulents of any Genera 9cms pot limit",
+   "sec": "s1m",
+   "money": [
+    400,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "57",
+   "title": "3 Mammillarias 9cms pot limit",
+   "sec": "s1m",
+   "money": [
+    400,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "58",
+   "title": "A collection of any number of Cacti and/or Succulents, any Genera, to be staged in single pots, the pot bases contained within a 30cm square",
+   "sec": "s1m",
+   "money": [
+    400,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "59",
+   "title": "Black or White Grapes, 1 bunch",
+   "sec": "s1v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "60",
+   "title": "5 Apples, dessert",
+   "sec": "s1v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "61",
+   "title": "5 Apples, cooking",
+   "sec": "s1v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "62",
+   "title": "5 Pears, dessert or cooking",
+   "sec": "s1v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "63",
+   "title": "A dish of Soft Fruit, not incl. Strawberries",
+   "sec": "s1v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "64",
+   "title": "8 Plums, Damsons or Gages, dessert or cooking",
+   "sec": "s1v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "65",
+   "title": "1 Melon, any variety",
+   "sec": "s1v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "66",
+   "title": "A dish of Strawberries",
+   "sec": "s1v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "67",
+   "title": "The Cheshire Onion Championship - 5 Onions, grown from seed, dressed",
+   "sec": "s24",
+   "money": [
+    5000,
+    3000,
+    2000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "68",
+   "title": "Collection of 5 kinds of vegetables. One of each kind except peas and beans which must be 3.",
+   "sec": "s24",
+   "money": [
+    1200,
+    800,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "69",
+   "title": "Collection of vegetables. 4 kinds, 3 of each kind with the exception of peas and beans, which must be 6",
+   "sec": "s24",
+   "money": [
+    1200,
+    800,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "70",
+   "title": "Collection of vegetables 3 kinds, 3 of each kind Other than 20 pointed veg, to be staged in a space 24\" by 18\"",
+   "sec": "s24",
+   "money": [
+    1000,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "71",
+   "title": "Collection of potatoes. 3 dishes of 3; of distinctive varieties",
+   "sec": "s24",
+   "money": [
+    1000,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "72",
+   "title": "'The Millenium Class' - 5 dishes: 1 dish of 4 Tomatoes, 1 dish of 4 Potatoes, 1 dish of 4 Onions (not to exceed 250grms each), 1 dish of 4 Globe beetroot, 1 dish of 4 stump rooted carrots.",
+   "sec": "s24",
+   "money": [
+    1500,
+    1000,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "73",
+   "title": "Carrots, Stump Rooted, 1 dish of 3, tops not to exceed 76mm",
+   "sec": "s24",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "74",
+   "title": "Carrots, Long Pointed, 1 dish of 3, tops not to exceed 76mm",
+   "sec": "s24",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "75",
+   "title": "3 Leeks, Long Blanched, 2 with tops and roots",
+   "sec": "s24",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "76",
+   "title": "3 Leeks, Pot. 2 with tops and roots",
+   "sec": "s24",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "77",
+   "title": "2 Parsnips, tops not to exceed 76mm",
+   "sec": "s24",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "78",
+   "title": "2 Heads of Celery",
+   "sec": "s24",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "79",
+   "title": "Shallots. A dish of 9 pickling, each shallot to pass through 30mm diameter ring",
+   "sec": "s24",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "80",
+   "title": "1 Onion, Heaviest weight. Stem not to exceed 76mm, roots trimmed to base. Condition will be taken into account",
+   "sec": "s24",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "81",
+   "title": "Onions, 1 dish of 6 dressed, each onion not to exceed 250grms in weight",
+   "sec": "s24",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "82",
+   "title": "A Salad Tray, 4 kinds. Tray not to exceed 450 x 600mm. Garnishing allowed. Presentation taken into consideration",
+   "sec": "s24",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "83",
+   "title": "5 Tomatoes (all tomatoes to have calyx attached)",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "84",
+   "title": "Truss of Tomatoes. Judged for quality",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "85",
+   "title": "Heaviest Truss of Tomatoes, any state of ripeness",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "86",
+   "title": "3 Tomatoes, large fruited \"Beefsteak\" type (multilocular) cultivar (all tomatoes to have calyx attached)",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "87",
+   "title": "6 Tomatoes, small fruited and cherry cultivars (all tomatoes to have calyx attached)",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "88",
+   "title": "1 Cucumber",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "89",
+   "title": "Onions, 4 grown from sets with roots and tops",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "90",
+   "title": "Onions, 4 grown from seed, dressed",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "91",
+   "title": "Cabbage, 1 with 76mm stem",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "92",
+   "title": "Vegetable Marrow, 1 exhibition size",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "93",
+   "title": "Vegetable Marrow, 1 heaviest",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "94",
+   "title": "Runner Beans, 6 pods",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "95",
+   "title": "Beet, 3 round, oval or long. Tops not to exceed 76mm",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "96",
+   "title": "Garden Turnips, 3 white or yellow. Tops not to exceed 76mm",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "97",
+   "title": "Peas, 9 pods",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "98",
+   "title": "Shallots, 9",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "99",
+   "title": "Lettuce, 1 of any variety with roots",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "100",
+   "title": "Potatoes, 5 white",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "101",
+   "title": "Potatoes, 5 coloured",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "102",
+   "title": "Dwarf French Beans, 9 pods",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "103",
+   "title": "Cauliflower, 1 with 50mm stem",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "104",
+   "title": "A collection of 3 bunches of Culinary Herbs, each bunch sufficient to fill a 50mm minimum diameter vase, each bunch a different genus",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "105",
+   "title": "Rhubarb, 3 sticks, tied, with leaf blades, trimmed to 40mm",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "106",
+   "title": "Any other single variety of vegetable not specifically named in Classes 68-106",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "107",
+   "title": "Vase of 1 bloom Perpetual Flowering Carnation",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "108",
+   "title": "Roses, 3 hybrid tea stems in vase, 1 or more varieties",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "109",
+   "title": "Rose, 1 specimen Hybrid tea bloom",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "110",
+   "title": "Rose, 1 stem of Floribunda",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "111",
+   "title": "Bowl of Sweet Peas, with or without own foliage",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "112",
+   "title": "Display of Dahlias in 1 container, own foliage only for effect",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "113",
+   "title": "Marigolds, 4 of any variety or colour",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "114",
+   "title": "Gladiolus, 1 spike",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "115",
+   "title": "Pansies, 6 blooms",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "116",
+   "title": "Onions, 3 from seed or sets with roots and tops",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "117",
+   "title": "3 Tomatoes (see note before class 83)",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "118",
+   "title": "6 Tomatoes, small fruited and cherry cultivars",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "119",
+   "title": "Beet, 3 round, oval or long, foliage trimmed to 76mm",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "120",
+   "title": "1 Cucumber",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "121",
+   "title": "Any other single variety of vegetable not specifically named in Classes 116-121",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "122",
+   "title": "Rose, 1 specimen, H.T. bloom",
+   "sec": "s3p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "123",
+   "title": "1 Flowering or Foliage Pot Plant in pot not exceeding 250mm (10\")",
+   "sec": "s3p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "124",
+   "title": "Display of Dahlias in 1 container, own foliage",
+   "sec": "s3p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "125",
+   "title": "Vase of Cut Flowers, any foliage, arranged for effect.",
+   "sec": "s3p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "126",
+   "title": "1 House Plant",
+   "sec": "s3p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3v",
+   "code": "127",
+   "title": "5 Tomatoes (see note before class 83)",
+   "sec": "s3p",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3w",
+   "code": "128",
+   "title": "Heaviest Truss of Tomatoes, any state of ripeness (see note before class 83 - not cherry or beefsteak).",
+   "sec": "s3p",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3x",
+   "code": "129",
+   "title": "6 Tomatoes, small fruited and cherry cultivars",
+   "sec": "s3p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "130",
+   "title": "Runner Beans, 6 pods",
+   "sec": "s3p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3z",
+   "code": "131",
+   "title": "Potatoes, 4 white or coloured",
+   "sec": "s3p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c40",
+   "code": "132",
+   "title": "1 Cucumber",
+   "sec": "s3p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c41",
+   "code": "133",
+   "title": "1 Cabbage with 76mm stem",
+   "sec": "s3p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c42",
+   "code": "134",
+   "title": "3 Courgettes",
+   "sec": "s3p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c44",
+   "code": "135",
+   "title": "Sunflower grown from seed in a pot not exceeding 25cm diameter for children any age up to 14 years",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c45",
+   "code": "136",
+   "title": "Miniature garden in a box or tray, dimensions not to be larger than 90 x 30 x 10cm deep. For children up to and including 10 years old",
+   "sec": "s43",
+   "money": [
+    1000,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c46",
+   "code": "137",
+   "title": "As Class 136 but for children from 11 up to and including 14 years old",
+   "sec": "s43",
+   "money": [
+    1000,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c47",
+   "code": "138",
+   "title": "Arrangement of Flowers & Foliage in a vase, for children up to and including 10 years old",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c48",
+   "code": "139",
+   "title": "As Class 138 but for children from 11 up to and including 14 years old",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c49",
+   "code": "140",
+   "title": "Any Form, (e.g. Animal, Building, Car etc.) made from a combination of fruit, vegetables, flowers in a space no larger than 60 x 60cm for children up to and including 10 years old",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4a",
+   "code": "141",
+   "title": "As Class 140 but for children from 11 up to and including 14 years old",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4b",
+   "code": "142",
+   "title": "Any child's name written in Flowers for children up to and including 10 years old",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4c",
+   "code": "143",
+   "title": "A saucer of Mustard and Cress for children up to and including 10 years old",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4d",
+   "code": "144",
+   "title": "A model of a 'Form of Transport' made from any combination of flowers, grasses, fruit or vegetables for children up to and including 10 years old",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4e",
+   "code": "145",
+   "title": "A representation of a modern theme made from any combination of flowers, grasses, fruit or vegetables. (Title required) from 11 up to and including 14 years old",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4f",
+   "code": "146",
+   "title": "1 Cactus or Succulent for children up to and including 10 years old",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4g",
+   "code": "147",
+   "title": "As Class 146 but for children from 11 up to and including 14 years old",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 160,
+ "preset": {
+  "id": "poynton-2026",
+  "year": 2026,
+  "scope": "2026 Horticultural Schedule classes 1-147 (open dahlias, gladiolus, sweet peas, chrysanthemums, pot plants, cut flowers, cacti & succulents, fruit, vegetables; novice, local and junior classes). Societies' Class (unnumbered) and the separate British Gladiolus Society and BCSS show schedules left out",
+  "src": [
+   "https://poyntonshow.co.uk/wp-content/uploads/2026/04/2026-Horticultural-Schedule.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss2-ss273",
+  "utc": "2026-12-24T10:25Z"
+ }
+}

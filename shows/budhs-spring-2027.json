@@ -1,0 +1,970 @@
+{
+ "v": 2,
+ "show": {
+  "name": "BUDHS Spring Show",
+  "date": "2027-03-20",
+  "cur": "GBP",
+  "fee": 40,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 80,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 60,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 40,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2027-03-17"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Section 1 Daffodils - Cut Blooms, Multiple Vase Classes",
+   "money": null
+  },
+  {
+   "id": "s7",
+   "code": "",
+   "name": "Section 2 Daffodils - Cut Blooms, Single Stem Classes",
+   "money": null
+  },
+  {
+   "id": "sq",
+   "code": "",
+   "name": "Section 3 Other Cut Flowers",
+   "money": null
+  },
+  {
+   "id": "s12",
+   "code": "",
+   "name": "Section 4 Pot Plants",
+   "money": null
+  },
+  {
+   "id": "s1m",
+   "code": "",
+   "name": "Section 5 Novice",
+   "money": null
+  },
+  {
+   "id": "s1r",
+   "code": "",
+   "name": "Section 6 Propagation",
+   "money": null
+  },
+  {
+   "id": "s1z",
+   "code": "",
+   "name": "Section 7 Floral Art",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s24",
+   "code": "",
+   "name": "Section 8 Preserves and Cookery",
+   "money": null
+  },
+  {
+   "id": "s2a",
+   "code": "",
+   "name": "Section 9 Photography",
+   "money": [
+    150,
+    100,
+    75
+   ]
+  },
+  {
+   "id": "s2f",
+   "code": "",
+   "name": "Section 10 Handicrafts",
+   "money": null
+  },
+  {
+   "id": "s2n",
+   "code": "",
+   "name": "Section 11 Children's Classes (Age 14 years and under)",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "THE BROADWEY AND UPWEY DAFFODIL CHAMPIONSHIP 3 vases, 3 blooms per vase, 3 distinct cultivars",
+   "sec": "s2",
+   "money": [
+    1000,
+    500,
+    250
+   ],
+   "fee": 60,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "TWO VASES, 3 blooms per vase, 2 distinct cultivars",
+   "sec": "s2",
+   "money": [
+    600,
+    300,
+    100
+   ],
+   "fee": 60,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "SIX VASES Six vases, 1 bloom per vase, 6 distinct cultivars representing a minimum of two divisions",
+   "sec": "s2",
+   "money": [
+    1000,
+    500,
+    250
+   ],
+   "fee": 60,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "THREE VASES 1 bloom per vase, 3 distinct cultivars",
+   "sec": "s2",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": 60,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "5",
+   "title": "Div 1 1 bloom yellow perianth with yellow corona",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "6",
+   "title": "Div 1 1 bloom bi-coloured",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "7",
+   "title": "Div 1 1 bloom white perianth with white corona",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "8",
+   "title": "Div 2 1 bloom yellow perianth with yellow or white or pink corona",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "9",
+   "title": "Div 2 1 bloom yellow perianth with red, orange or yellow in the corona",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "10",
+   "title": "Div 2 1 bloom white perianth with red, orange or yellow in the corona",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "11",
+   "title": "Div 2 1 bloom white perianth with pink in the corona",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "12",
+   "title": "Div 2 1 bloom white perianth with white corona",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "13",
+   "title": "Div 3 1 bloom any colour perianth with any colour corona",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "14",
+   "title": "Div 4 1 bloom yellow perianth with any colour corona",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "15",
+   "title": "Div 4 1 bloom white perianth with any colour corona",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "16",
+   "title": "1 stem multiple blooms, any colour",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "17",
+   "title": "Div 5, 7, & 8 3 vases, 1 stem from each Division",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "18",
+   "title": "Div 6 1 vase, 3 stems, 1 cultivar",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "19",
+   "title": "Div 11 1 bloom yellow perianth with any colour corona",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "20",
+   "title": "Div 11 1 bloom white perianth with any colour corona",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "21",
+   "title": "Div 12 1 vase, 3 stems, 1 cultivar",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "22",
+   "title": "Daffodil, miniature daffodils, 1 vase, 3 stems",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "23",
+   "title": "Daffodil, garden variety, 1 vase, 3 stems",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "24",
+   "title": "A container of mixed daffodils, any cultivars, in a space of 600mm (24\")",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "25",
+   "title": "A container of 3 stems of any one variety of flower not mentioned in section 3.",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "25a",
+   "title": "Container of muscari (grape hyacinth), 5 stems",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "26",
+   "title": "Container of polyanthus, 5 stems",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "27",
+   "title": "Pansies, 3 blooms (container provided)",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "28",
+   "title": "Container of mixed outdoor flowers excluding shrubs",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "29",
+   "title": "Container of flowering shrubs",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "30",
+   "title": "Camellia, 1 bloom",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "31",
+   "title": "Clematis, one stem",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "31a",
+   "title": "Hellebores, 5 blooms floating on water",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "32",
+   "title": "Daffodils 5 bulbs in bowl or pot, any division, 1 cultivar",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "33",
+   "title": "Daffodils 3 bulbs in pot, any division",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "34",
+   "title": "Daffodils 1 bulb in pot",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "35",
+   "title": "Daffodils Miniature, 5 bulbs in bowl or pot",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "36",
+   "title": "Hyacinths 3 bulbs in bowl or pot",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "37",
+   "title": "Hyacinths 1 bulb in soil, compost or water",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "38",
+   "title": "Hippeastrum (Amaryllis), 1 bulb in bowl or pot",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "39",
+   "title": "Bulbs or corms. Any kind not in this section, in bowl or pot",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "40",
+   "title": "Two bowls or pots of bulbs, 2 distinct kinds",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "41",
+   "title": "A container of mixed spring plants and bulbs in a space of 760mm (30\")",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "42",
+   "title": "Alpines in pot or pan",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "43",
+   "title": "1 Alpine in pot or pan",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "44",
+   "title": "1 Primula in pot (excluding primrose and polyanthus)",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "45",
+   "title": "1 Polyanthus in pot",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "46",
+   "title": "1 Primrose in pot",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "47",
+   "title": "1 Houseplant in bloom",
+   "sec": "s12",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "48",
+   "title": "1 Houseplant foliage",
+   "sec": "s12",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "49",
+   "title": "1 Cactus or succulent",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "50",
+   "title": "3 Pot plants",
+   "sec": "s12",
+   "money": [
+    250,
+    150,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "51",
+   "title": "Daffodils 1 vase, 3 stems",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "52",
+   "title": "A pot or bowl of bulbs or corms",
+   "sec": "s1m",
+   "money": [
+    250,
+    150,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "53",
+   "title": "1 pot plant",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "54",
+   "title": "Vase of mixed spring flowers",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "55",
+   "title": "1 Pelargonium cutting",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "56",
+   "title": "1 Chrysanthemum cutting",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "57",
+   "title": "1 Sweet pea plant",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "58",
+   "title": "1 Tray of vegetable or flower seedlings pricked-out",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "59",
+   "title": "1 Rooted shrub cutting in a pot",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "60",
+   "title": "1 Pan or box of seedlings germinated",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "61",
+   "title": "A container of chitted seed potatoes",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "62",
+   "title": "NOVICE. “Spring in a Basket”. An exhibit of natural plant material",
+   "sec": "s1z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "63",
+   "title": "“Spring is Sprung”. A petite exhibit of natural plant material in a space of 230mm (9\")",
+   "sec": "s1z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "64",
+   "title": "“Steps”. A modern arrangement in a space of 460mm (18\")",
+   "sec": "s1z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "65",
+   "title": "“Washed by the Tide” An arrangement of natural plant material in a space of 760mm (30\")",
+   "sec": "s1z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "66",
+   "title": "A jar of Jam or Jelly",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "67",
+   "title": "A collection of two kinds of preserves, e.g., Jam/Marmalade, or Jam/Chutney, etc.",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "68",
+   "title": "Five Jam Tarts (own pastry)",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "69",
+   "title": "A Victoria Sponge (own recipe)",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "70",
+   "title": "Five cheese scones (own recipe)",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "71",
+   "title": "“A Touch of Picasso”",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "72",
+   "title": "“Open Monochrome” (Black and white)",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "73",
+   "title": "“Hedgerow”",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "74",
+   "title": "“Clouds”",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "75",
+   "title": "Any knitted item",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "76",
+   "title": "Any crocheted item",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "77",
+   "title": "A homemade toy",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "78",
+   "title": "An item of embroidery or needlework",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "79",
+   "title": "Any picture, painted or drawn",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "80",
+   "title": "Any papercraft item",
+   "sec": "s2f",
+   "money": [
+    100,
+    60,
+    40
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "81",
+   "title": "Any other craft object, e.g. wood, metal, pottery, jewellery, etc.",
+   "sec": "s2f",
+   "money": [
+    100,
+    60,
+    40
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "82",
+   "title": "A Kite",
+   "sec": "s2n",
+   "money": [
+    100,
+    60,
+    40
+   ],
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2p",
+   "code": "83",
+   "title": "You Made It, Lets See It.",
+   "sec": "s2n",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2q",
+   "code": "84",
+   "title": "3 Decorated Fairy Cakes (own recipe)",
+   "sec": "s2n",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 98,
+ "preset": {
+  "id": "budhs-spring-2027",
+  "year": 2027,
+  "scope": "Whole spring schedule: Sections 1-11, classes 1-84 (incl. 25a and 31a), Daffodils to Children's Classes",
+  "src": [
+   "https://www.budhs.org.uk/wp-content/uploads/2026/08/Spring-Schedule-2027-working-copy.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss2-ss223",
+  "utc": "2026-12-24T10:25Z"
+ }
+}

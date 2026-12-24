@@ -1,0 +1,784 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Dunsfold and Hascombe Horticultural Society Main Horticultural Show",
+  "date": "2026-09-12",
+  "cur": "GBP",
+  "fee": 30,
+  "juniorFee": 0,
+  "nonMemberFee": 40,
+  "feeCap": 300,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-09-10"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Section 1. Fruit and Vegetables",
+   "money": null
+  },
+  {
+   "id": "sx",
+   "code": "",
+   "name": "Section 2. Flowers",
+   "money": null
+  },
+  {
+   "id": "s1i",
+   "code": "",
+   "name": "Section 3. Dahlias",
+   "money": null
+  },
+  {
+   "id": "s1n",
+   "code": "",
+   "name": "Section 4. Chrysanthemums",
+   "money": null
+  },
+  {
+   "id": "s1p",
+   "code": "",
+   "name": "Section 5. Floral Art",
+   "money": null
+  },
+  {
+   "id": "s1t",
+   "code": "",
+   "name": "Section 6. Cookery and Handicraft",
+   "money": null
+  },
+  {
+   "id": "s22",
+   "code": "",
+   "name": "Section 7. Photography",
+   "money": null
+  },
+  {
+   "id": "s26",
+   "code": "",
+   "name": "Section 8. Children (Up to 16 years)",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "Five onions 250g (9oz) and under.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "Three onions over 250g (9oz).",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "Six shallots.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "Five potatoes, one variety, 170-250g (6-9 oz) each.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "5",
+   "title": "Your largest potato.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "6",
+   "title": "Five carrots, tops reduced to 75mm (approx. 3”).",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "7",
+   "title": "Four stalks of a leafy vegetable (e.g. kale, chard, spinach).",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "8",
+   "title": "Three leeks with roots.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "9",
+   "title": "Three heads of garlic.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "10",
+   "title": "Six runner beans with stalks.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "11",
+   "title": "A runner bean race of three beans placed end to end - any condition. Longest wins.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "12",
+   "title": "Six French beans, including pencil, podding and climbing varieties.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "13",
+   "title": "Your longest marrow, any condition.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "14",
+   "title": "Two courgettes, not more than 203mm (8”).",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "15",
+   "title": "Two sweetcorn, partially opened to see rows.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "16",
+   "title": "Three globe beetroots, tops reduced to 75mm (3”).",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "17",
+   "title": "One cucumber, any kind.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "18",
+   "title": "One lettuce, any variety, with root.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "19",
+   "title": "Six tomatoes with stalks.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "20",
+   "title": "A truss of tomatoes, at least three ripe.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "21",
+   "title": "Six cherry tomatoes with stalks.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "22",
+   "title": "Two peppers, any colour, sweet or chilli, with stalks.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "23",
+   "title": "Four dessert apples, complete with stalk (not to be polished, display stalks down).",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "24",
+   "title": "Four cooking apples, complete with stalk (not to be polished, display stalks down).",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "25",
+   "title": "Four of any fruit, other than apples, complete with stalk.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "26",
+   "title": "A vase of herbs, own vase (not flowering).",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "27",
+   "title": "A collection of four single vegetables (four varieties) exhibited in a seed tray. Must be on list of vegetables (see page 8).",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "28",
+   "title": "One ugly or misshapen vegetable or fruit.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "29",
+   "title": "Any other vegetable not mentioned in classes 1-22, quantity not specified.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "30",
+   "title": "Any other fruit not mentioned in classes 23-24, quantity not specified.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "31",
+   "title": "A vase of mixed perennials, at least three kinds, in own container.",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "32",
+   "title": "A container of annuals, not exceeding twelve stems, own container.",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "33",
+   "title": "A vase of three different kinds of flowering or berried shrubs, one stem of each.",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "34",
+   "title": "Three stems of fuchsias, any variety.",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "35",
+   "title": "A vase of three rose stems, one bud, one bloom, one blown (same variety).",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "36",
+   "title": "Three stems of cluster-flowered floribunda roses, any variety(ies).",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "37",
+   "title": "A vase of three single stem roses, any variety(ies)",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "38",
+   "title": "Three stems of gladioli, any variety(ies).",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "39",
+   "title": "My favourite garden flower, one stem.",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "40",
+   "title": "Three hydrangea heads.",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "41",
+   "title": "The largest sunflower head, no stem.",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "42",
+   "title": "A vase of four different kinds of ornamental foliage, one stem of each.",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "43",
+   "title": "Three heuchera leaves, in a vase provided.",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "44",
+   "title": "Flowers from my garden, own container.",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "45",
+   "title": "Six fuchsia florets on a board provided.",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "46",
+   "title": "Three gladioli florets on a board provided.",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "47",
+   "title": "Six petunia florets on a board provided.",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "48",
+   "title": "A flowering pot plant, maximum pot size 255mm (10”) diameter.",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "49",
+   "title": "A hanging basket.",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "50",
+   "title": "A 203mm (8”) pot of home-made compost.",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "51",
+   "title": "One bloom, giant or large, over 220mm.",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "52",
+   "title": "Three stems, medium or large, between 170mm and 220mm, one or more varieties.",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "53",
+   "title": "Three stems, small or medium, under 170mm, one or more varieties.",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "54",
+   "title": "Display of mixed dahlias, not more than nine stems.",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "55",
+   "title": "Three blooms, any variety/ies.",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "56",
+   "title": "Mini floral arrangement in a spice jar not to exceed 200mm all around.",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "57",
+   "title": "‘Vintage Glamour’ arrangement, maximum width 450mm (18”).",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "58",
+   "title": "‘Caribbean Twist’ floral arrangement, maximum width 762mm (30”).",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "59",
+   "title": "Jar of quick pickled vegetables.",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "60",
+   "title": "A jar of fruit jam, sealed.",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "61",
+   "title": "A plate of four flapjacks.",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "62",
+   "title": "An Easy Lemon Layer Cake. See recipe on page 23.",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "63",
+   "title": "Three savoury muffins.",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "64",
+   "title": "A home-made liqueur.",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "65",
+   "title": "A painting or drawing in any medium, that has not been previously exhibited.",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "66",
+   "title": "A handmade object in any medium, that has not been previous exhibited.",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "67",
+   "title": "Arches or Doors.",
+   "sec": "s22",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "68",
+   "title": "Coastal Splendour.",
+   "sec": "s22",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "69",
+   "title": "Seeds and/or seed heads.",
+   "sec": "s22",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "70",
+   "title": "8 years and under – A decorated wooden spoon.",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c28",
+   "code": "71",
+   "title": "All ages – A decorated flowerpot.",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c29",
+   "code": "72",
+   "title": "All ages - A drawing, any subject.",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2a",
+   "code": "73",
+   "title": "All ages – Four decorated biscuits on own plate.",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 82,
+ "preset": {
+  "id": "dunsfold-main-2026",
+  "year": 2026,
+  "scope": "Whole 2026 Main Show schedule: Sections 1-8, classes 1-73 (Fruit and Vegetables to Children)",
+  "src": [
+   "https://www.dunsfoldhascombehorticulturalsociety.org.uk/_files/ugd/312c84_d199cf326691472ab95e526c054fb6eb.pdf",
+   "https://www.dunsfoldhascombehorticulturalsociety.org.uk/_files/ugd/312c84_60539de2d9d941ee82f864aa12a8914f.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss2-ss208",
+  "utc": "2026-12-24T10:25Z"
+ }
+}

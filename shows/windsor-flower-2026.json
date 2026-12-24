@@ -1,0 +1,1726 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Royal Windsor Flower Show",
+  "date": "2026-06-06",
+  "cur": "GBP",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 300,
+    "pts": 4,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 200,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 100,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-06-01"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Community Container Competition",
+   "money": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "s4",
+   "code": "",
+   "name": "Roses",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "sd",
+   "code": "",
+   "name": "Roses - Novice Classes (competitors who have not won first prize for roses at th",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "sg",
+   "code": "",
+   "name": "Sweet Peas",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "sp",
+   "code": "",
+   "name": "Pot Plants, House Plants & Cut Flowers",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s15",
+   "code": "",
+   "name": "Vegetables",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s1p",
+   "code": "",
+   "name": "Fruit",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s1s",
+   "code": "",
+   "name": "Windsor Great Park Classes (residents or employees of the Windsor Great Park onl",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s1z",
+   "code": "",
+   "name": "Floral Arrangements",
+   "money": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "s24",
+   "code": "",
+   "name": "Cookery",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s2i",
+   "code": "",
+   "name": "Cookery - Preserves",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s2o",
+   "code": "",
+   "name": "Cookery - Pickles, Sauces & Fermented Foods",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s2t",
+   "code": "",
+   "name": "Cookery - Beverages",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s2x",
+   "code": "",
+   "name": "Photography (amateurs only)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s35",
+   "code": "",
+   "name": "Art (amateurs only)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s39",
+   "code": "",
+   "name": "Crafts (amateurs only)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s3n",
+   "code": "",
+   "name": "Children - Gardening for children aged 5 years and under",
+   "money": [
+    200,
+    150,
+    100
+   ]
+  },
+  {
+   "id": "s3r",
+   "code": "",
+   "name": "Children - Cookery for children aged 5 years and under",
+   "money": [
+    200,
+    150,
+    100
+   ]
+  },
+  {
+   "id": "s3v",
+   "code": "",
+   "name": "Children - Art & Craft for children aged 5 years and under",
+   "money": [
+    200,
+    150,
+    100
+   ]
+  },
+  {
+   "id": "s3z",
+   "code": "",
+   "name": "Children - Gardening for children aged 6-10 years",
+   "money": [
+    200,
+    150,
+    100
+   ]
+  },
+  {
+   "id": "s45",
+   "code": "",
+   "name": "Children - Cookery for children aged 6-10 years",
+   "money": [
+    200,
+    150,
+    100
+   ]
+  },
+  {
+   "id": "s4a",
+   "code": "",
+   "name": "Children - Art & Craft for children aged 6-10 years",
+   "money": [
+    200,
+    150,
+    100
+   ]
+  },
+  {
+   "id": "s4f",
+   "code": "",
+   "name": "Children - Gardening for children aged 11-15 years",
+   "money": [
+    200,
+    150,
+    100
+   ]
+  },
+  {
+   "id": "s4k",
+   "code": "",
+   "name": "Children - Cookery for children aged 11-15 years",
+   "money": [
+    200,
+    150,
+    100
+   ]
+  },
+  {
+   "id": "s4o",
+   "code": "",
+   "name": "Children - Art & Craft for children aged 11-15 years",
+   "money": [
+    200,
+    150,
+    100
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "The 'Andrew Try' Cup - a community project to create an in-the-round planting display in a recycled container",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "2",
+   "title": "Vase with one stem of cluster-flowered rose (floribunda).",
+   "sec": "s4",
+   "money": [
+    500,
+    null,
+    null
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "3",
+   "title": "Vase with three stems of cluster-flowered roses; one or more varieties.",
+   "sec": "s4",
+   "money": [
+    500,
+    null,
+    null
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "4",
+   "title": "Vase with one specimen bloom of large-flowered rose (hybrid tea).",
+   "sec": "s4",
+   "money": [
+    500,
+    null,
+    null
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "5",
+   "title": "Vase with three rose blooms of large-flowered roses (hybrid tea) of one or more varieties.",
+   "sec": "s4",
+   "money": [
+    500,
+    null,
+    null
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "6",
+   "title": "Three vases, with three stems per vase, all cluster-flowered or all large-flowered roses.",
+   "sec": "s4",
+   "money": [
+    500,
+    null,
+    null
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "7",
+   "title": "Container of miniature roses.",
+   "sec": "s4",
+   "money": [
+    500,
+    null,
+    null
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "8",
+   "title": "Bowl of any roses, arranged for all round effect.",
+   "sec": "s4",
+   "money": [
+    500,
+    null,
+    null
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "9",
+   "title": "Vase with one spray or stem of any type of rose. Judged for scent.",
+   "sec": "s4",
+   "money": [
+    500,
+    null,
+    null
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "10",
+   "title": "One rose bloom floating in water (glass bowl supplied - 10cm diameter)",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "11",
+   "title": "Collage of floating blooms in water (glass bowl supplied - 20cm diameter)",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "12",
+   "title": "One vase with a single sweet pea stem.",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "13",
+   "title": "One vase of sweet peas, not more than six stems, one cultivar.",
+   "sec": "sg",
+   "money": [
+    500,
+    null,
+    null
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "14",
+   "title": "One vase, sweet peas, not more than six stems, mixed cultivars.",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "15",
+   "title": "One vase of sweet peas, containing not more than nine stems of one cultivar.",
+   "sec": "sg",
+   "money": [
+    500,
+    null,
+    null
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "16",
+   "title": "One vase of sweet peas, containing not more than nine stems of mixed cultivars.",
+   "sec": "sg",
+   "money": [
+    500,
+    null,
+    null
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "17",
+   "title": "Three vases of sweet peas, with not more than nine stems to a vase, three cultivars (one cultivar per vase).",
+   "sec": "sg",
+   "money": [
+    500,
+    null,
+    null
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "18",
+   "title": "Bowl of mixed sweet peas. Bowl no larger than 15.25cm (6 inch) diameter. Judged for quality and decorative effect.",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "19",
+   "title": "Bowl of old fashioned sweet peas (not Spencers and not cordon grown). Mixed or single cultivar. Judged for quality and decorative effect.",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "20",
+   "title": "Display of three pots of pelargoniums consisting of 1 plant Zonal, 1 plant Regal, 1 plant Scented or 1 plant Ivy Leaf.",
+   "sec": "sp",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "21",
+   "title": "Best overall pelargonium. Any variety. Maximum pot size 20.5cm (8 inch) diameter.",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "22",
+   "title": "Best overall fuchsia. Any variety. Maximum pot size 20.5cm (8 inch) diameter.",
+   "sec": "sp",
+   "money": [
+    500,
+    null,
+    null
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "23",
+   "title": "Best overall begonia. Any variety. Maximum diameter pot 20.5cm (8 inch).",
+   "sec": "sp",
+   "money": [
+    500,
+    null,
+    null
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "24",
+   "title": "One flowering pot plant (not fuchsia, begonia or pelargonium). Maximum pot size 20.5cm (8 inch) diameter.",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "25",
+   "title": "One house plant. Maximum pot size 25.5cm (10 inch) diameter.",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "26",
+   "title": "Planted bowl or terrarium of house plants. Maximum bowl size 28cm (11 inch) diameter.",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "27",
+   "title": "One specimen cactus. Maximum pot size 20.5cm (8 inch) diameter.",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "28",
+   "title": "One specimen succulent. Maximum pot size 20.5cm (8 inch) diameter.",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "29",
+   "title": "Group of succulents and or cacti arranged for decorative effect. To cover space not larger than 45cm square.",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "30",
+   "title": "Bowl of mixed flowers and foliage, judged on natural scent alone. Not to include herbs. Bowl not to exceed 15cm (6 inch) diameter.",
+   "sec": "sp",
+   "money": [
+    500,
+    null,
+    null
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "31",
+   "title": "Vase of mixed garden flowers arranged for frontal effect.",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "32",
+   "title": "Vase of wild flowers grown from seed.",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "33",
+   "title": "Vase of ornamental grass(es).",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "34",
+   "title": "Single spray or stem of a shrub (not roses) chosen for bearing fruit, and/or for flower or foliage effect.",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "35",
+   "title": "Collection of vegetables, three kinds. Size of display not to exceed 91cm x 61cm (3ft x 2ft).",
+   "sec": "s15",
+   "money": [
+    500,
+    null,
+    null
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "36",
+   "title": "Five potato tubers.",
+   "sec": "s15",
+   "money": [
+    500,
+    null,
+    null
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "37",
+   "title": "One dish of peas (six pods).",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "38",
+   "title": "One dish of broad beans (six pods).",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "39",
+   "title": "One group of onions (three bulbs). Shown clean, as grown.",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "40",
+   "title": "One dish of garlic (three bulbs).",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "41",
+   "title": "One dish of spring onions (six bulbs).",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "42",
+   "title": "Three beetroots, round or cylindrical.",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "43",
+   "title": "Three carrots.",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "44",
+   "title": "One planted container of mixed salad leaves. Maximum container size 28cm (11 inch) diameter.",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "45",
+   "title": "One planted container of more than three salad crops (eg salad onion, lettuce, carrots, radish, beetroot, tomatoes etc). Maximum container size 28cm (11 inch) diameter.",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "46",
+   "title": "Two lettuce.",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "47",
+   "title": "Six radishes.",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "48",
+   "title": "Six stems of asparagus.",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "49",
+   "title": "One cabbage.",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "50",
+   "title": "Three sticks of rhubarb with only 7.5cm (3 inch) of leaf blade.",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "51",
+   "title": "Any vegetable (not specified above).",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "52",
+   "title": "Collection of cut fresh herbs for culinary use, five distinct kinds, name and stage in separate vessels, displayed for best visual effect.",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "53",
+   "title": "Vegetable animal (adults). This may include the use of fruit.",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "54",
+   "title": "One dish of soft fruit.",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "55",
+   "title": "One dish with 10 strigs of currant, one kind.",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "56",
+   "title": "One rose bloom floating in water (glass vase supplied - 10cm diameter)",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "57",
+   "title": "Vase of mixed garden flowers arranged for frontal effect.",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "58",
+   "title": "The Queen's favourite, a 20cm Victoria Sandwich Cake. Four medium eggs. Fill with raspberry jam and sprinkle with caster sugar. No cream should be used.",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "59",
+   "title": "Jar of homemade lemon curd.",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "60",
+   "title": "One photographic print of wildlife. Show the beauty and diversity of animals in their natural habitats.",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "61",
+   "title": "A crocheted or knitted item with a botanical theme.",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "63",
+   "title": "A Posie for His Majesty the King - a small arrangement suitable for a table display to be viewed from all sides",
+   "sec": "s1z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "64",
+   "title": "'Garden Bounty' - An arrangement of fresh plant material in an upcycled container.",
+   "sec": "s1z",
+   "money": [
+    1500,
+    1000,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "65",
+   "title": "'A Boho Festival Headdress' - A headdress made from natural materials.",
+   "sec": "s1z",
+   "money": [
+    1000,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "66",
+   "title": "'Here Comes the Sun' - Imposed Flower Class: an arrangement of dried material within a defined, allocated space.",
+   "sec": "s1z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "67",
+   "title": "Three miniature cakes/pastries, all the same, suitable to be included in an English-style Afternoon Tea.",
+   "sec": "s24",
+   "money": [
+    500,
+    null,
+    null
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "68",
+   "title": "Chocolate cake, any recipe.",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "69",
+   "title": "The Queen's favourite, a 20cm Victoria Sandwich Cake. Four medium eggs. Fill with raspberry jam and sprinkle with caster sugar. No cream should be used.",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "70",
+   "title": "Cake containing a vegetable ingredient. Please display a card detailing the vegetable that has been used.",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "71",
+   "title": "Free-from cake suitable for someone with a food allergy or intolerance. Please display a card detailing what your cake is free from.",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "72",
+   "title": "Cake containing honey, any recipe.",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "73",
+   "title": "Lemon drizzle cake made in a 450gm loaf tin, any recipe.",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "74",
+   "title": "Fruit flan with pastry base.",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "75",
+   "title": "Six signature flavoured biscuits. Please display a card detailing flavours.",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "76",
+   "title": "Six Shortbread biscuits.",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "77",
+   "title": "Loaf of home-made sourdough bread, displayed on a bread board.",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "78",
+   "title": "Six homemade bread rolls displayed in a basket.",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "79",
+   "title": "Five savoury cheese scones. Glaze with milk or egg and sprinkle grated cheese on top.",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "80",
+   "title": "Jar of homemade stone fruit jam.",
+   "sec": "s2i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "81",
+   "title": "Jar of homemade soft fruit jam.",
+   "sec": "s2i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "82",
+   "title": "Jar of homemade marmalade",
+   "sec": "s2i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "83",
+   "title": "Jar of homemade lemon curd.",
+   "sec": "s2i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "84",
+   "title": "Jar of homemade honey.",
+   "sec": "s2i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "85",
+   "title": "Jar of homemade chutney.",
+   "sec": "s2o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "86",
+   "title": "Jar of pickled vegetables.",
+   "sec": "s2o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "87",
+   "title": "Jar of fermented food.",
+   "sec": "s2o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "88",
+   "title": "Jar of spicy sauce.",
+   "sec": "s2o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "89",
+   "title": "Bottle of a homemade alcoholic beverage, eg beer, cider, wine.",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "90",
+   "title": "Bottle of a homemade flavoured gin. Please display a card to detail the flavouring.",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "91",
+   "title": "Bottle of non-alcoholic beverage, eg kombucha, botanical cordial.",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "92",
+   "title": "'Rooted in Nature'. One print of a single or group of trees to celebrate the beauty of trees in our landscape.",
+   "sec": "s2x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "93",
+   "title": "One print of an exotic plant taken while travelling.",
+   "sec": "s2x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "94",
+   "title": "One print of one or more people engaging with nature in a garden, park or community space.",
+   "sec": "s2x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "95",
+   "title": "One print of a natural landscape. Show the beauty of nature in its purest form.",
+   "sec": "s2x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "96",
+   "title": "One print to show how plants and wildlife can thrive in an urban setting.",
+   "sec": "s2x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "97",
+   "title": "One print of wildlife. Show the beauty and diversity of animals in their natural habitats.",
+   "sec": "s2x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "98",
+   "title": "One print of a horticultural subject using macro photography. Capture the small details of a tree, plant, flower or funghi.",
+   "sec": "s2x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "99",
+   "title": "Painting or drawing of any botanical subject.",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "100",
+   "title": "Landscape (any medium).",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "101",
+   "title": "Portrait of an animal.",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "102",
+   "title": "Giant paper flower. Made predominantly with paper (for example tissue or crepe paper), tape, wire and glue.",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "103",
+   "title": "Quilted item. This can be hand or machine made.",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "104",
+   "title": "Animal or insect made of felt.",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "105",
+   "title": "Hand-knitted item of clothing.",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "106",
+   "title": "Child's toy, soft toy or game in any medium.",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "107",
+   "title": "Crocheted or knitted item with a botanical theme.",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "108",
+   "title": "The Titchmarsh Topper. A crocheted and/or knitted post box topper.",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "109",
+   "title": "Traditional sampler, hand stitched. To be displayed in a frame no larger than 40cm (15.5 inch) x 50cm (19.5 inch).",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "110",
+   "title": "Item of patchwork. This can be hand or machine made.",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "111",
+   "title": "Artistic display of pressed flowers and foliage.",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "112",
+   "title": "Any other soft craft item.",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "113",
+   "title": "Any other hard craft item.",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "114",
+   "title": "Origami item with botanical theme.",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "115",
+   "title": "Grow a cress head.",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3p",
+   "code": "116",
+   "title": "Bowl of floating flower heads.",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3q",
+   "code": "117",
+   "title": "Vegetable animal (fruit may also be used). No plastic.",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3s",
+   "code": "118",
+   "title": "Three thumb print cookies (jam drops).",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3t",
+   "code": "119",
+   "title": "Three fairy cakes.",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3u",
+   "code": "120",
+   "title": "Three squares of flapjack.",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3w",
+   "code": "121",
+   "title": "Make a three piece bunting inspired by three different mushrooms.",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3x",
+   "code": "122",
+   "title": "Make a 3D mushroom house. Think about who would live in it? Any medium. (size 10-30cms tall)",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3y",
+   "code": "123",
+   "title": "Draw or paint a mushroom. Take inspiration from the wondrous shapes and colours in the Fungal Kingdom! (A4 size)",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c40",
+   "code": "124",
+   "title": "Grow a cress head.",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c41",
+   "code": "125",
+   "title": "An arrangement of garden flowers in a jam jar.",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c42",
+   "code": "126",
+   "title": "A miniature garden. Use a seed tray or shoebox.",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c43",
+   "code": "127",
+   "title": "One dish of three radishes.",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c44",
+   "code": "128",
+   "title": "A vegetable animal (fruit may also be used). No plastic.",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c46",
+   "code": "129",
+   "title": "Four decorated cupcakes.",
+   "sec": "s45",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c47",
+   "code": "130",
+   "title": "Four homemade jam tarts.",
+   "sec": "s45",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c48",
+   "code": "131",
+   "title": "A homemade pizza, decorated to your own theme.",
+   "sec": "s45",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c49",
+   "code": "132",
+   "title": "A Victoria Sponge cake 20cm tin, four eggs. Raspberry jam filling and caster sugar dusting on top. No cream.",
+   "sec": "s45",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4b",
+   "code": "133",
+   "title": "Create a mushroom diorama on a tray or plate in any medium. (Max size 50 cms x 30 cms)",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4c",
+   "code": "134",
+   "title": "Make a five piece bunting inspired by the Fungal Kingdom.",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4d",
+   "code": "135",
+   "title": "Paint or draw a fantasy mushroom character on paper using any colouring medium. (A3 size)",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4e",
+   "code": "136",
+   "title": "Any sewn item. Hand/machine sewing allowed. Should demonstrate your imagination and creativity.",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4g",
+   "code": "137",
+   "title": "An arrangement of garden flowers in a vase.",
+   "sec": "s4f",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4h",
+   "code": "138",
+   "title": "A vegetable animal (fruit may also be used).",
+   "sec": "s4f",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4i",
+   "code": "139",
+   "title": "A dish of six spring onions.",
+   "sec": "s4f",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4j",
+   "code": "140",
+   "title": "A container of flowering plants.",
+   "sec": "s4f",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4l",
+   "code": "141",
+   "title": "Coworth Park Challenge. Create three identical miniature cakes, suitable for an English style afternoon tea.",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4m",
+   "code": "142",
+   "title": "Six chocolate brownies.",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4n",
+   "code": "143",
+   "title": "A homemade pizza, decorated to your own theme.",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4p",
+   "code": "144",
+   "title": "Make a mushroom diorama on a wooden log in any medium. (Size 30 cms to 50 cms long)",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4q",
+   "code": "145",
+   "title": "Make a wearable mushroom inspired hat.",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4r",
+   "code": "146",
+   "title": "Paint or draw a landscape titled 'The Secret World of Fungi' on paper using any colouring medium. (A3 size)",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4s",
+   "code": "147",
+   "title": "Any sewn item. Hand/machine sewing allowed. Should demonstrate your imagination and creativity.",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 172,
+ "preset": {
+  "id": "windsor-flower-2026",
+  "year": 2026,
+  "scope": "2026 competition schedule classes 1-147 (community container, roses, sweet peas, pot plants/house plants/cut flowers, vegetables, fruit, Windsor Great Park classes, floral arrangements, cookery, preserves, beverages, photography, art, crafts, children's classes); Windsor Pubs in Bloom (62) and Schools' Competitions (148-150) left out",
+  "src": [
+   "https://rwrhs.com/wp-content/uploads/2026/05/RWFS-2026-Competition-Schedule_V15.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss2-ss264",
+  "utc": "2026-12-24T10:25Z"
+ }
+}

@@ -1,0 +1,2464 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Canadian National Exhibition Garden Show – Show IV Summer Garden Show",
+  "date": "2026-08-30",
+  "cur": "CAD",
+  "fee": 100,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "Letter",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "H.M.",
+    "money": 0,
+    "pts": 0,
+    "off": false
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-07-13"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "A – Dahlia, 1 specimen bloom, with at least 1 set of leaves",
+   "money": null
+  },
+  {
+   "id": "ss",
+   "code": "",
+   "name": "B – Dahlia, Multiple blooms - exhibits",
+   "money": null
+  },
+  {
+   "id": "s1l",
+   "code": "",
+   "name": "C – Annuals, Biennials, Herbaceous Perennials and Summer Flowering Bulbs",
+   "money": null
+  },
+  {
+   "id": "s37",
+   "code": "",
+   "name": "D – Flowering or Fruiting Branches and Vines",
+   "money": null
+  },
+  {
+   "id": "s3q",
+   "code": "",
+   "name": "E – Roses",
+   "money": null
+  },
+  {
+   "id": "s4b",
+   "code": "",
+   "name": "F – Miniature Roses",
+   "money": null
+  },
+  {
+   "id": "s4g",
+   "code": "",
+   "name": "G – Container and/or Baskets & Collections",
+   "money": null
+  },
+  {
+   "id": "s4p",
+   "code": "",
+   "name": "H – Containers and/or Baskets & Outdoor Grown Summer Garden Plants",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "Dahlia, giant Decorative, over 25 cm (10”) in diameter, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "Dahlia, large Decorative, 20 cm to 25 cm (8” – 10”) in diameter, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "Dahlia, giant Cactus, over 25 cm (10”) in diameter, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "Dahlia, large Cactus, 20 cm to 25 cm (8” – 10”) in diameter, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "5",
+   "title": "Dahlia, large Laciniated, 20 cm to 25 cm (8” – 10”) in diameter, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "6",
+   "title": "Dahlia, medium Decorative, over 15 cm to 20 cm (6” – 8”) in diameter, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "7",
+   "title": "Dahlia, medium Cactus or Laciniated, over 15 cm to 20 cm (6” – 8”) in diameter, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "8",
+   "title": "Dahlia, small Decorative, over 10 cm to 15 cm (4” – 6”) in diameter, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "9",
+   "title": "Dahlia, small Cactus or Laciniated, over 10 cm to 15 cm (4” – 6”) in diameter, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "10",
+   "title": "Dahlia, miniature Decorative, up to 10 cm (4”) in diameter, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "11",
+   "title": "Dahlia, miniature Cactus or Laciniated, up to 10 cm (4”) in diameter, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "12",
+   "title": "Dahlia, Ball, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "13",
+   "title": "Dahlia, Miniature Ball, up to 10 cm (4”) in diameter, 1 specimen bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "14",
+   "title": "Dahlia, Anemone, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "15",
+   "title": "Dahlia, Collarette, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "16",
+   "title": "Dahlia, Orchid, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "17",
+   "title": "Dahlia, Orchette, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "18",
+   "title": "Dahlia, Peony, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "19",
+   "title": "Dahlia, Pompon, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "20",
+   "title": "Dahlia, Single, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "21",
+   "title": "Dahlia, Mignon Single, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "22",
+   "title": "Dahlia, Waterlily, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "23",
+   "title": "Dahlia, Seedling, 1 bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "24",
+   "title": "Dahlia, Micro (i.e. Stellar, Waterlily, Novelty, Peony, Anemone, Collarette, Orchid, Orchette) up to 5 cm (2”) in diameter, 1 specimen bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "25",
+   "title": "Dahlia, any other Dahlia not mentioned, 1 specimen bloom.",
+   "sec": "s2",
+   "money": [
+    800,
+    700,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "26",
+   "title": "Dahlia, giant Decorative, over 25 cm (10”) in diameter, 3 blooms, 1 bloom per vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "27",
+   "title": "Dahlia, large Decorative, 20 cm to 25 cm (8” – 10”) in diameter, 3 blooms, 1 bloom per vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "28",
+   "title": "Dahlia, giant Cactus, over 25 cm (10”) in diameter, 3 blooms, 1 bloom per vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "29",
+   "title": "Dahlia, large Cactus, 20 cm to 25 cm (8” – 10”) in diameter, 3 blooms, 1 bloom per vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "30",
+   "title": "Dahlia, large Laciniated, 20 cm to 25 cm (8” – 10”) in diameter, 3 blooms, 1 bloom per vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "31",
+   "title": "Dahlia, medium Decorative, over 15 cm to 20 cm (6” – 8”) in diameter, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "32",
+   "title": "Dahlia, medium Cactus or Laciniated, over 15 cm to 20 cm (6” – 8”) in diameter, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "33",
+   "title": "Dahlia, small Decorative, over 10 cm to 15 cm (4” – 6”) in diameter, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "34",
+   "title": "Dahlia, small Cactus or Laciniated, over 10 cm to 15 cm (4” – 6”) in diameter, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "35",
+   "title": "Dahlia, miniature Decorative, up to 10 cm (4”) in diameter, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "36",
+   "title": "Dahlia, miniature Cactus or Laciniated, up to 10 cm (4”) in diameter, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "37",
+   "title": "Dahlia, Ball, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "38",
+   "title": "Dahlia, Miniature Ball, 3 blooms, up to 10 cm (4”) in diameter, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "39",
+   "title": "Dahlia, Collarette, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "40",
+   "title": "Dahlia, Anemone, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "41",
+   "title": "Dahlia, Orchid, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "42",
+   "title": "Dahlia, Orchette, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "43",
+   "title": "Dahlia, Peony, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "44",
+   "title": "Dahlia, Pompon, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "45",
+   "title": "Dahlia, Single, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "46",
+   "title": "Dahlia, Mignon Single, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "47",
+   "title": "Dahlia, Waterlily, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "48",
+   "title": "Dahlia, Seedling, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "49",
+   "title": "Dahlia, Micro (i.e. Stellar, Waterlily, Novelty, Peony, Anemone, Collarette, Orchid, Orchette) up to 5 cm (2”) in diameter, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "50",
+   "title": "Dahlia, any other Dahlia not mentioned, 3 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "51",
+   "title": "Dahlia, any cultivar, 5 blooms, 1 vase.",
+   "sec": "ss",
+   "money": [
+    2000,
+    1600,
+    1200,
+    600
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "52",
+   "title": "Dahlia, a collection of not more than 12 or less than 7, any cultivar, 1 vase.",
+   "sec": "ss",
+   "money": [
+    2000,
+    1600,
+    1200,
+    600
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "53",
+   "title": "Container and/or Basket of Dahlias, any cultivar, or cultivars, displayed only with own foliage. Displayed in exhibitor’s own container.",
+   "sec": "ss",
+   "money": [
+    2000,
+    1600,
+    1200,
+    600
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "54",
+   "title": "Antirrhinum (Snapdragon), 3 stems.",
+   "sec": "s1l",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "55",
+   "title": "Callistephus, Chinese Aster, 3 stems.",
+   "sec": "s1l",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "56",
+   "title": "Begonia, tuberous, 1 exhibition specimen male bloom with stem, any cultivar. To be exhibited with 1 of its own leaves on its own stem.",
+   "sec": "s1l",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "57",
+   "title": "Calendula, any type(s), 1 cultivar, 5 stems.",
+   "sec": "s1l",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "58",
+   "title": "Calendula, any type(s), different cultivar, 5 stems.",
+   "sec": "s1l",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "59",
+   "title": "Chrysanthemum, (Dendranthema), any cultivar 1 spray.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "60",
+   "title": "Cosmos, any type(s), 1 cultivar, 3 stems.",
+   "sec": "s1l",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "61",
+   "title": "Gaillardia, 1 cultivar, 3 stems.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "62",
+   "title": "Gladiolus, 1 spike, any colour, any size.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "63",
+   "title": "Gladiolus, 3 spikes, 1 cultivar.",
+   "sec": "s1l",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "64",
+   "title": "Gladiolus, 3 spikes, 3 different cultivars.",
+   "sec": "s1l",
+   "money": [
+    1200,
+    1000,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "65",
+   "title": "Helianthus, (Sunflower), ANNUAL1 stem.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "66",
+   "title": "Helianthus giganteus, (Sunflower), large head, 1 stem.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "67",
+   "title": "Helianthus, (Sunflower), PERENNIAL 1 stem.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "68",
+   "title": "Hosta leaves, max. 5 cm (2”), 1 cultivar, 3 stems.",
+   "sec": "s1l",
+   "money": [
+    900,
+    800,
+    700,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "69",
+   "title": "Hosta leaves, max. 5 cm (2”), 3 different cultivars, 3 stems.",
+   "sec": "s1l",
+   "money": [
+    900,
+    800,
+    700,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "70",
+   "title": "Hosta leaves, over 10 cm (4”), 1 cultivar, 3 stems.",
+   "sec": "s1l",
+   "money": [
+    900,
+    800,
+    700,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "71",
+   "title": "Hosta leaves, 5 cm to 10 cm (2” – 4”), 1 cultivar, 3 stems.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "72",
+   "title": "Hosta leaves, larger than 5 cm to 10 cm (2” – 4”), 3 different cultivars, 3 stems.",
+   "sec": "s1l",
+   "money": [
+    900,
+    800,
+    700,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "73",
+   "title": "Hosta leaves, larger than 10 cm to 15 cm (4” – 6”), 1 cultivar, 3 stems.",
+   "sec": "s1l",
+   "money": [
+    900,
+    800,
+    700,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "74",
+   "title": "Hosta leaves, larger than 10 cm to 15 cm (4” – 6”), 3 different cultivars, 3 stems.",
+   "sec": "s1l",
+   "money": [
+    900,
+    800,
+    700,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "75",
+   "title": "Hosta leaves, larger than 15 cm (6”), 1 cultivar, 2 stems.",
+   "sec": "s1l",
+   "money": [
+    900,
+    800,
+    700,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "76",
+   "title": "Hosta leaves, larger than 15 cm (6”), 2 cultivars, 2 stems.",
+   "sec": "s1l",
+   "money": [
+    900,
+    800,
+    700,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "77",
+   "title": "Tagetes, Marigolds large type(s) larger than 5 cm (2”), 1 cultivar or species, 3 stems.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "78",
+   "title": "Tagetes, Marigolds, small type(s) max. 5 cm (2”), 1 cultivar or species, 5 stems.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "79",
+   "title": "Pelargonium, (Geranium), 1 flowering stem with own foliage attached.",
+   "sec": "s1l",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "80",
+   "title": "Petunia, single or double any colour, 1 cultivar, 3 sprays.",
+   "sec": "s1l",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "81",
+   "title": "Petunia, different cultivars, min. 5 sprays.",
+   "sec": "s1l",
+   "money": [
+    1000,
+    900,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "82",
+   "title": "Phlox, any 1 cultivar, 3 stems.",
+   "sec": "s1l",
+   "money": [
+    1000,
+    900,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "83",
+   "title": "Phlox, 3 different cultivars, 3 stems.",
+   "sec": "s1l",
+   "money": [
+    1000,
+    900,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "84",
+   "title": "Physostegia, 1 cultivar, 3 stems.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "85",
+   "title": "Rudbeckia, 1 cultivar, 3 stems.",
+   "sec": "s1l",
+   "money": [
+    1000,
+    900,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "86",
+   "title": "Gloriosa, any 1 cultivar, 3 stems.",
+   "sec": "s1l",
+   "money": [
+    1000,
+    900,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "87",
+   "title": "Salvia - any 1 cultivar, ANNUAL 3 stems.",
+   "sec": "s1l",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "88",
+   "title": "Hylotelephium (formerly known as Sedum) spectabile (Ice Plant) in bloom, any 1 cultivar, 3 stems.",
+   "sec": "s1l",
+   "money": [
+    1000,
+    900,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "89",
+   "title": "Hylotelephium (formerly known as Sedum) spectabile (Ice Plant) in bloom, 3 different cultivars, 3 stems.",
+   "sec": "s1l",
+   "money": [
+    1000,
+    900,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "90",
+   "title": "Solenostemon scutellarioides (syn. Coleus), 3 stems, 1 cultivar.",
+   "sec": "s1l",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "91",
+   "title": "Zinnia, large type(s), larger than 5 cm (2”), 3 blooms, 1 cultivar.",
+   "sec": "s1l",
+   "money": [
+    900,
+    800,
+    700,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "92",
+   "title": "Zinnia, large type(s), larger than 5 cm (2”), 3 blooms, 3 different cultivars.",
+   "sec": "s1l",
+   "money": [
+    900,
+    800,
+    700,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "93",
+   "title": "Zinnia, small type(s), max. 5 cm (2”), 5 blooms, 1 cultivar.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "94",
+   "title": "Zinnia, small type(s), max. 5 cm (2”), 5 blooms, 5 different cultivars.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "95",
+   "title": "Allium dried seed head, named, 1 stalk.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "96",
+   "title": "Allium, christophii, dried seed head, 1 stalk.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "97",
+   "title": "Allium, schubertii, dried seed head, 1 stalk.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "98",
+   "title": "Any other Fresh BCTR (bulb, corm, tuber or rhizome) fresh seed head, named, 1 cultivar, 1 to 3 stalks.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "99",
+   "title": "Any other Dried seed head, named, 1 cultivar, 1 to 3 stalks.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "100",
+   "title": "Any other Dried BCTR (bulb, corm, tuber or rhizome) dried seed head, named, 1 cultivar, 1 to 3 stalks.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "101",
+   "title": "Any other Dried seed head, named, different cultivars, 1 to 3 stalks.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "102",
+   "title": "Any other Fresh seed head, named, 1 cultivar, 1 to 3 stalks.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "103",
+   "title": "Any other Fresh seed head, named, different cultivars, 1 to 3 stalks.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "104",
+   "title": "Any other BCTR (bulb, corm or tuber or rhizome) max. growth of plant under 45 cm (18”), 1 to 3 stems, 1 cultivar.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "105",
+   "title": "Any other BCTR (bulb, corm, tuber or rhizome), max. growth of plant under 45 cm (18”), 1 to 3 stems, different cultivars.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "106",
+   "title": "Any other BCTR (bulb, corm, tuber or rhizome) min. growth 45 cm (18”) and taller, 1 cultivar, 1 to 3 stems.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "107",
+   "title": "Any other annual, max. growth under 45 cm (18”), 1 cultivar, 1 to 3 stems.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "108",
+   "title": "Any other annual, min. growth 45 cm (18”) and taller, 1 cultivar, 1 to 3 stems.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "109",
+   "title": "Any other herbaceous perennial or biennial, 1 - 3 stems, 1 cultivar, not tropical hibiscus.",
+   "sec": "s1l",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "110",
+   "title": "Any other interesting leaf not previously listed, 1 leaf.",
+   "sec": "s1l",
+   "money": [
+    900,
+    800,
+    700,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "111",
+   "title": "Buddleia (butterfly bush), 1 stem.",
+   "sec": "s37",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c39",
+   "code": "112",
+   "title": "Clematis, 1 bloom, with own leaves attached.",
+   "sec": "s37",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "113",
+   "title": "Clematis, small-flowered cultivars & herbaceous, 1 stem with clusters of flowers & leaves.",
+   "sec": "s37",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "114",
+   "title": "Hydrangea anomala (formerly H. petiolaris) climber, lace-cap form, 1 head.",
+   "sec": "s37",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "115",
+   "title": "Hydrangea arborescens, mop-head form, 1 head.",
+   "sec": "s37",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "116",
+   "title": "Hydrangea arborescens, mop-head form, 1 species or cultivar, 3 heads.",
+   "sec": "s37",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "117",
+   "title": "Hydrangea arborescens, lace-cap form, 1 head.",
+   "sec": "s37",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "118",
+   "title": "Hydrangea arborescens, lace-cap form, 1 species or cultivar, 3 heads.",
+   "sec": "s37",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "119",
+   "title": "Hydrangea, macrophylla, mop-head form, 1 head.",
+   "sec": "s37",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "120",
+   "title": "Hydrangea, macrophylla, lace-cap form, 1 head.",
+   "sec": "s37",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "121",
+   "title": "Hydrangea, paniculata, cone-shaped form, 1 head.",
+   "sec": "s37",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "122",
+   "title": "Hydrangea, paniculata, cone-shaped form, 1 species or cultivar, 3 heads.",
+   "sec": "s37",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "123",
+   "title": "Hydrangea, quercifolia, Oakleaf, 1 head.",
+   "sec": "s37",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "124",
+   "title": "Hydrangea, any other not mentioned above, 1 head.",
+   "sec": "s37",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "125",
+   "title": "Any flowering branch, excluding tropical varieties, not to exceed 1 metre (39”).",
+   "sec": "s37",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "126",
+   "title": "Rubus – i.e. Boysenberry, Blackberry, Raspberry etc., 1 stem with cluster of fruit.",
+   "sec": "s37",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "127",
+   "title": "Malus, (Apple/Crabapple), fruiting branch, any cultivar, not to exceed container and/or basket.",
+   "sec": "s37",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "128",
+   "title": "Any other fruiting branch, not to exceed 1 metre (39”).",
+   "sec": "s37",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "129",
+   "title": "Rose – Hybrid Tea, White or near White.",
+   "sec": "s3q",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "130",
+   "title": "Rose – Hybrid Tea, Yellow or Yellow blend.",
+   "sec": "s3q",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "131",
+   "title": "Rose – Hybrid Tea, Red or Red blend.",
+   "sec": "s3q",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "132",
+   "title": "Rose – Hybrid Tea, Pink or Pink blend.",
+   "sec": "s3q",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3v",
+   "code": "133",
+   "title": "Rose – Hybrid Tea, Apricot or Apricot blend, or Orange or Orange blend.",
+   "sec": "s3q",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3w",
+   "code": "134",
+   "title": "Rose – Hybrid Tea, any other colour not already listed above.",
+   "sec": "s3q",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3x",
+   "code": "135",
+   "title": "Rose – Hybrid Tea or Grandiflora, 1 spray.",
+   "sec": "s3q",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "136",
+   "title": "Floribunda, 1 spray – White or near White.",
+   "sec": "s3q",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3z",
+   "code": "137",
+   "title": "Floribunda, 1 spray – Yellow or Yellow blend.",
+   "sec": "s3q",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c40",
+   "code": "138",
+   "title": "Floribunda, 1 spray –Red or Red blend.",
+   "sec": "s3q",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c41",
+   "code": "139",
+   "title": "Floribunda, 1 spray – Pink or Pink blend.",
+   "sec": "s3q",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c42",
+   "code": "140",
+   "title": "Floribunda, 1 spray – Apricot or Apricot blend, or Orange or Orange blend.",
+   "sec": "s3q",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c43",
+   "code": "141",
+   "title": "Floribunda, 1 spray – any other colour not already listed above.",
+   "sec": "s3q",
+   "money": [
+    800,
+    700,
+    600,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c44",
+   "code": "142",
+   "title": "Floribunda, 1 specimen bloom, any cultivar, any colour.",
+   "sec": "s3q",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c45",
+   "code": "143",
+   "title": "Rose – Climber, 1 specimen bloom or spray, any cultivar, any colour.",
+   "sec": "s3q",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c46",
+   "code": "144",
+   "title": "Rose – English or Austin, 1 bloom or spray, any cultivar, any colour.",
+   "sec": "s3q",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c47",
+   "code": "145",
+   "title": "Canadian Hybridized Rose – i.e. John Davis, Henry Hudson, Canadian Shield, Chinook Sunrise, Yukon Gold, etc., 1 spray or 1 specimen bloom, any cultivar, any colour.",
+   "sec": "s3q",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c48",
+   "code": "146",
+   "title": "Rose – Shrub, 1 bloom or spray, any cultivar, any colour.",
+   "sec": "s3q",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c49",
+   "code": "147",
+   "title": "Rose – any other (i.e. Old Garden Rose; before 1867), 1 bloom, any cultivar, any colour.",
+   "sec": "s3q",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4a",
+   "code": "148",
+   "title": "Rose – any other, 1 bloom/spray, any cultivar, any colour.",
+   "sec": "s3q",
+   "money": [
+    700,
+    600,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4c",
+   "code": "149",
+   "title": "Rose – miniature – Yellow or Yellow blend, 1 bloom or spray.",
+   "sec": "s4b",
+   "money": [
+    600,
+    500,
+    400,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4d",
+   "code": "150",
+   "title": "Rose – miniature – Red or Red blend, 1 bloom or spray.",
+   "sec": "s4b",
+   "money": [
+    600,
+    500,
+    400,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4e",
+   "code": "151",
+   "title": "Rose – miniature – Pink or Pink blend, 1 bloom or spray.",
+   "sec": "s4b",
+   "money": [
+    600,
+    500,
+    400,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4f",
+   "code": "152",
+   "title": "Rose – miniature – any other colour, 1 bloom or spray.",
+   "sec": "s4b",
+   "money": [
+    600,
+    500,
+    400,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4h",
+   "code": "153",
+   "title": "Container and/or Basket of mixed cut Garden flowers, displayed in exhibitor’s own container. min. of 7 different species/cultivars.",
+   "sec": "s4g",
+   "money": [
+    2000,
+    1600,
+    1200,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4i",
+   "code": "154",
+   "title": "Container and/or Basket of Dahlias, any cultivar, or cultivars, displayed only with own foliage. Displayed in exhibitor’s own container.",
+   "sec": "s4g",
+   "money": [
+    2000,
+    1600,
+    1200,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4j",
+   "code": "155",
+   "title": "Container and/or Basket of 1 cultivar of Garden flowers displayed only with own foliage. Displayed in exhibitor’s own container.",
+   "sec": "s4g",
+   "money": [
+    2000,
+    1600,
+    1200,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4k",
+   "code": "156",
+   "title": "Collection of Hosta leaves, different cultivars. Displayed in exhibitor’s own container. 11 or more different species/cultivars.",
+   "sec": "s4g",
+   "money": [
+    2000,
+    1600,
+    1200,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4l",
+   "code": "157",
+   "title": "Collection of Coloured foliage, same genus, different cultivars. Displayed in exhibitor’s own container, 7 or more cultivars, excluding Hostas.",
+   "sec": "s4g",
+   "money": [
+    2000,
+    1600,
+    1200,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4m",
+   "code": "158",
+   "title": "Collection of Coloured Foliage, 9 or more species/cultivars. Displayed in exhibitor’s own container.",
+   "sec": "s4g",
+   "money": [
+    2500,
+    2100,
+    1700,
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4n",
+   "code": "159",
+   "title": "Collection of Foliage from evergreens &/or broadleaf evergreens &/or deciduous trees &/or shrubs, 9 or more different species/cultivars. max. stem length 45 cm (18”).",
+   "sec": "s4g",
+   "money": [
+    2500,
+    2100,
+    1700,
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4o",
+   "code": "160",
+   "title": "Collection of interesting Foliage from garden annuals &/or perennials, &/or bulbs, &/or ground covers, 9 or more different species/cultivars. Displayed in exhibitor’s own container/basket.",
+   "sec": "s4g",
+   "money": [
+    2500,
+    2100,
+    1700,
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4q",
+   "code": "161",
+   "title": "Container and/or basket of Pelargonium, (Geranium), 1 cultivar, max. 31 cm (12½”).",
+   "sec": "s4p",
+   "money": [
+    1200,
+    1000,
+    800,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4r",
+   "code": "162",
+   "title": "Container and/or basket of Pelargonium, (Geranium), different cultivars, max. 31 cm (12½”).",
+   "sec": "s4p",
+   "money": [
+    1200,
+    1000,
+    800,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4s",
+   "code": "163",
+   "title": "Container and/or basket of any other outdoor grown garden plant(s), max. 31 cm (12½”).",
+   "sec": "s4p",
+   "money": [
+    1200,
+    1000,
+    800,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4t",
+   "code": "164",
+   "title": "Mixed species/cultivars of foliage & flowering plants. Plants in planter/urn, measured from top inside diameter, min. 31 cm (12½”) to max. 45 cm (18”).",
+   "sec": "s4p",
+   "money": [
+    1500,
+    1200,
+    900,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4u",
+   "code": "165",
+   "title": "Flowering plants, 1 cultivar. Plants in planter/urn, min. 31 cm (12½”) to max. 45 cm (18”).",
+   "sec": "s4p",
+   "money": [
+    1500,
+    1200,
+    900,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4v",
+   "code": "166",
+   "title": "Mixed species/cultivars of foliage. Plants in a planter/urn, min. 31 cm (12½”) to max. 45 cm (18”).",
+   "sec": "s4p",
+   "money": [
+    1500,
+    1200,
+    900,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4w",
+   "code": "167",
+   "title": "Foliage, ONLY 1 CULTIVAR. Plants in planter/urn, min. 31 cm (12½”) to max. 45 cm (18”).",
+   "sec": "s4p",
+   "money": [
+    1500,
+    1200,
+    900,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 176,
+ "preset": {
+  "id": "cne-summer-garden-2026",
+  "year": 2026,
+  "scope": "Show IV only (August 30 - September 1, 2026): Horticultural Section 807 Summer Garden Show, sub-sections A-H, classes 1-167, with per-class prize money for 1st, 2nd, 3rd and H.M. Other horticulture shows (Sections 801-806, 808-811) and the design competitions (812-826) are not included.",
+  "src": [
+   "https://www.theex.com/wp-content/uploads/2026/03/2026-Horticulture-Book-Schedule.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss-agriculture_theex_com",
+  "utc": "2026-12-24T10:22Z"
+ }
+}

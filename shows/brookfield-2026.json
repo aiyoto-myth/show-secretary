@@ -1,0 +1,1268 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Brookfield Show",
+  "date": "2026-05-22",
+  "cur": "AUD",
+  "fee": 200,
+  "juniorFee": 100,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Horticulture Section 1 - Potted Plants & Hanging Baskets",
+   "money": null
+  },
+  {
+   "id": "sd",
+   "code": "",
+   "name": "Horticulture Section 2 - Cut Flowers",
+   "money": null
+  },
+  {
+   "id": "sr",
+   "code": "",
+   "name": "Horticulture Section 3 - Cut Flowers – Roses, Cultivar or Species",
+   "money": null
+  },
+  {
+   "id": "sx",
+   "code": "",
+   "name": "Horticulture Section 4 - Australian Plants – Cut Flowers",
+   "money": null
+  },
+  {
+   "id": "s15",
+   "code": "",
+   "name": "Horticulture Section 5 - Orchids",
+   "money": null
+  },
+  {
+   "id": "s1a",
+   "code": "",
+   "name": "Horticulture Section 6 - Nuts & Vegetables",
+   "money": null
+  },
+  {
+   "id": "s1p",
+   "code": "",
+   "name": "Horticulture Section 7 - Floral Art",
+   "money": null
+  },
+  {
+   "id": "s1y",
+   "code": "",
+   "name": "Horticulture Section 8 - Junior Floral Art",
+   "money": null
+  },
+  {
+   "id": "s26",
+   "code": "",
+   "name": "Needle Crafts Section 1 - Needlework",
+   "money": [
+    3000,
+    2000,
+    1000
+   ]
+  },
+  {
+   "id": "s2d",
+   "code": "",
+   "name": "Needle Crafts Section 2 - Dolls, Bears and Fabric Toys",
+   "money": [
+    3000,
+    2000,
+    1000
+   ]
+  },
+  {
+   "id": "s2g",
+   "code": "",
+   "name": "Needle Crafts Section 3 - Yarn Creations",
+   "money": [
+    3000,
+    2000,
+    1000
+   ]
+  },
+  {
+   "id": "s2q",
+   "code": "",
+   "name": "Needle Crafts Section 4 - Lacemaking",
+   "money": [
+    3000,
+    2000,
+    1000
+   ]
+  },
+  {
+   "id": "s2s",
+   "code": "",
+   "name": "Needle Crafts Section 5 - Seniors (aged 70 and over only)",
+   "money": [
+    3000,
+    2000,
+    1000
+   ]
+  },
+  {
+   "id": "s2z",
+   "code": "",
+   "name": "Needle Crafts Section 6 - Creative Arts",
+   "money": [
+    3000,
+    2000,
+    1000
+   ]
+  },
+  {
+   "id": "s39",
+   "code": "",
+   "name": "Needle Crafts Section 7 - Juniors (aged 18 and under only)",
+   "money": [
+    3000,
+    2000,
+    1000
+   ]
+  },
+  {
+   "id": "s3d",
+   "code": "",
+   "name": "Needle Crafts Section 8 - Quilts",
+   "money": [
+    3000,
+    2000,
+    1000
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1.1",
+   "title": "Fern or Ally in Pot or Basket",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "1.2",
+   "title": "Potted Plant or Basket in Flower/Bract/Berry",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "1.3",
+   "title": "One Potted Plant or Hanging Basket Variegated Foliage",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "1.4",
+   "title": "Cacti or Succulent",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "1.5",
+   "title": "Cacti or Succulent Garden – min. 3 varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "1.6",
+   "title": "Pot of Herbs",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "1.7",
+   "title": "Bromeliad",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "1.8",
+   "title": "Bromeliad in flower or inflorescence",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "1.9",
+   "title": "Bonsai",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "1.10",
+   "title": "Potted Plant or Basket Not covered by Class 1-9",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "2.1",
+   "title": "Hibiscus – 1 Cut",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "2.2",
+   "title": "Geranium or Pelargonium – 1 Cut",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "2.3",
+   "title": "Camellia – Japonica – 1 Cut",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "2.4",
+   "title": "Camellia – Sasanqua – 1 Cut",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "2.5",
+   "title": "Gerbera – Single – 1 Cut",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "2.6A",
+   "title": "Gerbera –Semi- Double – 1 cut",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "2.6B",
+   "title": "Gerbera – Double – 1 Cut",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "2.7",
+   "title": "Bougainvillea – 1 Cut",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "2.8",
+   "title": "Bulb, Tuber, Corm or Rhizome – 1 Cut",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "2.9",
+   "title": "Shrub, Tree or Vine – 1 Cut",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "2.10",
+   "title": "Berry or bract - Cut",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "2.11",
+   "title": "Foliage – 1 Cut",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "2.12",
+   "title": "Bloom other than those in Classes 1 to 11",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "3.1",
+   "title": "1 Hybrid Tea Rose - any colour",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "3.2",
+   "title": "1 Rose full bloom",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "3.3",
+   "title": "3 Roses – distinct colour shades",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "3.4",
+   "title": "3 Roses – one variety from bud to bloom",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "3.5",
+   "title": "1 Cut of Roses – floribunda, polyanthus",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "4.1",
+   "title": "Grevillea-Toothbrush Type – 1 Cut",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "4.2",
+   "title": "Grevillea-Cylindrical Type – 1 Cut",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "4.3",
+   "title": "Grevillea-Any other form – 1 Cut",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "4.4",
+   "title": "Banksia – 1 Cut",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "4.5",
+   "title": "Eucalyptus/Corymbia/Angophora – 1 Cut",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "4.6",
+   "title": "Callistemon, Melaleuca – 1 Cut",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "4.7",
+   "title": "Any other Australian Plant – 1 Cut",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "5.1",
+   "title": "Cattleya Alliance – Exhibition",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "5.2",
+   "title": "Cattleya Alliance – Other – Mini/Cluster etc",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "5.3",
+   "title": "1 Cut Orchid – Any Variety",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "5.4",
+   "title": "Any Other Variety",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "6.1",
+   "title": "One Jap Pumpkin",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "6.2",
+   "title": "One Pumpkin, Cucurbit, Squash etc.",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "6.3",
+   "title": "Three oranges",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "6.4",
+   "title": "Three lemons",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "6.5",
+   "title": "Three Grapefruit",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "6.6",
+   "title": "Three Any Other Citrus",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "6.7",
+   "title": "Three Avocados",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "6.8",
+   "title": "Three Custard Apples",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "6.9",
+   "title": "Five Passion fruit",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "6.10",
+   "title": "Collection of Fruit (min 3 varieties/max 3 same variety)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "6.11",
+   "title": "Twelve nuts on a plate",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "6.12",
+   "title": "Any Vegetable (1 large or 3 small)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "6.13",
+   "title": "Five Chili",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "6.14",
+   "title": "Three Any Other Fruit",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "7.1",
+   "title": "“Sunset” (Intermediate - up to 18 years)",
+   "sec": "s1p",
+   "money": null,
+   "fee": 200,
+   "junior": true
+  },
+  {
+   "id": "c1r",
+   "code": "7.2",
+   "title": "“Simple and Elegant” (Novice)",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "7.3",
+   "title": "“My Favorite Song” (Novice)",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "7.4",
+   "title": "“Celebration of Colour” (Open)",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "7.5",
+   "title": "“Autumn Spectacular” (Open)",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "7.6",
+   "title": "“Beauty of the Bush” (Open)",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "7.7",
+   "title": "“Bent but not Broken” (Open)",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "7.8",
+   "title": "“Sculptured Simplicity” (Open)",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "8.1",
+   "title": "Under 6 Years: Miniature Garden in a Recycled Container (Max size 15cm x 15cm)",
+   "sec": "s1y",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "c20",
+   "code": "8.2",
+   "title": "Under 6 Years: Vase of flowers (small)",
+   "sec": "s1y",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "c21",
+   "code": "8.3",
+   "title": "Under 6 Years: Group Entry: Miniature Secret Garden (Max size 30cm x 30cm; Accessories permitted)",
+   "sec": "s1y",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "c22",
+   "code": "8.4",
+   "title": "6 Years to 9 Years: Flower arrangement in a small pot",
+   "sec": "s1y",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "c23",
+   "code": "8.5",
+   "title": "6 Years to 9 Years: Vegetable &/or Fruit Owl",
+   "sec": "s1y",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "c24",
+   "code": "8.6",
+   "title": "10 Years to 14 Years: Vegetable &/or Fruit Farmyard Animal",
+   "sec": "s1y",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "c25",
+   "code": "8.7",
+   "title": "10 Years to 14 Years: A small floral Arrangement for a friend.",
+   "sec": "s1y",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "c27",
+   "code": "1A",
+   "title": "Canvas Work – Tapestry or any other form of counted thread work",
+   "sec": "s26",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "1B",
+   "title": "Cross Stitch or Long Stitch",
+   "sec": "s26",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "1C",
+   "title": "Traditional Gold Work – the art of embroidery using Gold, Silver and Copper Metal threads - not worked on canvas",
+   "sec": "s26",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "1D",
+   "title": "Any Bead Work – using needle, thread, cord or wire to embroider with beads on fabric, canvas, tassels, belts, baskets or jewellery. More than 70% of beading is required. No glue to be used.",
+   "sec": "s26",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "1E",
+   "title": "Hand Embroidery and other Stitchery – including Petit Point, Hardanger, Stump Work or other hand embroidery.",
+   "sec": "s26",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "1F",
+   "title": "Smocking – any smocked garment or article",
+   "sec": "s26",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "2A",
+   "title": "Any Fabric Doll or Toy – any technique, made of fabric, hand or machine stitched",
+   "sec": "s2d",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "2B",
+   "title": "Teddy Bears – dressed or undressed",
+   "sec": "s2d",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "3A",
+   "title": "Knitted Article",
+   "sec": "s2g",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "3B",
+   "title": "Knitted Rug",
+   "sec": "s2g",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "3C",
+   "title": "Crocheted Article",
+   "sec": "s2g",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "3D",
+   "title": "Crocheted Rug",
+   "sec": "s2g",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "3E",
+   "title": "Hand-Spun Yarn Article – using any technique",
+   "sec": "s2g",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "3F",
+   "title": "Yarn Toy – knitted, crocheted, felted, any technique",
+   "sec": "s2g",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "3G",
+   "title": "Hand- Woven Article – using any technique, even macrame",
+   "sec": "s2g",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "3H",
+   "title": "Felted Article – any hand-felted article using predominantly wool fibre",
+   "sec": "s2g",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "3J",
+   "title": "Socks, Beanies, Gloves",
+   "sec": "s2g",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "4A",
+   "title": "Any Article of Lace - Traditional or Contemporary – eg tablecloth, doily, scarf fascinator, 3D article",
+   "sec": "s2q",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "5A",
+   "title": "Needlework – includes all Classes of Section 1",
+   "sec": "s2s",
+   "money": null,
+   "fee": 300,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "5B",
+   "title": "Dolls, Bears and Fabric Toys",
+   "sec": "s2s",
+   "money": null,
+   "fee": 300,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "5C",
+   "title": "Yarn Creations – any garment or article knitted, knotted or crocheted",
+   "sec": "s2s",
+   "money": null,
+   "fee": 300,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "5D",
+   "title": "Lace Making – handmade decorative piece using a fine thread, using any technique",
+   "sec": "s2s",
+   "money": null,
+   "fee": 300,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "5E",
+   "title": "Quilt – using any technique",
+   "sec": "s2s",
+   "money": null,
+   "fee": 300,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "5F",
+   "title": "Creative Arts – any hand or machine- made article not listed above.",
+   "sec": "s2s",
+   "money": null,
+   "fee": 300,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "6A",
+   "title": "Day / Evening Wear – machine or hand sewn garment",
+   "sec": "s2z",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "6B",
+   "title": "Up-Cycled Wear – convert a pre-loved article or garment/ garments into any wearable article or garment. Please supply a ‘Before’ Photograph",
+   "sec": "s2z",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "6C",
+   "title": "Up-Cycled Item – convert any pre-loved item into any usable item. Please supply a ‘Before’ Photograph",
+   "sec": "s2z",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "6D",
+   "title": "Hat or Fascinator eg evening, bridal or racing theme",
+   "sec": "s2z",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "6E",
+   "title": "Bags – any hand or machine-sewn bag, eg craft, tote or baby bag.",
+   "sec": "s2z",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "6F",
+   "title": "Any Paper Card including a greeting, birthday or any occasion card",
+   "sec": "s2z",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "6G",
+   "title": "Any Paper Craft including gift box, mobile or flowers",
+   "sec": "s2z",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "6H",
+   "title": "Baskets – any medium or technique",
+   "sec": "s2z",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "6J",
+   "title": "Creative Sewing – any other hand or machine- sewn article including Children’s Wear up to 6 years, not listed above. Use any technique. No glue is to be used.",
+   "sec": "s2z",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "7A",
+   "title": "Under 8 years old",
+   "sec": "s39",
+   "money": null,
+   "fee": 300,
+   "junior": true
+  },
+  {
+   "id": "c3b",
+   "code": "7B",
+   "title": "9 – 13 years old",
+   "sec": "s39",
+   "money": null,
+   "fee": 300,
+   "junior": true
+  },
+  {
+   "id": "c3c",
+   "code": "7C",
+   "title": "14 – 18 years old",
+   "sec": "s39",
+   "money": null,
+   "fee": 300,
+   "junior": true
+  },
+  {
+   "id": "c3e",
+   "code": "8A",
+   "title": "Pieced Quilt – Non – Professional",
+   "sec": "s3d",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "8B",
+   "title": "Pieced Quilt – Professional",
+   "sec": "s3d",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "8C",
+   "title": "Traditional Pieced – Non – Professional",
+   "sec": "s3d",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "8D",
+   "title": "Traditional Pieced – Professional",
+   "sec": "s3d",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "8E",
+   "title": "Applique and Embroidery – Non – Professional",
+   "sec": "s3d",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "8F",
+   "title": "Applique and Embroidery – Professional",
+   "sec": "s3d",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "8G",
+   "title": "Sashiko, Borro and/ or Kantha – Non – Professional",
+   "sec": "s3d",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "8H",
+   "title": "Sashiko, Borro and/ or Kantha – Professional",
+   "sec": "s3d",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "8J",
+   "title": "Stash Buster – Non – Professional",
+   "sec": "s3d",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "8K",
+   "title": "Stash Buster – Professional",
+   "sec": "s3d",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "8L",
+   "title": "Group/Collaborative Quilt – made by three or more people, includes Round Robin, Friendship and Raffle quilts. Quilts may be commercially quilted. All Contributors must be acknowledged on the Entry For",
+   "sec": "s3d",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "8M",
+   "title": "Small Quilt – any technique – minimum 200cm (80 inches), maximum 500cm (200 inches) outer perimeter",
+   "sec": "s3d",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "8N",
+   "title": "Art Quilt",
+   "sec": "s3d",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "8P",
+   "title": "Coverlet – any throw-over, bed covering, wall- hanging with only two layers, no wadding.",
+   "sec": "s3d",
+   "money": null,
+   "fee": 500,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 135,
+ "preset": {
+  "id": "brookfield-2026",
+  "year": 2026,
+  "scope": "Horticulture (Sections 1-8, incl. Junior Floral Art) and Needle Crafts & Patchwork (Sections 1-8 classes 1A-8P); Needlecraft Sections 9 Household Item and 10 Novice and the Donated Block Challenge left out (no class codes printed); Cookery (Showday Online entry), Art, Photography, Woodwork, Lego, Children's Art not included",
+  "src": [
+   "https://www.brookfieldshow.com.au/wp-content/uploads/2026/02/Brookfield-Show-2026-Horticulture-Schedule.pdf",
+   "https://www.brookfieldshow.com.au/wp-content/uploads/2025/12/Needle-Crafts-and-Patchwork-Schedule-2026-v-Nov.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss2-ss313",
+  "utc": "2026-12-24T10:21Z"
+ }
+}

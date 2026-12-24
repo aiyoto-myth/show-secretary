@@ -1,0 +1,750 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Panhandle South Plains Fair Horticulture Competition",
+  "date": "2026-09-25",
+  "cur": "USD",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "Letter",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 1500,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 1000,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 500,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Division 1 – Cut Flowers",
+   "money": null
+  },
+  {
+   "id": "sp",
+   "code": "",
+   "name": "Division 2 – Container Plants",
+   "money": null
+  },
+  {
+   "id": "s1i",
+   "code": "",
+   "name": "Division 3 – Plant Collections",
+   "money": null
+  },
+  {
+   "id": "s1x",
+   "code": "",
+   "name": "Division 4 – Design & Innovation",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "Youth Floral Arrangement-Theme: Celebrate the Season! Container and plant species used at discretion of exhibitor",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "Adult Floral Arrangement-Theme: Celebrate the Season! Container and plant species used at discretion of exhibitor",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "Youth Floral Arrangement-Theme: Whimsical, container and plant species used at discretion of exhibitor",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "Adult Floral Arrangement-Theme: Whimsical, container and plant species used at discretion of exhibitor",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "5",
+   "title": "Youth Floral Arrangement-Theme: Other, plants must be locally grown, container and plant species used at discretion of exhibitor",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c8",
+   "code": "6",
+   "title": "Adult Floral Arrangement-Theme: Other, plants must be locally grown, container and plant species used at discretion of exhibitor",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "7",
+   "title": "Youth- Single stem Iris",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ca",
+   "code": "8",
+   "title": "Adult- Single stem Iris",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "9",
+   "title": "Youth- Single stem Day Lily",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cc",
+   "code": "10",
+   "title": "Adult- Single stem Day Lily",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "11",
+   "title": "Youth- Single stem other",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ce",
+   "code": "12",
+   "title": "Adult- Single stem other",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "13",
+   "title": "Youth- Single stem rose with one Flower",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cg",
+   "code": "14",
+   "title": "Adult- Single stem rose with one Flower",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "15",
+   "title": "Youth- Spray of Roses (multi flowers, single stem)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ci",
+   "code": "16",
+   "title": "Adult- Spray of Roses (multi flowers, single stem)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "17",
+   "title": "Youth- Any other shrub in bloom, 1 spray",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ck",
+   "code": "18",
+   "title": "Adult- Any other shrub in bloom, 1 spray",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "19",
+   "title": "Youth- Any other vine in bloom, 1 spray",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cm",
+   "code": "20",
+   "title": "Adult- Any other vine in bloom, 1 spray",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "21",
+   "title": "Youth- Any native plant in bloom, 1 spray",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "co",
+   "code": "22",
+   "title": "Adult- Any native plant in bloom, 1 spray",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "23",
+   "title": "Youth- Creative Plant Display",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cr",
+   "code": "24",
+   "title": "Adult- Creative Plant Display",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "25",
+   "title": "Youth Indoor Plant- Orchid",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ct",
+   "code": "26",
+   "title": "Adult Indoor Plant- Orchid",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "27",
+   "title": "Youth Container Plant- Bonsai",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cv",
+   "code": "28",
+   "title": "Adult Container Plant- Bonsai",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "29",
+   "title": "Youth Indoor- Monstera",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cx",
+   "code": "30",
+   "title": "Adult Indoor- Monstera",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "31",
+   "title": "Youth Indoor Plant- Philodendron",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cz",
+   "code": "32",
+   "title": "Adult Indoor Plant- Philodendron",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "33",
+   "title": "Youth Indoor Plant- Ivy",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c11",
+   "code": "34",
+   "title": "Adult Indoor Plant- Ivy",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "35",
+   "title": "Youth Indoor Plant- Spider/Airplane",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c13",
+   "code": "36",
+   "title": "Adult Indoor Plant- Spider/Airplane",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "37",
+   "title": "Youth Indoor Plant - Other",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c15",
+   "code": "38",
+   "title": "Adult Indoor Plant - Other",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "39",
+   "title": "Youth Carnivorous Plant",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c17",
+   "code": "40",
+   "title": "Adult Carnivorous Plant",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "41",
+   "title": "Youth Fairy Garden",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c19",
+   "code": "42",
+   "title": "Adult Fairy Garden",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "43",
+   "title": "Youth Terrarium",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1b",
+   "code": "44",
+   "title": "Adult Terrarium",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "45",
+   "title": "Youth Succulent",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1d",
+   "code": "46",
+   "title": "Adult Succulent",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "47",
+   "title": "Youth Cactus- Small pot size up to 4”",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1f",
+   "code": "48",
+   "title": "Youth Cactus- Large pot size greater than 4”",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1g",
+   "code": "49",
+   "title": "Adult Cactus- Small pot size up to 4”",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "50",
+   "title": "Adult Cactus- Large pot size greater than 4”",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "51",
+   "title": "Youth Pressed Flowers",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1k",
+   "code": "52",
+   "title": "Adult Pressed Flowers",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "53",
+   "title": "Youth Herbarium – Texas Native Plants",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1m",
+   "code": "54",
+   "title": "Adult Herbarium – Texas Native Plants",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "55",
+   "title": "Youth Herbarium – Historically Significant Plants",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1o",
+   "code": "56",
+   "title": "Adult Herbarium – Historically Significant Plants",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "57",
+   "title": "Youth Herbarium – Other",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1q",
+   "code": "58",
+   "title": "Adult Herbarium – Other",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "59",
+   "title": "Youth Insect Box – Pollinators",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1s",
+   "code": "60",
+   "title": "Adult Insect Box – Pollinators",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "61",
+   "title": "Youth Insect Box – Other",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1u",
+   "code": "62",
+   "title": "Adult Insect Box – Other",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "63",
+   "title": "Youth Garden Journal",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1w",
+   "code": "64",
+   "title": "Adult Garden Journal",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "65",
+   "title": "Youth Landscape Design – Paper, hand-drawn",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1z",
+   "code": "66",
+   "title": "Adult Landscape Design – Paper, hand-drawn",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "67",
+   "title": "Youth Landscape Design – Paper, computer aided",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c21",
+   "code": "68",
+   "title": "Adult Landscape Design – Paper, computer aided",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "69",
+   "title": "Youth Landscape Design – 3D Model",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c23",
+   "code": "70",
+   "title": "Adult Landscape Design – 3D Model",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "71",
+   "title": "Youth New Innovation Concept",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c25",
+   "code": "72",
+   "title": "Adult New Innovation Concept",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 77,
+ "preset": {
+  "id": "panhandle-south-plains-hort-2026",
+  "year": 2026,
+  "scope": "Horticulture Competition only: Divisions 1-4 (Cut Flowers, Container Plants, Plant Collections, Design & Innovation), classes 1-72, youth (0-18) classes marked junior",
+  "src": [
+   "https://cdn.saffire.com/files.ashx?t=fg&rid=PanhandleSPFair&f=SPF_Horticulture_2026.pdf&cb=416d8fc9",
+   "https://cdn.saffire.com/files.ashx?t=fg&rid=PanhandleSPFair&f=General_Premium_Book_2026.pdf&cb=bb966b95"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss4-ss490",
+  "utc": "2026-12-24T10:22Z"
+ }
+}

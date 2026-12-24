@@ -1,0 +1,1910 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Kilnsey Show & Sports",
+  "date": "2026-09-01",
+  "cur": "GBP",
+  "fee": 100,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 600,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 400,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 300,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "4th",
+    "money": 0,
+    "pts": 0,
+    "off": false
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-08-14"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Horticulture - Flowers",
+   "money": [
+    600,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "sj",
+   "code": "",
+   "name": "Vegetables and Fruit",
+   "money": [
+    600,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "sz",
+   "code": "",
+   "name": "Children's Horticulture",
+   "money": [
+    300,
+    250,
+    200,
+    150
+   ]
+  },
+  {
+   "id": "s18",
+   "code": "",
+   "name": "Flower Arranging",
+   "money": [
+    600,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "s1k",
+   "code": "",
+   "name": "Alcoholic and Non Alcoholic Beverages",
+   "money": [
+    600,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "s1q",
+   "code": "",
+   "name": "Preserves",
+   "money": [
+    600,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "s21",
+   "code": "",
+   "name": "Bread and Cakes",
+   "money": [
+    600,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "s33",
+   "code": "",
+   "name": "Children's Baking (up to 16 years)",
+   "money": [
+    300,
+    250,
+    200,
+    150
+   ]
+  },
+  {
+   "id": "s3j",
+   "code": "",
+   "name": "Art",
+   "money": [
+    600,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "s3n",
+   "code": "",
+   "name": "Adults Handicrafts",
+   "money": [
+    600,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "s43",
+   "code": "",
+   "name": "Photography",
+   "money": [
+    600,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "s47",
+   "code": "",
+   "name": "Childrens Photography (no entry fee)",
+   "money": [
+    600,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "s4a",
+   "code": "",
+   "name": "Children's Handicrafts (up to 16 years)",
+   "money": [
+    300,
+    250,
+    200,
+    150
+   ]
+  },
+  {
+   "id": "s54",
+   "code": "",
+   "name": "Walking Sticks",
+   "money": [
+    1000,
+    800,
+    600,
+    400
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "F1",
+   "title": "One rose, own foliage only, no wiring",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "F2",
+   "title": "Three roses, own foliage only, no wiring",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "F3",
+   "title": "Nine sweet peas",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "F4",
+   "title": "Six calendulas",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "F5",
+   "title": "Vase of mixed perennials, any kind, at least three varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "F6",
+   "title": "Six Nasturtiums",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "F7",
+   "title": "Three decorative dahlias",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "F8",
+   "title": "Collection of flowers from the garden, at least three varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "F9",
+   "title": "Six violas or pansies",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "F10",
+   "title": "Three gladioli",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "F11",
+   "title": "A flowering fuchsia plant",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "F12",
+   "title": "Vase of five Hosta leaves",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "F13",
+   "title": "Five spikes of stock",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "F14",
+   "title": "Vase of Daisy Variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "F15",
+   "title": "A pot plant",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "F16",
+   "title": "Three stems of flowering shrub, up to three varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "F17",
+   "title": "Six pods of peas",
+   "sec": "sj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "F18",
+   "title": "Six pods of broad beans",
+   "sec": "sj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "F19",
+   "title": "Four pods of runner beans",
+   "sec": "sj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "F20",
+   "title": "Six pods of French beans",
+   "sec": "sj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "F21",
+   "title": "Three carrots, one kind, with tops",
+   "sec": "sj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "F22",
+   "title": "Three dressed onions, one kind",
+   "sec": "sj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "F23",
+   "title": "Three beetroots, one kind",
+   "sec": "sj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "F24",
+   "title": "Two cucumbers",
+   "sec": "sj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "F25",
+   "title": "Two courgettes",
+   "sec": "sj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "F26",
+   "title": "Five tomatoes, one kind",
+   "sec": "sj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "F27",
+   "title": "Five potatoes, white, one kind",
+   "sec": "sj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "F28",
+   "title": "Five potatoes, coloured, one kind",
+   "sec": "sj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "F29",
+   "title": "A trug of at least four types of mixed homegrown vegetables",
+   "sec": "sj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "F30",
+   "title": "One item of wonky vegetables",
+   "sec": "sj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "F31",
+   "title": "Nine shallots",
+   "sec": "sj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "F32",
+   "title": "A container of cress",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c11",
+   "code": "F33",
+   "title": "Three potatoes, one kind (child 7 years or under)",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c12",
+   "code": "F34",
+   "title": "A salad vegetable",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c13",
+   "code": "F35",
+   "title": "A miniature garden (child 7 years or under). Maximum size 30cm x 30cm",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c14",
+   "code": "F36",
+   "title": "Three potatoes, one kind (child 8-16 years)",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c15",
+   "code": "F37",
+   "title": "Three tomatoes, one kind",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c16",
+   "code": "F38",
+   "title": "A green vegetable",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c17",
+   "code": "F39",
+   "title": "A miniature garden (child 8-16 years). Maximum size 30cm x 30cm",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c19",
+   "code": "F40",
+   "title": "An arrangement in a drinking glass",
+   "sec": "s18",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "F41",
+   "title": "A buttonhole arrangement",
+   "sec": "s18",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "F42",
+   "title": "A door wreath for any occasion (to be hung for exhibition)",
+   "sec": "s18",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "F43",
+   "title": "A bridesmaid’s flower crown",
+   "sec": "s18",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "F44",
+   "title": "A seashore themed arrangement in a cup and saucer",
+   "sec": "s18",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "F45",
+   "title": "Flowers in a decorated jam jar, to be exhibited by child 16 years or under on show day. Maximum size of 20cm in all directions",
+   "sec": "s18",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1f",
+   "code": "F46",
+   "title": "A bowl of floating flower heads, to be exhibited by child 16 years or under on show day. Maximum size of 45cm in all directions",
+   "sec": "s18",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1g",
+   "code": "F47",
+   "title": "An arrangement using grasses",
+   "sec": "s18",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "F48",
+   "title": "A table decoration. Maximum size 45cm x 60cm, unrestricted height.",
+   "sec": "s18",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "F49",
+   "title": "An arrangement to celebrate a golden wedding anniversary. Maximum size 45cm x 60cm, unrestricted height.",
+   "sec": "s18",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "F50",
+   "title": "Best Arrangement in show. Maximum size 75cm x 60cm, unrestricted height",
+   "sec": "s18",
+   "money": [
+    600,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "D1",
+   "title": "A bottle of homemade Wine - Red, White or Rose",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "D2",
+   "title": "A bottle of homemade Fruit Cordial",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "D3",
+   "title": "A bottle of homemade Lemonade",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "D4",
+   "title": "A bottle of flavoured Vodka",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "D5",
+   "title": "A bottle of fruit flavoured Gin",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "D43",
+   "title": "One jar of Raspberry jam",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "D44",
+   "title": "One jar of Strawberry jam",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "D45",
+   "title": "One jar of Blackcurrant jam",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "D46",
+   "title": "One jar of jam, any other variety",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "D47",
+   "title": "One jar of Marmalade, any variety",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "D48",
+   "title": "One jar of Lemon curd",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "D49",
+   "title": "A jar of pickled fruit or vegetables",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "D50",
+   "title": "One jar of Chutney, any variety",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "D51",
+   "title": "A Jar of Liquid Honey. Honey to be in traditional 454g jars, unlabelled, prepared according to BBKA standards.",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "D52",
+   "title": "A Jar of Set Honey. Honey to be in traditional 454g jars, unlabelled, prepared according to BBKA standards.",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "D6",
+   "title": "Three brown eggs, 1 to be broken by the judge",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "D7",
+   "title": "Three white/cream eggs, 1 to be broken by the judge",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "D8",
+   "title": "Three eggs of the same colour and variety (other than brown, white or cream). 1 to be broken by the judge.",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "D9",
+   "title": "A loaf of white bread",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "D10",
+   "title": "Four savoury bread rolls",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "D11",
+   "title": "A granary loaf",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "D12",
+   "title": "A cheese savoury bread",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "D13",
+   "title": "A sourdough loaf",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "D14",
+   "title": "Local. A rich fruit cake",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "D15",
+   "title": "Open. A rich fruit cake",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "D16",
+   "title": "Local. Victoria Sandwich cake with jam filling. To be baked using two tins",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "D17",
+   "title": "Open. Victoria Sandwich cake with jam filling. To be baked using two tins",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "D18",
+   "title": "A cake or loaf containing a vegetable",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "D19",
+   "title": "A chocolate cake, not to be iced or filled",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "D20",
+   "title": "Four flapjacks",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "D21",
+   "title": "Four sweet muffins in cases, any variety",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "D22",
+   "title": "A gluten free cake",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "D23",
+   "title": "A cherry cake, to be baked to the given recipe",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "D24",
+   "title": "Open. A cake, any variety",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "D25",
+   "title": "Gentlemen only. A cake.",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "D26",
+   "title": "Four pieces of tray bake",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "D27",
+   "title": "Four butterfly buns",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "D28",
+   "title": "Six ginger biscuits",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "D29",
+   "title": "A lemon drizzle golden syrup cake, to be baked to the given recipe",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "D30",
+   "title": "Six chocolate chip cookies",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "D31",
+   "title": "Four scones, fruit",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "D32",
+   "title": "Four scones, cheese",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "D33",
+   "title": "A round of plain shortbread, uncut",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "D34",
+   "title": "A banana loaf",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "D35",
+   "title": "Four chocolate brownies",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "D36",
+   "title": "A tea loaf",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "D37",
+   "title": "A Yorkshire curd tart",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "D38",
+   "title": "An afternoon tea for two",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "D39",
+   "title": "A savoury flan. Please indicate the flavour with the exhibit",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "D40",
+   "title": "Four decorated cupcakes",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "D41",
+   "title": "Four pieces of rocky road",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "D42",
+   "title": "Six pieces of homemade fudge",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "D53",
+   "title": "Tots choice: Edible item (sweets, crispies, necklace etc). Uncooked, by child 4 years and under on show day",
+   "sec": "s33",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c35",
+   "code": "D54",
+   "title": "Tots choice: Edible item (sweets, crispies, necklace etc). Uncooked, by child 6 years and under on show day.",
+   "sec": "s33",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c36",
+   "code": "D55",
+   "title": "Victoria sandwich cake, with jam filling. To be baked using two tins. By child 7 to 11 years on Show Day",
+   "sec": "s33",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c37",
+   "code": "D56",
+   "title": "Four decorated cupcakes. By child 7 to 11 years on Show Day",
+   "sec": "s33",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c38",
+   "code": "D57",
+   "title": "Four butterfly buns. By child 7 to 11 years on Show Day",
+   "sec": "s33",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c39",
+   "code": "D58",
+   "title": "Four chocolate chip cookies. By child 7 to 11 years on Show Day",
+   "sec": "s33",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3a",
+   "code": "D59",
+   "title": "Four savoury scones. By child 7 to 11 years on Show Day",
+   "sec": "s33",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3b",
+   "code": "D60",
+   "title": "Four decorated biscuits, any variety. By child 7 to 11 years on Show Day",
+   "sec": "s33",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3c",
+   "code": "D61",
+   "title": "Four tarts. By child 7 to 11 years on Show Day",
+   "sec": "s33",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3d",
+   "code": "D62",
+   "title": "Victoria sandwich cake, with jam filling. To be baked using two tins. By child 12 to 16 years on Show Day",
+   "sec": "s33",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3e",
+   "code": "D63",
+   "title": "Four pieces of traybake. By child 12 to 16 years on Show Day",
+   "sec": "s33",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3f",
+   "code": "D64",
+   "title": "Four chocolate chip cookies. By child 12 to 16 years on Show Day",
+   "sec": "s33",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3g",
+   "code": "D65",
+   "title": "Four savoury scones. By child 12 to 16 years on Show Day",
+   "sec": "s33",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3h",
+   "code": "D66",
+   "title": "Four pieces of rocky road. By child 12 to 16 years on Show Day",
+   "sec": "s33",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3i",
+   "code": "D67",
+   "title": "Four sweet muffins in cases, any variety. By child 12 to 16 years on Show Day",
+   "sec": "s33",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3k",
+   "code": "E55",
+   "title": "Picture, any subject, in black and white",
+   "sec": "s3j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "E56",
+   "title": "A coloured work mounted and/or framed",
+   "sec": "s3j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "E57",
+   "title": "A mixed media picture",
+   "sec": "s3j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "E36",
+   "title": "A Christmas tree decoration, any medium.",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "E37",
+   "title": "A covered coat hanger.",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "E38",
+   "title": "An item incorporating beads and/or buttons",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "E39",
+   "title": "A freestyle embroidery.",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "E40",
+   "title": "A soft toy, any medium.",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "E41",
+   "title": "A greetings card, any medium",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "E42",
+   "title": "An item of feltwork",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3v",
+   "code": "E43",
+   "title": "An item of cross-stitch or counted thread work",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3w",
+   "code": "E44",
+   "title": "An item of knitted socks/gloves or mittens",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3x",
+   "code": "E45",
+   "title": "Hand-knitted adult garment",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "E46",
+   "title": "A knitted hat for a newborn baby. To be donated to Airedale General Hospital baby unit on show day",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3z",
+   "code": "E47",
+   "title": "A colourful scarf",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c40",
+   "code": "E48",
+   "title": "A Lego model (not from a kit), entrant must be 16 years and over on show day. Maximum size 30 x 30cm",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c41",
+   "code": "E49",
+   "title": "A piece of crochet work",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c42",
+   "code": "E50",
+   "title": "A handbag or shopping bag made from recycled materials, any medium",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c44",
+   "code": "E33",
+   "title": "Photograph, with caption, colour or black/white, suitable for hanging. Maximum size (excluding caption) 15cm x 20cm",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c45",
+   "code": "E34",
+   "title": "Photograph entitled 'Floral Beauty', colour only. Maximum size 15cm x 20cm",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c46",
+   "code": "E35",
+   "title": "Photograph entitled 'Through a gateway', colour only. Maximum size 15cm x 20cm",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c48",
+   "code": "E31",
+   "title": "Photograph, any subject, colour or black and white. Taken by child 16 years and under on show day. Maximum size 15cm x 20cm.",
+   "sec": "s47",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c49",
+   "code": "E32",
+   "title": "Photograph of something old and something new, colour or black and white. Taken by child 16 years and under on show Day. Maximum size 15cm x 20cm.",
+   "sec": "s47",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4b",
+   "code": "E1",
+   "title": "Picture. Exhibited by child 4 years and under on show day. Maximum size 50cm x 35cm",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4c",
+   "code": "E2",
+   "title": "Picture. Exhibited by child 5 to 7 years on show day. Maximum size 50cm x 35cm",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4d",
+   "code": "E3",
+   "title": "Picture. Exhibited by child 8 to 11 years on show day. Maximum size 50cm x 35cm",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4e",
+   "code": "E4",
+   "title": "Picture. Exhibited by child 12 to 16 years on show day. Maximum size 50cm x 35cm",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4f",
+   "code": "E5",
+   "title": "A model of a caterpillar, any medium. Exhibited by child 8 to 16 years on show day. Maximum size 30cm",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4g",
+   "code": "E6",
+   "title": "Soft toy, any medium. Exhibited by child 16 years and under on show day.",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4h",
+   "code": "E7",
+   "title": "An animal, any medium. Exhibited by child 4 years and under on show day.",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4i",
+   "code": "E8",
+   "title": "Decorated paper plate, to be hung. Exhibited by child 5 to 7 years on show day.",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4j",
+   "code": "E9",
+   "title": "Create a design for a mobile phone case. Exhibited by child 8 to 16 years on show day.",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4k",
+   "code": "E10",
+   "title": "A pressed flower bookmark. Exhibited by child 12 years and under on show day. Flowers to be collected from the garden.",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4l",
+   "code": "E11",
+   "title": "Handwriting, in pencil, to set piece (“Mix a Pancake”, Christina Rossetti), by child 5 to 7 years on show day.",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4m",
+   "code": "E12",
+   "title": "Handwriting in biro or ink, to set piece (How to Turn Your Teacher Purple!, James Carter), by child 8 to 11 years on show day.",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4n",
+   "code": "E13",
+   "title": "A Decorated T Shirt, by child 16 years or under on show day. Age taken into consideration.",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4o",
+   "code": "E14",
+   "title": "A decorated egg box, by child 7 years and under on show day.",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4p",
+   "code": "E15",
+   "title": "Figure of an animal made from vegetables, by child 8 to 16 years on show day.",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4q",
+   "code": "E16",
+   "title": "A bug hotel, by child 8 to 16 years on show day. Maximum size 30 x 30cm",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4r",
+   "code": "E17",
+   "title": "One decorated stone, by child 4 years and under on show day.",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4s",
+   "code": "E18",
+   "title": "One decorated stone, by child 5 to 7 years on show day.",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4t",
+   "code": "E19",
+   "title": "One decorated stone, by child 8 years and over on show day.",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4u",
+   "code": "E20",
+   "title": "A Lego model, (not to be a kit), by child 7 years and under on show day. Maximum size 30 x 30cm",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4v",
+   "code": "E21",
+   "title": "A Lego model, (not to be a kit), by child 8 to 16 years on show day. Maximum size 30 x 30cm",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4w",
+   "code": "E22",
+   "title": "A model on a bridge made of recyclable materials, by child 7 years and under on show day. Maximum size 30 x 30cm",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4x",
+   "code": "E23",
+   "title": "A model of a bridge from recyclable materials, by child 8 to 16 years on show day. Maximum size 30 x 30cm",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4y",
+   "code": "E24",
+   "title": "One decorated hard-boiled egg, by child 7 years and under on show day.",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4z",
+   "code": "E25",
+   "title": "An item incorporating buttons and/or beads, by child 8 to 16 years on show day",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c50",
+   "code": "E26",
+   "title": "A potato printed design on an A4 piece of paper or fabric, by child 7 years and under on show day.",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c51",
+   "code": "E27",
+   "title": "An item of jewellery, any medium, by child 8 to 11 years on show day",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c52",
+   "code": "E28",
+   "title": "A christmas tree decoration, by a child 16 years and under on show day. Age to be taken into consideration",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c53",
+   "code": "E29",
+   "title": "A natural habitat in a shoe box, by child 16 years and under on show day. Age to be taken into consideration.",
+   "sec": "s4a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c55",
+   "code": "G3",
+   "title": "Horn-headed walking stick, plain",
+   "sec": "s54",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c56",
+   "code": "G4",
+   "title": "Horn-headed walking stick, fancy",
+   "sec": "s54",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c57",
+   "code": "G5",
+   "title": "Dressed walking stick, wood headed, plain",
+   "sec": "s54",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c58",
+   "code": "G6",
+   "title": "Dressed walking stick, wood headed, fancy",
+   "sec": "s54",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c59",
+   "code": "G7",
+   "title": "Dressed walking stick, from root",
+   "sec": "s54",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5a",
+   "code": "G8",
+   "title": "Ladies horn-headed walking stick",
+   "sec": "s54",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5b",
+   "code": "G9",
+   "title": "Shepherds crook, horn headed, plain",
+   "sec": "s54",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5c",
+   "code": "G10",
+   "title": "Shepherds crook, horn headed, fancy",
+   "sec": "s54",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5d",
+   "code": "G11",
+   "title": "Shepherds crook, horn headed, plain, one piece",
+   "sec": "s54",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5e",
+   "code": "G12",
+   "title": "Shepherds crook, horn headed, plain, two pieces",
+   "sec": "s54",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5f",
+   "code": "G13",
+   "title": "Shepherds crook, horn headed, fancy, one or two pieces",
+   "sec": "s54",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5g",
+   "code": "G14",
+   "title": "Thumb stick, horn-headed",
+   "sec": "s54",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5h",
+   "code": "G15",
+   "title": "Thumb stick, natural, one piece",
+   "sec": "s54",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5i",
+   "code": "G16",
+   "title": "Leg Crook",
+   "sec": "s54",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5j",
+   "code": "G17",
+   "title": "Half-headed horn stick",
+   "sec": "s54",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5k",
+   "code": "G18",
+   "title": "Walking stick with antler head plain",
+   "sec": "s54",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5l",
+   "code": "G19",
+   "title": "Walking stick with antler head fancy",
+   "sec": "s54",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5m",
+   "code": "G20",
+   "title": "Novice, any type of stick",
+   "sec": "s54",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 202,
+ "preset": {
+  "id": "kilnsey-2026",
+  "year": 2026,
+  "scope": "Produce, Handicrafts and Horticulture marquee only: flowers, vegetables and fruit, children's horticulture, flower arranging, beverages, preserves, bread and cakes (with eggs D6-D8), children's baking, art, adult and children's handicrafts, photography, walking sticks. No livestock, horses, farm crops, sheep dogs, walling, vintage or sports",
+  "src": [
+   "https://irp.cdn-website.com/d9950965/files/uploaded/KS26_+FULL+SCHEDULE-ca46b308.pdf",
+   "https://irp.cdn-website.com/d9950965/files/uploaded/Kilnsey+Schedule+-+PHH.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss-info_kilnseyshow_co_uk",
+  "utc": "2026-12-24T10:26Z"
+ }
+}

@@ -1,0 +1,1450 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Wood County Fair Flower Show - First Show",
+  "date": "2026-08-02",
+  "cur": "USD",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "Letter",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 400,
+    "pts": 5,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 300,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 200,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Division A Horticulture - Roses",
+   "money": [
+    400,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "sx",
+   "code": "",
+   "name": "Division A Horticulture - Annuals",
+   "money": [
+    400,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s1q",
+   "code": "",
+   "name": "Division A Horticulture - Perennials",
+   "money": [
+    400,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s2f",
+   "code": "",
+   "name": "Division A Horticulture - Gladiolus (Large and Medium Size)",
+   "money": [
+    400,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s2n",
+   "code": "",
+   "name": "Division A Horticulture - Lilium, Tubers and Bulbs",
+   "money": [
+    400,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s2t",
+   "code": "",
+   "name": "Division A Horticulture - Dahlias",
+   "money": [
+    400,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s30",
+   "code": "",
+   "name": "House and Patio Plants - First Show",
+   "money": [
+    500,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "s3c",
+   "code": "",
+   "name": "Division B Artistic Floral Design - Beginning Designers and Traditional Designs",
+   "money": [
+    700,
+    600,
+    500
+   ]
+  },
+  {
+   "id": "s3h",
+   "code": "",
+   "name": "Division B Artistic Floral Design - Creative Designs",
+   "money": [
+    800,
+    700,
+    600
+   ]
+  },
+  {
+   "id": "s3k",
+   "code": "",
+   "name": "Division B Artistic Floral Design - Miniature Designs (not to exceed 5\")",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s3n",
+   "code": "",
+   "name": "Division B Artistic Floral Design - Small Designs (over 5\" and less than 12\")",
+   "money": [
+    400,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s3q",
+   "code": "",
+   "name": "Division C Junior Horticulture - First Show (age 17 or under)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s40",
+   "code": "",
+   "name": "Division C Junior Artistic Design - First Show",
+   "money": [
+    500,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "s45",
+   "code": "",
+   "name": "Division D Featured Classes - First Show",
+   "money": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "Hybrid Tea or Grandiflora FRAGRANT ROSE (Fragrance counts for 50 of 100 points - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "Hybrid Tea or Grandiflora- any white or white blend - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "Hybrid Tea or Grandiflora - any pink or pink blend - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "Hybrid Tea or Grandiflora - any yellow or yellow blend - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "5",
+   "title": "Hybrid Tea or Grandiflora - any red or red blend - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "6",
+   "title": "Hybrid Tea or Grandiflora - apricot or apricot blend - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "7",
+   "title": "Hybrid Tea or Grandiflora - any orange or orange blend - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "8",
+   "title": "Hybrid Tea or Grandiflora - mauve or mauve blend - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "9",
+   "title": "Hybrid tea or Grandiflora-any color not falling in the above classes - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "10",
+   "title": "Hybrid tea or Grandiflora - Full blown, any variety - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "11",
+   "title": "Hybrid tea or Grandiflora - Any variety - 1 spray",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "12",
+   "title": "Floribunda - any variety - 1 spray",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "13",
+   "title": "Floribunda - any variety - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "14",
+   "title": "Knockout - any variety - 1 bloom or spray",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "15",
+   "title": "OsoEasy - Any variety - 1 bloom or spray",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "16",
+   "title": "David Austin English Rose - any variety - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "17",
+   "title": "Any other shrub rose not listed above-any variety - 1 bloom or spray",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "18",
+   "title": "Climbing rose - any variety - 1 bloom or spray",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "19",
+   "title": "Polyantha - any variety - 1 spray",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "20",
+   "title": "Miniature or Miniflora - any white or white blend - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "21",
+   "title": "Miniature or Miniflora - any pink or pink blend - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "22",
+   "title": "Miniature or Miniflora -any yellow or yellow blend - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "23",
+   "title": "Miniature or Miniflora -any red or red blend - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "24",
+   "title": "Miniature or Miniflora - apricot or apricot blend - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "25",
+   "title": "Miniature or Miniflora - any orange or orange blend - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "26",
+   "title": "Miniature or Miniflora- mauve or mauve blend - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "27",
+   "title": "Miniature or Miniflora - any other color - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "28",
+   "title": "Miniature or Miniflora - any other color - 1 spray",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "29",
+   "title": "Marigold -White large variety > 2\" bloom - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "30",
+   "title": "Mexican Sunflower Tithonia - 1 bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "31",
+   "title": "Ageratum - any color or variety - 1 spray",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "32",
+   "title": "Amaranthus - any variety - 1 stem",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "33",
+   "title": "Calendula - any color or variety - 3 blooms",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "34",
+   "title": "Celosia - crested - 1 stem",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "35",
+   "title": "Celosia - plumed - 1 stem",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "36",
+   "title": "Cleome - (spider plant) - any color - 1 stem",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "37",
+   "title": "Coleus - any variety - 1 stem",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "38",
+   "title": "Cosmos - semi double or double - 3 blooms",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "39",
+   "title": "Cosmos- single - 3 blooms",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "40",
+   "title": "Herb - must be named - 1 stem",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "41",
+   "title": "Lisianthus - 1 spray",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "42",
+   "title": "Marigold - small solid color flowered - under 1 ½ inches - 1 spray",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "43",
+   "title": "Marigold - small bi-color flowered - under 1 ½ inches - 1 spray",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "44",
+   "title": "Marigold - large flowers yellow or orange over 2 inches - 1 bloom",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "45",
+   "title": "Petunia - pastel color - single type bloom - 1 spray",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "46",
+   "title": "Petunia - white - single type bloom - 1 spray",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "47",
+   "title": "Petunia - dark color - single type bloom - 1 spray",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "48",
+   "title": "Petunia - any bicolor or blended - single type bloom - 1 spray",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "49",
+   "title": "Petunia - double type bloom - 1 spray",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "50",
+   "title": "Salvia - any color - 3 spikes",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "51",
+   "title": "Snapdragon - any variety -one color - 3 spikes",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "52",
+   "title": "Sunflower - any variety, size over 8 inches diameter - 1 bloom",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "53",
+   "title": "Sunflower - any variety, size under 8\" - 1 bloom",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "54",
+   "title": "Zinnia - cactus flowered - 3 inches diameter or over - 1 bloom",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "55",
+   "title": "Zinnia - dahlia flowered - 3 inches diameter or over - 1 bloom",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "56",
+   "title": "Zinnia - small flowered - 1 color, under 2 inches diameter - 3 blooms",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "57",
+   "title": "Any annual not listed - 1 bloom",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "58",
+   "title": "Any annual not listed - 1 spray or spike",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "59",
+   "title": "Amaryllidaceae (resurrection lily) - 1 scape",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "60",
+   "title": "Asclepias (butterfly weed) - any variety - 1 spray",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "61",
+   "title": "Buddleia (butterfly bush) - any variety - 1 spike",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "62",
+   "title": "Clematis - leaves permitted although not necessary - 1 bloom",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "63",
+   "title": "Coreopsis - one variety - 3 blooms",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "64",
+   "title": "Delphinium - laterals permitted - 1 spike",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "65",
+   "title": "Echinacea (cone flower) - purple common - 1 bloom",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "66",
+   "title": "Echinacea - any other color - 1 bloom",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "67",
+   "title": "Gaillardia - one variety - 3 blooms",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "68",
+   "title": "Hemerocallis (day lily) light colors: cream, yellow, peach, salmon, pink - 1 scape",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "69",
+   "title": "Hemerocallis (day lily) dark colors: orange, purple, red - 1 scape",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "70",
+   "title": "Hemerocallis (day lily) bi-color or blended color - 1 scape",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "71",
+   "title": "Hosta - Miniature/small: leaf size limit/width: under 3 inches - 1 leaf",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "72",
+   "title": "Hosta - Medium: leaf size limit/width: 3 to 5 inches - 1 leaf",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "73",
+   "title": "Hosta - Large: leaf size limit/width: 5 to 9 inches - 1 leaf",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "74",
+   "title": "Hosta - Giant: leaf size width: over 9 inches - 1 leaf",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "75",
+   "title": "Hydrangea - any variety - 1 bloom",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "76",
+   "title": "Leucanthemum (Shasta Daisy/any variety) - 1 bloom",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "77",
+   "title": "Ornamental Grass - any one variety, size limit 36 inches tall - 3 stems",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "78",
+   "title": "Phlox any color - 1 spray",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "79",
+   "title": "Rudbeckia - Variety must be named - 1 bloom",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "80",
+   "title": "Yarrow - 1 bloom",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "81",
+   "title": "Any perennial not listed - 1 round form bloom",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "82",
+   "title": "Any perennial not listed - 1 spike or spray",
+   "sec": "s1q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "83",
+   "title": "White - 1 spike",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "84",
+   "title": "Yellow or cream - 1 spike",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "85",
+   "title": "Orange or salmon - 1 spike",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "86",
+   "title": "Pink - 1 spike",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "87",
+   "title": "Red or scarlet - 1 spike",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "88",
+   "title": "Purple, violet or lavender - 1 spike",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "89",
+   "title": "Any color not in above classes - 1 spike",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "90",
+   "title": "Pineapple lily - 1 spike",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "91",
+   "title": "Tuberous or non-stop begonia flower (must include leaf) No wax begonias) - 1 bloom",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "92",
+   "title": "Liatris - 1 spike",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "93",
+   "title": "Canna - any color, may have leaf although not necessary - 1 stem",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "94",
+   "title": "Any other tender bulb or tuber not listed (elephant ear, calla, etc.) - 1 bloom or 1 stem",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "95",
+   "title": "Dahlia - solid color (over 6 inches in diameter) - 1 bloom",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "96",
+   "title": "Dahlia - bi-color or blend (over 6 inches in diameter) - 1 bloom",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "97",
+   "title": "Dahlia - solid color (4 to 6 inches in diameter) - 1 bloom",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "98",
+   "title": "Dahlia - bi-color or blend (4 inches to 6 inches diameter) - 1 bloom",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "99",
+   "title": "Dahlia - miniature (over 2 inches/under 4 inches diameter) - 1 bloom",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "100",
+   "title": "Dahlia - any other variety - 1 bloom",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "101a",
+   "title": "Plant(s) in a unique container up to 12 inches. Plant(s) may be foliage, flowering or combination.",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "102a",
+   "title": "Patio Container - Include flowering plants Pot limit 12\".",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "103a",
+   "title": "Begonia - grower's choice. Variety name must be on the entry tag. One plant.",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "104a",
+   "title": "Succulent - Any one variety",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "105a",
+   "title": "Impatiens - grower's choice. Variety name must be on the entry tag. One plant.",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "106a",
+   "title": "Vine - any one variety - grower's choice, must include a variety name on the entry tag. One plant.",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "107a",
+   "title": "Coleus - any one variety, must include a variety name on the entry tag. One plant.",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "108a",
+   "title": "Flowering plant - any one plant not listed above, not in a hanging basket",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c39",
+   "code": "109a",
+   "title": "Foliage plant - any one plant not listed above, not in a hanging basket",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "110a",
+   "title": "Miniature Garden - minimum of three plants; accessories may be included in this small garden scene. Container less than 18\".",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "111a",
+   "title": "Hanging Basket - Grower's choice. More than one type of plant. The diameter limit is 16 inches.",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "112a",
+   "title": "Beginning Designers: Painter Georgia O'Keeffe \"Red Hills\" Design using red flowers",
+   "sec": "s3c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "113a",
+   "title": "Beginning Designers: American Indian Art - Design in a basket",
+   "sec": "s3c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "114a",
+   "title": "Traditional: Theater Art - Design incorporating a mask",
+   "sec": "s3c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "115a",
+   "title": "Traditional: Ansel Adams, Photographer in black & white - Design with white flowers in a black container",
+   "sec": "s3c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "116a",
+   "title": "Painter Salvador Dali - Creative Abstract design",
+   "sec": "s3h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "117a",
+   "title": "Sculpture Art - Creative tubular design",
+   "sec": "s3h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "118a",
+   "title": "Art miniatures - Interpretive",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "119a",
+   "title": "Photography - Design including a miniature frame",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "120a",
+   "title": "Painter Andy Warhol - \"Campbell Soup\" Design in a Campbell soup can",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "121a",
+   "title": "Floral Designs - An English Victorian design with dark, rich colored flowers in an ornate container",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "122a",
+   "title": "Petunia - any variety - 1 bloom",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3s",
+   "code": "123a",
+   "title": "Marigold - small variety, under 2 inches - 1 spray",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3t",
+   "code": "124a",
+   "title": "Marigold - large variety - 1 bloom",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3u",
+   "code": "125a",
+   "title": "Gladiolus - 1 spike",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3v",
+   "code": "126a",
+   "title": "Zinnia - any large variety - 1 bloom",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3w",
+   "code": "127a",
+   "title": "Sunflower - up to 10 inches in diameter - 1 bloom",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3x",
+   "code": "128a",
+   "title": "Any annual not listed - 1 bloom, spike or spray",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3y",
+   "code": "129a",
+   "title": "Foliage plant - any one variety - container size limit 12 in.",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3z",
+   "code": "130a",
+   "title": "Flowering container - may have one or more plants - container size limit 12 in.",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c41",
+   "code": "131a",
+   "title": "Up to 10 years: Art - Design including crayons",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c42",
+   "code": "132a",
+   "title": "Up to 10 years: Painting - Design including a paint brush or brushes",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c43",
+   "code": "133a",
+   "title": "11 through 17 years: Many Colors - Design including 3 or more colors",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c44",
+   "code": "134a",
+   "title": "11 through 17 years: Art Sculpture - Design including clay either as an accessory in the design or as a container",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c46",
+   "code": "135a",
+   "title": "Folding Niche: OpArt - Abstract kinetic design",
+   "sec": "s45",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c47",
+   "code": "136a",
+   "title": "Wall Niche: de Vinci - Painter \"Last Supper\" Design in a Goblet",
+   "sec": "s45",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c48",
+   "code": "137a",
+   "title": "Tables: van Gogh - Painter - \"Starry Night\" Formal Table. Setting for 6.",
+   "sec": "s45",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 152,
+ "preset": {
+  "id": "wood-county-flower-first-2026",
+  "year": 2026,
+  "scope": "2026 Flower Show (Dept. 16), FIRST SHOW: Division A Horticulture 1-100, House and Patio Plants 101a-111a, Division B Artistic Design 112-121, Division C Junior 122-134, Division D Featured Classes 135-137; not the Educational Exhibit (138) or the Patriotic special contest (139)",
+  "src": [
+   "https://www.woodcounty-fair.com/_files/ugd/da57ad_eb16eac7be43439ab2b7177e19253eef.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss2-ss373",
+  "utc": "2026-12-24T10:22Z"
+ }
+}

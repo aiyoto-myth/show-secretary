@@ -1,0 +1,1338 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Usk Show Horticultural & Homecraft Section",
+  "date": "2026-09-12",
+  "cur": "GBP",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 500,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 300,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 200,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Horticultural Section – Open",
+   "money": null
+  },
+  {
+   "id": "s4",
+   "code": "",
+   "name": "Children's Classes – for children under 12 years",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "sb",
+   "code": "",
+   "name": "Fun Classes",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "sg",
+   "code": "",
+   "name": "Vegetables – Open",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s1k",
+   "code": "",
+   "name": "Novelty Classes (1st place only)",
+   "money": [
+    500,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "s1r",
+   "code": "",
+   "name": "Fruit – Open",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s27",
+   "code": "",
+   "name": "Flowers – Open",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s30",
+   "code": "",
+   "name": "Show Dahlias",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s3b",
+   "code": "",
+   "name": "Garden Dahlias",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s3g",
+   "code": "",
+   "name": "Honey",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "BEST COMMERCIAL STAND. To be artistically arranged for general effect at the discretion of the Exhibitor. Display not exceeding 4m long x 2m wide.",
+   "sec": "s2",
+   "money": [
+    4500,
+    3500,
+    2500
+   ],
+   "fee": 2000,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "2",
+   "title": "A DRAWING OF A FLOWER no bigger than A4",
+   "sec": "s4",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6",
+   "code": "3",
+   "title": "A VEGETABLE COLLECTION displayed in a box, trug or similar. Approx size 0.5 m2 at least 3 different types of vegetables.",
+   "sec": "s4",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c7",
+   "code": "4",
+   "title": "A SINGLE FLOWER FLOATING IN AN ECO FRIENDLY CONTAINER No plastic.",
+   "sec": "s4",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c8",
+   "code": "5",
+   "title": "AN ARRANGEMENT OF GARDEN FLOWERS Any container. Width and Depth of arrangement NOT to exceed 30cm.",
+   "sec": "s4",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c9",
+   "code": "6",
+   "title": "A COLLECTION OF ‘BEE FRIENDLY FLOWERS’ displayed in a jam jar.",
+   "sec": "s4",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ca",
+   "code": "7",
+   "title": "DESIGN YOUR OWN GARDEN IN A SEED TRAY No plastic additions",
+   "sec": "s4",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cc",
+   "code": "8",
+   "title": "A COLLECTION OF MULTI-COLOURED TOMATOES",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "9",
+   "title": "A COLLECTION OF DECORATIVE PEPPERS AND CHILLIES",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "10",
+   "title": "‘HEINZ 57’ – a collection of different members of the pea and bean family.",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "11",
+   "title": "‘DISASTER ZONE’ – mis-shapes, unexpected produce.",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "12",
+   "title": "NOVICE CLASS: A COLLECTION OF VEGETABLES (3 distinct types; 3 specimens of each)",
+   "sec": "sg",
+   "money": [
+    1000,
+    800,
+    600
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "13",
+   "title": "A Collection of Vegetables. Five Distinct kinds. (Minimum 3 Specimens of each.)",
+   "sec": "sg",
+   "money": [
+    1000,
+    800,
+    600
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "14",
+   "title": "POTATOES – 3 White",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "15",
+   "title": "POTATOES – 3 Partly Coloured",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "16",
+   "title": "POTATOES – 3 Fully Coloured",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "17",
+   "title": "POTATOES – 3 Salad",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "18",
+   "title": "BEANS – 7 Runner",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "19",
+   "title": "BEANS – 7 French or Climbing French",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "20",
+   "title": "PARSNIPS – 3 [Tops trimmed]",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "21",
+   "title": "CARROTS – 3 Long [Tops trimmed]",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "22",
+   "title": "CARROTS – 3 Other than Long [Tops trimmed]",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "23",
+   "title": "CAULIFLOWER – 2 Leaves not trimmed",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "24",
+   "title": "LEEKS – 3 Blanched & Intermediate",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "25",
+   "title": "ONIONS – 3 Grown from seed",
+   "sec": "sg",
+   "money": [
+    1000,
+    800,
+    600
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "26",
+   "title": "ONIONS – 3 Grown from sets [Trimmed]",
+   "sec": "sg",
+   "money": [
+    1000,
+    800,
+    600
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "27",
+   "title": "ONIONS – 10 [Total weight not to exceed 2kg]",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "28",
+   "title": "ONIONS – 3 shown as grown, not dressed",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "29",
+   "title": "SHALLOTS – 10 Pickling [not to exceed 30mm diameter]",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "30",
+   "title": "SHALLOTS – 10 Exhibition – Large",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "31",
+   "title": "GARLIC – 2 shown as grown, not dressed",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "32",
+   "title": "GARLIC - 2 dressed",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "33",
+   "title": "BEETROOT – 3 Globe [Tops Trimmed]",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "34",
+   "title": "SWEETCORN – 2 A matching pair, outer leaves retained",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "35",
+   "title": "TOMATOES – 5 Plum",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "36",
+   "title": "TOMATOES – 5 Cherry [e.g. Gardeners’ Delight]",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "37",
+   "title": "TOMATOES – On Vine, Single Truss, Any Cultivar",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "38",
+   "title": "TOMATOES – 3 Other kind",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "39",
+   "title": "AUBERGINES – 2",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "40",
+   "title": "CABBAGE – 2 Round head with roots trimmed",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "41",
+   "title": "CABBAGE – 2 Pointed head with roots trimmed",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "42",
+   "title": "MARROWS – 2 A matching pair",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "43",
+   "title": "COURGETTES – 2 A matching pair, plus flowers, if possible",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "44",
+   "title": "SQUASHES/PUMPKINS – 2 A matching pair",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "45",
+   "title": "PEAS – 5 Pods",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "46",
+   "title": "MANGETOUT/SUGAR SNAPS – 5 Pods",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "47",
+   "title": "CUCUMBERS – 2 Glasshouse or Frame",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "48",
+   "title": "LETTUCE – 2 plus roots",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "49",
+   "title": "ANY OTHER KIND OF VEGETABLE NOT LISTED ABOVE – 2 Specimens",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "50",
+   "title": "COLLECTION OF HERBS – 6 bunches maximum. One kind per bunch, not just culinary types.",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "51",
+   "title": "HEAVIEST MARROW",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "52",
+   "title": "HEAVIEST PUMPKIN",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "53",
+   "title": "LONGEST BEAN",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "54",
+   "title": "HEAVIEST POTATO",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "55",
+   "title": "HEAVIEST APPLE",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "56",
+   "title": "HEAVIEST TOMATO",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "57",
+   "title": "CULINARY APPLES – 5 specimens",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "58",
+   "title": "DESSERT APPLES – 5 specimens",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "59",
+   "title": "COLLECTION OF CULINARY APPLES – 3 Varieties. 3 of each kind",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "60",
+   "title": "COLLECTION OF DESSERT APPLES – 3 Varieties. 3 of each kind",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "61",
+   "title": "CIDER APPLES – 5 specimens",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "62",
+   "title": "PEARS – 5 specimens",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "63",
+   "title": "PERRY PEARS – 5 specimens",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "64",
+   "title": "PLUMS – 5 specimens",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "65",
+   "title": "DAMSONS – 12 specimens",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "66",
+   "title": "FIGS – 5 specimens",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "67",
+   "title": "GRAPES – 1 bunch",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "68",
+   "title": "RASPBERRIES (SUMMER OR AUTUMN) – 7 specimens on a plate, plus plugs",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "69",
+   "title": "SOFT FRUIT DISH - 7 specimens one kind displayed on a dish of no more than 200mm diameter",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "70",
+   "title": "QUINCES - 3 specimens",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "71",
+   "title": "DISH OF ONE KIND OF FRUIT NOT LISTED ABOVE – 3 specimens",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "72",
+   "title": "COLLECTION OF CUT BLOOMS. These may be Annuals, Biennials or Perennials. 3 Vases of Distinct Kinds",
+   "sec": "s27",
+   "money": [
+    1000,
+    800,
+    600
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "73",
+   "title": "CHRYSANTEMUMS - 1 vase any variety or varieties. 7 Blooms",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "74",
+   "title": "ROSES – 3 Stems. CLUSTER FLOWERED / FLORIBUNDA. Any variety or varieties.",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "75",
+   "title": "ROSES – 9-15 Stems, Mixed types. Displayed for effect",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "76",
+   "title": "GLADIOLI – 3 Spikes",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "77",
+   "title": "ASTERS – 5 Stems – SINGLE",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "78",
+   "title": "ASTERS – 5 Stems – DOUBLE",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "79",
+   "title": "ANNUALS – 5 Blooms – Other than ASTERS",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "80",
+   "title": "SWEET PEAS – 5 Spikes",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "81",
+   "title": "ZINNIAS – 5 Blooms",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "82",
+   "title": "PENSTEMONS – 5 Stems mixed or single varieties",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "83",
+   "title": "MIXED HERBACEOUS PERENNIAL FLOWERS – Any Container",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "84",
+   "title": "MIXED ANNUAL FLOWERS – Any Container",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "85",
+   "title": "MIXED SHRUBS – Any Container",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "86",
+   "title": "MIXED FOLIAGE – Annual, Biennial or Perennial foliage. Any container. No flowers",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "87",
+   "title": "HYDRANGEA – 3 stems, any variety, can be mixed varieties",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "88",
+   "title": "HOUSE PLANT Floral Streptocarpus. Pot up to 200mm/8”",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "89",
+   "title": "HOUSE PLANT Floral Orchid. Pot up to 200mm/8”",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "90",
+   "title": "HOUSE PLANT Floral Orchid. Pot over 200mm/8”",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "91",
+   "title": "HOUSE PLANT Floral Other than the above. Pot up to 200mm/8”",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "92",
+   "title": "HOUSE PLANT Floral Other than the above. Pot over 200mm/8”",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "93",
+   "title": "HOUSE PLANT Foliage Pot up to 200mm/8”",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "94",
+   "title": "HOUSE PLANT Foliage Pot over 200mm/8”",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "95",
+   "title": "FUCHSIA. Specimen Pot up to 200mm/8”",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "96",
+   "title": "FUCHSIA. Specimen Pot over 200mm/8”",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "97",
+   "title": "CACTUS. Specimen Pot up to 200mm/8”",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "98",
+   "title": "SUCCULENT. Specimen Pot up to 200mm/8”",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "99",
+   "title": "A BONSAI. Dish no bigger than 30 cm x 30cm / 1ft x 1ft",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "100",
+   "title": "CHAMPIONSHIP CLASS. 3 vases, 1 variety per vase, 3 blooms per vase",
+   "sec": "s30",
+   "money": [
+    1000,
+    800,
+    600
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "101",
+   "title": "A CONTAINER OF DAHLIAS. Arranged for effect. Maximum of 15 blooms",
+   "sec": "s30",
+   "money": [
+    1000,
+    800,
+    600
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "102",
+   "title": "3 GIANT OR LARGE DECORATIVE OR CACTUS",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "103",
+   "title": "3 MEDIUM",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "104",
+   "title": "3 SMALL CACTUS &/OR SEMI-CACTUS",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "105",
+   "title": "3 SMALL DECORATIVES",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "106",
+   "title": "MINIATURE. Any type or variety. 5 blooms",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "107",
+   "title": "POM POM. Any type or variety. 5 blooms",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c39",
+   "code": "108",
+   "title": "WATER LILY. 3 blooms",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "109",
+   "title": "COLLARETS. 3 blooms",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "110",
+   "title": "A CONTAINER OF DAHLIAS. Maximum 12 blooms. Any variety or varieties to be arranged for effect. Only Dahlia foliage to be used",
+   "sec": "s3b",
+   "money": [
+    1000,
+    800,
+    600
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "111",
+   "title": "A BOUQUET OF DAHLIAS. Maximum 12 blooms, Any type and foliage can be used.",
+   "sec": "s3b",
+   "money": [
+    1000,
+    800,
+    600
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "112",
+   "title": "3 VASES OF GARDEN DAHLIAS. 3 blooms per vase, 1 variety per vase. Any type.",
+   "sec": "s3b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "113",
+   "title": "A VASE OF MIXED DAHLIAS. 5 blooms",
+   "sec": "s3b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "114",
+   "title": "Clear Light Honey. 2 x 1lb/454g jars",
+   "sec": "s3g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "115",
+   "title": "Clear Medium or dark Honey. 2 x 1lb/454g jars",
+   "sec": "s3g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "116",
+   "title": "Naturally set or creamed Honey. 2 x 1lb/454g jars",
+   "sec": "s3g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "117",
+   "title": "Any item of home made beekeeping equipment, not commercially available",
+   "sec": "s3g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "118",
+   "title": "One comb of honey suitable for extraction (frame of any size)",
+   "sec": "s3g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "119",
+   "title": "1 cake of beeswax 400gm - 500gm, not less than 25mm. thick",
+   "sec": "s3g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "120",
+   "title": "A matched pair of any other beeswax exhibit",
+   "sec": "s3g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "121",
+   "title": "A section of cut comb minimum 8oz",
+   "sec": "s3g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "122",
+   "title": "Honey Cake (see recipe attached)",
+   "sec": "s3g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "123",
+   "title": "8 pieces of Honey Fudge, presented in a small dish (see recipe attached)",
+   "sec": "s3g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "124",
+   "title": "A bottle of Mead (any type)",
+   "sec": "s3g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "125",
+   "title": "Any photograph related to beekeeping",
+   "sec": "s3g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 136,
+ "preset": {
+  "id": "usk-horticulture-2026",
+  "year": 2026,
+  "scope": "Whole 2026 Horticultural & Homecraft schedule: classes 1-125 (commercial stand, children, fun, vegetables, novelty, fruit, flowers and pot plants, dahlias, honey); livestock and equine schedules not included",
+  "src": [
+   "https://www.uskshow.co.uk/wp-content/uploads/2026/05/Usk-Horti-Schedule-2026.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss2-ss242",
+  "utc": "2026-12-24T10:26Z"
+ }
+}

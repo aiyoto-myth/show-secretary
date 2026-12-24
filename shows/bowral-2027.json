@@ -1,0 +1,1523 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Bowral Show",
+  "date": "2027-01-09",
+  "cur": "AUD",
+  "fee": 200,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Photography - Colour",
+   "money": null
+  },
+  {
+   "id": "s9",
+   "code": "",
+   "name": "Photography - Black and White",
+   "money": null
+  },
+  {
+   "id": "sg",
+   "code": "",
+   "name": "Photography - AgShows NSW Photography Competition (18 years and over)",
+   "money": null
+  },
+  {
+   "id": "sk",
+   "code": "",
+   "name": "Photography - Junior Section (16 years and under)",
+   "money": null
+  },
+  {
+   "id": "sn",
+   "code": "",
+   "name": "Needlework",
+   "money": null
+  },
+  {
+   "id": "sy",
+   "code": "",
+   "name": "Needlework - Junior classes (16 years and under)",
+   "money": null
+  },
+  {
+   "id": "s11",
+   "code": "",
+   "name": "Patchwork and Quilting",
+   "money": null
+  },
+  {
+   "id": "s16",
+   "code": "",
+   "name": "Craft",
+   "money": null
+  },
+  {
+   "id": "s1f",
+   "code": "",
+   "name": "Craft - Special Classes",
+   "money": null
+  },
+  {
+   "id": "s1i",
+   "code": "",
+   "name": "Crochet",
+   "money": null
+  },
+  {
+   "id": "s1t",
+   "code": "",
+   "name": "Knitting",
+   "money": null
+  },
+  {
+   "id": "s25",
+   "code": "",
+   "name": "Felting",
+   "money": null
+  },
+  {
+   "id": "s29",
+   "code": "",
+   "name": "Spinning",
+   "money": null
+  },
+  {
+   "id": "s2j",
+   "code": "",
+   "name": "Weaving",
+   "money": null
+  },
+  {
+   "id": "s2q",
+   "code": "",
+   "name": "Special Classes (knitting, crocheting, felting, spinning or weaving)",
+   "money": null
+  },
+  {
+   "id": "s2v",
+   "code": "",
+   "name": "Crochet, Knitting, Felting, Weaving - Junior Classes (16 years and under)",
+   "money": null
+  },
+  {
+   "id": "s30",
+   "code": "",
+   "name": "Cookery",
+   "money": null
+  },
+  {
+   "id": "s39",
+   "code": "",
+   "name": "Junior Cookery - 16 years and under",
+   "money": null
+  },
+  {
+   "id": "s3e",
+   "code": "",
+   "name": "Junior Cookery - 12 years and under",
+   "money": null
+  },
+  {
+   "id": "s3k",
+   "code": "",
+   "name": "Preserves",
+   "money": null
+  },
+  {
+   "id": "s40",
+   "code": "",
+   "name": "Preserves - Junior Classes (16 years and under)",
+   "money": null
+  },
+  {
+   "id": "s44",
+   "code": "",
+   "name": "Junior Art - Painting (16 years and under)",
+   "money": null
+  },
+  {
+   "id": "s46",
+   "code": "",
+   "name": "Junior Art - Painting, any subject, any medium (12 years and under)",
+   "money": null
+  },
+  {
+   "id": "s4c",
+   "code": "",
+   "name": "Junior Art - Drawing (16 years and under)",
+   "money": null
+  },
+  {
+   "id": "s4e",
+   "code": "",
+   "name": "Junior Art - Drawing, any subject (12 years and under)",
+   "money": null
+  },
+  {
+   "id": "s4k",
+   "code": "",
+   "name": "Junior Craft (16 years and under)",
+   "money": null
+  },
+  {
+   "id": "s4m",
+   "code": "",
+   "name": "Junior Craft - Craft by a Child up to Year 3",
+   "money": null
+  },
+  {
+   "id": "s4p",
+   "code": "",
+   "name": "Junior Craft - Craft by a Child in Years 4, 5 or 6",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "PH1",
+   "title": "Human Study",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "PH2",
+   "title": "Flora",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "PH3",
+   "title": "Fauna/Animal",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "PH4",
+   "title": "Land/Seascape",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "PH5",
+   "title": "Manmade Environment",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "PH6",
+   "title": "Any other subject",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "PH7",
+   "title": "Human Study",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "PH8",
+   "title": "Flora",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "PH9",
+   "title": "Fauna/Animal",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "PH10",
+   "title": "Land/Seascape",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "PH11",
+   "title": "Manmade Environment",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "PH12",
+   "title": "Any other subject",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "PH13",
+   "title": "People of the Show - images capturing the people, personalities and community spirit of agricultural shows",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "PH14",
+   "title": "Agriculture in Action - images showcasing agriculture, livestock, rural life, farming activities or agricultural practices",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "PH15",
+   "title": "Show Spirit - images reflecting the atmosphere, excitement and traditions of agricultural shows",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "PJ1",
+   "title": "Colour",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cm",
+   "code": "PJ2",
+   "title": "Black and white",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "co",
+   "code": "NW1",
+   "title": "Unmounted cross stitch",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "NW2",
+   "title": "Mounted cross stitch",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "NW3",
+   "title": "Unmounted tapestry",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "NW4",
+   "title": "Mounted tapestry",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "NW5",
+   "title": "Wool embroidery",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "NW6",
+   "title": "Embroidery including at least 6 stitches",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "NW7",
+   "title": "Creative needlework - own design",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "NW8",
+   "title": "Smocked garment",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "NW9",
+   "title": "Any article of smocking e.g. bag, cushion, table runner",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "NW10",
+   "title": "Any embroidery (not otherwise specified)",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "NJ1",
+   "title": "Any item of embroidery handmade - e.g. cross stitch, long stitch, wool on hessian",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c10",
+   "code": "NJ2",
+   "title": "Any item machine stitched",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c12",
+   "code": "PQ1",
+   "title": "Quilting - hand quilted and hand embroidered",
+   "sec": "s11",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "PQ2",
+   "title": "Quilting - hand or machine pieced with applique",
+   "sec": "s11",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "PQ3",
+   "title": "Quilting - machine pieced and machine quilted",
+   "sec": "s11",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "PQ4",
+   "title": "Ag Shows NSW Quilted Patchwork Competition",
+   "sec": "s11",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "CR1",
+   "title": "Any crafted item of woodwork",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "CR2",
+   "title": "Any crafted item - could be leatherwork, jewellery, pottery",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "CR3",
+   "title": "A model made from a kit (senior or junior)",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "CR4",
+   "title": "A wearable garment or article of needlework made by the exhibitor",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "CR5",
+   "title": "3D printed model",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "CR6",
+   "title": "Any garment or item of eco dyeing (state vegetation used)",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "CR7",
+   "title": "Porcelain doll",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "CR8",
+   "title": "Any item of craft not otherwise specified",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "SC1",
+   "title": "Any item featuring RECYCLED equine paraphernalia - could include horse hair, horse shoes, leather, cloth etc. Maximum 1m x 1m",
+   "sec": "s1f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "SC2",
+   "title": "Any wearable garment/article of needlework designed & executed using repurposed or recycled material",
+   "sec": "s1f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "CC1",
+   "title": "Any article of crochet",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "CC2",
+   "title": "Crocheted lace shawl using fine yarn - 2ply or 4 ply",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "CC3",
+   "title": "Crocheted rectangular scarf in any ply",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "CC4",
+   "title": "Crocheted accessory e.g shawl",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "CC5",
+   "title": "Any garment suitable for a baby under 12 months",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "CC6",
+   "title": "Any garment suitable for a child 12 months to 8 years",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "CC7",
+   "title": "Any garment suitable for an adult",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "CC8",
+   "title": "Crocheted toy",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "CC9",
+   "title": "Crocheted rug",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "CC10",
+   "title": "Any item of crochet not otherwise specified",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "KN1",
+   "title": "Knitted shawl",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "KN2",
+   "title": "Knitted lace shawl - 2ply or 4 ply",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "KN3",
+   "title": "Knitted rectangular scarf",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "KN4",
+   "title": "Knitted accessory",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "KN5",
+   "title": "Any garment for a baby under 12 months",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "KN6",
+   "title": "Any garment suitable for a child 12 months to 8 years",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "KN7",
+   "title": "Any garment suitable for an adult",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "KN8",
+   "title": "Knitted toy",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "KN9",
+   "title": "Knitted rug",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "KN10",
+   "title": "Knitted accessory",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "KN11",
+   "title": "Any article of knitting not specified above",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "FE1",
+   "title": "Hand felted garment/wrap",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "FE2",
+   "title": "Hand felted accessory",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "FE3",
+   "title": "Hand felted non wearable article",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "SP1",
+   "title": "Any article/garment created from hand spun minimum 80% wool fibre",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "SP2",
+   "title": "Any article or garment hand spun from any fibre or combination of fibres (state fibres used)",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "SP3",
+   "title": "Hand spun skein minimum 50 grams, 8 ply equivalent or greater",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "SP4",
+   "title": "Hand spun skein 4 ply equivalent or less, minimum 25 grams",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "SP5",
+   "title": "Hand spun skein dyed with natural materials - state material and mordant used",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "SP6",
+   "title": "Hand spun skein minimum 50 grams using a combination blend of fibres",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "SP7",
+   "title": "Hand spun skein using raw fleece washed and combed by exhibitor",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "SP8",
+   "title": "Hand spun skein from raw, coloured fleece washed and combed by exhibitor",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "SP10",
+   "title": "Art Yarn - minimum 50grams hand spun skein using any blend of fibres",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "WV1",
+   "title": "Hand woven garment or wrap using commercial yarn",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "WV2",
+   "title": "Hand woven article containing 50% or more hand spun yarn",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "WV3",
+   "title": "Hand woven garment/article woven from 100% wool",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "WV4",
+   "title": "Hand woven garment/article woven from other fibres",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "WV5",
+   "title": "Hand woven rug or wall hanging",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "WV6",
+   "title": "Garment/article woven on an inkle loom or card weaving",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "SF1",
+   "title": "Any garment/article of wearable art designed and executed by the exhibitor",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "SF2",
+   "title": "Any garment/article which is created from a combination of two or more of the ABOVE CRAFTS",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "SF3",
+   "title": "Any wearable garment/article of using any fibre designed & executed using repurposed or recycled material",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "SF4",
+   "title": "A WILD beanie made from any fibre and any design",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "FJ1",
+   "title": "Any item of crochet",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2x",
+   "code": "FJ2",
+   "title": "Any item of knitting",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2y",
+   "code": "FJ3",
+   "title": "Any item of felting",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2z",
+   "code": "FJ4",
+   "title": "Any Item of weaving",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c31",
+   "code": "CK1",
+   "title": "The Bowral Branch of the CWA - Rich Fruit Cake Competition",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "CK2",
+   "title": "Sultana Cake - 20cm or 8\" tin",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "CK3",
+   "title": "Carrot Cake - Iced with Cream Cheese Filling",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "CK4",
+   "title": "Chocolate Cake - Iced",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "CK5",
+   "title": "Plate of 6 Muffins - any flavor - uniced - may be in papers",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "CK6",
+   "title": "Plate of 6 Scones - may contain dates or cheese",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "CK7",
+   "title": "Plate of 4 decorated cupcakes",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "CK8",
+   "title": "Something special - any item of cookery not otherwise specified",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "JC1",
+   "title": "Plate of 4 homemade biscuits",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3b",
+   "code": "JC2",
+   "title": "Plate of 4 decorated cupcakes",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3c",
+   "code": "JC3",
+   "title": "One fancy decorated iced cake - iced 20cms/ 8\" tin",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3d",
+   "code": "JC4",
+   "title": "Item of Cookery - not otherwise specified",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3f",
+   "code": "JC5",
+   "title": "Plate of 4 homemade biscuits",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3g",
+   "code": "JC6",
+   "title": "Plate of 4 decorated arrowroot biscuits",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3h",
+   "code": "JC7",
+   "title": "Plate of 4 decorated cupcakes",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3i",
+   "code": "JC8",
+   "title": "One fancy decorated iced cake - 20cms/8\" tin",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3j",
+   "code": "JC9",
+   "title": "Item of Cookery - not otherwise specified",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3l",
+   "code": "PR1",
+   "title": "Plum Jam",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "PR2",
+   "title": "Stone Fruit Jam - any other variety, please name",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "PR3",
+   "title": "Strawberry Jam",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "PR4",
+   "title": "Raspberry Jam",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "PR5",
+   "title": "Berry Jam - any other variety, please name",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "PR6",
+   "title": "Marmalade - any variety, please name",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "PR7",
+   "title": "Sweet Jelly - any variety, please name",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "PR8",
+   "title": "Savoury Jelly - any variety, please name",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "PR9",
+   "title": "Honey",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "PR10",
+   "title": "Curd - any variety, please name",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3v",
+   "code": "PR11",
+   "title": "Chutney - any variety, please name",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3w",
+   "code": "PR12",
+   "title": "Pickles - any variety, please name",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3x",
+   "code": "PR13",
+   "title": "Relish - any variety, please name",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "PR14",
+   "title": "Sauce - any variety, please name (may be presented in sauce bottle)",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3z",
+   "code": "PR15",
+   "title": "Any other pantry item - please name",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c41",
+   "code": "JP1",
+   "title": "Any Sweet Jam - any variety, please name",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c42",
+   "code": "JP2",
+   "title": "Any Savoury Preserve - any variety, please name",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c43",
+   "code": "JP3",
+   "title": "Any other pantry item - please name",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c45",
+   "code": "JA1",
+   "title": "Painting - any subject any medium",
+   "sec": "s44",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c47",
+   "code": "JA2",
+   "title": "By a child in Preschool",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c48",
+   "code": "JA3",
+   "title": "By a child in Kindergarten",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c49",
+   "code": "JA4",
+   "title": "By a child in Years 1 or 2",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4a",
+   "code": "JA5",
+   "title": "By a child in Years 3 or 4",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4b",
+   "code": "JA6",
+   "title": "By a child in Years 5 or 6",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4d",
+   "code": "JA7",
+   "title": "Drawing - any subject - may use Pencil, Charcoal, Crayon, Texta, Ink or similar",
+   "sec": "s4c",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4f",
+   "code": "JA8",
+   "title": "By a child in Pre School",
+   "sec": "s4e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4g",
+   "code": "JA9",
+   "title": "By a child in Kindergarten",
+   "sec": "s4e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4h",
+   "code": "JA10",
+   "title": "By a child in Years 1 or 2",
+   "sec": "s4e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4i",
+   "code": "JA11",
+   "title": "By a child in Years 3 or 4",
+   "sec": "s4e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4j",
+   "code": "JA12",
+   "title": "By a child in Years 5 or 6",
+   "sec": "s4e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4l",
+   "code": "JCR1",
+   "title": "Any Crafted Item or model - may be woodwork, metal work, sculpture, or technology inspired",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4n",
+   "code": "JCR2",
+   "title": "Best Lego, Duplo or similar model",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4o",
+   "code": "JCR3",
+   "title": "Best Original Handmade article",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4q",
+   "code": "JCR4",
+   "title": "Best Lego, Connex or similar model",
+   "sec": "s4p",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4r",
+   "code": "JCR5",
+   "title": "Best Original Handmade article",
+   "sec": "s4p",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 171,
+ "preset": {
+  "id": "bowral-2027",
+  "year": 2027,
+  "scope": "Bowral Show Pavilion Schedule 2027 only (photography, needlework, patchwork & quilting, craft, crochet, knitting, felting, spinning, weaving, cookery, preserves, junior art and craft); the unnumbered Wool Article/Garment State Competition left out; horse, cattle, dog and other show events not included",
+  "src": [
+   "https://www.bowralshow.org/_files/ugd/fb2267_be3d245b7fd24f47b0c46a6968eafe2b.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ssb-0232",
+  "utc": "2026-12-24T10:25Z"
+ }
+}

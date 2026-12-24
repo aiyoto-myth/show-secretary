@@ -1,0 +1,1632 @@
+{
+ "v": 2,
+ "show": {
+  "name": "West End, Windlesham & District Agricultural & Horticultural Society Annual Show",
+  "date": "2026-09-12",
+  "cur": "GBP",
+  "fee": 20,
+  "juniorFee": 20,
+  "nonMemberFee": 50,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 400,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 250,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 150,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "4th",
+    "money": 0,
+    "pts": 0,
+    "off": false
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-09-05"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Floral Art Classes",
+   "money": null
+  },
+  {
+   "id": "sa",
+   "code": "",
+   "name": "Dahlia Classes",
+   "money": null
+  },
+  {
+   "id": "sn",
+   "code": "",
+   "name": "Special Dahlia Class (open to exhibitors not entering classes 10-21)",
+   "money": null
+  },
+  {
+   "id": "sq",
+   "code": "",
+   "name": "Flower Classes",
+   "money": null
+  },
+  {
+   "id": "s17",
+   "code": "",
+   "name": "Fruit Classes",
+   "money": null
+  },
+  {
+   "id": "s1d",
+   "code": "",
+   "name": "Vegetables",
+   "money": null
+  },
+  {
+   "id": "s26",
+   "code": "",
+   "name": "Wine, Gin, Beer & Cider (Homemade)",
+   "money": null
+  },
+  {
+   "id": "s2f",
+   "code": "",
+   "name": "Honey Section",
+   "money": null
+  },
+  {
+   "id": "s2m",
+   "code": "",
+   "name": "Preserves Classes",
+   "money": null
+  },
+  {
+   "id": "s2v",
+   "code": "",
+   "name": "Cookery Classes",
+   "money": null
+  },
+  {
+   "id": "s37",
+   "code": "",
+   "name": "Children Under 5 years",
+   "money": [
+    200,
+    150,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s3a",
+   "code": "",
+   "name": "Children 5 to 7 years",
+   "money": [
+    200,
+    150,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s3f",
+   "code": "",
+   "name": "Children 8 to 11 years",
+   "money": [
+    200,
+    150,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s3n",
+   "code": "",
+   "name": "Vegetable Class for Children 5-16 years",
+   "money": [
+    250,
+    200,
+    125,
+    75
+   ]
+  },
+  {
+   "id": "s3q",
+   "code": "",
+   "name": "Young People 12-16 years",
+   "money": [
+    250,
+    200,
+    125,
+    75
+   ]
+  },
+  {
+   "id": "s3w",
+   "code": "",
+   "name": "Eggs",
+   "money": null
+  },
+  {
+   "id": "s42",
+   "code": "",
+   "name": "Craft Classes",
+   "money": null
+  },
+  {
+   "id": "s4b",
+   "code": "",
+   "name": "Art Classes",
+   "money": null
+  },
+  {
+   "id": "s4q",
+   "code": "",
+   "name": "Fun Classes (open to all ages - no entry fee)",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "Masked Ball. An exhibit including fresh plant material. NPM Space 2ft/60cm wide, no height restriction",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "Kitchen Herb Harmony. An exhibit including fresh plant material. NPM Space 2ft/60cm wide, no height restriction",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "World Cup. An exhibit including fresh plant material. NPM Space 2ft/60cm wide, no height restriction",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "Monochromatic Magic. Artificial plant material allowed. NPM Space 2ft/60cm wide, no height restriction",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "5",
+   "title": "Foraged Find. An arrangement of foliage. Space 12”/30cm wide, no height restriction",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "6",
+   "title": "Welcome Home Posy - Novice Class (A table decoration novice class for anyone who has not previously won first prize in the floral art). NPM Space 18in/45cm wide",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "7",
+   "title": "Speed Floral Art. Arranged at the show 9-10am, start at 9:15am, must be finished by 10am. Using only materials provided by the society on the day. Bring own secateurs",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "10",
+   "title": "One bloom Large or Giant Decorative",
+   "sec": "sa",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "11",
+   "title": "One bloom Large or Giant Cactus or Semi-Cactus.",
+   "sec": "sa",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "12",
+   "title": "One vase, 3 blooms Medium Decorative, one or more varieties.",
+   "sec": "sa",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "13",
+   "title": "One vase, 3 blooms Medium Cactus and/or Semi-Cactus",
+   "sec": "sa",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "14",
+   "title": "One vase, 3 blooms Small Decorative",
+   "sec": "sa",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "15",
+   "title": "One vase, 3 blooms Small Cactus and/or Semi-Cactus",
+   "sec": "sa",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "16",
+   "title": "One vase, 3 blooms Fimbriated",
+   "sec": "sa",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "17",
+   "title": "One vase, 3 blooms Collerette",
+   "sec": "sa",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "18",
+   "title": "One vase, 5 blooms Pompon",
+   "sec": "sa",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "19",
+   "title": "One vase, 3 blooms Ball",
+   "sec": "sa",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "20",
+   "title": "One vase, 3 blooms, any other type, one or more varieties, including miniatures",
+   "sec": "sa",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "21",
+   "title": "Bowl of Dahlias, any type or varieties, arranged for frontal effect.",
+   "sec": "sa",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "22",
+   "title": "One single bloom, any type or variety",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "23",
+   "title": "One vase 3 blooms any type, 1 or more varieties",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "24",
+   "title": "One specimen, large-flowered rose - in a vase",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "25",
+   "title": "Vase of three stems Hybrid Tea roses, one or more varieties",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "26",
+   "title": "Three sprays of floribunda roses, one or more varieties",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "27",
+   "title": "Vase of seed bearing grasses any type maximum height 2ft",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "28",
+   "title": "Vase of 6 Cut Flowers of any one variety not in Schedule",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "29",
+   "title": "Container of Growing Herbs - not to exceed 18” in diameter - minimum of 3 different types",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "30",
+   "title": "Patio container - not to exceed 18”in diameter - min. 5 plant species",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "31",
+   "title": "Vase of mixed flowers, not to exceed 18” in width",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "32",
+   "title": "Foliage Plant in pot. Pot not to exceed 8” in diameter",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "33",
+   "title": "Pot Plant in flower - excluding fuchsias. Pot not to exceed 8” in diameter",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "34",
+   "title": "One specimen spike of Gladiolus",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "35",
+   "title": "A House plant - not specified in other classes. Pot not to exceed 12”diameter",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "36",
+   "title": "One Cactus",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "37",
+   "title": "One Succulent",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "38",
+   "title": "One Fuchsia - pot not to exceed 10” in diameter",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "39",
+   "title": "A Container of Mixed Foliage - not to exceed 18” in diameter",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "40",
+   "title": "Five Cooking Apples on a plate",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "41",
+   "title": "Five Dessert Apples on a plate",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "42",
+   "title": "Ten Raspberries on a plate",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "43",
+   "title": "Plate of any other Fruit not shown in Schedule - to be judged on quality and presentation - not according to RHS points system.",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "44",
+   "title": "Five Pears on a plate - one type only.",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "45",
+   "title": "Nine cherry type or small fruited Tomatoes up to 35mm diameter",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "46",
+   "title": "Five medium Tomatoes approx 60mm in diameter",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "47",
+   "title": "Three Beefsteak Tomatoes minimum 75mm diameter",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "48",
+   "title": "Truss of Tomatoes - to be judged on quality and presentation, not according to RHS points system.",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "49",
+   "title": "Five Shallots - same variety either large or small",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "50",
+   "title": "Four white Potatoes on a plate",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "51",
+   "title": "Four coloured Potatoes on a plate",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "52",
+   "title": "Five Onions (250g or under each)",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "53",
+   "title": "Five Red Onions",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "54",
+   "title": "Three Onions (over 250g each)",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "55",
+   "title": "Three Beetroots, any variety",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "56",
+   "title": "Two Cucumbers",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "57",
+   "title": "Three Carrots",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "58",
+   "title": "Two Parsnips",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "59",
+   "title": "Pair of Marrows, not over 38cm in length",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "60",
+   "title": "Three Courgettes, 10 - 20cm in length",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "61",
+   "title": "Heaviest Marrow/Courgette",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "62",
+   "title": "Heaviest Pumpkin",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "63",
+   "title": "Three Leeks, trimmed",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "64",
+   "title": "Five Runner Beans",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "65",
+   "title": "Five French/dwarf Beans",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "66",
+   "title": "Two Capsicums. (Includes Peppers and Chillies)",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "67",
+   "title": "Two Heads of Sweet Corn.",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "68",
+   "title": "Any other Vegetable not shown in Schedule - to be judged on quality and presentation not according to RHS points system, minimum of 2.",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "69",
+   "title": "Pair of Aubergines",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "70",
+   "title": "Basket of Garden Produce (Fruit/flowers/veg) judged on appearance.",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "71",
+   "title": "Novice Class - never to have won a 1st prize for a collection of vegetables at this show. 3 kinds of vegetable with 2 items of each kind.",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "72",
+   "title": "Collection of Vegetables, 4 kinds, numbers as in individual classes. To be staged in a tray not exceeding 2’ x 2’.",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "73",
+   "title": "White Wine, dry",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "74",
+   "title": "White Wine, sweet",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "75",
+   "title": "Rosé Wine",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "76",
+   "title": "Red Wine",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "77",
+   "title": "Bottle of Beer or Lager including Ginger Beer",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "78",
+   "title": "Bottle of Sloe Gin",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "79",
+   "title": "Bottle of any other Fruit Gin",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "80",
+   "title": "Any of the above - non alcoholic",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "81",
+   "title": "Cut comb. One container - weighing a minimum of 180g (6oz).",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "82",
+   "title": "Two matching jars of honey, naturally crystallised or soft set.",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "83",
+   "title": "Two matching jars of liquid honey, Light Run.",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "84",
+   "title": "Two matching jars of liquid honey, Medium or Dark Run.",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "85",
+   "title": "Glamorgan Honey Fruit Cake. (As per recipe in schedule)",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "86",
+   "title": "Novice Class - one jar as stated in classes 82, 83 & 84 never to have won a prize for honey.",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "87",
+   "title": "Jar of jelly, any variety of fruit",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "88",
+   "title": "Jar of plum jam",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "89",
+   "title": "Jar of marmalade - any variety",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "90",
+   "title": "Jar of lemon curd",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "91",
+   "title": "Jar of orange curd",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "92",
+   "title": "Jar of jam, any variety - other than those stated above.",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "93",
+   "title": "Jar of chutney, any variety (must be at least 3 months old)",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "94",
+   "title": "Jar of pickle, any variety (must be at least 2 months old)",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "95",
+   "title": "A ginger cake",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "96",
+   "title": "Six chocolate brownies",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "97",
+   "title": "Victoria jam sandwich no cream (weight of 3 eggs in flour, sugar and fat)",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "98",
+   "title": "Lemon drizzle cake",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "99",
+   "title": "Fruit cake: 12oz sultanas, 1 orange (peel & juice), 4oz caster sugar, 4oz butter, 2 eggs, 4oz plain flour, 2oz SR flour. 160◦c/140◦c fan/Gas 3. Bake for 1 ½ hrs (approx)",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "100",
+   "title": "Six flapjacks",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "101",
+   "title": "A gluten free cake",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "102",
+   "title": "Six shortbread pieces",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "103",
+   "title": "Six savoury scones",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "104",
+   "title": "A hand made loaf of bread",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "105",
+   "title": "Six sausage rolls made with shop bought puff pastry",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "117",
+   "title": "Face made from playdough (or similar)",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c39",
+   "code": "118",
+   "title": "Sticker mosaic",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3b",
+   "code": "120",
+   "title": "Creative picture - not digital",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3c",
+   "code": "121",
+   "title": "A picture made from items found in nature",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3d",
+   "code": "122",
+   "title": "A decorated stone",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3e",
+   "code": "123",
+   "title": "Two decorated biscuits - judged on decoration only",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3g",
+   "code": "126",
+   "title": "Creative painting",
+   "sec": "s3f",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3h",
+   "code": "127",
+   "title": "Six brownies - to be judged on taste",
+   "sec": "s3f",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3i",
+   "code": "128",
+   "title": "Three decorated biscuits - judged on decoration only",
+   "sec": "s3f",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3j",
+   "code": "129",
+   "title": "Piece of craft",
+   "sec": "s3f",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3k",
+   "code": "130",
+   "title": "A sketch or drawing in pen or pencil",
+   "sec": "s3f",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3l",
+   "code": "131",
+   "title": "An item made out of clay",
+   "sec": "s3f",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3m",
+   "code": "132",
+   "title": "A Lego model (not from a kit)",
+   "sec": "s3f",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3o",
+   "code": "134",
+   "title": "Two vegetables any variety",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3p",
+   "code": "135",
+   "title": "Six cherry type or small tomatoes up to 35mm diameter",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3r",
+   "code": "136",
+   "title": "Creative picture - any medium",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3s",
+   "code": "137",
+   "title": "A set of three photographs",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3t",
+   "code": "138",
+   "title": "Three energy balls - judged on taste",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3u",
+   "code": "139",
+   "title": "Four cookies - judged on taste",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3v",
+   "code": "140",
+   "title": "A piece of craft",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3x",
+   "code": "156",
+   "title": "Three large fowl (any colour).",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "157",
+   "title": "Three bantam (any colour).",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3z",
+   "code": "158",
+   "title": "One large fowl.",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c40",
+   "code": "159",
+   "title": "One bantam.",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c41",
+   "code": "160",
+   "title": "Best egg laid before close of judging",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c43",
+   "code": "161",
+   "title": "A piece of crochet",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c44",
+   "code": "162",
+   "title": "A piece of embroidery",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c45",
+   "code": "163",
+   "title": "An item - made from a kit (with instructions if possible)",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c46",
+   "code": "164",
+   "title": "Hand knitted article",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c47",
+   "code": "165",
+   "title": "Article suitable as a gift - textiles",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c48",
+   "code": "166",
+   "title": "Article suitable as a gift - any medium except textiles",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c49",
+   "code": "167",
+   "title": "Piece of craft - textiles",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4a",
+   "code": "168",
+   "title": "Piece of craft - any medium except textiles",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4c",
+   "code": "170",
+   "title": "Colour photograph - Celebration",
+   "sec": "s4b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4d",
+   "code": "171",
+   "title": "Colour photograph - Relaxing",
+   "sec": "s4b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4e",
+   "code": "172",
+   "title": "Black and white photograph - Storm",
+   "sec": "s4b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4f",
+   "code": "173",
+   "title": "Colour photograph - Street photography (Novice class open to anyone who has not previously won a 1st Prize in the photographic section at the show)",
+   "sec": "s4b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4g",
+   "code": "174",
+   "title": "Set of 3 black and white photographs - mounted - on the same theme",
+   "sec": "s4b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4h",
+   "code": "175",
+   "title": "Set of 3 colour photographs - mounted - on the same theme",
+   "sec": "s4b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4i",
+   "code": "176",
+   "title": "Macro photograph - colour or black and white",
+   "sec": "s4b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4j",
+   "code": "177",
+   "title": "Picture - watercolour / gouache",
+   "sec": "s4b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4k",
+   "code": "178",
+   "title": "Picture - pastels",
+   "sec": "s4b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4l",
+   "code": "179",
+   "title": "Picture - any medium, except water colour/photograph",
+   "sec": "s4b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4m",
+   "code": "180",
+   "title": "Line Drawing - pencil or pen only",
+   "sec": "s4b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4n",
+   "code": "181",
+   "title": "Collage",
+   "sec": "s4b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4o",
+   "code": "182",
+   "title": "Picture - any medium except photographs - Novice Class. (Entrants not to have won any art prize before.)",
+   "sec": "s4b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4p",
+   "code": "183",
+   "title": "A piece of sculpture",
+   "sec": "s4b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4r",
+   "code": "184",
+   "title": "A decorated bottle",
+   "sec": "s4q",
+   "money": [
+    250,
+    150,
+    0
+   ],
+   "fee": 0,
+   "junior": false
+  },
+  {
+   "id": "c4s",
+   "code": "185",
+   "title": "Sunflower competition - largest diameter seed-head",
+   "sec": "s4q",
+   "money": [
+    250,
+    0,
+    0
+   ],
+   "fee": 0,
+   "junior": false
+  },
+  {
+   "id": "c4t",
+   "code": "186",
+   "title": "Garden on a tray. Max 12” diameter",
+   "sec": "s4q",
+   "money": [
+    250,
+    0,
+    0
+   ],
+   "fee": 0,
+   "junior": false
+  },
+  {
+   "id": "c4u",
+   "code": "187",
+   "title": "Wonky Vegetable",
+   "sec": "s4q",
+   "money": [
+    100,
+    0,
+    0
+   ],
+   "fee": 0,
+   "junior": false
+  },
+  {
+   "id": "c4v",
+   "code": "188",
+   "title": "Beatrix Potter themed group collaboration",
+   "sec": "s4q",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": 0,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 175,
+ "preset": {
+  "id": "west-end-2026",
+  "year": 2026,
+  "scope": "2026 show schedule: Floral Art, Dahlias, Flowers, Fruit, Vegetables, Wine/Gin/Beer, Honey, Preserves, Cookery, Children's classes 117-140, Eggs, Craft, Art/Photography and Fun classes; not the WI Cup competition, poster painting (113-116), pets, live poultry, dog show or ploughing match",
+  "src": [
+   "https://www.wewdahs.org/s/Schedule-Ag-Hort-2026-Updated-280626.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss2-ss227",
+  "utc": "2026-12-24T10:26Z"
+ }
+}

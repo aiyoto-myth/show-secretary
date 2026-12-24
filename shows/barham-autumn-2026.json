@@ -1,0 +1,779 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Barham & District Horticultural Society Autumn Show",
+  "date": "2026-09-12",
+  "cur": "GBP",
+  "fee": 20,
+  "juniorFee": 0,
+  "nonMemberFee": 30,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 100,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 50,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 30,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-09-08"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "1. Flowers",
+   "money": null
+  },
+  {
+   "id": "sr",
+   "code": "",
+   "name": "2. Fruit",
+   "money": null
+  },
+  {
+   "id": "sx",
+   "code": "",
+   "name": "3. Vegetables",
+   "money": null
+  },
+  {
+   "id": "s1o",
+   "code": "",
+   "name": "6. Cookery (open to adults and children)",
+   "money": null
+  },
+  {
+   "id": "s1u",
+   "code": "",
+   "name": "7. Floral Art",
+   "money": null
+  },
+  {
+   "id": "s1z",
+   "code": "",
+   "name": "8. Photography",
+   "money": null
+  },
+  {
+   "id": "s21",
+   "code": "",
+   "name": "9. Children's Section (Open)",
+   "money": null
+  },
+  {
+   "id": "s24",
+   "code": "",
+   "name": "9. Children's Section - Parent and Child",
+   "money": null
+  },
+  {
+   "id": "s27",
+   "code": "",
+   "name": "9. Children's Section - Grandparent and Child",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "Dahlia - Group 1 NDS - 3 Blooms, single dahlias, same variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "Dahlia - Group 4 NDS - 3 Blooms, Water lily, same variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "Dahlia - Group 7 NDS - 5 Blooms, Pompom of same variety and colour",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "Dahlia - 1 Bloom, Giant or large",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "5",
+   "title": "Dahlia - Group 5 NDS - 3 Blooms, Decorative, same variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "6",
+   "title": "Dahlia - Group 8,9,11 NDS - 3 Blooms, Cactus or Fimbrilated, same variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "7",
+   "title": "Dahlia - 3 Blooms, any other Dahlia, same variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "8",
+   "title": "Dahlia - Vase of mixed Dahlias viewed for overall effect (amount is your choice)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "9",
+   "title": "A vase of flowers - A vase of flowers from your garden, mixed or same variety - no rules",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "10",
+   "title": "Rose - 1 Bloom, large flowered",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "11",
+   "title": "Rose - 3 blooms of same variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "12",
+   "title": "Rose - 3 Stems, cluster-flowered (floribunda or polyanthus) same variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "13",
+   "title": "Rose - Made up to wear as a button hole",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "14",
+   "title": "Pot plant - In flower or fruit (except Fuchsia) - max pot size 10\"/25cm",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "15",
+   "title": "Pot Plant - Fuchsia - max pot size 10\"/25cm",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "16",
+   "title": "Pot Plant - For foliage - max pot size 10\"/25cm",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "17",
+   "title": "Succulent - A succulent or succulents - max width 10\"/25cm",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "18",
+   "title": "Cactus - A cactus or cacti - max width 10\"/25cm",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "19",
+   "title": "Cut flowers - 3 vases of different kinds - 3 stems of same variety in each vase (9 stems in all) (excluding Roses & Dahlias and must NOT be shrubs)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "20",
+   "title": "Flowering Shrub - 1 vase of 3 blooms or stems of same shrub",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "21",
+   "title": "Top Vase - A display of your most stunning flowers. See special rules",
+   "sec": "s2",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "22",
+   "title": "Michaelmas Daisies - 3 stems of same variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "23",
+   "title": "Perennials - 3 Blooms of one kind",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "24",
+   "title": "Foliage - 5 branches of differing foliage (grasses allowed). All fruits, berries, flowers and the like removed",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "25",
+   "title": "Apples - 3 Fruits, one variety, dessert",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "26",
+   "title": "Apples - 3 Fruits, one variety, culinary",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "27",
+   "title": "Collection of Fruit - 3 specimens of three different Fruits, total 9",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "28",
+   "title": "Pears - 3 fruits, one variety",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "29",
+   "title": "Raspberries - 6 fruits with stalks",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "30",
+   "title": "Potatoes - 3 white",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "31",
+   "title": "Potatoes - 3 coloured",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "32",
+   "title": "Runner Beans - 5 pods",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "33",
+   "title": "French Beans - climbing - 5 pods",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "34",
+   "title": "French Beans - Dwarf - 5 pods",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "35",
+   "title": "Onions - 3 bulbs, over 250g and up to 1kg",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "36",
+   "title": "Onions - 3 bulbs, 250g or under",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "37",
+   "title": "Onion display - 1 large onion, 3 medium onions, 3 shallots (single bulbs)",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "38",
+   "title": "Shallots - 5 single bulbs, exhibition - over 30mm",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "39",
+   "title": "Tomatoes - 4 fruits - round salad",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "40",
+   "title": "Tomatoes - 5 fruits - cherry",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "41",
+   "title": "Tomatoes - 4 fruits - plum",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "42",
+   "title": "Truss of small tomatoes - 10 fruits minimum",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "43",
+   "title": "Green Cabbage or Savoy - 2 heads",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "44",
+   "title": "Leeks - 3 plants, shown with 5cm green and 2.5cm roots",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "45",
+   "title": "Cucumbers - 1 pair of cucumbers indoor or outdoor",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "46",
+   "title": "Top Tray - 3 vegetables chosen from the following eight: Potatoes (3), Peas(6), Cauliflowers (2), Onions (3), Runner Beans (6), Tomatoes (6), Carrots (3) and Parsnips (3)",
+   "sec": "sx",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "47",
+   "title": "Lettuce - 2 heads - one variety",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "48",
+   "title": "Sweet peppers - 3 fruits",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "49",
+   "title": "Chilli Peppers - 5 fruits",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "50",
+   "title": "Summer or winter squash - 1 pair fruits - not above 30.5cm",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "51",
+   "title": "Courgettes - 3 fruits",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "52",
+   "title": "Beetroot - 3 roots - any form (one variety)",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "53",
+   "title": "Carrots - 3 roots (shown with 5cm of greenery)",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "54",
+   "title": "Herbs - 5 stems of different culinary herbs in water",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "55",
+   "title": "Embrace the wonky ones - 1 vegetable that has grown wonky!",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "56",
+   "title": "1lb/454gm jar of marmalade",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "57",
+   "title": "1lb/454gm jar of chutney (state flavour)",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "58",
+   "title": "4 cheese scones",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "59",
+   "title": "A plaited loaf of bread",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "60",
+   "title": "Lemon Drizzle Cake (as per recipe)",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "61",
+   "title": "'Sunny Day' - an arrangement including yellow flowers, not exceeding 50cm/20\" in any direction.",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "62",
+   "title": "'Simply conifer' - an exhibit using only conifers. Cones etc are allowed. Maximum size 30cm/12\"",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "63",
+   "title": "'High Tea' - an arrangement in a teacup.",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "64",
+   "title": "'How sweet' - a miniature exhibit maximum dimensions 10cm/4\" in any direction.",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "65",
+   "title": "In the woods - a colour or black & white photograph, 12 ½ cm x 17 ½ cm (5\" x 7\") No mount",
+   "sec": "s1z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "66",
+   "title": "A garden on a paper plate.",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c23",
+   "code": "67",
+   "title": "Pretty flowers - A 5\"x 7\" colour photograph. No mount to be used.",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c25",
+   "code": "68",
+   "title": "Child to be 6 years old or under - 3 cup cakes - decorated.",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c26",
+   "code": "69",
+   "title": "Child to be 7-10 years old - 3 cup cakes - decorated.",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c28",
+   "code": "70",
+   "title": "Child to be 6 years old or under - an A4 picture made from leaves.",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c29",
+   "code": "71",
+   "title": "Child to be 7-10 years old - an A4 picture made from leaves.",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 81,
+ "preset": {
+  "id": "barham-autumn-2026",
+  "year": 2026,
+  "scope": "Whole 2026 Autumn Show schedule, classes 1-71 (flowers, fruit, vegetables, cookery, floral art, photography, children's section)",
+  "src": [
+   "https://barhamhortsoc.co.uk/pdf/2026/2026_Schedule.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224",
+  "queue_id": "ss2-ss268",
+  "utc": "2026-12-24T10:25Z"
+ }
+}
