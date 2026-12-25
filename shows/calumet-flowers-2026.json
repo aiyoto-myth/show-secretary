@@ -1,0 +1,1509 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Calumet County Fair",
+  "date": "2026-09-04",
+  "cur": "USD",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "Letter",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 175,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 150,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 125,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "4th",
+    "money": 100,
+    "pts": 0,
+    "off": false
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-07-31"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Division 450 - Gladiolus",
+   "money": [
+    175,
+    150,
+    125,
+    100
+   ]
+  },
+  {
+   "id": "s9",
+   "code": "",
+   "name": "Division 451 - Cut Flowers - Specimen Blooms",
+   "money": [
+    175,
+    150,
+    125,
+    100
+   ]
+  },
+  {
+   "id": "sp",
+   "code": "",
+   "name": "Division 452 - Bouquets of One Variety",
+   "money": [
+    250,
+    225,
+    200,
+    175
+   ]
+  },
+  {
+   "id": "s1p",
+   "code": "",
+   "name": "Division 453 - Artistic Arrangements (Floral)",
+   "money": [
+    300,
+    250,
+    200,
+    150
+   ]
+  },
+  {
+   "id": "s29",
+   "code": "",
+   "name": "Division 454 - House Plants",
+   "money": [
+    200,
+    175,
+    150,
+    125
+   ]
+  },
+  {
+   "id": "s39",
+   "code": "",
+   "name": "Division 455 - Garden Flowers",
+   "money": [
+    200,
+    175,
+    150,
+    125
+   ]
+  },
+  {
+   "id": "s3k",
+   "code": "",
+   "name": "Division 456 - Bonsai",
+   "money": [
+    300,
+    250,
+    200,
+    150
+   ]
+  },
+  {
+   "id": "s3o",
+   "code": "",
+   "name": "Division 457 - Cactus & Succulents",
+   "money": [
+    200,
+    175,
+    150,
+    125
+   ]
+  },
+  {
+   "id": "s40",
+   "code": "",
+   "name": "Division 458 - Plant Crafts",
+   "money": [
+    300,
+    250,
+    200,
+    150
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "450.1",
+   "title": "White or cream",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "450.2",
+   "title": "Yellow",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "450.3",
+   "title": "Salmon or orange",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "450.4",
+   "title": "Pink, red, or rose",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "450.5",
+   "title": "Purple, lavender, or violet",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "450.6",
+   "title": "Any other color not listed (correctly identified)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "451.1",
+   "title": "Calla lily – 1 bloom",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "451.2",
+   "title": "Celosia – 1 bloom",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "451.3",
+   "title": "Dahlia, large, over 6” – 1 bloom",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "451.4",
+   "title": "Dahlia, medium, 4-6” – bloom",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "451.5",
+   "title": "Dahlia, small, under 4” – 3 blooms",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "451.6",
+   "title": "Dahlia, cactus – 1 bloom",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "451.7",
+   "title": "Delphinium – 1 spike",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "451.8",
+   "title": "Hermerocallis (daylily) – 1 stem",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "451.9",
+   "title": "Lily, Asiatic – 1 stem",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "451.10",
+   "title": "Phlox, annual – 3 stems",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "451.11",
+   "title": "Phlox, perennial – 3 stems",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "451.12",
+   "title": "Rose, hybrid tea – 1 stem",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "451.13",
+   "title": "Rose, any other variety (properly identified) – 1 stem",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "451.14",
+   "title": "Statice, perennial – 3 stems",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "451.15",
+   "title": "Sunflower, ornamental – 1 bloom",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "452.1",
+   "title": "Achillea (yarrow) – 3 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "452.2",
+   "title": "Asters – 5 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "452.3",
+   "title": "Bachelor buttons – 5 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "452.4",
+   "title": "Black-eyed Susan (rudbeckia) – 5 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "452.5",
+   "title": "Chrysanthemums, dwarf or cushion – 4 stems",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "452.6",
+   "title": "Chrysanthemums, large – 4 stems",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "452.7",
+   "title": "Coneflower, Purple – 3 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "452.8",
+   "title": "Coneflower, Peach/Orange – 3 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "452.9",
+   "title": "Coneflower, Pink/Red – 3 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "452.10",
+   "title": "Coreopsis – 5 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "452.11",
+   "title": "Cosmos – 5 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "452.12",
+   "title": "Daisy – 5 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "452.13",
+   "title": "Gaillardia – 5 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "452.14",
+   "title": "Hellichrysum (strawflowers) – 5 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "452.15",
+   "title": "Hollyhock – 4 spikes",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "452.16",
+   "title": "Larkspur – 5 stems",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "452.17",
+   "title": "Marigold (French dwarf) – 5 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "452.18",
+   "title": "Marigold, 2-3” across – 5 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "452.19",
+   "title": "Marigold, over 3” across – 5 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "452.20",
+   "title": "Money plant – 3 stems",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "452.21",
+   "title": "Nasturtium – 5 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "452.22",
+   "title": "Pansy – 5 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "452.23",
+   "title": "Petunia, double – 5 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "452.24",
+   "title": "Petunia, grandiflora (large or fringed flower) – 5 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "452.25",
+   "title": "Petunia, multiflora (small flower) – 5 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "452.26",
+   "title": "Ornamental poppy – 3 stems",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "452.27",
+   "title": "Salvia, annual – 5 stems",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "452.28",
+   "title": "Sedum – 5 stems",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "452.29",
+   "title": "Snapdragons – 5 stems",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "452.30",
+   "title": "Statice, annual – 5 stems",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "452.31",
+   "title": "Stocks – 5 stems",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "452.32",
+   "title": "Zinnia, large, over 3” – 3 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "452.33",
+   "title": "Zinnia, small, under 3” – 5 blooms",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "452.34",
+   "title": "Any other annual, not listed, correctly identified – 5 stems",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "452.35",
+   "title": "Any other perennial, not listed, correctly identified – 5 stems",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "453.1",
+   "title": "Arrangement of flowers with figurine",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "453.2",
+   "title": "“Center of Attention” centerpiece arrangement for a dining table",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "453.3",
+   "title": "“Candlelight” arrangement of flowers with candles",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "453.4",
+   "title": "Corsage – fresh only",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "453.5",
+   "title": "Corsage – artificial only",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "453.6",
+   "title": "Boutonniere – artificial only",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "453.7",
+   "title": "Boutonniere – fresh only",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "453.8",
+   "title": "Arrangement using a vegetable as a container",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "453.9",
+   "title": "Arrangement using a red container with all red flowers",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "453.10",
+   "title": "“Mug Fest” arrangement of flowers in a mug",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "453.11",
+   "title": "“Wild Thing” arrangement of wild flowers",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "453.12",
+   "title": "Best arrangement of dried materials (leaves, flower pods, etc.)",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "453.13",
+   "title": "Arrangement of flowers using an old kitchen utensil as a container",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "453.14",
+   "title": "Natural wreaths – designer’s choice (dried material only)",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "453.15",
+   "title": "Arrangement using driftwood with dried or fresh plant material",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "453.16",
+   "title": "Door swag or spray – decorated using dried or artificial",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "453.17",
+   "title": "Arrangement using a toy farm machinery as a container",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "453.18",
+   "title": "“Short and Sweet” miniature floral arrangement not to exceed 3½”",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "453.19",
+   "title": "Arrangement of silk flowers (silk only)",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "454.1",
+   "title": "African Violet, single, in bloom",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "454.2",
+   "title": "African Violet, double, in bloom",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "454.3",
+   "title": "Aloe",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "454.4",
+   "title": "Begonia, fibrous, flowering",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "454.5",
+   "title": "Begonia, tuberous, flowering",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "454.6",
+   "title": "China doll",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "454.7",
+   "title": "Chinese evergreen",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "454.8",
+   "title": "Croton",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "454.9",
+   "title": "Dieffenbachia",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "454.10",
+   "title": "Dish garden, at least 3 plants",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "454.11",
+   "title": "Dracena",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "454.12",
+   "title": "Fairy garden",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "454.13",
+   "title": "Fern, asparagus",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "454.14",
+   "title": "Fern, any other (correctly identified)",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "454.15",
+   "title": "Ficus",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "454.16",
+   "title": "Hoya",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "454.17",
+   "title": "Ivy, English",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "454.18",
+   "title": "Ivy, German",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "454.19",
+   "title": "Ivy, grape",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "454.20",
+   "title": "Ivy, Swedish",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "454.21",
+   "title": "Jade plant",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "454.22",
+   "title": "Norfolk Island pine",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "454.23",
+   "title": "Orchid (correctly identified)",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "454.24",
+   "title": "Palm",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "454.25",
+   "title": "Peperomia",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "454.26",
+   "title": "Philodendron",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "454.27",
+   "title": "Pothos",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "454.28",
+   "title": "Prayer plant",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "454.29",
+   "title": "Sansevieria",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "454.30",
+   "title": "Schefflera",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "454.31",
+   "title": "Spathiphyllum (peace lily)",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "454.32",
+   "title": "Spider plant",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "454.33",
+   "title": "Any other foliage house plant, not listed. (correctly identified)",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "454.34",
+   "title": "Any other flowering house plant, in bloom, not listed (correctly identified)",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "454.35",
+   "title": "Oddest or strangest house plant (correctly identified)",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "455.1",
+   "title": "Coleus",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "455.2",
+   "title": "Geranium – no scented varieties",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "455.3",
+   "title": "Impatiens",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "455.4",
+   "title": "Geranium, scented (correctly identified)",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "455.5",
+   "title": "Marigold",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "455.6",
+   "title": "Garden planter, at least 3 different plants",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "455.7",
+   "title": "Petunia",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "455.8",
+   "title": "Ornamental grass",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "455.9",
+   "title": "Window box – not to exceed 8” x 24”",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "455.10",
+   "title": "Any other garden flower, correctly identified",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "456.1",
+   "title": "Conifer",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "456.2",
+   "title": "Deciduous",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "456.3",
+   "title": "Any other (correctly identified)",
+   "sec": "s3k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "457.1",
+   "title": "Cactus – Ball",
+   "sec": "s3o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "457.2",
+   "title": "Cactus – Barrel",
+   "sec": "s3o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "457.3",
+   "title": "Cactus – Christmas, Easter or Thanksgiving",
+   "sec": "s3o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "457.4",
+   "title": "Cactus – Mammillaria Family",
+   "sec": "s3o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "457.5",
+   "title": "Cactus – Old Man, Hairy",
+   "sec": "s3o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "457.6",
+   "title": "Cactus – Any other (correctly identified)",
+   "sec": "s3o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3v",
+   "code": "457.7",
+   "title": "Succulent – Euphorbia",
+   "sec": "s3o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3w",
+   "code": "457.8",
+   "title": "Succulent – Haworthia",
+   "sec": "s3o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3x",
+   "code": "457.9",
+   "title": "Succulent – Any other (correctly identified) (No Christmas cactus or Jade)",
+   "sec": "s3o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "457.10",
+   "title": "Cactus Garden – at least 3 different plants",
+   "sec": "s3o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3z",
+   "code": "457.11",
+   "title": "Succulent Garden – at least 3 different plants",
+   "sec": "s3o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c41",
+   "code": "458.1",
+   "title": "Garden Scarecrow – not to exceed 36” tall",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c42",
+   "code": "458.2",
+   "title": "Herbal Vinegar – 1 Bottle (contents identified)",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c43",
+   "code": "458.3",
+   "title": "Article using pressed flowers and/or plant material",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c44",
+   "code": "458.4",
+   "title": "Decorated birdhouse gourd",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c45",
+   "code": "458.5",
+   "title": "Painted miniature pumpkin or gourd",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c46",
+   "code": "458.6",
+   "title": "Painted pumpkin or squash, not to exceed 12” in diameter",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c47",
+   "code": "458.7",
+   "title": "Dressed zucchini",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c48",
+   "code": "458.8",
+   "title": "Animal made out of vegetables – not over 12” tall or long",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c49",
+   "code": "458.9",
+   "title": "Potpourri – contents identified & display in ziplock bag",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4a",
+   "code": "458.10",
+   "title": "Painted/decorated flower pot",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4b",
+   "code": "458.11",
+   "title": "Painted small stone or rock",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4c",
+   "code": "458.12",
+   "title": "Small window box, painted design – not to exceed 18” x 10”",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4d",
+   "code": "458.13",
+   "title": "Stepping stone – painted design",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4e",
+   "code": "458.14",
+   "title": "Any other plant craft not listed",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 158,
+ "preset": {
+  "id": "calumet-flowers-2026",
+  "year": 2026,
+  "scope": "Department OC 115 - Flowers & Houseplants only (Open/SR Class Handbook pp.25-27): Divisions 450 Gladiolus, 451 Cut Flowers - Specimen Blooms, 452 Bouquets of One Variety, 453 Artistic Arrangements, 454 House Plants, 455 Garden Flowers, 456 Bonsai, 457 Cactus & Succulents, 458 Plant Crafts. Codes are Division.Class. All other open, senior (OZ) and junior departments left out.",
+  "src": [
+   "https://calumetcountyfair.com/wp-content/uploads/2026/05/2026-Calumet-County-Fair-Senior_Open-Handbook-2.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss362",
+  "utc": "2026-12-24T13:01Z"
+ }
+}

@@ -1,0 +1,2113 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Scottsdale Show",
+  "date": "2026-11-13",
+  "cur": "AUD",
+  "fee": 100,
+  "juniorFee": 50,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 5,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-10-16"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Senior Citizens",
+   "money": [
+    400,
+    200,
+    0
+   ]
+  },
+  {
+   "id": "sf",
+   "code": "",
+   "name": "Open Cookery Division 1",
+   "money": null
+  },
+  {
+   "id": "sw",
+   "code": "",
+   "name": "Open Cookery Division 2",
+   "money": [
+    400,
+    200,
+    0
+   ]
+  },
+  {
+   "id": "s1c",
+   "code": "",
+   "name": "Novice Cookery Section",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s1m",
+   "code": "",
+   "name": "Junior Cookery (18 Yrs. and under)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s2a",
+   "code": "",
+   "name": "Dairy And Preserves",
+   "money": [
+    400,
+    200,
+    0
+   ]
+  },
+  {
+   "id": "s2r",
+   "code": "",
+   "name": "One Exhibitor's Work",
+   "money": [
+    3000,
+    1500,
+    1000
+   ]
+  },
+  {
+   "id": "s2t",
+   "code": "",
+   "name": "Needlework",
+   "money": [
+    400,
+    200,
+    0
+   ]
+  },
+  {
+   "id": "s34",
+   "code": "",
+   "name": "Embroidery",
+   "money": [
+    400,
+    200,
+    0
+   ]
+  },
+  {
+   "id": "s3j",
+   "code": "",
+   "name": "Knitting",
+   "money": [
+    400,
+    200,
+    0
+   ]
+  },
+  {
+   "id": "s3x",
+   "code": "",
+   "name": "Crochet",
+   "money": [
+    400,
+    200,
+    0
+   ]
+  },
+  {
+   "id": "s49",
+   "code": "",
+   "name": "Miscellaneous Crafts",
+   "money": [
+    400,
+    200,
+    0
+   ]
+  },
+  {
+   "id": "s4k",
+   "code": "",
+   "name": "Novice Section",
+   "money": [
+    400,
+    200,
+    0
+   ]
+  },
+  {
+   "id": "s4s",
+   "code": "",
+   "name": "Junior Handcrafts 18 Yrs. And Under",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s5l",
+   "code": "",
+   "name": "Other Arts: Senior",
+   "money": [
+    400,
+    200,
+    0
+   ]
+  },
+  {
+   "id": "s5u",
+   "code": "",
+   "name": "Other Arts: Junior",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "Crochet Article",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "Craft Article",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "Craft Article - Painting",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "Embroidered Article",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "5",
+   "title": "Knitted Article",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "6",
+   "title": "Tapestry",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "7",
+   "title": "Pikelets - (4)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "8",
+   "title": "Plain Scones - (4)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "9",
+   "title": "Sandwich Cake - Jam filling, top dusted with icing sugar",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "10",
+   "title": "Raspberry Jam",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "11",
+   "title": "Stone Fruit Jam",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "12",
+   "title": "Relish",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "13",
+   "title": "Rich Fruit Cake - to be baked in 20cm (approx) square tin",
+   "sec": "sf",
+   "money": [
+    0,
+    1000,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "14",
+   "title": "Fruit Cake, NOTE: To be Made from Recipe in Front of Schedule",
+   "sec": "sf",
+   "money": [
+    2500,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "15",
+   "title": "Mixed Fruit Cake, NOTE: To be Made from Recipe in Front of Schedule",
+   "sec": "sf",
+   "money": [
+    2500,
+    800,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "16",
+   "title": "Boiled Fruit Cake",
+   "sec": "sf",
+   "money": [
+    1000,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "17",
+   "title": "Rich Christmas Pudding Cooked In Cloth",
+   "sec": "sf",
+   "money": [
+    1000,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "18",
+   "title": "Rich Christmas Pudding - cooked in basin",
+   "sec": "sf",
+   "money": [
+    1000,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "19",
+   "title": "Decorated Cake, to be judged on decoration which must be handmade &/or edible",
+   "sec": "sf",
+   "money": [
+    0,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "20",
+   "title": "Sultana Cake, NOTE: To be Made from Recipe in Front of Schedule",
+   "sec": "sf",
+   "money": [
+    1000,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "21",
+   "title": "Plain Cake or Madeira Cake",
+   "sec": "sf",
+   "money": [
+    500,
+    300,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "22",
+   "title": "Chocolate Cake - iced with chocolate icing",
+   "sec": "sf",
+   "money": [
+    500,
+    300,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "23",
+   "title": "Orange Cake - iced. Baked in loaf or orange cake tin",
+   "sec": "sf",
+   "money": [
+    500,
+    300,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "24",
+   "title": "Carrot Cake, NOTE: To be Made from Recipe in Front of Schedule",
+   "sec": "sf",
+   "money": [
+    500,
+    300,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "25",
+   "title": "Sandwich Cake - without butter, any filling, top dusted with icing sugar",
+   "sec": "sf",
+   "money": [
+    400,
+    200,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "26",
+   "title": "Coffee Sponge - iced, any filling",
+   "sec": "sf",
+   "money": [
+    400,
+    200,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "27",
+   "title": "Fruit & Nut Loaf - baked in oblong loaf tin",
+   "sec": "sf",
+   "money": [
+    400,
+    200,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "28",
+   "title": "Chocolate Cake - Uniced MEN ONLY",
+   "sec": "sf",
+   "money": [
+    1000,
+    500,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "29",
+   "title": "Sweet Muffins Fruit - (4)",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "30",
+   "title": "Jam Drops - (4)",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "31",
+   "title": "Loaf Of Hand Made Bread",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "32",
+   "title": "Machine Made Loaf Of Bread",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "33",
+   "title": "Plain Scones - (4)",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "34",
+   "title": "Fruit Scones - (4)",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "35",
+   "title": "Shortbread Biscuits - (4)",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "36",
+   "title": "Anzac Biscuits - (4)",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "37",
+   "title": "Biscuits - 3 each of 3 varieties (9)",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "38",
+   "title": "Choc Chip Cookies - (4)",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "39",
+   "title": "Cooked Slice - (4) 5cm square",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "40",
+   "title": "Uncooked Slice - (4) 5cm square",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "41",
+   "title": "Coconut Ice - (4)",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "42",
+   "title": "Presentation Container of Home-Made Chocolates or Sweets",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "43",
+   "title": "Decorated Cupcakes - (4)",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "44",
+   "title": "Decorated Cake",
+   "sec": "s1c",
+   "money": [
+    1000,
+    500,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "45",
+   "title": "Boiled Fruit Cake",
+   "sec": "s1c",
+   "money": [
+    1000,
+    500,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "46",
+   "title": "Chocolate Cake - iced with chocolate icing",
+   "sec": "s1c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "47",
+   "title": "Sandwich Cake - without butter, any filling, top dusted with icing sugar",
+   "sec": "s1c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "48",
+   "title": "Cooked Slice - (4) 5cm square",
+   "sec": "s1c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "49",
+   "title": "Uncooked Slice - (4) 5cm square",
+   "sec": "s1c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "50",
+   "title": "Fruit or Nut Loaf - baked in oblong loaf tin",
+   "sec": "s1c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "51",
+   "title": "Plain Scones - (4)",
+   "sec": "s1c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "52",
+   "title": "Shortbread Biscuits - (4)",
+   "sec": "s1c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "53",
+   "title": "Decorated Cake High School Age, To be judged on decoration only",
+   "sec": "s1m",
+   "money": [
+    1000,
+    500,
+    100
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1o",
+   "code": "54",
+   "title": "Decorated Cake Primary School Age, To be judged on decoration only",
+   "sec": "s1m",
+   "money": [
+    1000,
+    500,
+    100
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1p",
+   "code": "55",
+   "title": "Decorated Gingerbread House – High School Age, To be judged on decoration",
+   "sec": "s1m",
+   "money": [
+    1000,
+    500,
+    100
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1q",
+   "code": "56",
+   "title": "Decorated Gingerbread House – Primary School Age, To be judged on decoration",
+   "sec": "s1m",
+   "money": [
+    1000,
+    500,
+    100
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1r",
+   "code": "57",
+   "title": "Sponge Cake - jam filling, top dusted with icing sugar",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1s",
+   "code": "58",
+   "title": "One Bowl Orange Cake, NOTE: To be Made from Recipe in Front of Schedule",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1t",
+   "code": "59",
+   "title": "Decorated Cupcakes Infant school age - (3) Animals",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1u",
+   "code": "60",
+   "title": "Decorated Cupcakes Infant school age - (3) Any other decoration",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1v",
+   "code": "61",
+   "title": "Decorated Cupcakes Primary school age - (3) Animals",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1w",
+   "code": "62",
+   "title": "Decorated Cupcakes Primary school age - (3) Any other decoration",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1x",
+   "code": "63",
+   "title": "Decorated Cupcakes High School age - (3) Animals",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1y",
+   "code": "64",
+   "title": "Decorated Cupcakes High School age - (3) Any other decoration",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1z",
+   "code": "65",
+   "title": "Chocolate Chip Cookies - (3)",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c20",
+   "code": "66",
+   "title": "Plain Scones High school age (3), NOTE: To be Made from Recipe in Front of Schedule",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c21",
+   "code": "67",
+   "title": "Plain Scones Primary school age (3), NOTE: To be Made from Recipe in Front of Schedule",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c22",
+   "code": "68",
+   "title": "Plain Scones Infant school age (3), NOTE: To be Made from Recipe in Front of Schedule",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c23",
+   "code": "69",
+   "title": "Anzac Biscuits - (3)",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c24",
+   "code": "70",
+   "title": "Kiss Biscuits Iced - (3)",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c25",
+   "code": "71",
+   "title": "Cooked Slice - (3) 5cm square",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c26",
+   "code": "72",
+   "title": "Uncooked Slice - (3) 5cm square",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c27",
+   "code": "73",
+   "title": "Pikelets - (3)",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c28",
+   "code": "74",
+   "title": "Tea Cake",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c29",
+   "code": "75",
+   "title": "Chocolate Simplicity Cake - Uniced & cooked in round tin",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2b",
+   "code": "76",
+   "title": "Raspberry Jam",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "77",
+   "title": "Marmalade",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "78",
+   "title": "Jam, (other than Marmalade or Raspberry)",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "79",
+   "title": "Collection of Jam - (3 Varieties)",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "80",
+   "title": "Jar of Jelly",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "81",
+   "title": "Jar of Savoury Jelly",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "82",
+   "title": "Lemon Butter",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "83",
+   "title": "Chutney",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "84",
+   "title": "Pickles",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "85",
+   "title": "Pickled Onions",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "86",
+   "title": "Tomato Relish",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "87",
+   "title": "Tomato Sauce",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "88",
+   "title": "Worcestershire Sauce",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "89",
+   "title": "Plum Sauce",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "90",
+   "title": "Duck Eggs - (4)",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "91",
+   "title": "Hen Eggs - (6)",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "92",
+   "title": "One Exhibitor's Work",
+   "sec": "s2r",
+   "money": null,
+   "fee": 300,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "93",
+   "title": "Patchwork Article - Professionally quilted",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "94",
+   "title": "Patchwork Article - All owners own work - under 90cm",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "95",
+   "title": "Patchwork Article - All owners own work - over 90cm",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "96",
+   "title": "Machine Appliqué",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "97",
+   "title": "Apron",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "98",
+   "title": "Article Of Stretch Sewing",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "99",
+   "title": "Machine Made Garment",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "100",
+   "title": "Soft Toy",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "101",
+   "title": "Teddy Bear",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "102",
+   "title": "Any Other Article",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "103",
+   "title": "Counted Cross Stitch - Design under 30 cm (not including frame)",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "104",
+   "title": "Counted Cross Stitch - Design over 30 cm (not including frame)",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "105",
+   "title": "Embroidered Picture",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "106",
+   "title": "Long Stitch",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c39",
+   "code": "107",
+   "title": "Tapestry or Canvas Work",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "108",
+   "title": "Hand Appliqué",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "109",
+   "title": "Candle Wicking",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "110",
+   "title": "Fine Needle Work",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "111",
+   "title": "Machine Embroidered Article",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "112",
+   "title": "Ribbon Embroidery",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "113",
+   "title": "Smocked Article",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "114",
+   "title": "Table Centre or Doily or Set - (hand embroidered) (with or without crochet edge)",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "115",
+   "title": "Wool Embroidery - (cotton highlights permitted)",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "116",
+   "title": "Any Other Embroidery",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "117",
+   "title": "Beanie or Hat",
+   "sec": "s3j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "118",
+   "title": "Scarf or Cowl",
+   "sec": "s3j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "119",
+   "title": "Article Made From Home–Spun Wool",
+   "sec": "s3j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "120",
+   "title": "Baby's Jacket - up to 50cm chest",
+   "sec": "s3j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "121",
+   "title": "Baby's Booties",
+   "sec": "s3j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "122",
+   "title": "Any Other Baby Garment - up to 50cm chest",
+   "sec": "s3j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "123",
+   "title": "Fair Isle Article",
+   "sec": "s3j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "124",
+   "title": "Jumper or Cardigan Adult",
+   "sec": "s3j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "125",
+   "title": "Jumper or Cardigan Child 2 - 10 Yrs.",
+   "sec": "s3j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "126",
+   "title": "Knitted Socks",
+   "sec": "s3j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "127",
+   "title": "Soft Toy knitted",
+   "sec": "s3j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3v",
+   "code": "128",
+   "title": "Any Other Article Knitted in Yarn Other Than Wool",
+   "sec": "s3j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3w",
+   "code": "129",
+   "title": "Any Other Article knitted in Wool",
+   "sec": "s3j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "130",
+   "title": "Beanie or Hat",
+   "sec": "s3x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3z",
+   "code": "131",
+   "title": "Scarf or Cowl",
+   "sec": "s3x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c40",
+   "code": "132",
+   "title": "Baby's Jacket - up to 50cm chest",
+   "sec": "s3x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c41",
+   "code": "133",
+   "title": "Any Other Baby's Garment - up to 50cm chest",
+   "sec": "s3x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c42",
+   "code": "134",
+   "title": "Doiley - Up to 25cm",
+   "sec": "s3x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c43",
+   "code": "135",
+   "title": "Baby or Knee Rug, Under 1.2 metres",
+   "sec": "s3x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c44",
+   "code": "136",
+   "title": "Rug/Throw, Over 1.3 metres",
+   "sec": "s3x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c45",
+   "code": "137",
+   "title": "Soft Toy",
+   "sec": "s3x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c46",
+   "code": "138",
+   "title": "Table Centre or Table Runner - With or without linen centre",
+   "sec": "s3x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c47",
+   "code": "139",
+   "title": "Any Other Article in Cotton",
+   "sec": "s3x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c48",
+   "code": "140",
+   "title": "Any Other Article yarn other than cotton",
+   "sec": "s3x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4a",
+   "code": "141",
+   "title": "What Can You do With a Farm Boot? Viewers Choice – To be judged by visitors to the Pavilion",
+   "sec": "s49",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4b",
+   "code": "142",
+   "title": "Coat Hanger",
+   "sec": "s49",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4c",
+   "code": "143",
+   "title": "Cushion",
+   "sec": "s49",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4d",
+   "code": "144",
+   "title": "Dressed Doll (Fabric clothes)",
+   "sec": "s49",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4e",
+   "code": "145",
+   "title": "Dressed Doll (Yarn clothes)",
+   "sec": "s49",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4f",
+   "code": "146",
+   "title": "Fabric Bag",
+   "sec": "s49",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4g",
+   "code": "147",
+   "title": "Christmas Decoration (able to be hung)",
+   "sec": "s49",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4h",
+   "code": "148",
+   "title": "Kettle Holder",
+   "sec": "s49",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4i",
+   "code": "149",
+   "title": "Woodwork Article (Please keep to a reasonable size for display)",
+   "sec": "s49",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4j",
+   "code": "150",
+   "title": "Any Other Craft - Not Lego",
+   "sec": "s49",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4l",
+   "code": "151",
+   "title": "Quilt or Wallhanging",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4m",
+   "code": "152",
+   "title": "Beanie or Hat - Made with yarn",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4n",
+   "code": "153",
+   "title": "Scarf or Cowl - Made with yarn",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4o",
+   "code": "154",
+   "title": "Crochet Article",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4p",
+   "code": "155",
+   "title": "Soft Toy",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4q",
+   "code": "156",
+   "title": "Kettle Holder",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4r",
+   "code": "157",
+   "title": "Any Other Craft - Not Lego",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4t",
+   "code": "158",
+   "title": "Long Stitch Primary School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4u",
+   "code": "159",
+   "title": "Handmade Christmas Decoration Infant School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4v",
+   "code": "160",
+   "title": "Handmade Christmas Decoration Primary School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4w",
+   "code": "161",
+   "title": "Handmade Christmas Decoration High School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4x",
+   "code": "162",
+   "title": "Handmade Card (No Larger Than A5) Infant School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4y",
+   "code": "163",
+   "title": "Handmade Card (No Larger Than A5) Primary School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4z",
+   "code": "164",
+   "title": "Handmade Card (No Larger Than A5) High School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c50",
+   "code": "165",
+   "title": "Hand Sewn Article Primary School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c51",
+   "code": "166",
+   "title": "Hand Sewn Article High School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c52",
+   "code": "167",
+   "title": "Pin Cushion Infant School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c53",
+   "code": "168",
+   "title": "Pin Cushion Primary School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c54",
+   "code": "169",
+   "title": "Machine Made Article Primary School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c55",
+   "code": "170",
+   "title": "Machine Made Article High School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c56",
+   "code": "171",
+   "title": "Soft Toy Primary School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c57",
+   "code": "172",
+   "title": "Soft Toy High School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c58",
+   "code": "173",
+   "title": "Knitted Article High School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c59",
+   "code": "174",
+   "title": "Crochet Article High School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5a",
+   "code": "175",
+   "title": "Woodwork Primary School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5b",
+   "code": "176",
+   "title": "Woodwork Grade 7 or 8",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5c",
+   "code": "177",
+   "title": "Woodwork Grade 9 - 12",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5d",
+   "code": "178",
+   "title": "Metalwork Article Grade 7 or 8",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5e",
+   "code": "179",
+   "title": "Metalwork Article Grade 9 - 12",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5f",
+   "code": "180",
+   "title": "Any Other Craft (Fabric) Infant School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5g",
+   "code": "181",
+   "title": "Any Other Craft (Fabric) Primary School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5h",
+   "code": "182",
+   "title": "Any Other Craft (Fabric) High School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5i",
+   "code": "183",
+   "title": "Any Other Craft (Other Medium) Infant School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5j",
+   "code": "184",
+   "title": "Any Other Craft (Other Medium) Primary School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5k",
+   "code": "185",
+   "title": "Any Other Craft (Other Medium) High School",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5m",
+   "code": "186",
+   "title": "Paper Craft - 3D Effect using paper, cardboard, etc",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5n",
+   "code": "187",
+   "title": "Photo Scrapbooking - 12 X 12 single page",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5o",
+   "code": "188",
+   "title": "Photo Scrapbooking - 12 X 12 double page",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5p",
+   "code": "189",
+   "title": "Off The Page - Scrapbooking",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5q",
+   "code": "190",
+   "title": "Off The Page - Mixed Media Project",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5r",
+   "code": "191",
+   "title": "Handmade Card no larger than A5",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5s",
+   "code": "192",
+   "title": "Christmas Decoration - using paper, cardboard, etc",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5t",
+   "code": "193",
+   "title": "Handmade Card no larger than A5, 3D (includes fancy fold)",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5v",
+   "code": "194",
+   "title": "Photo Scrapbooking - 12 X 12 single page (12 Yrs and under)",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5w",
+   "code": "195",
+   "title": "Off The Page (12 Yrs and under)",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5x",
+   "code": "196",
+   "title": "Mixed Media Project (12 Yrs and under)",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5y",
+   "code": "197",
+   "title": "Photo Scrapbooking - 12 X 12 single page (13 - 18 Yrs)",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5z",
+   "code": "198",
+   "title": "Off The Page (13 - 18 Yrs)",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c60",
+   "code": "199",
+   "title": "Mixed Media Project (13 - 18 Yrs)",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 216,
+ "preset": {
+  "id": "scottsdale-2026",
+  "year": 2026,
+  "scope": "2026 Homecrafts schedule, classes 1-199 (the classes with entries closing Friday 16 October): Senior Citizens, Open Cookery Div 1 and 2, Novice Cookery, Junior Cookery, Dairy and Preserves, One Exhibitor's Work, Needlework, Embroidery, Knitting, Crochet, Miscellaneous Crafts, Novice, Junior Handcrafts, Other Arts Senior and Junior. Left out: Horticulture, cut flowers, orchids and floral art (post entries on the day, 200-350), Garden Produce (351-378), school Art/Handwriting/Farm Model (379-402), Photography (403-430), and the Most Successful Exhibitor / Most Outstanding awards.",
+  "src": [
+   "https://www.scottsdaleshow.org.au/uploads/1/0/0/5/100596176/2026_homecrafts_schedule.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss318",
+  "utc": "2026-12-24T13:09Z"
+ }
+}

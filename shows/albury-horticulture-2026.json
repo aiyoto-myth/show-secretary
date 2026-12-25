@@ -1,0 +1,1418 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Albury Show Horticulture",
+  "date": "2026-10-31",
+  "cur": "AUD",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 500,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 300,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Flowers, Shrubs and Trees – Section A",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "sy",
+   "code": "",
+   "name": "Roses – Section B – Open",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s1k",
+   "code": "",
+   "name": "Roses – Section C – Novice",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s1u",
+   "code": "",
+   "name": "Container Plants – Section D",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s2f",
+   "code": "",
+   "name": "Floral Design – Section E – Open",
+   "money": [
+    1500,
+    800
+   ]
+  },
+  {
+   "id": "s2j",
+   "code": "",
+   "name": "Floral Design – Section F – Intermediate",
+   "money": [
+    1500,
+    800
+   ]
+  },
+  {
+   "id": "s2m",
+   "code": "",
+   "name": "Floral Design – Section G – Novice",
+   "money": [
+    1500,
+    800
+   ]
+  },
+  {
+   "id": "s2p",
+   "code": "",
+   "name": "Floral Design – Section H – Junior (12 Years & Under)",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s2s",
+   "code": "",
+   "name": "Floral Design – Section I – Junior (Under 16 Years)",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s2v",
+   "code": "",
+   "name": "Home Produce – Section J",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s3q",
+   "code": "",
+   "name": "Garden Photography – Section L",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s3w",
+   "code": "",
+   "name": "Orchids – Section M",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s41",
+   "code": "",
+   "name": "Bonsai – Section N – Open",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s44",
+   "code": "",
+   "name": "Bonsai – Section O – Novice",
+   "money": [
+    500,
+    300
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "1 Spike Tall Bearded Iris",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "1 Bloom Tall Bearded Iris- no buds",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "1 Spike Iris- any other species",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "1 Cut Foxglove- own container",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "5",
+   "title": "1 Cut Lily not listed",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "6",
+   "title": "1 Cut Flowering Aust. Native Tree/Shrub- 90cm limit from bench top (not Callistemon)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "7",
+   "title": "1 Cut Callistemon- 45cm limit from top of container",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "8",
+   "title": "1 Cut Flowering Tree/Shrub - (Not Australian native) –45cm limit from top of container",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "9",
+   "title": "1 Cut Protea",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "10",
+   "title": "1 Cut Foliage",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "11",
+   "title": "1 Cut Kangaroo Paw",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "12",
+   "title": "1 Cut Leucodendron",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "13",
+   "title": "1 Cut Alstroemeria",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "14",
+   "title": "1 Cut Succulent - in flower",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "15",
+   "title": "1 Succulent Cut- not in flower",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "16",
+   "title": "1 Cut Clematis",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "17",
+   "title": "1 Cut Regal Pelargonium",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "18",
+   "title": "1 Cut Geranium",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "19",
+   "title": "1 Cut Aquilegia",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "20",
+   "title": "6 Pansies",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "21",
+   "title": "3 Geranium Leaves",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "22",
+   "title": "3 Leaves (any variety)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "23",
+   "title": "6 Sweet Peas- 1 container",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "24",
+   "title": "3 Calendulas - 1 container",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "25",
+   "title": "3 Poppies - 1 container",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "26",
+   "title": "1 Sprekelia",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "27",
+   "title": "1 Hippeastrum- own container",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "28",
+   "title": "1 Bulbous Cut- Not listed",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "29",
+   "title": "1 Cut Flower - Not listed (not shrubs)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "30",
+   "title": "Collection of Cut Flowers, no shrubs- own container. 6 or more types",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "31",
+   "title": "Collection of Foliage Cuts– own container, 6 or more types",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "32",
+   "title": "3 White Roses",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "33",
+   "title": "3 Yellow Roses",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "34",
+   "title": "3 Apricot/Orange Roses",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "35",
+   "title": "3 Red Roses",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "36",
+   "title": "3 Pink Roses",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "37",
+   "title": "3 Blue/Mauve Roses",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "38",
+   "title": "3 Variegated/Bi-Coloured/Fancy Roses",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "39",
+   "title": "3 Roses - Any Colours",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "40",
+   "title": "1 Variety 3 Stages",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "41",
+   "title": "1 Rose",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "42",
+   "title": "1 Rose, Full Bloom",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "43",
+   "title": "1 Cut Cluster Rose - Floribunda / Climber/Rambler",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "44",
+   "title": "1 Cut Single Rose 5-8 Petals",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "45",
+   "title": "1 Rose/Cut - Any Type Not Listed",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "46",
+   "title": "1 Old Style Rose - (David Austin/Heritage/Old Fashioned)",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "47",
+   "title": "3 Sprays Miniature Roses - 1 Variety - 1 container",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "48",
+   "title": "6 Sprays Miniature Roses - Any Variety- 1 container",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "49",
+   "title": "1 Container Miniature Rose Sprays - 6-18 Cuts- own container",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "50",
+   "title": "3 Miniature Rose Blooms - Any Variety - 1 container",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "51",
+   "title": "Container Of Hybrid Tea Roses - 6-18 Cuts - own container",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "52",
+   "title": "Container Of Roses, any other variety - 6-18 Cuts- own container",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "53",
+   "title": "1 White/ Cream Rose",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "54",
+   "title": "1 Yellow Rose",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "55",
+   "title": "1 Apricot/Orange Rose",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "56",
+   "title": "1 Red Rose",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "57",
+   "title": "1 Pink Rose",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "58",
+   "title": "1 Blue/Mauve Rose",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "59",
+   "title": "1 Variegated/Bi-Coloured/Fancy Rose",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "59A",
+   "title": "Rose full bloom",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "60",
+   "title": "1 Container of Roses - 6-18 Cuts- own container",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "61",
+   "title": "Azalea in Bloom",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "62",
+   "title": "Plant/s in Bloom (not orchids)",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "63",
+   "title": "Rose Plant/s in Bloom",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "64",
+   "title": "Plant/s – other than stated (includes air plants, indoor etc)",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "65",
+   "title": "Maidenhair Fern",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "66",
+   "title": "Mixed Ferns",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "67",
+   "title": "Plant/s in a Recycled Container",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "68",
+   "title": "Hanging Container Plant/s in Bloom",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "69",
+   "title": "Hanging Container of Succulents",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "70",
+   "title": "Hanging Container of Ivy",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "71",
+   "title": "Hanging Container of Fern/s",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "72",
+   "title": "Hanging Container of Plants – any other variety",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "73",
+   "title": "Cactus – container 12cm or under",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "74",
+   "title": "Cactus – container over 12cm",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "75",
+   "title": "Succulent/s – container 12cm or under",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "76",
+   "title": "Succulent/s – container over 12cm",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "77",
+   "title": "Multiple Planting of Cacti or Succulents",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "78",
+   "title": "Bulbous Plant/s in Bloom",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "79",
+   "title": "Container of Herb – 1 variety",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "79A",
+   "title": "Container of Herbs – mixed varieties",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "80",
+   "title": "Table Centre Arrangement with Candles",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "81",
+   "title": "Foliage Arrangement",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "82",
+   "title": "8mm Container of Flowers by a Busy Person",
+   "sec": "s2f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "83",
+   "title": "Table Centre Arrangement with Candles",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "84",
+   "title": "Foliage Arrangement",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "85",
+   "title": "Table Centre Arrangement with Candles",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "86",
+   "title": "Foliage Arrangement",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "87",
+   "title": "Vegetable Person or Animal - Toothpicks can be used",
+   "sec": "s2p",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2r",
+   "code": "88",
+   "title": "Egg Cup with Small Flowers",
+   "sec": "s2p",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2t",
+   "code": "89",
+   "title": "Vase with 3 Flowers and Foliage",
+   "sec": "s2s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2u",
+   "code": "90",
+   "title": "Miniature Garden on a Tray",
+   "sec": "s2s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2w",
+   "code": "91",
+   "title": "Three Oranges",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "92",
+   "title": "Three Lemons",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "93",
+   "title": "Three Mandarins",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "94",
+   "title": "Three Grapefruit",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "95",
+   "title": "Ten Strawberries",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "96",
+   "title": "Any Other Fruit",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "97",
+   "title": "Ten Nuts (unshelled)",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "98",
+   "title": "Collection of Fresh Herb Cuts (no less than 5 different herbs in own named container)",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "99",
+   "title": "One Lettuce Exhibit in Water",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "100",
+   "title": "One Cabbage",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "101",
+   "title": "Bunch of Three Carrots",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "102",
+   "title": "Five Radishes",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "103",
+   "title": "Five Spring Onions",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c39",
+   "code": "104",
+   "title": "Bunch of Three White Salad Onions",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "105",
+   "title": "Bunch of Five Silverbeet Stalks – exhibit in water",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "106",
+   "title": "Bunch of Five Rhubarb Stalks – trimmed",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "107",
+   "title": "One Pumpkin",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "108",
+   "title": "Ten Green Peas (pod/sugar/snow)",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "109",
+   "title": "Ten Broad Beans",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "110",
+   "title": "Three Potatoes",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "111",
+   "title": "Bunch of Five Asparagus",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "112",
+   "title": "Three Beetroot",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "113",
+   "title": "Three Parsnips",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "114",
+   "title": "Three Leeks",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "115",
+   "title": "Any Oriental Vegetable",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "116",
+   "title": "Any Other Vegetable",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "117",
+   "title": "Six white hen eggs",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "118",
+   "title": "Six brown hen eggs",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "119",
+   "title": "Six any other eggs",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "120",
+   "title": "Home Produce Collection – Can include random numbers of fresh and dried fruit & veggies, eggs, honey, herbs, sprouts, preserves etc",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "121",
+   "title": "One Bloom",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "122",
+   "title": "A Garden",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "123",
+   "title": "A Veggie Garden",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "124",
+   "title": "Any Bulbous Flower/s",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3v",
+   "code": "125",
+   "title": "A Garden Feature",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3x",
+   "code": "126",
+   "title": "Potted Cymbidium in flower",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "127",
+   "title": "Potted Orchid – any other type in flower",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3z",
+   "code": "128",
+   "title": "1 Cut Cymbidium",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c40",
+   "code": "129",
+   "title": "1 Cut Orchid – any other type",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c42",
+   "code": "130",
+   "title": "Open Bonsai (up to 300mm)",
+   "sec": "s41",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c43",
+   "code": "131",
+   "title": "Open Bonsai (over 300mm)",
+   "sec": "s41",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c45",
+   "code": "132",
+   "title": "Bonsai Novice (up to 300mm)",
+   "sec": "s44",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c46",
+   "code": "133",
+   "title": "Bonsai Novice (over 300mm)",
+   "sec": "s44",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 150,
+ "preset": {
+  "id": "albury-horticulture-2026",
+  "year": 2026,
+  "scope": "Horticulture Schedule of the 2026 Albury Show competition schedule (pp.35-37, Wilson Pavilion, Saturday 31 October 2026, run by the Albury Horticultural Society): Sections A-O, classes 1-133 plus 59A and 79A. Left out: everything entered through ShowdayOnline (horses, cattle, sheep, goats, dogs, poultry, arts, crafts, cookery, schools, young woman) and woodchop.",
+  "src": [
+   "https://www.alburyshow.com/_files/ugd/829f7e_983e1cca3cfb45bfb318dd0a0ddff80e.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ssb-0211",
+  "utc": "2026-12-24T13:06Z"
+ }
+}

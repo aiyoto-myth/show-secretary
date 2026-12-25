@@ -1,0 +1,2634 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Juneau County Fair",
+  "date": "2026-08-19",
+  "cur": "USD",
+  "fee": 10,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "Letter",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 200,
+    "pts": 4,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 175,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 150,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "4th",
+    "money": 125,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-07-01"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Dept 25 Class A – Cakes",
+   "money": null
+  },
+  {
+   "id": "sl",
+   "code": "",
+   "name": "Dept 25 Class B – Donuts – 3",
+   "money": null
+  },
+  {
+   "id": "sq",
+   "code": "",
+   "name": "Dept 25 Class C – Pies - (1/4 pie)",
+   "money": null
+  },
+  {
+   "id": "sz",
+   "code": "",
+   "name": "Dept 25 Class D – Yeast breads - one-half (½) loaf",
+   "money": null
+  },
+  {
+   "id": "s1o",
+   "code": "",
+   "name": "Dept 25 Class E – Cookies, Crackers and Bars - (3)",
+   "money": null
+  },
+  {
+   "id": "s27",
+   "code": "",
+   "name": "Dept 25 Class F – Quick Breads - (½ loaf)",
+   "money": null
+  },
+  {
+   "id": "s2q",
+   "code": "",
+   "name": "Dept 25 Class G – Candy - four 1\" pieces",
+   "money": null
+  },
+  {
+   "id": "s30",
+   "code": "",
+   "name": "Dept 25 Class DD – Decorated Desserts",
+   "money": null
+  },
+  {
+   "id": "s3a",
+   "code": "",
+   "name": "Dept 25 Class H – Canned Fruits",
+   "money": null
+  },
+  {
+   "id": "s3r",
+   "code": "",
+   "name": "Dept 25 Class I – Canned Vegetables",
+   "money": null
+  },
+  {
+   "id": "s46",
+   "code": "",
+   "name": "Dept 25 Class J – Canned Pickles and Relishes",
+   "money": null
+  },
+  {
+   "id": "s4m",
+   "code": "",
+   "name": "Dept 25 Class K – Jam",
+   "money": null
+  },
+  {
+   "id": "s53",
+   "code": "",
+   "name": "Dept 25 Class L – Jelly",
+   "money": null
+  },
+  {
+   "id": "s5b",
+   "code": "",
+   "name": "Dept 25 Class M – Canned Meats",
+   "money": null
+  },
+  {
+   "id": "s5i",
+   "code": "",
+   "name": "Dept 25 Class N – Dehydrated Foods",
+   "money": null
+  },
+  {
+   "id": "s5p",
+   "code": "",
+   "name": "Dept 25 Class O – Miscellaneous",
+   "money": null
+  },
+  {
+   "id": "s5u",
+   "code": "",
+   "name": "Dept 27 Class A – Knitting",
+   "money": null
+  },
+  {
+   "id": "s6v",
+   "code": "",
+   "name": "Dept 27 Class B – Crocheting",
+   "money": null
+  },
+  {
+   "id": "s7y",
+   "code": "",
+   "name": "Dept 27 Class C – Tatting",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "25A1",
+   "title": "Chiffon",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "25A2",
+   "title": "Date",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "25A3",
+   "title": "Fruit",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "25A4",
+   "title": "Angel Food",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "25A5",
+   "title": "Sunshine",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "25A6",
+   "title": "Jelly Roll - filled – identify type of filling on entry tag",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "25A7",
+   "title": "Chocolate",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "25A8",
+   "title": "White",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "25A9",
+   "title": "Nut",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "25A10",
+   "title": "Spice or Applesauce",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "25A11",
+   "title": "Marble",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "25A12",
+   "title": "Pound",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "25A13",
+   "title": "Banana",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "25A14",
+   "title": "Carrot",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "25A15",
+   "title": "Poppyseed",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "25A16",
+   "title": "Low Cholesterol",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "25A17",
+   "title": "Gingerbread",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "25A18",
+   "title": "Any Other Cake, Not Listed – identify type on entry tag",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "25B1",
+   "title": "Cake Donuts",
+   "sec": "sl",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "25B2",
+   "title": "Raised Donuts",
+   "sec": "sl",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "25B3",
+   "title": "Baked Donuts",
+   "sec": "sl",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "25B4",
+   "title": "Any Other Donut, Not Listed – identify type on entry tag",
+   "sec": "sl",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "25C1",
+   "title": "Nut Pie",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "25C2",
+   "title": "Berry Pie",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "25C3",
+   "title": "Mince Pie",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "25C4",
+   "title": "Apple Pie",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "25C5",
+   "title": "Cherry Pie",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "25C6",
+   "title": "Any Other Fruit Pie, Not Listed - identify type on entry tag",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "25C7",
+   "title": "Any Other Non-Fruit Pie, Not Listed - identify type on entry tag",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "25C8",
+   "title": "Baked Pie Crust (in a 9” foil pie pan)",
+   "sec": "sq",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "25D1",
+   "title": "White",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "25D2",
+   "title": "White (using a bread machine)",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "25D3",
+   "title": "Graham or Whole Wheat",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "25D4",
+   "title": "Graham or Whole Wheat (using a bread machine)",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "25D5",
+   "title": "Rye",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "25D6",
+   "title": "Raisin",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "25D7",
+   "title": "Ethnic (identify country - include recipe)",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "25D8",
+   "title": "French",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "25D9",
+   "title": "Onion",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "25D10",
+   "title": "Cheese",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "25D11",
+   "title": "Egg",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "25D12",
+   "title": "Multiple Grain (list grains used)",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "25D13",
+   "title": "Oatmeal",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "25D14",
+   "title": "Soft pretzels - 3",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "25D15",
+   "title": "Yeast Coffee Cake",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "25D16",
+   "title": "Parker House Rolls -3",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "25D17",
+   "title": "Clover Leaf Rolls -3",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "25D18",
+   "title": "Cinnamon Rolls -3",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "25D19",
+   "title": "Fruit Rolls - 3",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "25D20",
+   "title": "Whole Wheat Rolls -3",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "25D21",
+   "title": "Bagels – 3",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "25D22",
+   "title": "Biscotti – 3",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "25D23",
+   "title": "Any Other Yeast Item, Not Listed - identify type on entry tag",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "25D24",
+   "title": "Any Other Yeast Item, Not Listed - identify type on entry tag (using a bread machine)",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "25E1",
+   "title": "Ginger",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "25E2",
+   "title": "Sugar",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "25E3",
+   "title": "Peanut Butter",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "25E4",
+   "title": "Nut",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "25E5",
+   "title": "Chocolate Chip",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "25E6",
+   "title": "Filled - identify filling on entry tag",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "25E7",
+   "title": "Oatmeal",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "25E8",
+   "title": "Date Bars",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "25E9",
+   "title": "Brownies, unfrosted",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "25E10",
+   "title": "Rolled Cookies,",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "25E11",
+   "title": "Pressed (example - Spritz)",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "25E12",
+   "title": "Crackers – 3",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "25E13",
+   "title": "Tortillas – 3",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "25E14",
+   "title": "Noodles – 2 cups",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "25E15",
+   "title": "Cereal cookie or bar – not oatmeal – 3 - identify type on entry tag",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "25E16",
+   "title": "Snickerdoodle – 3",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "25E17",
+   "title": "Macaroons - 3",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "25E18",
+   "title": "Any Other Cookie, Not Listed - identify type on entry tag",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "25F1",
+   "title": "Nut",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "25F2",
+   "title": "Banana",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "25F3",
+   "title": "Date",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "25F4",
+   "title": "Vegetable, not pumpkin, (identify vegetable on the entry tag)",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "25F5",
+   "title": "Cranberry",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "25F6",
+   "title": "Cheese",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "25F7",
+   "title": "Pumpkin",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "25F8",
+   "title": "Cornbread",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "25F9",
+   "title": "Zucchini",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "25F10",
+   "title": "Cream Puff - 1, do not fill",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "25F11",
+   "title": "Baking powder biscuits -3",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "25F12",
+   "title": "Muffins - 3, plain",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "25F13",
+   "title": "Muffins - 3, fruit",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "25F14",
+   "title": "Muffins - 3, grain",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "25F15",
+   "title": "Muffins - 3, English",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "25F16",
+   "title": "Muffins - 3, Any Other, Not Listed - identify type on the entry tag",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "25F17",
+   "title": "Pocket Bread -1",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "25F18",
+   "title": "Any Other Fruit Bread, Not Listed - identify type on entry tag",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "25G1",
+   "title": "Chocolate Fudge (no nuts)",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "25G2",
+   "title": "Caramel",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "25G3",
+   "title": "Peanut Brittle",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "25G4",
+   "title": "Dipped",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "25G5",
+   "title": "Mints",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "25G6",
+   "title": "Marshmallows",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "25G7",
+   "title": "Pulled Taffy",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "25G8",
+   "title": "Seafoam / Divinity",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "25G9",
+   "title": "Any Other Candy, Not Listed - identify type on entry tag",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "25DD1",
+   "title": "Cake - Special Occasion",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "25DD2",
+   "title": "Cake – Holiday",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "25DD3",
+   "title": "Cake – Any Other Not Listed",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "25DD4",
+   "title": "Cupcakes - Special Occasion",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "25DD5",
+   "title": "Cupcakes – Holiday",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "25DD6",
+   "title": "Cupcakes – Any Other Not Listed",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "25DD7",
+   "title": "Cookies - Special Occasion",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "25DD8",
+   "title": "Cookies – Holiday",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c39",
+   "code": "25DD9",
+   "title": "Cookies – Any Other Not Listed",
+   "sec": "s30",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "25H1",
+   "title": "Applesauce",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "25H2",
+   "title": "Apple Slices or Chunks",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "25H3",
+   "title": "Blackberries",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "25H4",
+   "title": "Blueberries",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "25H5",
+   "title": "Currants",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "25H6",
+   "title": "Gooseberries",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "25H7",
+   "title": "Red Raspberries",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "25H8",
+   "title": "Peaches",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "25H9",
+   "title": "Pears",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "25H10",
+   "title": "Plums",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "25H11",
+   "title": "Cherries",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "25H12",
+   "title": "Crab Apples",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "25H13",
+   "title": "Rhubarb",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "25H14",
+   "title": "Mixed fruit",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "25H15",
+   "title": "Fruit Pie Filling",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "25H16",
+   "title": "Any other canned fruit, Not Listed - identify type on entry tag",
+   "sec": "s3a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "25I1",
+   "title": "Asparagus",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "25I2",
+   "title": "Beets",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "25I3",
+   "title": "Carrots",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3v",
+   "code": "25I4",
+   "title": "Corn",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3w",
+   "code": "25I5",
+   "title": "Greens",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3x",
+   "code": "25I6",
+   "title": "Mixed vegetables",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "25I7",
+   "title": "Sauerkraut",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3z",
+   "code": "25I8",
+   "title": "Peas",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c40",
+   "code": "25I9",
+   "title": "Green beans",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c41",
+   "code": "25I10",
+   "title": "Tomatoes, whole",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c42",
+   "code": "25I11",
+   "title": "Tomatoes, stewed",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c43",
+   "code": "25I12",
+   "title": "Tomatoes, juice",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c44",
+   "code": "25I13",
+   "title": "Pizza Sauce",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c45",
+   "code": "25I14",
+   "title": "Any other canned vegetables, Not Listed - identify type on entry tag",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c47",
+   "code": "25J1",
+   "title": "Beets",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c48",
+   "code": "25J2",
+   "title": "Cucumber, fresh pack",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c49",
+   "code": "25J3",
+   "title": "Dill, fermented",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4a",
+   "code": "25J4",
+   "title": "Mixed",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4b",
+   "code": "25J5",
+   "title": "Sweet Cucumber",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4c",
+   "code": "25J6",
+   "title": "Sweet, Any Other",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4d",
+   "code": "25J7",
+   "title": "Chow",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4e",
+   "code": "25J8",
+   "title": "Cucumber Relish",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4f",
+   "code": "25J9",
+   "title": "Tomato Catsup",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4g",
+   "code": "25J10",
+   "title": "Catsup, Any Other",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4h",
+   "code": "25J11",
+   "title": "Chutney - identify type on entry tag",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4i",
+   "code": "25J12",
+   "title": "Chili Sauce",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4j",
+   "code": "25J13",
+   "title": "Salsa",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4k",
+   "code": "25J14",
+   "title": "Pickled Beans",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4l",
+   "code": "25J15",
+   "title": "Any Other Pickles or Relish, Not Listed - identify type on entry tag",
+   "sec": "s46",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4n",
+   "code": "25K1",
+   "title": "Applebutter",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4o",
+   "code": "25K2",
+   "title": "Blackberry",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4p",
+   "code": "25K3",
+   "title": "Blueberry",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4q",
+   "code": "25K4",
+   "title": "Cherry",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4r",
+   "code": "25K5",
+   "title": "Cranberry",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4s",
+   "code": "25K6",
+   "title": "Grape",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4t",
+   "code": "25K7",
+   "title": "Plum",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4u",
+   "code": "25K8",
+   "title": "Raspberry",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4v",
+   "code": "25K9",
+   "title": "Strawberry",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4w",
+   "code": "25K10",
+   "title": "Peach",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4x",
+   "code": "25K11",
+   "title": "Pear",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4y",
+   "code": "25K12",
+   "title": "Rhubarb",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4z",
+   "code": "25K13",
+   "title": "Fruit Blend, 2 or more fruits - identify fruits on entry tag",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c50",
+   "code": "25K14",
+   "title": "Spiced Jam, Any Variety - identify type on entry tag",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c51",
+   "code": "25K15",
+   "title": "Any Other Jam, Not Listed - identify type on entry tag",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c52",
+   "code": "25K16",
+   "title": "Fruit Honey, Any Variety - identify type on entry tag",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c54",
+   "code": "25L1",
+   "title": "Apple",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c55",
+   "code": "25L2",
+   "title": "Blackberry",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c56",
+   "code": "25L3",
+   "title": "Grape",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c57",
+   "code": "25L4",
+   "title": "Plum",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c58",
+   "code": "25L5",
+   "title": "Raspberry",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c59",
+   "code": "25L6",
+   "title": "Cherry",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5a",
+   "code": "25L7",
+   "title": "Any Other Jelly, Not Listed - identify type on entry tag",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5c",
+   "code": "25M1",
+   "title": "Beef",
+   "sec": "s5b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5d",
+   "code": "25M2",
+   "title": "Fish",
+   "sec": "s5b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5e",
+   "code": "25M3",
+   "title": "Fowl",
+   "sec": "s5b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5f",
+   "code": "25M4",
+   "title": "Pork",
+   "sec": "s5b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5g",
+   "code": "25M5",
+   "title": "Venison",
+   "sec": "s5b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5h",
+   "code": "25M6",
+   "title": "Any Other Canned Meat, Not Listed - identify type on entry tag",
+   "sec": "s5b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5j",
+   "code": "25N1",
+   "title": "Fruits",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5k",
+   "code": "25N2",
+   "title": "Vegetables",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5l",
+   "code": "25N3",
+   "title": "Meats, Poultry, or Fish",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5m",
+   "code": "25N4",
+   "title": "Herbs",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5n",
+   "code": "25N5",
+   "title": "Trail Mix",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5o",
+   "code": "25N6",
+   "title": "Any Other Dehydrated Foods, Not Listed - identify type on entry tag",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5q",
+   "code": "25O1",
+   "title": "Family cook book (not commercially published)",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5r",
+   "code": "25O2",
+   "title": "Recipe Box (1 box & a minimum of 25 recipes)",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5s",
+   "code": "25O3",
+   "title": "Theme gift basket / package, any occasion, baskets / packages must include at least 1 nutritious food item, no larger than 15” in diameter or 15” X 15” square",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5t",
+   "code": "25O4",
+   "title": "Food Gifts in a Jar and / or Mug (1 item)",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5v",
+   "code": "27A1",
+   "title": "Dress or suit",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5w",
+   "code": "27A2",
+   "title": "Pullover with mixed colors; carrying yarn",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5x",
+   "code": "27A3",
+   "title": "Pullover with mixed yarn; bobbin knitting",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5y",
+   "code": "27A4",
+   "title": "Cardigan with mixed colors; carrying yarn",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5z",
+   "code": "27A5",
+   "title": "Cardigan with mixed yarn; bobbin knitting",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c60",
+   "code": "27A6",
+   "title": "Afghan; ripple",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c61",
+   "code": "27A7",
+   "title": "Afghan, any other knitted type",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c62",
+   "code": "27A8",
+   "title": "Bedspread",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c63",
+   "code": "27A9",
+   "title": "Table cloth",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c64",
+   "code": "27A10",
+   "title": "Buttonhole raglan cardigan, worked from neck downward, use any yarn, may have pattern stitch",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c65",
+   "code": "27A11",
+   "title": "Set-in sleeve pullover",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c66",
+   "code": "27A12",
+   "title": "Set-in sleeve cardigan",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c67",
+   "code": "27A13",
+   "title": "Knitted item made from hand-spun yarn",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c68",
+   "code": "27A14",
+   "title": "Simple sweater, ladies",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c69",
+   "code": "27A15",
+   "title": "Simple sweater, men",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6a",
+   "code": "27A16",
+   "title": "Sampler or baby afghan",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6b",
+   "code": "27A17",
+   "title": "Item for infant",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6c",
+   "code": "27A18",
+   "title": "4 needle mittens, 1 pair",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6d",
+   "code": "27A19",
+   "title": "4 needle seamless socks with heel",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6e",
+   "code": "27A20",
+   "title": "Any other knitted garment",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6f",
+   "code": "27A21",
+   "title": "Slippers",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6g",
+   "code": "27A22",
+   "title": "Hat",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6h",
+   "code": "27A23",
+   "title": "Two-needle mittens, one pair",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6i",
+   "code": "27A24",
+   "title": "Gloves",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6j",
+   "code": "27A25",
+   "title": "Neck scarf",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6k",
+   "code": "27A26",
+   "title": "Toy",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6l",
+   "code": "27A27",
+   "title": "Tree skirt",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6m",
+   "code": "27A28",
+   "title": "Potholders - 2",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6n",
+   "code": "27A29",
+   "title": "Item with knitted accent – 1",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6o",
+   "code": "27A30",
+   "title": "Washcloths – 2",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6p",
+   "code": "27A31",
+   "title": "Shawl or Poncho",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6q",
+   "code": "27A32",
+   "title": "Pillow",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6r",
+   "code": "27A33",
+   "title": "Cowl",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6s",
+   "code": "27A34",
+   "title": "Toy",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6t",
+   "code": "27A35",
+   "title": "Felted Item",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6u",
+   "code": "27A36",
+   "title": "Any other knitted item, Not Listed",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6w",
+   "code": "27B1",
+   "title": "Sweater, lady’s",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6x",
+   "code": "27B2",
+   "title": "Sweater, man’s",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6y",
+   "code": "27B3",
+   "title": "Wall hanging",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6z",
+   "code": "27B4",
+   "title": "Afghan, granny",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c70",
+   "code": "27B5",
+   "title": "Afghan, broomstick",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c71",
+   "code": "27B6",
+   "title": "Afghan, ripple",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c72",
+   "code": "27B7",
+   "title": "Afghan, hairpin lace",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c73",
+   "code": "27B8",
+   "title": "Afghan, only one color",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c74",
+   "code": "27B9",
+   "title": "Afghan, any other pattern, Not Listed",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c75",
+   "code": "27B10",
+   "title": "Bedspread",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c76",
+   "code": "27B11",
+   "title": "Table cloth",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c77",
+   "code": "27B12",
+   "title": "Afghan, baby or sampler",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c78",
+   "code": "27B13",
+   "title": "Baby sweater",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c79",
+   "code": "27B14",
+   "title": "Baby cap and booties",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7a",
+   "code": "27B15",
+   "title": "Stole or shawl",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7b",
+   "code": "27B16",
+   "title": "Doily, under 8-inches",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7c",
+   "code": "27B17",
+   "title": "Doily, 8-inches &over",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7d",
+   "code": "27B18",
+   "title": "Pillow",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7e",
+   "code": "27B19",
+   "title": "Place mats, 2",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7f",
+   "code": "27B20",
+   "title": "Rug",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7g",
+   "code": "27B21",
+   "title": "Toy",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7h",
+   "code": "27B22",
+   "title": "Pillowslip with crocheted edge",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7i",
+   "code": "27B23",
+   "title": "Handkerchief with crocheted edge",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7j",
+   "code": "27B24",
+   "title": "Dresser scarf with crochet edge",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7k",
+   "code": "27B25",
+   "title": "Infant set, 3 pieces",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7l",
+   "code": "27B26",
+   "title": "Doll clothes, 2 outfits",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7m",
+   "code": "27B27",
+   "title": "Holiday item",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7n",
+   "code": "27B28",
+   "title": "Table runner",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7o",
+   "code": "27B29",
+   "title": "Tree skirt",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7p",
+   "code": "27B30",
+   "title": "Potholders - 2",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7q",
+   "code": "27B31",
+   "title": "Item with crocheted accent – 1",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7r",
+   "code": "27B32",
+   "title": "Mittens",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7s",
+   "code": "27B33",
+   "title": "Head or Neck Scarf",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7t",
+   "code": "27B34",
+   "title": "Washcloths – 2",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7u",
+   "code": "27B35",
+   "title": "Slippers",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7v",
+   "code": "27B36",
+   "title": "Hat or Cap",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7w",
+   "code": "27B37",
+   "title": "Felted Item",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7x",
+   "code": "27B38",
+   "title": "Any other crocheted item, Not Listed",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7z",
+   "code": "27C1",
+   "title": "Doily, under 8-inches",
+   "sec": "s7y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c80",
+   "code": "27C2",
+   "title": "Doily, 8 inches & over",
+   "sec": "s7y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c81",
+   "code": "27C3",
+   "title": "Lace item",
+   "sec": "s7y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c82",
+   "code": "27C4",
+   "title": "Ornament",
+   "sec": "s7y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c83",
+   "code": "27C5",
+   "title": "Any other tatted item, Not Listed",
+   "sec": "s7y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 291,
+ "preset": {
+  "id": "juneau-county-fair-2026",
+  "year": 2026,
+  "scope": "Open & Senior Citizen Department 25 Foods (Classes A-O incl. DD, 192 lots) and Department 27 Knitting & Crocheting (Classes A-C, 79 lots) from the 2024-2026 Fair Book. Left out: all animal departments, Junior departments, and the other Open departments (14 Plant & Soil, 15 Flowers, 16, 18, 20, 22, 26, 28, 32).",
+  "src": [
+   "https://juneaucountyfair.com/wp-content/uploads/2024/05/Department-25-25s.pdf",
+   "https://juneaucountyfair.com/wp-content/uploads/2024/05/DEPARTMENT-27.pdf",
+   "https://juneaucountyfair.com/wp-content/uploads/2026/05/2026-Open-Entry-Pages.pdf",
+   "https://juneaucountyfair.com/wp-content/uploads/2026/05/2026-Fairbook-Supplement-1.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss361",
+  "utc": "2026-12-24T13:13Z"
+ }
+}

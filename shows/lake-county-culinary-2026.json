@@ -1,0 +1,3001 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Lake County Fair",
+  "date": "2026-07-28",
+  "cur": "USD",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "Letter",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 500,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 400,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 300,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-07-26"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Book 1 – Bread",
+   "money": null
+  },
+  {
+   "id": "sk",
+   "code": "",
+   "name": "Book 2 – Cakes",
+   "money": null
+  },
+  {
+   "id": "s15",
+   "code": "",
+   "name": "Book 2 – Decorated Cakes: Professional",
+   "money": [
+    800,
+    600,
+    500
+   ]
+  },
+  {
+   "id": "s1a",
+   "code": "",
+   "name": "Book 2 – Decorated Cakes: Amateur",
+   "money": [
+    600,
+    500,
+    400
+   ]
+  },
+  {
+   "id": "s1i",
+   "code": "",
+   "name": "Book 3 – Cookies (6)",
+   "money": null
+  },
+  {
+   "id": "s22",
+   "code": "",
+   "name": "Book 4 – Pies: Single Crust",
+   "money": null
+  },
+  {
+   "id": "s2b",
+   "code": "",
+   "name": "Book 4 – Pies: Double crust",
+   "money": null
+  },
+  {
+   "id": "s2l",
+   "code": "",
+   "name": "Book 5 – Specialty Pies",
+   "money": [
+    2000,
+    1500,
+    500
+   ]
+  },
+  {
+   "id": "s2r",
+   "code": "",
+   "name": "Book 6 – Cobblers",
+   "money": null
+  },
+  {
+   "id": "s2w",
+   "code": "",
+   "name": "Book 7 – Special Baking Entries",
+   "money": [
+    800,
+    600,
+    400
+   ]
+  },
+  {
+   "id": "s2y",
+   "code": "",
+   "name": "Book 8 – Ethnic: Belesh (Balish) 3” long, plate of six (6)",
+   "money": null
+  },
+  {
+   "id": "s35",
+   "code": "",
+   "name": "Book 8 – Ethnic: Other",
+   "money": null
+  },
+  {
+   "id": "s39",
+   "code": "",
+   "name": "Book 9 – Baking for Men",
+   "money": null
+  },
+  {
+   "id": "s3l",
+   "code": "",
+   "name": "Book 12 – Baking for Kids (Exhibitors 17-22 years old)",
+   "money": null
+  },
+  {
+   "id": "s42",
+   "code": "",
+   "name": "Book 13 – Confections (plate of six)",
+   "money": null
+  },
+  {
+   "id": "s4q",
+   "code": "",
+   "name": "Book 14 – Family Traditions (youth under 10 with a grandparent)",
+   "money": null
+  },
+  {
+   "id": "s4t",
+   "code": "",
+   "name": "Book 15 – Gluten Free",
+   "money": null
+  },
+  {
+   "id": "s51",
+   "code": "",
+   "name": "Book 16 – Sourdough",
+   "money": null
+  },
+  {
+   "id": "s57",
+   "code": "",
+   "name": "Book 17 – Canned Foods: Canned Fruit",
+   "money": null
+  },
+  {
+   "id": "s5u",
+   "code": "",
+   "name": "Book 17 – Canned Foods: Canned Vegetables",
+   "money": null
+  },
+  {
+   "id": "s6f",
+   "code": "",
+   "name": "Book 18 – Jelly, Jams, etc.: Jelly",
+   "money": null
+  },
+  {
+   "id": "s6z",
+   "code": "",
+   "name": "Book 18 – Jelly, Jams, etc.: Jams",
+   "money": null
+  },
+  {
+   "id": "s7e",
+   "code": "",
+   "name": "Book 18 – Jelly, Jams, etc.: Marmalade",
+   "money": null
+  },
+  {
+   "id": "s7k",
+   "code": "",
+   "name": "Book 18 – Jelly, Jams, etc.: Preserves",
+   "money": null
+  },
+  {
+   "id": "s7s",
+   "code": "",
+   "name": "Book 18 – Jelly, Jams, etc.: Fruit Butters",
+   "money": null
+  },
+  {
+   "id": "s7z",
+   "code": "",
+   "name": "Book 19 – Pickles",
+   "money": null
+  },
+  {
+   "id": "s8l",
+   "code": "",
+   "name": "Book 20 – Miscellaneous",
+   "money": null
+  },
+  {
+   "id": "s94",
+   "code": "",
+   "name": "Book 21 – Dried Products",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1.1",
+   "title": "Biscuits, Baking Powder (6)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "1.2",
+   "title": "Biscuits, Raised (6)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "1.3",
+   "title": "Bread, Banana (loaf)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "1.4",
+   "title": "Bread, Italian (loaf)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "1.5",
+   "title": "Bread, Rye (loaf)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "1.6",
+   "title": "Bread, White (loaf)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "1.7",
+   "title": "Bread, Whole Wheat (loaf)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "1.8",
+   "title": "Bread, Zucchini (loaf)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "1.9",
+   "title": "Coffee Cake",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "1.10",
+   "title": "Hungarian or Slovenian Kolache (6 slices)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "1.11",
+   "title": "Muffins, Blueberry (6)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "1.12",
+   "title": "Muffins, Any Other (6)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "1.13",
+   "title": "Rolls, Cinnamon (6)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "1.14",
+   "title": "Rolls, Parkerhouse (6)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "1.15",
+   "title": "Rolls, Pecan (6)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "1.16",
+   "title": "Rolls, Raised, Sweet, Iced (6)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "1.17",
+   "title": "Any Other",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "2.1",
+   "title": "Applesauce, iced",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "2.2",
+   "title": "Carrot, iced",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "2.3",
+   "title": "Cheesecake (springform pan)",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "2.4",
+   "title": "Chocolate, iced",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "2.5",
+   "title": "Devil’s Food, iced",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "2.6",
+   "title": "Fudge, iced",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "2.7",
+   "title": "Inexpensive with recipe",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "2.8",
+   "title": "Orange, iced",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "2.9",
+   "title": "Pound",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "2.10",
+   "title": "Spice, iced",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "2.11",
+   "title": "Upside Down",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "2.12",
+   "title": "White, iced",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "2.13",
+   "title": "Yellow, iced",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "2.14",
+   "title": "Any Other",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "2.15",
+   "title": "Crisp, Apple",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "2.16",
+   "title": "Crisp, Peach",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "2.17",
+   "title": "Cupcakes, 6 (iced)",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "2.18",
+   "title": "Angel Food (not iced)",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "2.19",
+   "title": "Sponge (not iced)",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "2.20",
+   "title": "Cookie Cake",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "2.26",
+   "title": "Birthday",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "2.27",
+   "title": "Holiday",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "2.28",
+   "title": "Special Occasion",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "2.29",
+   "title": "Wedding, large - under 25 inches high total",
+   "sec": "s15",
+   "money": [
+    1300,
+    1100,
+    800
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "2.30",
+   "title": "Anniversary",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "2.31",
+   "title": "Birthday",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "2.32",
+   "title": "Doll",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "2.33",
+   "title": "Special Occasion",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "2.34",
+   "title": "Holiday",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "2.35",
+   "title": "Novelty House",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "2.36",
+   "title": "Wedding, large - under 25 inches high total",
+   "sec": "s1a",
+   "money": [
+    1100,
+    900,
+    600
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "3.1",
+   "title": "Bar",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "3.2",
+   "title": "Brownies (not iced)",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "3.3",
+   "title": "Butter",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "3.4",
+   "title": "Chocolate",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "3.5",
+   "title": "Chocolate Chip (Toll House recipe)",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "3.6",
+   "title": "White Chocolate Chip",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "3.7",
+   "title": "Drop",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "3.8",
+   "title": "Filled",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "3.9",
+   "title": "Ginger",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "3.10",
+   "title": "Oatmeal",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "3.11",
+   "title": "Peanut Butter",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "3.12",
+   "title": "Pressed",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "3.13",
+   "title": "Spice",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "3.14",
+   "title": "Sugar",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "3.15",
+   "title": "Balish",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "3.16",
+   "title": "Snickerdoodles",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "3.17",
+   "title": "Unbaked, ready to eat",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "3.18",
+   "title": "Best Plate, assorted",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "3.19",
+   "title": "Oatmeal Raisian",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "4.1",
+   "title": "Chocolate",
+   "sec": "s22",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "4.2",
+   "title": "Cherry Cheese",
+   "sec": "s22",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "4.3",
+   "title": "Any Cream",
+   "sec": "s22",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "4.4",
+   "title": "Custard",
+   "sec": "s22",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "4.5",
+   "title": "Lemon Meringue",
+   "sec": "s22",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "4.6",
+   "title": "Pecan",
+   "sec": "s22",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "4.7",
+   "title": "Pumpkin",
+   "sec": "s22",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "4.8",
+   "title": "Any Other",
+   "sec": "s22",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "4.9",
+   "title": "Apple",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "4.10",
+   "title": "Blackberry",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "4.11",
+   "title": "Blueberry",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "4.12",
+   "title": "Cherry",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "4.13",
+   "title": "Peach",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "4.14",
+   "title": "Raspberry, any",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "4.15",
+   "title": "Rhubarb",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "4.16",
+   "title": "Strawberry",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "4.17",
+   "title": "Any Other",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "5.1",
+   "title": "Dave’s Choice Apple Pie",
+   "sec": "s2l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "5.2",
+   "title": "Doc’s Delight Peach Pie",
+   "sec": "s2l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "5.3",
+   "title": "Parker’s Favorite Blueberry Pie",
+   "sec": "s2l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "5.4",
+   "title": "Tammy & Carleen Pick the Best Cheesecake",
+   "sec": "s2l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "5.5",
+   "title": "Woodman's Choice Carrot Cake",
+   "sec": "s2l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "6.1",
+   "title": "Peach",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "6.2",
+   "title": "Apple",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "6.3",
+   "title": "Berry",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "6.4",
+   "title": "Cherry",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "7.1",
+   "title": "Entry to include all three (3) of the following items: One (1) white cake, two (2) or more layers, any frosting; One (1) single crust pie, lemon meringue; One-half dozen (6) sugar cookies",
+   "sec": "s2w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "8.1",
+   "title": "Nut",
+   "sec": "s2y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "8.2",
+   "title": "Apricot",
+   "sec": "s2y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "8.3",
+   "title": "Poppyseed",
+   "sec": "s2y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "8.4",
+   "title": "Lekvar (Prune)",
+   "sec": "s2y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "8.5",
+   "title": "Cottage Cheese",
+   "sec": "s2y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "8.6",
+   "title": "Assorted, four (4) different fillings",
+   "sec": "s2y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "8.7",
+   "title": "Nut Roll, 6 slices",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "8.8",
+   "title": "Pizelles, 6",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "8.9",
+   "title": "Any Other - must name",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "9.1",
+   "title": "Apple Pie",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "9.2",
+   "title": "Bread, white (loaf)",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "9.3",
+   "title": "Cake, dark, iced",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "9.4",
+   "title": "Cake, white, iced",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "9.5",
+   "title": "Cupcakes, iced (6)",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "9.6",
+   "title": "Cookies, Toll House (6)",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "9.7",
+   "title": "Cookies, unbaked, ready to eat (6)",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "9.8",
+   "title": "Cornbread",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "9.9",
+   "title": "Muffins, blueberry (6)",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "9.10",
+   "title": "Other Unusual Baked Goods",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "9.11",
+   "title": "Best Decorated Cake",
+   "sec": "s39",
+   "money": [
+    600,
+    500,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "12.1",
+   "title": "Best Decorated Cake",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3n",
+   "code": "12.2",
+   "title": "Bread, banana (loaf)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3o",
+   "code": "12.3",
+   "title": "Bread, white (loaf)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3p",
+   "code": "12.4",
+   "title": "Brownies, not iced (6)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3q",
+   "code": "12.5",
+   "title": "Cake, angel food, not iced",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3r",
+   "code": "12.6",
+   "title": "Cupcakes, iced (6",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3s",
+   "code": "12.7",
+   "title": "Cake, iced",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3t",
+   "code": "12.8",
+   "title": "Cookies, chocolate chip",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3u",
+   "code": "12.9",
+   "title": "Any Other Chip Cookie",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3v",
+   "code": "12.10",
+   "title": "Cookies, sugar (6)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3w",
+   "code": "12.11",
+   "title": "Cookies, unbaked, ready to eat (6)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3x",
+   "code": "12.12",
+   "title": "Any Other Cookie",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3y",
+   "code": "12.13",
+   "title": "Muffins, blueberry (6)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3z",
+   "code": "12.14",
+   "title": "Pie, double crust cherry",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c40",
+   "code": "12.15",
+   "title": "Pie, single crust chocolate",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c41",
+   "code": "12.16",
+   "title": "Other Unusual Baked Goods",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c43",
+   "code": "13.1",
+   "title": "Candied Fruit, 2 or more varieties",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c44",
+   "code": "13.2",
+   "title": "Caramels",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c45",
+   "code": "13.3",
+   "title": "Creams, chocolate",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c46",
+   "code": "13.4",
+   "title": "Creams, maple",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c47",
+   "code": "13.5",
+   "title": "Dates, stuffed",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c48",
+   "code": "13.6",
+   "title": "Drops, chocolate",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c49",
+   "code": "13.7",
+   "title": "Fondant",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4a",
+   "code": "13.8",
+   "title": "Fruit & Nut Clusters",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4b",
+   "code": "13.9",
+   "title": "Fudge, chocolate",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4c",
+   "code": "13.10",
+   "title": "Fudge, chocolate & peanut butter",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4d",
+   "code": "13.11",
+   "title": "Fudge, divinity",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4e",
+   "code": "13.12",
+   "title": "Fudge, light",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4f",
+   "code": "13.13",
+   "title": "Fudge, peanut butter",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4g",
+   "code": "13.14",
+   "title": "Honey",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4h",
+   "code": "13.15",
+   "title": "Marshmallows",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4i",
+   "code": "13.16",
+   "title": "Mints",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4j",
+   "code": "13.17",
+   "title": "Peanut Brittle",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4k",
+   "code": "13.18",
+   "title": "Penuche",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4l",
+   "code": "13.19",
+   "title": "Sea Foam",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4m",
+   "code": "13.20",
+   "title": "Taffy, molasses",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4n",
+   "code": "13.21",
+   "title": "Taffy, white",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4o",
+   "code": "13.22",
+   "title": "Fancy Novelty",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4p",
+   "code": "13.23",
+   "title": "Best Plate - mixed, one (1) piece of four (4) varieties",
+   "sec": "s42",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4r",
+   "code": "14.1",
+   "title": "Cookies - OPEN ALL",
+   "sec": "s4q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4s",
+   "code": "14.2",
+   "title": "Pies - OPEN ALL",
+   "sec": "s4q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4u",
+   "code": "15.1",
+   "title": "White Bread",
+   "sec": "s4t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4v",
+   "code": "15.2",
+   "title": "Brownie",
+   "sec": "s4t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4w",
+   "code": "15.3",
+   "title": "Chocolate Chip Cookies",
+   "sec": "s4t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4x",
+   "code": "15.4",
+   "title": "Cookie, any other",
+   "sec": "s4t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4y",
+   "code": "15.5",
+   "title": "White Cake",
+   "sec": "s4t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4z",
+   "code": "15.6",
+   "title": "Chocolate Cake",
+   "sec": "s4t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c50",
+   "code": "15.7",
+   "title": "Cake, any other",
+   "sec": "s4t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c52",
+   "code": "16.1",
+   "title": "Dinner Rolls",
+   "sec": "s51",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c53",
+   "code": "16.2",
+   "title": "Artisan, boule",
+   "sec": "s51",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c54",
+   "code": "16.3",
+   "title": "Sandwich Bread",
+   "sec": "s51",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c55",
+   "code": "16.4",
+   "title": "Muffins, any",
+   "sec": "s51",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c56",
+   "code": "16.5",
+   "title": "Rolls - any other",
+   "sec": "s51",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c58",
+   "code": "17.1",
+   "title": "Apples",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c59",
+   "code": "17.2",
+   "title": "Applesauce",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5a",
+   "code": "17.3",
+   "title": "Blackberries",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5b",
+   "code": "17.4",
+   "title": "Blueberries",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5c",
+   "code": "17.5",
+   "title": "Cherries, sweet, with stones, black",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5d",
+   "code": "17.6",
+   "title": "Cherries, sweet, with stones, white",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5e",
+   "code": "17.7",
+   "title": "Cherries, sour, pitted",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5f",
+   "code": "17.8",
+   "title": "Cherries, pitted, black or white",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5g",
+   "code": "17.9",
+   "title": "Currants",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5h",
+   "code": "17.10",
+   "title": "Elderberries",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5i",
+   "code": "17.11",
+   "title": "Fruit Cocktail",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5j",
+   "code": "17.12",
+   "title": "Peaches, yellow",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5k",
+   "code": "17.13",
+   "title": "Peaches, white",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5l",
+   "code": "17.14",
+   "title": "Pears",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5m",
+   "code": "17.15",
+   "title": "Plums",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5n",
+   "code": "17.16",
+   "title": "Prunes",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5o",
+   "code": "17.17",
+   "title": "Raspberries, black",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5p",
+   "code": "17.18",
+   "title": "Raspberries, red",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5q",
+   "code": "17.19",
+   "title": "Rhubarb",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5r",
+   "code": "17.20",
+   "title": "Strawberries",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5s",
+   "code": "17.21",
+   "title": "Special Exhibit - six (6) separate varieties or more",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5t",
+   "code": "17.22",
+   "title": "Canned Pie Filling",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5v",
+   "code": "17.23",
+   "title": "Beans, green, string",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5w",
+   "code": "17.24",
+   "title": "Beans, lima",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5x",
+   "code": "17.25",
+   "title": "Beans, yellow wax",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5y",
+   "code": "17.26",
+   "title": "Beets",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5z",
+   "code": "17.27",
+   "title": "Beets, Harvard",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c60",
+   "code": "17.28",
+   "title": "Carrots",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c61",
+   "code": "17.29",
+   "title": "Corn, off cob",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c62",
+   "code": "17.30",
+   "title": "Greens",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c63",
+   "code": "17.31",
+   "title": "Peas",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c64",
+   "code": "17.32",
+   "title": "Peppers",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c65",
+   "code": "17.33",
+   "title": "Peppers, hot",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c66",
+   "code": "17.34",
+   "title": "Peppers, sweet",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c67",
+   "code": "17.35",
+   "title": "Pumpkin",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c68",
+   "code": "17.36",
+   "title": "Squash",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c69",
+   "code": "17.37",
+   "title": "Tomatoes, stewed, red",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6a",
+   "code": "17.38",
+   "title": "Tomatoes, stewed, yellow",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6b",
+   "code": "17.39",
+   "title": "Tomatoes, whole, red",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6c",
+   "code": "17.40",
+   "title": "Tomatoes, whole, yellow",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6d",
+   "code": "17.41",
+   "title": "Tomato Sauce",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6e",
+   "code": "17.42",
+   "title": "Pickled Eggs",
+   "sec": "s5u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6g",
+   "code": "18.1",
+   "title": "Apple",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6h",
+   "code": "18.2",
+   "title": "Apple and Elderberry",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6i",
+   "code": "18.3",
+   "title": "Blackberry",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6j",
+   "code": "18.4",
+   "title": "Crabapple",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6k",
+   "code": "18.5",
+   "title": "Currant",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6l",
+   "code": "18.6",
+   "title": "Elderberry",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6m",
+   "code": "18.7",
+   "title": "Gooseberry",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6n",
+   "code": "18.8",
+   "title": "Grape",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6o",
+   "code": "18.9",
+   "title": "Grape, green",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6p",
+   "code": "18.10",
+   "title": "Mint",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6q",
+   "code": "18.11",
+   "title": "Plum",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6r",
+   "code": "18.12",
+   "title": "Quince",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6s",
+   "code": "18.13",
+   "title": "Raspberry, black",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6t",
+   "code": "18.14",
+   "title": "Raspberry, red",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6u",
+   "code": "18.15",
+   "title": "Rhubarb",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6v",
+   "code": "18.16",
+   "title": "Strawberry",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6w",
+   "code": "18.17",
+   "title": "Sour Cherry",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6x",
+   "code": "18.18",
+   "title": "Tomato",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6y",
+   "code": "18.19",
+   "title": "Any Two (2) Fruit Combinations",
+   "sec": "s6f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c70",
+   "code": "18.20",
+   "title": "Apricot",
+   "sec": "s6z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c71",
+   "code": "18.21",
+   "title": "Blackberry",
+   "sec": "s6z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c72",
+   "code": "18.22",
+   "title": "Blueberry",
+   "sec": "s6z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c73",
+   "code": "18.23",
+   "title": "Currant",
+   "sec": "s6z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c74",
+   "code": "18.24",
+   "title": "Elderberry",
+   "sec": "s6z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c75",
+   "code": "18.25",
+   "title": "Grape",
+   "sec": "s6z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c76",
+   "code": "18.26",
+   "title": "Peach",
+   "sec": "s6z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c77",
+   "code": "18.27",
+   "title": "Plum",
+   "sec": "s6z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c78",
+   "code": "18.28",
+   "title": "Raspberry, black",
+   "sec": "s6z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c79",
+   "code": "18.29",
+   "title": "Raspberry, red",
+   "sec": "s6z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7a",
+   "code": "18.30",
+   "title": "Strawberry",
+   "sec": "s6z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7b",
+   "code": "18.31",
+   "title": "Crabapple",
+   "sec": "s6z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7c",
+   "code": "18.32",
+   "title": "Any Two (2) Fruit Combinations",
+   "sec": "s6z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7d",
+   "code": "18.33",
+   "title": "Special Exhibit - four (4) separate flavors or more",
+   "sec": "s6z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7f",
+   "code": "18.34",
+   "title": "Crabapple",
+   "sec": "s7e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7g",
+   "code": "18.35",
+   "title": "Orange",
+   "sec": "s7e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7h",
+   "code": "18.36",
+   "title": "Peach",
+   "sec": "s7e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7i",
+   "code": "18.37",
+   "title": "Pineapple",
+   "sec": "s7e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7j",
+   "code": "18.38",
+   "title": "Quince",
+   "sec": "s7e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7l",
+   "code": "18.39",
+   "title": "Cherry",
+   "sec": "s7k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7m",
+   "code": "18.40",
+   "title": "Gooseberry",
+   "sec": "s7k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7n",
+   "code": "18.41",
+   "title": "Melon",
+   "sec": "s7k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7o",
+   "code": "18.42",
+   "title": "Peach",
+   "sec": "s7k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7p",
+   "code": "18.43",
+   "title": "Pear",
+   "sec": "s7k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7q",
+   "code": "18.44",
+   "title": "Rhubarb",
+   "sec": "s7k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7r",
+   "code": "18.45",
+   "title": "Tomato",
+   "sec": "s7k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7t",
+   "code": "18.46",
+   "title": "Apple",
+   "sec": "s7s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7u",
+   "code": "18.47",
+   "title": "Grape",
+   "sec": "s7s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7v",
+   "code": "18.48",
+   "title": "Peach",
+   "sec": "s7s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7w",
+   "code": "18.49",
+   "title": "Pear",
+   "sec": "s7s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7x",
+   "code": "18.50",
+   "title": "Plum",
+   "sec": "s7s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7y",
+   "code": "18.51",
+   "title": "Tomato",
+   "sec": "s7s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c80",
+   "code": "19.1",
+   "title": "Beet",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c81",
+   "code": "19.2",
+   "title": "Bread & Butter, cucumber",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c82",
+   "code": "19.3",
+   "title": "Bread & Butter, zucchini",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c83",
+   "code": "19.4",
+   "title": "Cauliflower, sweet or sour",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c84",
+   "code": "19.5",
+   "title": "Crabapple, sweet",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c85",
+   "code": "19.6",
+   "title": "Cucumber, dill",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c86",
+   "code": "19.7",
+   "title": "Cucumber, sour, cut",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c87",
+   "code": "19.8",
+   "title": "Cucumber, sweet, cut",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c88",
+   "code": "19.9",
+   "title": "Cucumber, whole, small",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c89",
+   "code": "19.10",
+   "title": "Gherkin",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8a",
+   "code": "19.11",
+   "title": "Mixed Vegetable",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8b",
+   "code": "19.12",
+   "title": "Green Bean",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8c",
+   "code": "19.13",
+   "title": "Onion, sweet or sour",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8d",
+   "code": "19.14",
+   "title": "Peach, sweet",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8e",
+   "code": "19.15",
+   "title": "Pear",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8f",
+   "code": "19.16",
+   "title": "Pepper, hot",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8g",
+   "code": "19.17",
+   "title": "Pepper, sweet or sour",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8h",
+   "code": "19.18",
+   "title": "Tomato, green, sweet or sour",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8i",
+   "code": "19.19",
+   "title": "Watermelon Rind",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8j",
+   "code": "19.20",
+   "title": "Zucchini",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8k",
+   "code": "19.21",
+   "title": "Mixed Pickle Display- any four (4) items",
+   "sec": "s7z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8m",
+   "code": "20.1",
+   "title": "Corn Salad",
+   "sec": "s8l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8n",
+   "code": "20.2",
+   "title": "Juice, grape",
+   "sec": "s8l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8o",
+   "code": "20.3",
+   "title": "Juice, tomato",
+   "sec": "s8l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8p",
+   "code": "20.4",
+   "title": "Mincemeat, green tomato",
+   "sec": "s8l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8q",
+   "code": "20.5",
+   "title": "Pepper Hash",
+   "sec": "s8l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8r",
+   "code": "20.6",
+   "title": "Pimento",
+   "sec": "s8l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8s",
+   "code": "20.7",
+   "title": "Relish, chow chow",
+   "sec": "s8l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8t",
+   "code": "20.8",
+   "title": "Relish, cucumber",
+   "sec": "s8l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8u",
+   "code": "20.9",
+   "title": "Relish, green bean",
+   "sec": "s8l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8v",
+   "code": "20.10",
+   "title": "Relish, green tomato",
+   "sec": "s8l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8w",
+   "code": "20.11",
+   "title": "Relish, zucchini",
+   "sec": "s8l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8x",
+   "code": "20.12",
+   "title": "Sauce, chili",
+   "sec": "s8l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8y",
+   "code": "20.13",
+   "title": "Sauce, hot pepper",
+   "sec": "s8l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8z",
+   "code": "20.14",
+   "title": "Sauce, spaghetti",
+   "sec": "s8l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c90",
+   "code": "20.15",
+   "title": "Tomato Catsup",
+   "sec": "s8l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c91",
+   "code": "20.16",
+   "title": "Barbecue Sauce",
+   "sec": "s8l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c92",
+   "code": "20.17",
+   "title": "Salsa",
+   "sec": "s8l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c93",
+   "code": "20.18",
+   "title": "Any Worthy Entry - must name",
+   "sec": "s8l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c95",
+   "code": "21.1",
+   "title": "Dried Fruit",
+   "sec": "s94",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c96",
+   "code": "21.2",
+   "title": "Dried Vegetable",
+   "sec": "s94",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c97",
+   "code": "21.3",
+   "title": "Dried Sweet Corn",
+   "sec": "s94",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c98",
+   "code": "21.4",
+   "title": "Grain",
+   "sec": "s94",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 332,
+ "preset": {
+  "id": "lake-county-culinary-2026",
+  "year": 2026,
+  "scope": "Department 22 Domestic Culinary of the 2026 premium book (pp.110-117), Books 1-9 and 12-21: bread, cakes and decorated cakes, cookies, pies, specialty pies, cobblers, special baking entry, ethnic, baking for men, baking for kids 17-22, confections, family traditions, gluten free, sourdough, canned foods, jelly/jams/marmalade/preserves/fruit butters, pickles, miscellaneous, dried products. Not included: Books 10-11 (headings only, no classes) and all other departments (livestock, horses, farm & garden, horticulture & fruits, domestic & fine arts, flowers & plants, 4-H).",
+  "src": [
+   "https://lakecountyfair.org/wp-content/uploads/2026/06/2026-LC-FairBook-FINAL-LR.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss366",
+  "utc": "2026-12-24T13:08Z"
+ }
+}

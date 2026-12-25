@@ -1,0 +1,2471 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Rylstone-Kandos Show",
+  "date": "2026-02-28",
+  "cur": "AUD",
+  "fee": 50,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 0,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "F1 Farm Produce",
+   "money": [
+    200,
+    50
+   ]
+  },
+  {
+   "id": "s9",
+   "code": "",
+   "name": "F2 Garden Produce",
+   "money": [
+    200,
+    50
+   ]
+  },
+  {
+   "id": "s25",
+   "code": "",
+   "name": "F3 Junior Vegetable Section (School age up to Year 12)",
+   "money": [
+    200,
+    50
+   ]
+  },
+  {
+   "id": "s2l",
+   "code": "",
+   "name": "F4 Fair Dinkum Aussie Scarecrow Competition",
+   "money": [
+    2000,
+    1000
+   ]
+  },
+  {
+   "id": "s2q",
+   "code": "",
+   "name": "H Fruit",
+   "money": [
+    200,
+    50
+   ]
+  },
+  {
+   "id": "s3d",
+   "code": "",
+   "name": "H Junior Fruit Section",
+   "money": [
+    200,
+    50
+   ]
+  },
+  {
+   "id": "s3n",
+   "code": "",
+   "name": "I Horticulture: Dahlias",
+   "money": [
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s40",
+   "code": "",
+   "name": "I Horticulture: Roses",
+   "money": [
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s4d",
+   "code": "",
+   "name": "I Horticulture: Cut Flowers",
+   "money": [
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s4w",
+   "code": "",
+   "name": "I Horticulture: Pot Plants",
+   "money": [
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s52",
+   "code": "",
+   "name": "I1 Floral Art",
+   "money": [
+    500,
+    200
+   ]
+  },
+  {
+   "id": "s5c",
+   "code": "",
+   "name": "I2 Children's Section (no entry fee)",
+   "money": [
+    700,
+    300
+   ]
+  },
+  {
+   "id": "s5i",
+   "code": "",
+   "name": "J Jellies and Jams",
+   "money": [
+    200,
+    50
+   ]
+  },
+  {
+   "id": "s66",
+   "code": "",
+   "name": "K Cookery",
+   "money": [
+    200,
+    50
+   ]
+  },
+  {
+   "id": "s6t",
+   "code": "",
+   "name": "K School Children's Cooking: Pre-school 5 years and under",
+   "money": [
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s6y",
+   "code": "",
+   "name": "K School Children's Cooking: 6-11 years",
+   "money": [
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s75",
+   "code": "",
+   "name": "K School Children's Cooking: 12-16 years",
+   "money": [
+    100,
+    50
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "F1.1",
+   "title": "Small bale Lucerne hay (pressed) New season",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "F1.2",
+   "title": "Small bale of Meadow Hay",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "F1.3",
+   "title": "Small bale of Oaten Hay Irrigated",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "F1.4",
+   "title": "Four (4) stalks of green maize in cob",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "F1.5",
+   "title": "6x cobs of corn",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "F1.6",
+   "title": "3 heads of sunflower",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "F2.1",
+   "title": "Collection of root crops - varieties",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "F2.2",
+   "title": "4 cobs of sweet corn - left in husk",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "F2.3",
+   "title": "1 Sunflower",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "F2.4",
+   "title": "Triamble Pumpkin",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "F2.5",
+   "title": "Queensland Blue",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "F2.6",
+   "title": "Turks Turban pumpkin",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "F2.7",
+   "title": "Butternut pumpkin",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "F2.8",
+   "title": "Heaviest pumpkin",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "F2.9",
+   "title": "Jap pumpkin",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "F2.10",
+   "title": "Jarrandale pumpkin",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "F2.11",
+   "title": "Big Mack pumpkin",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "F2.12",
+   "title": "Golden Nugget pumpkin",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "F2.13",
+   "title": "Pumpkin - any other variety",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "F2.14",
+   "title": "Collection of pumpkins",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "F2.15",
+   "title": "2 bush marrows - white",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "F2.16",
+   "title": "2 bush marrows - green",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "F2.17",
+   "title": "Longest marrow",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "F2.18",
+   "title": "Collection of marrows",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "F2.19",
+   "title": "Golden Hubbard squash",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "F2.20",
+   "title": "4 zucchinis",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "F2.21",
+   "title": "Green Warted Hubbard squash",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "F2.22",
+   "title": "2 squash - white custard",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "F2.23",
+   "title": "2 Queen squash",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "F2.24",
+   "title": "2 squash - yellow custard",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "F2.25",
+   "title": "Squash - any other variety",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "F2.26",
+   "title": "Collection of squash",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "F2.27",
+   "title": "2 cucumbers - round",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "F2.28",
+   "title": "2 cucumbers - long",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "F2.29",
+   "title": "Collection of cucumbers",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "F2.30",
+   "title": "Heaviest jam melon",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "F2.31",
+   "title": "Heaviest watermelon",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "F2.32",
+   "title": "1 Rock melon round",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "F2.33",
+   "title": "1 Rock melon long",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "F2.34",
+   "title": "Collection of melons",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "F2.35",
+   "title": "Potatoes (white) - 6 only",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "F2.36",
+   "title": "Potatoes-any other variety - 6 only",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "F2.37",
+   "title": "Eggplant",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "F2.38",
+   "title": "3 odorless onions",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "F2.39",
+   "title": "Spring Onions or AOV",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "F2.40",
+   "title": "3 white onions - any variety",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "F2.41",
+   "title": "3 brown onions - Spanish or globe",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "F2.42",
+   "title": "3 onions - any other variety",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "F2.43",
+   "title": "1kg pickling onions - brown",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "F2.44",
+   "title": "1kg pickling onions - white",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "F2.45",
+   "title": "Red onions - any variety",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "F2.46",
+   "title": "3 bulbs of garlic",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "F2.47",
+   "title": "Bunch 4 carrots",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "F2.48",
+   "title": "Bunch 4 parsnips",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "F2.49",
+   "title": "Bunch 4 beetroot",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "F2.50",
+   "title": "6 Radish-any variety",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "F2.51",
+   "title": "Bunch 4 turnips - any variety",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "F2.52",
+   "title": "Cabbage - any variety",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "F2.53",
+   "title": "1 cut of broccoli",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "F2.54",
+   "title": "1 lettuce",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "F2.55",
+   "title": "Bunch 6 stalks rhubarb - red",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "F2.56",
+   "title": "Bunch 6 stalks rhubarb - green",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "F2.57",
+   "title": "Bunch 6 stalks spinach",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "F2.58",
+   "title": "6 only beans - any variety",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "F2.59",
+   "title": "6 tomatoes (medium-Large)",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "F2.60",
+   "title": "Heaviest Tomato",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "F2.61",
+   "title": "6 tomatoes - egg/cherry type",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "F2.62",
+   "title": "Collection of tomatoes",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "F2.63",
+   "title": "2 capsicums - any colour",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "F2.64",
+   "title": "Collection of edible herbs",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "F2.65",
+   "title": "Vegetable any other variety inc. gourd",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "F2.66",
+   "title": "Collection of edible garden produce excluding fruit",
+   "sec": "s9",
+   "money": [
+    1000,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "F2.67",
+   "title": "Best collection of salad vegetables- not more than 6 varieties",
+   "sec": "s9",
+   "money": [
+    1000,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "F3.1",
+   "title": "Sunflower",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c27",
+   "code": "F3.2",
+   "title": "Pumpkin AOV",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c28",
+   "code": "F3.3",
+   "title": "Bush Marrow",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c29",
+   "code": "F3.4",
+   "title": "Longest Marrow",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2a",
+   "code": "F3.5",
+   "title": "Cucumber AV",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2b",
+   "code": "F3.6",
+   "title": "Melon AV",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2c",
+   "code": "F3.7",
+   "title": "Potatoes x 3",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2d",
+   "code": "F3.8",
+   "title": "Carrots x 3",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2e",
+   "code": "F3.9",
+   "title": "Radish x 3",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2f",
+   "code": "F3.10",
+   "title": "Lettuce",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2g",
+   "code": "F3.11",
+   "title": "Beans x 6",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2h",
+   "code": "F3.12",
+   "title": "Tomatoes x 3",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2i",
+   "code": "F3.13",
+   "title": "Zucchinis x 3",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2j",
+   "code": "F3.14",
+   "title": "Peas x 6",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2k",
+   "code": "F3.15",
+   "title": "Any other vegetable",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2m",
+   "code": "F4.1",
+   "title": "Freestanding School Entry",
+   "sec": "s2l",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "F4.2",
+   "title": "Sitting School Entry",
+   "sec": "s2l",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "F4.3",
+   "title": "Freestanding",
+   "sec": "s2l",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "F4.4",
+   "title": "Sitting",
+   "sec": "s2l",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "H1",
+   "title": "Apples best 6 - red",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "H2",
+   "title": "Apples best 6 - green",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "H3",
+   "title": "Pears best 6 - table",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "H4",
+   "title": "Pears best 6 - dessert variety",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "H5",
+   "title": "Peaches best 6 - any variety",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "H6",
+   "title": "Grapes best 3 bunches - table",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "H7",
+   "title": "Grapes best 3 bunches - wine",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "H8",
+   "title": "6 Apricots",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "H9",
+   "title": "6 Nectarines",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "H10",
+   "title": "6 Plums",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "H11",
+   "title": "6 Citrus fruit - same variety",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "H12",
+   "title": "6 Citrus fruit - mixed variety",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "H13",
+   "title": "Any other fruit - best 6",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "H14",
+   "title": "Collection of fruit - 4 or more varieties",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "H15",
+   "title": "Nuts best 6 - any variety",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "H16",
+   "title": "Collection of nuts - 2 or more varieties",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "H17",
+   "title": "Collection of fruit and nuts",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "H18",
+   "title": "Exotic fruit",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c39",
+   "code": "H19",
+   "title": "Selection of Berries",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "H20",
+   "title": "6 Figs",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "H21",
+   "title": "Olives - 6 fresh",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "H22",
+   "title": "Olives and Olive products",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "HJ1",
+   "title": "Apples best 3 - red",
+   "sec": "s3d",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c3f",
+   "code": "HJ2",
+   "title": "Apples best 3 - green",
+   "sec": "s3d",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c3g",
+   "code": "HJ3",
+   "title": "Pears best 3",
+   "sec": "s3d",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c3h",
+   "code": "HJ4",
+   "title": "Grapes best 3 bunches",
+   "sec": "s3d",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c3i",
+   "code": "HJ5",
+   "title": "Citrus fruit best 3 - same or mixed variety",
+   "sec": "s3d",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c3j",
+   "code": "HJ6",
+   "title": "Figs",
+   "sec": "s3d",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c3k",
+   "code": "HJ7",
+   "title": "Strawberries best 3",
+   "sec": "s3d",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c3l",
+   "code": "HJ8",
+   "title": "Berries - collection",
+   "sec": "s3d",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c3m",
+   "code": "HJ9",
+   "title": "Any other variety - Fruit or Nuts",
+   "sec": "s3d",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c3o",
+   "code": "I1",
+   "title": "One large decorative Dahlia over 210mm-260mm",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "I2",
+   "title": "One medium decorative Dahlia 160-210mm.",
+   "sec": "s3n",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "I3",
+   "title": "Three small decorative Dahlias 120-160mm in one container",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "I4",
+   "title": "One small decorative Dahlia 120-160mm Local Grower",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "I5",
+   "title": "One medium cactus Dahlia160mm-210mm.",
+   "sec": "s3n",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "I6",
+   "title": "Three small cactus Dahlias NND 90mm-160mm in one container",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "I7",
+   "title": "One small cactus Dahlia 90-160mm Local Grower",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3v",
+   "code": "I8",
+   "title": "Three micro-Dahlias NND 75mm-110mm in one container",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3w",
+   "code": "I9",
+   "title": "Three pompom Dahlias NND under 50mm in one container",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3x",
+   "code": "I10",
+   "title": "Three ball Dahlias NND in one container.",
+   "sec": "s3n",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "I11",
+   "title": "One Dahlia any other variety",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3z",
+   "code": "I12",
+   "title": "Collection of Dahlias more than 8 blooms, presentation to be considered.",
+   "sec": "s3n",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c41",
+   "code": "I13",
+   "title": "Finest collection of roses - not exceeding 10.",
+   "sec": "s40",
+   "money": [
+    1500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c42",
+   "code": "I14",
+   "title": "Rose in four stages. Presentation to be considered",
+   "sec": "s40",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c43",
+   "code": "I15",
+   "title": "One red Rose",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c44",
+   "code": "I16",
+   "title": "One pink Rose",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c45",
+   "code": "I17",
+   "title": "One yellow Rose",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c46",
+   "code": "I18",
+   "title": "One white Rose",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c47",
+   "code": "I19",
+   "title": "One bi-coloured Rose",
+   "sec": "s40",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c48",
+   "code": "I20",
+   "title": "One Rose any colour",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c49",
+   "code": "I21",
+   "title": "One Rose full bloom",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4a",
+   "code": "I22",
+   "title": "Three cut Floribunda in one container",
+   "sec": "s40",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4b",
+   "code": "I23",
+   "title": "Miniature Roses 3 single blooms in one Container",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4c",
+   "code": "I24",
+   "title": "One Rosebud",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4e",
+   "code": "I25",
+   "title": "Zinnias. Three small blooms",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4f",
+   "code": "I26",
+   "title": "Zinnias. Three large blooms",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4g",
+   "code": "I27",
+   "title": "Gerbera. One bloom",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4h",
+   "code": "I28",
+   "title": "Petunias. Three single blooms",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4i",
+   "code": "I29",
+   "title": "Petunias. Three double blooms",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4j",
+   "code": "I30",
+   "title": "Geraniums. Three blooms NND in one container",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4k",
+   "code": "I31",
+   "title": "Geraniums Finest collection, presentation to be considered.",
+   "sec": "s4d",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4l",
+   "code": "I32",
+   "title": "Marigolds. Three large blooms in one Container",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4m",
+   "code": "I33",
+   "title": "Marigolds. Three petite blooms in one container",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4n",
+   "code": "I34",
+   "title": "Gladioli. One spike",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4o",
+   "code": "I35",
+   "title": "Hydrangea. One bloom",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4p",
+   "code": "I36",
+   "title": "Cut of Lilium or bulb in flower",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4q",
+   "code": "I37",
+   "title": "Spike or cut of any flower not mentioned.",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4r",
+   "code": "I38",
+   "title": "Cut of shrub or creeper",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4s",
+   "code": "I39",
+   "title": "Cut of fuchsia",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4t",
+   "code": "I40",
+   "title": "Cut of Protea",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4u",
+   "code": "I41",
+   "title": "Cut of Australian Native plant",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4v",
+   "code": "I42",
+   "title": "Collection of cut flowers- not more than 12 or less than 8 varieties, one cut of each variety (Presentation to be considered).",
+   "sec": "s4d",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4x",
+   "code": "I43",
+   "title": "Potted Fern",
+   "sec": "s4w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4y",
+   "code": "I44",
+   "title": "Flowering pot plant - any variety",
+   "sec": "s4w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4z",
+   "code": "I45",
+   "title": "Foliage pot plant",
+   "sec": "s4w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c50",
+   "code": "I46",
+   "title": "Container of Cactus and/or succulent",
+   "sec": "s4w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c51",
+   "code": "I47",
+   "title": "Container of Bonsai",
+   "sec": "s4w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c53",
+   "code": "I48",
+   "title": "Arrangement in an unusual container – any embellishment",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c54",
+   "code": "I49",
+   "title": "Arrangement using wood and flowers",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c55",
+   "code": "I50",
+   "title": "Arrange using two blooms – any embellishment",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c56",
+   "code": "I51",
+   "title": "Foliage Arrangement",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c57",
+   "code": "I52",
+   "title": "Flower arrangement done by a novice – any embellishment.",
+   "sec": "s52",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c58",
+   "code": "I53",
+   "title": "Artificial Flowers: Arrangement of flowers in two colours.",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c59",
+   "code": "I54",
+   "title": "Artificial Flowers: Dinner Table arrangement - any embellishment",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5a",
+   "code": "I55",
+   "title": "Junior (16 years and under): Arrangement of flowers in two colours.",
+   "sec": "s52",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c5b",
+   "code": "I56",
+   "title": "Junior (16 years and under): Dinner Table arrangement, any embellishment",
+   "sec": "s52",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c5d",
+   "code": "I57",
+   "title": "Arrangement of Flowers in a Cup & Saucer (12 Years & Under)",
+   "sec": "s5c",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5e",
+   "code": "I58",
+   "title": "Figure made from fruit or vegetables – any embellishment. (12 Years & Under)",
+   "sec": "s5c",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5f",
+   "code": "I59",
+   "title": "Arrangement of Flowers in a Cup & Saucer (Up to 13 Years)",
+   "sec": "s5c",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5g",
+   "code": "I60",
+   "title": "Small Potted Cactus or Succulent (Up to 13 Years)",
+   "sec": "s5c",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5h",
+   "code": "I61",
+   "title": "Figure made from fruit or vegetable - any embellishment (Up to 13 Years)",
+   "sec": "s5c",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5j",
+   "code": "J1",
+   "title": "Collection of jam - maximum 6 varieties",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5k",
+   "code": "J2",
+   "title": "Jar of Fig jam",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5l",
+   "code": "J3",
+   "title": "Jar Blackberry jam",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5m",
+   "code": "J4",
+   "title": "Jar Strawberry jam",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5n",
+   "code": "J5",
+   "title": "Jar Tomato jam",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5o",
+   "code": "J6",
+   "title": "Jar Apricot jam",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5p",
+   "code": "J7",
+   "title": "Jar Plum jam",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5q",
+   "code": "J8",
+   "title": "Jar Peach jam",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5r",
+   "code": "J9",
+   "title": "Jar jam, any one fruit not mentioned",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5s",
+   "code": "J10",
+   "title": "Jam using dried fruit",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5t",
+   "code": "J11",
+   "title": "Jar Citrus jam, marmalade, can be combo",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5u",
+   "code": "J12",
+   "title": "Jar fruit jelly, any flavour",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5v",
+   "code": "J13",
+   "title": "Bottle fruit in syrup",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5w",
+   "code": "J14",
+   "title": "Bottle fruit in Spirit",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5x",
+   "code": "J15",
+   "title": "Bottle Tomato Sauce",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5y",
+   "code": "J16",
+   "title": "Bottle Plum Sauce",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5z",
+   "code": "J17",
+   "title": "Bottle any Chutney",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c60",
+   "code": "J18",
+   "title": "Bottle Tomato Relish",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c61",
+   "code": "J19",
+   "title": "Bottle any other sauce",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c62",
+   "code": "J20",
+   "title": "Bottle mustard pickles",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c63",
+   "code": "J21",
+   "title": "Bottle any other variety pickles",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c64",
+   "code": "J22",
+   "title": "Jam made by junior under 16yrs",
+   "sec": "s5i",
+   "money": [
+    500
+   ],
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c65",
+   "code": "J23",
+   "title": "Any fruit butter",
+   "sec": "s5i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c67",
+   "code": "K1",
+   "title": "Loaf white bread made in bread maker",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c68",
+   "code": "K2",
+   "title": "Handmade loaf bread, plain or multi-grain",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c69",
+   "code": "K3",
+   "title": "Gluten Free Loaf bread",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6a",
+   "code": "K4",
+   "title": "All-together butter cake, iced on top",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6b",
+   "code": "K5",
+   "title": "Date loaf, not packet",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6c",
+   "code": "K6",
+   "title": "Sultana cake, 250g, butter base, peel optional",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6d",
+   "code": "K7",
+   "title": "Banana cake, not iced",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6e",
+   "code": "K8",
+   "title": "Boiled fruit cake",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6f",
+   "code": "K9",
+   "title": "Chocolate cake, not iced",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6g",
+   "code": "K10",
+   "title": "Six pieces shortbread",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6h",
+   "code": "K11",
+   "title": "Six rock cakes",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6i",
+   "code": "K12",
+   "title": "Plain round damper",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6j",
+   "code": "K13",
+   "title": "Six pumpkin scones",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6k",
+   "code": "K14",
+   "title": "Six plain scones",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6l",
+   "code": "K15",
+   "title": "Orange caked iced with orange icing",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6m",
+   "code": "K16",
+   "title": "Six pieces of slice, two varieties",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6n",
+   "code": "K17",
+   "title": "Carrot cake",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6o",
+   "code": "K18",
+   "title": "Six Anzac Biscuits",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6p",
+   "code": "K19",
+   "title": "Six muffins, 2 varieties",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6q",
+   "code": "K20",
+   "title": "Margaret Weatherly Memorial Fruit Cake (see recipe further below)",
+   "sec": "s66",
+   "money": [
+    3000
+   ],
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6r",
+   "code": "K21",
+   "title": "Six Gluten-free muffins, not iced.",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6s",
+   "code": "K22",
+   "title": "Gluten free loaf, any variety.",
+   "sec": "s66",
+   "money": null,
+   "fee": 100,
+   "junior": false
+  },
+  {
+   "id": "c6u",
+   "code": "K23",
+   "title": "Six decorated Arrowroot biscuits",
+   "sec": "s6t",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6v",
+   "code": "K24",
+   "title": "Six decorated cupcakes",
+   "sec": "s6t",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6w",
+   "code": "K25",
+   "title": "Six Chocolate Crackles",
+   "sec": "s6t",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6x",
+   "code": "K26",
+   "title": "Six pikelets",
+   "sec": "s6t",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6z",
+   "code": "K27",
+   "title": "Chocolate cake, iced on top.",
+   "sec": "s6y",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c70",
+   "code": "K28",
+   "title": "Six pieces No Bake slice",
+   "sec": "s6y",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c71",
+   "code": "K29",
+   "title": "Six patty cakes cooked in patty papers, iced, and decorated.",
+   "sec": "s6y",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c72",
+   "code": "K30",
+   "title": "Six Pikelets",
+   "sec": "s6y",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c73",
+   "code": "K31",
+   "title": "Six decorated Arrowroot biscuits",
+   "sec": "s6y",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c74",
+   "code": "K32",
+   "title": "Six muffins from packet mix",
+   "sec": "s6y",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c76",
+   "code": "K34",
+   "title": "6 decorated Arrowroot biscuits",
+   "sec": "s75",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c77",
+   "code": "K35",
+   "title": "Six Anzac Biscuits",
+   "sec": "s75",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c78",
+   "code": "K36",
+   "title": "Chocolate cake, iced on top.",
+   "sec": "s75",
+   "money": [
+    1500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c79",
+   "code": "K37",
+   "title": "Six Gingerbread men",
+   "sec": "s75",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c7a",
+   "code": "K38",
+   "title": "Marble Cake-not packet mix",
+   "sec": "s75",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c7b",
+   "code": "K39",
+   "title": "Gluten free baked goods. Choice of cake, loaf or slice etc",
+   "sec": "s75",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 263,
+ "preset": {
+  "id": "rylstone-kandos-2026",
+  "year": 2026,
+  "scope": "87th Annual Exhibition 2026 schedule (pp.33-41): Section F Produce (F1 Farm Produce, F2 Garden Produce, F3 Junior Vegetables, F4 Scarecrows), H Fruit incl. Junior Fruit, I Horticulture (classes 1-47), I1 Floral Art (48-56), I2 Children's Section (57-61), J Jellies and Jams, K Cookery incl. School Children's Cooking. Codes: section + class number (F2.5, HJ3 = Junior Fruit 3). Left out: horses, woodchop, sheep, cattle, wool, G Apiary and Eggs, K1 Cake Decorating, L Handiwork, M Woodwork, O Arts, P Photography, poultry, dog jumping, and the champion / most successful exhibitor awards.",
+  "src": [
+   "https://rylstonekandosshow.com.au/wp-content/uploads/2026/01/2026-Schedule-A4-15Jan26.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ssb-0295",
+  "utc": "2026-12-24T13:12Z"
+ }
+}

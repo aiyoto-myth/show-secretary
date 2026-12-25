@@ -1,0 +1,1187 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Nailsea and District Horticultural Society Spring Show",
+  "date": "2026-04-04",
+  "cur": "GBP",
+  "fee": 25,
+  "juniorFee": 10,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 120,
+    "pts": 10,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 80,
+    "pts": 6,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 60,
+    "pts": 4,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-04-01"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Local Residents' Classes",
+   "money": null
+  },
+  {
+   "id": "s5",
+   "code": "",
+   "name": "Members Classes",
+   "money": null
+  },
+  {
+   "id": "sf",
+   "code": "",
+   "name": "Open Classes (Daffodils)",
+   "money": null
+  },
+  {
+   "id": "s17",
+   "code": "",
+   "name": "Cut Flowers",
+   "money": null
+  },
+  {
+   "id": "s1d",
+   "code": "",
+   "name": "Pot Grown Plants",
+   "money": null
+  },
+  {
+   "id": "s1m",
+   "code": "",
+   "name": "Vegetables",
+   "money": null
+  },
+  {
+   "id": "s1r",
+   "code": "",
+   "name": "Domestic",
+   "money": null
+  },
+  {
+   "id": "s28",
+   "code": "",
+   "name": "Photography",
+   "money": null
+  },
+  {
+   "id": "s2g",
+   "code": "",
+   "name": "Floral Art",
+   "money": [
+    600,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "s2m",
+   "code": "",
+   "name": "Handicrafts",
+   "money": null
+  },
+  {
+   "id": "s2v",
+   "code": "",
+   "name": "Children: Age 4 years and under",
+   "money": null
+  },
+  {
+   "id": "s2z",
+   "code": "",
+   "name": "Children: Ages 5 to 7",
+   "money": null
+  },
+  {
+   "id": "s36",
+   "code": "",
+   "name": "Children: Ages 8 to 11",
+   "money": null
+  },
+  {
+   "id": "s3c",
+   "code": "",
+   "name": "Children: Ages 12 to 16",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "L1",
+   "title": "Vase of three daffodils - any variety/varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "L2",
+   "title": "Daffodil - single stem - any variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "M1",
+   "title": "Pot of up to 5 bulbs - Rapture",
+   "sec": "s5",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "M2",
+   "title": "Pot of up to 5 bulbs - Baby Boomer",
+   "sec": "s5",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "M3",
+   "title": "3 blooms - 1 vase - Rapture",
+   "sec": "s5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "M4",
+   "title": "3 blooms - 1 vase - Baby Boomer",
+   "sec": "s5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "M5",
+   "title": "1 bloom - 1 vase - Rapture",
+   "sec": "s5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "M6",
+   "title": "1 bloom - 1 vase - Baby Boomer",
+   "sec": "s5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "M7",
+   "title": "Pot of 5 bulbs of tulips – Margarita and/or Foxtrot",
+   "sec": "s5",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "M8",
+   "title": "Tulips - 1 vase - 3 cut blooms - Margarita and/or Foxtrot",
+   "sec": "s5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "M9",
+   "title": "Will Scarlet Memorial Class: 3 blooms of daffodils - 1 vase - any one variety",
+   "sec": "s5",
+   "money": [
+    600,
+    400,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "1",
+   "title": "Daffodil Society Centenary Class: 9 vases - 9 different varieties - 1 stem or bloom per vase",
+   "sec": "sf",
+   "money": [
+    800,
+    600,
+    400
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "2",
+   "title": "3 vases - 3 blooms per vase - 1 variety per vase chosen from one or more of Divisions 1-4",
+   "sec": "sf",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "3",
+   "title": "The Frank Calcraft Memorial Class: 3 vases - 3 stems per vase - 1 variety per vase chosen from one or more of Divisions 5,6,7,8,9 or 11.",
+   "sec": "sf",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "4",
+   "title": "6 vases - 1 stem per vase - each a different division",
+   "sec": "sf",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "5",
+   "title": "3 vases - 1 stem per vase - 1 stem from each of Divs 5, 7 and 8",
+   "sec": "sf",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "6",
+   "title": "Collection - 1 vase - 5 distinct varieties, one bloom of each",
+   "sec": "sf",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "7",
+   "title": "Div 1 - 3 blooms - 1 vase - I cultivar",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "8",
+   "title": "Div 1 - 1 bloom - 1 vase",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "9",
+   "title": "Div 2 - 3 blooms - 1 vase - 1 colour - 1 cultivar",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "10",
+   "title": "Div 2 - 1 bloom - 1 vase - 1 colour",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "11",
+   "title": "Div 2 - 3 blooms - 1 vase - bi-colour - 1 cultivar",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "12",
+   "title": "Div 2 - 1 bloom - 1 vase - bi-colour",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "13",
+   "title": "Div 3 - 3 blooms - 1 vase",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "14",
+   "title": "Div 3 - 1 bloom - 1 vase",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "15",
+   "title": "Div 4 - 3 stems - 1 vase - Double",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "16",
+   "title": "Div 4 - 1 stem - 1 vase - Double",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "17",
+   "title": "Div 5 - 3 stems -1 vase -Triandrus",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "18",
+   "title": "Div 6 - 3 stems - 1 vase - Cyclamineus",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "19",
+   "title": "Div 6 - 1 stem - 1 vase – Cyclamineus",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "20",
+   "title": "Div 7 - 3 stems - 1 vase - Jonquilla",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "21",
+   "title": "Div 8 - 3 stems - 1 vase - Tazetta",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "22",
+   "title": "Div 9 - 3 stems - 1 vase",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "23",
+   "title": "Div 9 - 1 stem - 1 vase",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "24",
+   "title": "Div 10 or Div 13 - 3 stems - 1 vase - Bulbocodium or Species wild forms",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "25",
+   "title": "Div 11 - 1 stem - 1 vase",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "26",
+   "title": "Miniature - 3 stems - 1 vase - 3 cultivars",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "27",
+   "title": "Miniature - 3 stems - 1 vase - 1 cultivar",
+   "sec": "sf",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "30",
+   "title": "Tulips - 3 cut stems - 1 vase",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "31",
+   "title": "Annual Wallflowers - 3 cut stems - 1 vase",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "32",
+   "title": "Muscari (Grape Hyacinth) - 10 cut stems - 1 vase",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "33",
+   "title": "Collection of flowering shrubs - 3 sprigs - 1 vase. Maximum space 18\" (500mm)",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "34",
+   "title": "Spring flowers in a container - one or more types. Space 18\" (500mm)",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "40",
+   "title": "Daffodils growing in a container not exceeding 8\" (205mm) - Any variety/varieties",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "41",
+   "title": "Tulips - any variety - 5 bulbs in a container",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "42",
+   "title": "Hyacinth/s - in a container- maximum 5 bulbs",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "43",
+   "title": "Hippeastrum (Amaryllis) - 1 bulb",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "44",
+   "title": "Bulbs, corms or like kinds, other than in the above classes growing in a container",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "45",
+   "title": "Flowering plant - other than bulbous",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "46",
+   "title": "Plant grown for foliage",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "47",
+   "title": "Patio container (any shape or size)",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "52",
+   "title": "Onions - 3",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "53",
+   "title": "Leeks - 3",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "54",
+   "title": "Rhubarb - 3 sticks",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "55",
+   "title": "Any other vegetable or fruit",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "90",
+   "title": "Easter Biscuits - 4",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "91",
+   "title": "Home-made biscuits - 4",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "92",
+   "title": "Muffins - 4",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "93",
+   "title": "Fruit Loaf (as per recipe on Page 10 of this schedule)",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "94",
+   "title": "Lemon drizzle cake in a loaf tin",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "95",
+   "title": "Flapjacks - 4 pieces",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "96",
+   "title": "Scones - any variety - 4",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "97",
+   "title": "Plain Scones - 4",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "98",
+   "title": "Victoria Sandwich (as per recipe on Page 10 of this schedule)",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "99",
+   "title": "Tea bread - any recipe baked in a loaf tin",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "100",
+   "title": "Any type of cake not in the above classes (recipe to be supplied with exhibit)",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "101",
+   "title": "Orange Marmalade approx 1Ib (454g) in a glass jar",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "102",
+   "title": "Marmalade (other than orange) approx 1lb (454g) in a glass jar",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "103",
+   "title": "Jam (any variety) approx 1lb (454g) in a glass jar",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "104",
+   "title": "Chutney or pickle (any variety - recipe to be included with entry) in a 1lb glass jar",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "105",
+   "title": "Fruit Jelly approx ½ lb (227g) or 1lb (454g)",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "114",
+   "title": "Photograph - shadows",
+   "sec": "s28",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "115",
+   "title": "Photograph - a gateway",
+   "sec": "s28",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "116",
+   "title": "Photograph - sea or garden birds",
+   "sec": "s28",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "117",
+   "title": "Photograph - afternoon tea",
+   "sec": "s28",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "118",
+   "title": "Photograph - two of a kind",
+   "sec": "s28",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "119",
+   "title": "Photograph - first signs of Spring",
+   "sec": "s28",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "120",
+   "title": "Photograph - garden wildlife",
+   "sec": "s28",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "122",
+   "title": "A door wreath – Ring of Gold",
+   "sec": "s2g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "123",
+   "title": "A hand-tied Spring gift",
+   "sec": "s2g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "124",
+   "title": "A moon vase with Spring flowers",
+   "sec": "s2g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "125",
+   "title": "A raised container – Texture and Tulips",
+   "sec": "s2g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "126",
+   "title": "An Easter garden – a naturalistic design",
+   "sec": "s2g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "127",
+   "title": "A hand knitted article",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "128",
+   "title": "An article made from recycled materials",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "129",
+   "title": "An item of cross stitch",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "130",
+   "title": "A painting or drawing (any medium)",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "131",
+   "title": "A homemade Easter card",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "132",
+   "title": "Any home-made item of handicraft not covered under 127-131",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "133",
+   "title": "Any home-made article in soft material",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "134",
+   "title": "Any home-made article in hard material",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "140",
+   "title": "A potato print picture A4 size",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2x",
+   "code": "141",
+   "title": "A painting A4 size",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2y",
+   "code": "142",
+   "title": "A decorated paper plate",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c30",
+   "code": "145",
+   "title": "A decorated hard-boiled egg",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c31",
+   "code": "146",
+   "title": "A potato print picture A4 size",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c32",
+   "code": "147",
+   "title": "A design for a pizza using craft items on a paper plate",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c33",
+   "code": "148",
+   "title": "Mr Potato Head – a decorated fresh potato",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c34",
+   "code": "149",
+   "title": "A model made from recycled materials (Max 12” x 12” (300mm x 300mm))",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c35",
+   "code": "150",
+   "title": "A decorated bookmark",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c37",
+   "code": "154",
+   "title": "A design for a pizza using craft items on a paper plate",
+   "sec": "s36",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c38",
+   "code": "155",
+   "title": "Mr Potato Head – a decorated fresh potato",
+   "sec": "s36",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c39",
+   "code": "156",
+   "title": "A decorated bookmark with a spring theme",
+   "sec": "s36",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3a",
+   "code": "157",
+   "title": "A poster on an environmental theme (A4 size)",
+   "sec": "s36",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3b",
+   "code": "158",
+   "title": "A piece of any handicraft (Max 12” x 12” (300mm x 300mm))",
+   "sec": "s36",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3d",
+   "code": "160",
+   "title": "Spring flowers in a container",
+   "sec": "s3c",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3e",
+   "code": "161",
+   "title": "A piece of handicraft (Max 12” x 12” (300mm x 300mm))",
+   "sec": "s3c",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3f",
+   "code": "162",
+   "title": "A photograph I have taken (Max 10” x 8”)",
+   "sec": "s3c",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3g",
+   "code": "163",
+   "title": "A home-made pizza",
+   "sec": "s3c",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 124,
+ "preset": {
+  "id": "nailsea-spring-2026",
+  "year": 2026,
+  "scope": "Whole Spring Show 2026 schedule: 109 classes, from Local Residents' (L1-L2) and Members' (M1-M9) classes through the daffodil Open Classes 1-27, Cut Flowers, Pot Grown Plants, Vegetables, Domestic, Photography, Floral Art and Handicrafts to the Children's classes 140-163. Summer Show not included.",
+  "src": [
+   "https://nailseahorticulturalsociety.co.uk/wp-content/uploads/2026/02/Spring-Show-Schedule-2026.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss260",
+  "utc": "2026-12-24T13:09Z"
+ }
+}

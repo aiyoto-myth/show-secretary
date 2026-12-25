@@ -1,0 +1,1028 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Kenilworth Show Homecraft",
+  "date": "2027-06-05",
+  "cur": "GBP",
+  "fee": 60,
+  "juniorFee": 30,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 200,
+    "pts": 4,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 100,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 50,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "4th",
+    "money": 0,
+    "pts": 0,
+    "off": false
+   },
+   {
+    "label": "5th",
+    "money": 0,
+    "pts": 0,
+    "off": false
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2027-06-02"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Division I - Floral Art",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s8",
+   "code": "",
+   "name": "Division II - Pot Plants / Herbs / Vegetables",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "sk",
+   "code": "",
+   "name": "Division III - Cut Flowers",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "sv",
+   "code": "",
+   "name": "Division IV – Eggs",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s12",
+   "code": "",
+   "name": "Division V – Home Baking",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s1g",
+   "code": "",
+   "name": "Division VI - Preserves",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s1m",
+   "code": "",
+   "name": "Division VII – Wine",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s1r",
+   "code": "",
+   "name": "Division VIII - Handicrafts",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s22",
+   "code": "",
+   "name": "Division IX – Art",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s26",
+   "code": "",
+   "name": "Division X – Photography",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s2d",
+   "code": "",
+   "name": "Division XI Part I - Children aged 7 years or under",
+   "money": [
+    150,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s2j",
+   "code": "",
+   "name": "Division XI Part II - Children aged 12 years or under",
+   "money": [
+    150,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s2p",
+   "code": "",
+   "name": "Division XI Part III - Children aged 18 years or under",
+   "money": [
+    150,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s2v",
+   "code": "",
+   "name": "Division XI Part IV - Children aged 18 years or under (eggs)",
+   "money": [
+    150,
+    100,
+    50
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "“Anyone for Tennis”. An exhibit. Width 30”/76cms.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "“Beethoven”. An exhibit. Width 24”/61cms.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "Holiday Destination. An exhibit. Width 24”/61cms. (NOVICE-someone who has never won a floral arrangement competition)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "Arrangement in a Box, An exhibit. Width 24”/61cms",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "5",
+   "title": "“World Environment Day”. An exhibit. Width 30”/76cms.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "6",
+   "title": "Cactus grown in a Pot",
+   "sec": "s8",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "7",
+   "title": "One Herb grown in a pot – pot to be 7”/18cm Maximum",
+   "sec": "s8",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "8",
+   "title": "1 Foliage plant – pot to be 7”/18cm Maximum",
+   "sec": "s8",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "9",
+   "title": "1 Flowering Pot Plant - pot to be 7”/18cm Maximum",
+   "sec": "s8",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "10",
+   "title": "Flowering Orchid growing in a Pot - pot to be 7”/18cm Maximum",
+   "sec": "s8",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "11",
+   "title": "Hosta grown in a pot – pot to be 8”/20cm maximum. Small & medium leaf varieties.",
+   "sec": "s8",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "12",
+   "title": "Hosta grown in a pot – pot more than 8”/20cm",
+   "sec": "s8",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "13",
+   "title": "A Planted Patio Container. Max container size 18”/46cm",
+   "sec": "s8",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "14",
+   "title": "3 Sticks of Rhubarb",
+   "sec": "s8",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "15",
+   "title": "5 Stems of Assorted Herbs, in a container",
+   "sec": "s8",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "16",
+   "title": "6 Stems of Asparagus",
+   "sec": "s8",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "17",
+   "title": "Container of variegated garden foliage, mixed types, maximum 5 stems",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "18",
+   "title": "Container of cut Hosta leaves",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "19",
+   "title": "Hybrid Tea Rose/English Tea Rose, 1 stem",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "20",
+   "title": "Rose, any type, 1 container, 3 stems",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "21",
+   "title": "Container of cut flowers, mixed types, minimum 5 stems, no foliage",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "22",
+   "title": "Container of cut flowers, 1 type, minimum 5 stems, no foliage",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "23",
+   "title": "3 Clematis blooms",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "24",
+   "title": "3 Stems of pinks/dianthus",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "25",
+   "title": "3 Stems of same flower, other than pinks/dianthus",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "26",
+   "title": "Single Stem, any flower",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "27",
+   "title": "3 Hen Eggs, brown",
+   "sec": "sv",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "28",
+   "title": "3 Hen Eggs, tinted ie light brown",
+   "sec": "sv",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "29",
+   "title": "3 Hens eggs white",
+   "sec": "sv",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "30",
+   "title": "3 Bantam Eggs, any colour",
+   "sec": "sv",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "31",
+   "title": "3 Waterfowl Eggs, any variety",
+   "sec": "sv",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "32",
+   "title": "1 Egg, any variety, judged on Internal Quality",
+   "sec": "sv",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "33",
+   "title": "MEN ONLY: Victoria Sponge. 3 Egg Mix, Raspberry Jam filling. Caster Sugar Topping.",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "34",
+   "title": "5 pieces “baked“ Tray Bake",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "35",
+   "title": "Coffee Victoria Sponge. 3 Egg Mix, Coffee Butter Cream Filling, Caster Sugar Topping",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "36",
+   "title": "5 Mini Bakewell Tarts",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "37",
+   "title": "Swiss Roll",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "38",
+   "title": "5 Chocolate Brownies",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "39",
+   "title": "Orange Tea Bread (Recipe given back page)",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "40",
+   "title": "Cottage Loaf",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "41",
+   "title": "A Fruit Crumble",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "42",
+   "title": "Decorated Homemade Caterpillar Cake",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "43",
+   "title": "5 Shortbread Fingers (NOVICE – someone who has never won a baking competition)",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "44",
+   "title": "6 Scones: 3 Sweet and 3 Savoury",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "45",
+   "title": "Cake to include a Vegetable",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "46",
+   "title": "Selection of 3 Preserves",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "47",
+   "title": "A jar of Fruit Jelly",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "48",
+   "title": "A jar of Chutney",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "49",
+   "title": "A jar of Jam",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "50",
+   "title": "A jar of Marmalade",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "51",
+   "title": "Flavoured Gin, labelled (any size, clear bottle)",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "52",
+   "title": "Hedgerow liqueur, labelled. (any size, clear bottle)",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "53",
+   "title": "Bottle of Cordial",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "54",
+   "title": "Bottle of Homemade Lemonade",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "55",
+   "title": "A Child’s Handknitted Garment",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "56",
+   "title": "Upcycled Item of Clothing, with a photograph of the original garment",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "57",
+   "title": "Homemade Handicraft Item to incorporate any of the following: metal, wood, pottery or glass",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "58",
+   "title": "Item of Macrame",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "59",
+   "title": "Soft Toy, any medium",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "60",
+   "title": "Item of Embroidery",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "61",
+   "title": "Item of Patchwork",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "62",
+   "title": "Item of Needle Felting",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "63",
+   "title": "Trio of Handmade Jewellery",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "64",
+   "title": "Baby’s Mobile, any medium",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "65",
+   "title": "Special Celebratory Birthday Card. All items of be handmade.",
+   "sec": "s22",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "66",
+   "title": "“A Favourite Place” with a Countryside theme – Water Colour",
+   "sec": "s22",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "67",
+   "title": "Any Dry material – charcoal, soft pastel, graphite, coloured pencil – A Drawing",
+   "sec": "s22",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "68",
+   "title": "Four Photographs of one View, each in a different season",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "69",
+   "title": "“Canals and Canal Boats” – a colour photograph",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "70",
+   "title": "“Sport” – a colour photograph",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "71",
+   "title": "“A Selfie” – a colour photograph",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "72",
+   "title": "“Spring” – a colour photograph",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "73",
+   "title": "“A Church”, Inside or Outside – black and white photograph",
+   "sec": "s26",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "74",
+   "title": "3 Decorated Gingerbread People. (Gingerbread people may be purchased)",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2f",
+   "code": "75",
+   "title": "A Farmyard in a Tray",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2g",
+   "code": "76",
+   "title": "Super Hero Mask",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2h",
+   "code": "77",
+   "title": "Wooden Spoon Character",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2i",
+   "code": "78",
+   "title": "A Farm Animal made from Fruit and Vegetables",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2k",
+   "code": "79",
+   "title": "5 Homemade Decorated Cup Cakes, with a Farmyard Theme",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2l",
+   "code": "80",
+   "title": "Design a Football Shirt",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2m",
+   "code": "81",
+   "title": "A Farm Vehicle using Recycled material",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2n",
+   "code": "82",
+   "title": "A Selfie Photograph with a Pet",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2o",
+   "code": "83",
+   "title": "“Made by Me”",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2q",
+   "code": "84",
+   "title": "5 Viennese Fingers",
+   "sec": "s2p",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2r",
+   "code": "85",
+   "title": "5 Savoury Scones",
+   "sec": "s2p",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2s",
+   "code": "86",
+   "title": "A model – A Design for the Future",
+   "sec": "s2p",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2t",
+   "code": "87",
+   "title": "A Xmas Tree Decoration",
+   "sec": "s2p",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2u",
+   "code": "88",
+   "title": "Handrawn Picture, in any dry medium. Size A4",
+   "sec": "s2p",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2w",
+   "code": "89",
+   "title": "3 Hen Eggs, any colour",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2x",
+   "code": "90",
+   "title": "3 Bantam Eggs, any colour",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 105,
+ "preset": {
+  "id": "kenilworth-homecraft-2027",
+  "year": 2027,
+  "scope": "Whole 2027 Homecraft Schedule (81st Kenilworth Show): Divisions I-XI, classes 1-90, from Floral Art to the Children's Section.",
+  "src": [
+   "https://www.kenilworthshow.co.uk/_files/ugd/4905b7_58689d5c214f4f1f9f877697ae920ea5.doc?dn=Homecraft%20Schedule%202027.doc"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss262",
+  "utc": "2026-12-24T13:06Z"
+ }
+}

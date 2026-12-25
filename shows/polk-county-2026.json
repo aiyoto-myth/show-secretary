@@ -1,0 +1,2444 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Polk County Fair",
+  "date": "2026-07-23",
+  "cur": "USD",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "Letter",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "4th",
+    "money": 0,
+    "pts": 0,
+    "off": false
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-06-15"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Dept 14 Class H: Potato Section (four potatoes)",
+   "money": [
+    200,
+    175,
+    150,
+    125
+   ]
+  },
+  {
+   "id": "so",
+   "code": "",
+   "name": "Dept 14 Class I: Standard Cultivars",
+   "money": [
+    175,
+    150,
+    125,
+    100
+   ]
+  },
+  {
+   "id": "s2q",
+   "code": "",
+   "name": "Dept 14 Class J: Herbs",
+   "money": [
+    175,
+    150,
+    125,
+    100
+   ]
+  },
+  {
+   "id": "s39",
+   "code": "",
+   "name": "Dept 14 Class K: Vegetable Garden Display Boxes",
+   "money": [
+    550,
+    450,
+    350,
+    250
+   ]
+  },
+  {
+   "id": "s3d",
+   "code": "",
+   "name": "Dept 14 Class L: Fruits - Apple Section (4 specimens)",
+   "money": [
+    250,
+    225,
+    200,
+    150
+   ]
+  },
+  {
+   "id": "s44",
+   "code": "",
+   "name": "Dept 14 Class L: Fruits - Crab Apple (8 specimens)",
+   "money": [
+    250,
+    225,
+    200,
+    150
+   ]
+  },
+  {
+   "id": "s49",
+   "code": "",
+   "name": "Dept 14 Class L: Fruits - Other Large Fruit",
+   "money": [
+    175,
+    150,
+    125,
+    100
+   ]
+  },
+  {
+   "id": "s4e",
+   "code": "",
+   "name": "Dept 14 Class L: Fruits - Small Fruits (one pint, cello covered)",
+   "money": [
+    175,
+    150,
+    125,
+    100
+   ]
+  },
+  {
+   "id": "s4n",
+   "code": "",
+   "name": "Dept 14 Class L: Fruits - Other Fruit",
+   "money": [
+    175,
+    150,
+    125,
+    100
+   ]
+  },
+  {
+   "id": "s4p",
+   "code": "",
+   "name": "Dept 14 Class M: Fruit Display Box",
+   "money": [
+    550,
+    450,
+    350,
+    250
+   ]
+  },
+  {
+   "id": "s4r",
+   "code": "",
+   "name": "Dept 15 Class A: Cut Flower Section",
+   "money": [
+    175,
+    150,
+    125,
+    100
+   ]
+  },
+  {
+   "id": "s6n",
+   "code": "",
+   "name": "Dept 15 Class B: Artistic Arrangements",
+   "money": [
+    300,
+    250,
+    200,
+    150
+   ]
+  },
+  {
+   "id": "s6w",
+   "code": "",
+   "name": "Dept 15 Class C: House Plants and Containers",
+   "money": [
+    200,
+    175,
+    150,
+    125
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "14H1",
+   "title": "Early Gem - russet",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "14H2",
+   "title": "Norland - red",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "14H3",
+   "title": "Norgold - russet",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "14H4",
+   "title": "Russet Norkotah - russet",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "14H5",
+   "title": "Superior - white",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "14H6",
+   "title": "Katahdin - white",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "14H7",
+   "title": "Kennebec - white",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "14H8",
+   "title": "Langlade - white",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "14H9",
+   "title": "Pontiac - red",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "14H10",
+   "title": "Rhinered - red",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "14H11",
+   "title": "Saginaw Gold - yellow",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "14H12",
+   "title": "Sebago - white",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "14H13",
+   "title": "Sebago – russet",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "14H14",
+   "title": "Yukon Gold – yellow",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "14H15",
+   "title": "Chippewa – white",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "14H16",
+   "title": "Burbank - russet",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "14H17",
+   "title": "LaSoda - red",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "14H18",
+   "title": "Other Potato – white (specify variety on fair entry tag at fair)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "14H19",
+   "title": "Other Potato – red (specify variety on fair entry tag at fair)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "14H20",
+   "title": "Other Potato – russet (specify variety on fair entry tag at fair)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "14H21",
+   "title": "Other Potato – yellow (specify variety on fair entry tag at fair)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "14I1",
+   "title": "Beans (bush, green), 6 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "14I2",
+   "title": "Beans (bush, wax), 6 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "14I3",
+   "title": "Beans (pole, green), 6 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "14I4",
+   "title": "Beans (Italian Shelling), 6 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "14I5",
+   "title": "Beans (bush, Lima), 6 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "14I6",
+   "title": "Beans (pole, Lima), 6 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "14I7",
+   "title": "Beans (other), 6 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "14I8",
+   "title": "Beets, 4 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "14I9",
+   "title": "Broccoli, 1 head",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "14I10",
+   "title": "Brussels Sprouts, 4 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "14I11",
+   "title": "Cabbage, early, 1 head",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "14I12",
+   "title": "Cabbage, late, 1 head",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "14I13",
+   "title": "Chinese Cabbage, 1 head.",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "14I14",
+   "title": "Kale, 1 head – (not in water, laid on tray)",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "14I15",
+   "title": "Cabbage, red, 1 head",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "14I16",
+   "title": "Carrot, half-long and ox hearts, 6 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "14I17",
+   "title": "Carrot, long and Chatenay, 6 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "14I18",
+   "title": "Cauliflower, 1 head",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "14I19",
+   "title": "Celeriac, 2 specimens – (must include roots)",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "14I20",
+   "title": "Celery, golden, 1 head",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "14I21",
+   "title": "Celery, green, 1 head",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "14I22",
+   "title": "Chard, 1 plant – (not in water, laid on tray)",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "14I23",
+   "title": "Cucumber, European long type, 3 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "14I24",
+   "title": "Cucumber, slicing, 3 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "14I25",
+   "title": "Cucumber, pickling, 6 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "14I26",
+   "title": "Eggplant, 1 specimen",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "14I27",
+   "title": "Kohlrabi, 3 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "14I28",
+   "title": "Endive, green curled, 3 plants",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "14I29",
+   "title": "Endive, escarole, 3 plants",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "14I30",
+   "title": "Lettuce (butter-head), 1 head",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "14I31",
+   "title": "Lettuce (crisp-head), 1 head",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "14I32",
+   "title": "Muskmelon, 1 specimen",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "14I33",
+   "title": "Okra, 3 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "14I34",
+   "title": "Watermelon, 1 specimen",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "14I35",
+   "title": "Onions, slicing, yellow, 3 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "14I36",
+   "title": "Onions, slicing, white, 3 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "14I37",
+   "title": "Onions, slicing, red, 3 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "14I38",
+   "title": "Onions, table, 6 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "14I39",
+   "title": "Parsnips, 4 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "14I40",
+   "title": "Pea, (edible pods, Chinese or snow), 6 specimens (example stir fry)",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "14I41",
+   "title": "Pea (thick wall pods), 6 specimens – (pea is main crop)",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "14I42",
+   "title": "Pepper (sweet, green), 3 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "14I43",
+   "title": "Pepper (sweet, red), 3 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "14I44",
+   "title": "Pepper (sweet, yellow), 3 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "14I45",
+   "title": "Pepper (Chili or other pungent), 3 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "14I46",
+   "title": "Pumpkin, 1 specimen",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "14I47",
+   "title": "Radishes, round, 4 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "14I48",
+   "title": "Radishes, long, 4 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "14I49",
+   "title": "Rutabaga, 4 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "14I50",
+   "title": "Squash, summer, zucchini, 1 specimen",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "14I51",
+   "title": "Squash, summer, other, 1 specimen",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "14I52",
+   "title": "Squash, winter, 1 specimen",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "14I53",
+   "title": "Sweet Corn, standard, (su) – 3 ears",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "14I54",
+   "title": "Sweet Corn, sugary enhancer (se) – 3 ears",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "14I55",
+   "title": "Sweet Corn, shrunken 2 (sh2) – 3 ears",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "14I56",
+   "title": "Sweet Potato, 3 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "14I57",
+   "title": "Tomato, Early, green, 4 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "14I58",
+   "title": "Tomato, Early, ripe, 4 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "14I59",
+   "title": "Tomato, Main Crop, green, 4 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "14I60",
+   "title": "Tomato, Main Crop, ripe, 4 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "14I61",
+   "title": "Tomato, Paste, green, 4 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "14I62",
+   "title": "Tomato, paste, ripe, 4 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "14I63",
+   "title": "Tomato, Yellow, green, 4 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "14I64",
+   "title": "Tomato, Yellow, ripe, 4 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "14I65",
+   "title": "Tomato, Small-Fruited, red, 6 specimens (ripe)",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "14I66",
+   "title": "Tomato, Small-Fruited, red, 6 specimens (still green)",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "14I67",
+   "title": "Tomato, Small-Fruited, yellow, 6 specimens (ripe)",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "14I68",
+   "title": "Tomato, Small-Fruited, yellow, 6 specimens (still green)",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "14I69",
+   "title": "Turnip, 4 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "14I70",
+   "title": "Gourds, decorative, same cultivar, 4 specimens",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "14I71",
+   "title": "Popcorn, 4 ears (previous year’s crop)",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "14I72",
+   "title": "Indian or Decorative Corn, 4 ears, (previous year’s crop)",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "14I73",
+   "title": "Any Other Vegetable, 3 specimens of same variety (identify on fair entry tag at fair)",
+   "sec": "so",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "14J1",
+   "title": "Dill, 3 specimens",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "14J2",
+   "title": "Chives, 3 specimens",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "14J3",
+   "title": "Marjoram, 3 specimens",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "14J4",
+   "title": "Mint, 3 specimens",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "14J5",
+   "title": "Basil, 3 specimens",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "14J6",
+   "title": "Fennel, 3 specimens",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "14J7",
+   "title": "Edible Flower, same cultivar, 3 specimens",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "14J8",
+   "title": "Mustard, same cultivar, 3 specimens",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "14J9",
+   "title": "Parsley, 3 specimens",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "14J10",
+   "title": "Garlic, 3 specimens",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "14J11",
+   "title": "Oregano, 3 specimens",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "14J12",
+   "title": "Sage, 3 specimens",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "14J13",
+   "title": "Summer Savory, 3 specimens",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "14J14",
+   "title": "Thyme, 3 specimens",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "14J15",
+   "title": "Any Other Herb, 3 specimens (variety identified on entry tag at fair)",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "14J16",
+   "title": "A display of at least 6 varieties of herbs (attractively displayed) (must label varieties)",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "14J17",
+   "title": "A display of growing (potted) herbs, at least 3 varieties (must label varieties)",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "14J18",
+   "title": "A display of at least 4 varieties of edible flowers (attractively displayed) (must label varieties)",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "14K1",
+   "title": "Six (6) different kinds of vegetables attractively displayed. Boxes to be 20 inches long by 20 inches wide and 4 inches deep. (No specific number of each kind of vegetable required.)",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "14K2",
+   "title": "A display of 4 or more kinds of baby or miniature vegetables attractively displayed. (No specific number of each kind of vegetable required.)",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "14K3",
+   "title": "A display of 4 or more kinds of Heirloom vegetables attractively displayed. Boxes to be 20 inches long by 20 inches wide and 4 inches deep. (No specific number of each kind of vegetable required.)",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "14L1",
+   "title": "Lodi",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "14L2",
+   "title": "Jersey Mac",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "14L3",
+   "title": "McIntosh",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "14L4",
+   "title": "Cortland",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "14L5",
+   "title": "Honey Gold",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "14L6",
+   "title": "Empire",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "14L7",
+   "title": "Haralson",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "14L8",
+   "title": "Wealthy",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "14L9",
+   "title": "Wolf River",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "14L10",
+   "title": "Fireside",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "14L11",
+   "title": "Connell Red",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "14L12",
+   "title": "Beacon",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "14L13",
+   "title": "Haral Red",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "14L14",
+   "title": "Northern Spy",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "14L15",
+   "title": "Red Free",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "14L16",
+   "title": "Yellow Transparent",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "14L17",
+   "title": "Paula Red",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3v",
+   "code": "14L18",
+   "title": "Melba",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3w",
+   "code": "14L19",
+   "title": "Prairie Spy",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3x",
+   "code": "14L20",
+   "title": "Northwest Greening",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "14L21",
+   "title": "Duchess",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3z",
+   "code": "14L22",
+   "title": "Spartan",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c40",
+   "code": "14L23",
+   "title": "Keepsake",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c41",
+   "code": "14L24",
+   "title": "Regent",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c42",
+   "code": "14L25",
+   "title": "Honey Crisp",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c43",
+   "code": "14L26",
+   "title": "Any Other Variety (variety must be identified on fair entry tag at fair)",
+   "sec": "s3d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c45",
+   "code": "14L27",
+   "title": "Whitney",
+   "sec": "s44",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c46",
+   "code": "14L28",
+   "title": "Dolgo",
+   "sec": "s44",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c47",
+   "code": "14L29",
+   "title": "Hyslop",
+   "sec": "s44",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c48",
+   "code": "14L30",
+   "title": "Any Other Variety (variety must be identified on fair entry tag at fair)",
+   "sec": "s44",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4a",
+   "code": "14L31",
+   "title": "Pear – 4 specimens",
+   "sec": "s49",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4b",
+   "code": "14L32",
+   "title": "Plums – 10 specimens",
+   "sec": "s49",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4c",
+   "code": "14L33",
+   "title": "Grapes – 4 bunches –",
+   "sec": "s49",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4d",
+   "code": "14L34",
+   "title": "Any other large fruit – 6 specimens (specify variety on fair entry tag at fair)",
+   "sec": "s49",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4f",
+   "code": "14L35",
+   "title": "Blackberries",
+   "sec": "s4e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4g",
+   "code": "14L36",
+   "title": "Cherry",
+   "sec": "s4e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4h",
+   "code": "14L37",
+   "title": "Elderberries",
+   "sec": "s4e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4i",
+   "code": "14L38",
+   "title": "Currants",
+   "sec": "s4e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4j",
+   "code": "14L39",
+   "title": "Gooseberries",
+   "sec": "s4e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4k",
+   "code": "14L40",
+   "title": "Raspberries",
+   "sec": "s4e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4l",
+   "code": "14L41",
+   "title": "Strawberries",
+   "sec": "s4e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4m",
+   "code": "14L42",
+   "title": "Any other small Fruit (variety must be identified on fair entry tag at fair)",
+   "sec": "s4e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4o",
+   "code": "14L43",
+   "title": "Any Other Fruit, 4 specimens or 1 pint (Variety must be identified on fair entry tag at fair)",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4q",
+   "code": "14M1",
+   "title": "Fruit to be displayed in a box 20 inches long by 20 inches wide and 4 inches deep. The display shall consist of 5 types of fruit, with up to 5 varieties from any one category of fruit listed.",
+   "sec": "s4p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4s",
+   "code": "15A1",
+   "title": "Ageratum, 1 head",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4t",
+   "code": "15A2",
+   "title": "Astilbe, 1 panicle",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4u",
+   "code": "15A3",
+   "title": "Bachelor Buttons, annual, 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4v",
+   "code": "15A4",
+   "title": "Bee Balm, (Monarda), 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4w",
+   "code": "15A5",
+   "title": "Blazing Star/Grayfeather, (Liatris), 1 spike",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4x",
+   "code": "15A6",
+   "title": "Calibrachoa, (million bells/super bells), 3 sprays",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4y",
+   "code": "15A7",
+   "title": "Celosia, crested type, 1",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4z",
+   "code": "15A8",
+   "title": "Celosia, plumed type, 1",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c50",
+   "code": "15A9",
+   "title": "Coleus, 3 stems",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c51",
+   "code": "15A10",
+   "title": "Cone Flower, (Echinacea), original purple variety, 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c52",
+   "code": "15A11",
+   "title": "Cone Flower, (Echinacea), new hybrid varieties, any color, 3 blooms (label with variety)",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c53",
+   "code": "15A12",
+   "title": "Coral Bells, (Heuchera), 3 leaves",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c54",
+   "code": "15A13",
+   "title": "Coreopsis, single, 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c55",
+   "code": "15A14",
+   "title": "Coreopsis, double, 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c56",
+   "code": "15A15",
+   "title": "Cosmos, 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c57",
+   "code": "15A16",
+   "title": "Dahlia, less than 5”, 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c58",
+   "code": "15A17",
+   "title": "Dahlia, 5” or more, 1 bloom",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c59",
+   "code": "15A18",
+   "title": "Daisies, (White Shasta type), 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5a",
+   "code": "15A19",
+   "title": "Daisies, (Gloriosa/Rudbeckia), 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5b",
+   "code": "15A20",
+   "title": "Delphinium, 1 spike",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5c",
+   "code": "15A21",
+   "title": "Dianthus (Pinks), 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5d",
+   "code": "15A22",
+   "title": "Everlasting, any variety, (Yarrow, statice, strawflowers, baby’s breath, Russian Sage, etc.), 1 stem",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5e",
+   "code": "15A23",
+   "title": "Geraniums, Seed/Zonal – double/single, 1 bloom",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5f",
+   "code": "15A24",
+   "title": "Geraniums, Ivy, 1 bloom",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5g",
+   "code": "15A25",
+   "title": "Gladiolus, any variety, 1 spike",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5h",
+   "code": "15A26",
+   "title": "Heliopsis, 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5i",
+   "code": "15A27",
+   "title": "Grasses, ornamental, 3 stems, must have seed head",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5j",
+   "code": "15A28",
+   "title": "Hosta, miniature, less than 6”, 1 leaf",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5k",
+   "code": "15A29",
+   "title": "Hosta, small, 6” to less than 30”, 1 leaf",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5l",
+   "code": "15A30",
+   "title": "Hosta, medium, 30” to less than 64”, 1 leaf",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5m",
+   "code": "15A31",
+   "title": "Hosta, large, 64” to less than 120”, 1 leaf",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5n",
+   "code": "15A32",
+   "title": "Hosta, giant, 120” or greater, 1 leaf",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5o",
+   "code": "15A33",
+   "title": "Hydrangea, Arborescens type – ex: Annabelle, 1 stem",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5p",
+   "code": "15A34",
+   "title": "Hydrangea, Macrophylla type – ex. Endless Summer, Blue and pink, 1 stem",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5q",
+   "code": "15A35",
+   "title": "Hydrangea, Panniculata type – ex. – Fire and Ice, 1 stem",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5r",
+   "code": "15A36",
+   "title": "Lily, Daylily, (Hemerocallis), 1 stem",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5s",
+   "code": "15A37",
+   "title": "Lily, Oriental, Aurealia, Asiatic, 1 stem",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5t",
+   "code": "15A38",
+   "title": "Lily, Oriental, double hybrid, 1 stem (label with variety)",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5u",
+   "code": "15A39",
+   "title": "Lily, Tiger Lily, 1 stem",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5v",
+   "code": "15A40",
+   "title": "Lily, Tiger, double hybrid, 1 stem",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5w",
+   "code": "15A41",
+   "title": "Marigold, petite, 2” or less, single, 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5x",
+   "code": "15A42",
+   "title": "Marigold, petite, 2” or less, double, 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5y",
+   "code": "15A43",
+   "title": "Marigold, medium, 2” to 3”, single, 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5z",
+   "code": "15A44",
+   "title": "Marigold, medium, 2” to 3”, double, 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c60",
+   "code": "15A45",
+   "title": "Marigold, large, over 3”, 1 bloom",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c61",
+   "code": "15A46",
+   "title": "Nasturtium, 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c62",
+   "code": "15A47",
+   "title": "Pansies/Panola, all same variety and color, 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c63",
+   "code": "15A48",
+   "title": "Petunias, single (all same variety - color), 3 sprays",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c64",
+   "code": "15A49",
+   "title": "Petunias, single, (bi-colored, all same variety) 3 sprays",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c65",
+   "code": "15A50",
+   "title": "Petunias, double, (all same color), 3 sprays",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c66",
+   "code": "15A51",
+   "title": "Petunia, any other hybrid variety (example;Starry Night, Monet, Picasso) 3 sprays. All same color and variety, MUST identify on entry tag.",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c67",
+   "code": "15A52",
+   "title": "Phlox, 1 stalk",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c68",
+   "code": "15A53",
+   "title": "Rose, long-stem hybrid, any color, 1 bloom",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c69",
+   "code": "15A54",
+   "title": "Rose, mini, any color, 1 spray",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6a",
+   "code": "15A55",
+   "title": "Rose,shrub,floribunda, any color, 1 spray",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6b",
+   "code": "15A56",
+   "title": "Salvia, 1 spike",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6c",
+   "code": "15A57",
+   "title": "Snapdragon, 3 spikes, all same color",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6d",
+   "code": "15A58",
+   "title": "Verbena, 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6e",
+   "code": "15A59",
+   "title": "Violas, all same variety and color, 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6f",
+   "code": "15A60",
+   "title": "Zinnia, small, 2” or less, 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6g",
+   "code": "15A61",
+   "title": "Zinnia, medium, 2” to 3”, 3 blooms",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6h",
+   "code": "15A62",
+   "title": "Zinnia, large, over 3”, 1 bloom",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6i",
+   "code": "15A63",
+   "title": "Any other annual not listed, (must identify on entry tag at fair), suitable specimen",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6j",
+   "code": "15A64",
+   "title": "Any other annual grown for foliage, 3 leaves (cannas, castor bean, elephant ear, etc.). (must identify on fair entry tag at fair) 3 leaves",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6k",
+   "code": "15A65",
+   "title": "Any other perennial not listed, (must identify on fair entry tag at fair), suitable specimen",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6l",
+   "code": "15A66",
+   "title": "“My 5 favorite flowers”, 1 of each variety (NOTE: containers for this entry supplied by the flower building)",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6m",
+   "code": "15A67",
+   "title": "\"My 5 Favorite Flowers – Mini \", 1 variety each. Blooms, maximum 1.5\" in diameter. Containers supplied by the flower building.",
+   "sec": "s4r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6o",
+   "code": "15B1",
+   "title": "Artistic Design, add own embellishments (for ex. Picture frame, easel, painting/picture).",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6p",
+   "code": "15B2",
+   "title": "Bits of Fun Exhibitor designs and uses a backdrop, to accent their arrangement using cloth, paper, ribbon or any other creative material measuring 6”Lx6”Wx6”H.",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6q",
+   "code": "15B3",
+   "title": "Monochromatic Arrangement: Exhibitor will use one of these two schemes: Primary color: red, yellow or blue or Secondary color: purple, orange or green.",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6r",
+   "code": "15B4",
+   "title": "A Garden Medley – Arrangement featuring vegetables, fruit, herbs and flowers",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6s",
+   "code": "15B5",
+   "title": "“Holidays” theme",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6t",
+   "code": "15B6",
+   "title": "“Memories” (must include a card that describes the memory)",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6u",
+   "code": "15B7",
+   "title": "Dry Arrangement – can be wreath, swag or arrangement",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6v",
+   "code": "15B8",
+   "title": "Meal on a Tray, (coordinate dishes, linens and a small arrangement)",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6x",
+   "code": "15C1",
+   "title": "Ivy",
+   "sec": "s6w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6y",
+   "code": "15C2",
+   "title": "Fern – single plant variety",
+   "sec": "s6w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6z",
+   "code": "15C3",
+   "title": "Cactus – single plant variety",
+   "sec": "s6w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c70",
+   "code": "15C4",
+   "title": "Succulent – single plant variety",
+   "sec": "s6w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c71",
+   "code": "15C5",
+   "title": "African Violets (in bloom) 1 crown",
+   "sec": "s6w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c72",
+   "code": "15C6",
+   "title": "Any blooming house plant (in bloom) free standing or hanging (must identify on entry tag at fair)",
+   "sec": "s6w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c73",
+   "code": "15C7",
+   "title": "Any foliage house plant, free standing or hanging (must identify on entry tag at fair)",
+   "sec": "s6w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c74",
+   "code": "15C8",
+   "title": "Summer Patio Planter",
+   "sec": "s6w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c75",
+   "code": "15C9",
+   "title": "Summer Deck Railing Planter",
+   "sec": "s6w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c76",
+   "code": "15C10",
+   "title": "Outdoor hanging basket, blooming or green mixed",
+   "sec": "s6w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c77",
+   "code": "15C11",
+   "title": "Fantasy Garden, dish/planter with small plants and objects, creating a miniature scene Note: judging emphasis is on plants",
+   "sec": "s6w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c78",
+   "code": "15C12",
+   "title": "Cactus/Succulent Dish Garden – plants only",
+   "sec": "s6w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c79",
+   "code": "15C13",
+   "title": "Plant/Terrarium dish garden – plants only",
+   "sec": "s6w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 261,
+ "preset": {
+  "id": "polk-county-2026",
+  "year": 2026,
+  "scope": "2026 Premium Book, Open Division only: Department 14 Plant & Soil Sciences Classes H-M (potatoes, standard vegetable cultivars, herbs, vegetable display boxes, fruits, fruit display box; pp.186-190) and Department 15 Flowers and House Plants (Classes A cut flowers, B artistic arrangements, C house plants; pp.191-193). Left out: Dept 14 field crop Classes A-G, all other open departments, the Junior and Senior Citizens divisions, livestock, and champion awards.",
+  "src": [
+   "https://polkcountyfair.com/wp-content/uploads/2026/04/Polk-County-Fair-Premium-Book-2026-Final-Rev-A.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss368",
+  "utc": "2026-12-24T13:17Z"
+ }
+}

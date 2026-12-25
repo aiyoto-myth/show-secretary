@@ -1,0 +1,1311 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Omeo & District Show",
+  "date": "2026-11-14",
+  "cur": "AUD",
+  "fee": 300,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 1500,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 1000,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Garden Produce",
+   "money": [
+    1500,
+    1000
+   ]
+  },
+  {
+   "id": "sb",
+   "code": "",
+   "name": "Jams & Preserves Open",
+   "money": [
+    1500,
+    1000
+   ]
+  },
+  {
+   "id": "sp",
+   "code": "",
+   "name": "Cup Cake Decorating Competition",
+   "money": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "sr",
+   "code": "",
+   "name": "Open Cookery",
+   "money": [
+    1500,
+    1000
+   ]
+  },
+  {
+   "id": "s17",
+   "code": "",
+   "name": "Open Cookery - Special Section",
+   "money": [
+    2500,
+    1500,
+    1000
+   ]
+  },
+  {
+   "id": "s1b",
+   "code": "",
+   "name": "Junior Cookery",
+   "money": [
+    1000,
+    500
+   ]
+  },
+  {
+   "id": "s1m",
+   "code": "",
+   "name": "VAS - Open & Junior Cookery",
+   "money": null
+  },
+  {
+   "id": "s1r",
+   "code": "",
+   "name": "Photography",
+   "money": [
+    1500,
+    1000
+   ]
+  },
+  {
+   "id": "s1w",
+   "code": "",
+   "name": "Photography - Junior Under 18 on Show Day",
+   "money": [
+    1000,
+    500
+   ]
+  },
+  {
+   "id": "s21",
+   "code": "",
+   "name": "Art - Open",
+   "money": [
+    1500,
+    1000
+   ]
+  },
+  {
+   "id": "s28",
+   "code": "",
+   "name": "Art - Junior Kinda-Foundation",
+   "money": [
+    1000,
+    500
+   ]
+  },
+  {
+   "id": "s2c",
+   "code": "",
+   "name": "Art - Junior Prep, Grades 1 & 2",
+   "money": [
+    1000,
+    500
+   ]
+  },
+  {
+   "id": "s2g",
+   "code": "",
+   "name": "Art - Junior Grades 3 & 4",
+   "money": [
+    1000,
+    500
+   ]
+  },
+  {
+   "id": "s2k",
+   "code": "",
+   "name": "Art - Junior Grades 5 & 6",
+   "money": [
+    1000,
+    500
+   ]
+  },
+  {
+   "id": "s2o",
+   "code": "",
+   "name": "Art - Junior Secondary Levels",
+   "money": [
+    1000,
+    500
+   ]
+  },
+  {
+   "id": "s2s",
+   "code": "",
+   "name": "Art - Children's Art - 18 & Under",
+   "money": [
+    1000,
+    500
+   ]
+  },
+  {
+   "id": "s2u",
+   "code": "",
+   "name": "Flowers - Floriculture Open",
+   "money": [
+    1500,
+    0
+   ]
+  },
+  {
+   "id": "s36",
+   "code": "",
+   "name": "Flowers - Junior (18yrs & under)",
+   "money": [
+    1500,
+    0
+   ]
+  },
+  {
+   "id": "s39",
+   "code": "",
+   "name": "Hand Crafts & Garments - Open",
+   "money": [
+    2000,
+    1000
+   ]
+  },
+  {
+   "id": "s3l",
+   "code": "",
+   "name": "Hand Crafts & Garments - Junior",
+   "money": [
+    1000,
+    500
+   ]
+  },
+  {
+   "id": "s3r",
+   "code": "",
+   "name": "Hand Crafts & Garments - Special Section",
+   "money": [
+    0,
+    0
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "5",
+   "title": "Best Dozen Eggs in an Egg Carton",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "6",
+   "title": "Bunch of Rhubarb",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "7",
+   "title": "Bunch of Silverbeet",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "8",
+   "title": "Collection of Citrus – displayed in a basket",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "9",
+   "title": "Collection of Home Grown Produce - displayed in a basket",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "10",
+   "title": "Biggest Vegetable",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "11",
+   "title": "Fresh Herb Posy",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "12",
+   "title": "Jar of Honey",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "13",
+   "title": "Berry Jam",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "14",
+   "title": "Stone Fruit Jam",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "15",
+   "title": "Any Jam - not listed",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "16",
+   "title": "Marmalade - any variety",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "17",
+   "title": "Jar of Apple, Quince or Mint Jelly",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "18",
+   "title": "Bottle or Jar of Preserved Fruit or Vegetables",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "19",
+   "title": "Relish - any variety",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "20",
+   "title": "Spreadable Pickles - any variety",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "21",
+   "title": "Bottle of Vinegar - any variety",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "22",
+   "title": "Plum Sauce",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "23",
+   "title": "Tomato Sauce",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "24",
+   "title": "Lemon Butter",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "25",
+   "title": "Jar of Pickled Onions",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "29",
+   "title": "Cup Cake Decorating Competition",
+   "sec": "sp",
+   "money": null,
+   "fee": 0,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "30",
+   "title": "Shortbread, 3 pieces, wedge shaped",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "31",
+   "title": "Plate of 3 Plain Scones - 5cm round cutter",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "32",
+   "title": "Plate of 3 Fruit Scones - 5cm round cutter",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "33",
+   "title": "Plate of 3 Muffins, 1 variety",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "34",
+   "title": "Plate of 3 Sausage Rolls - 5cm length",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "35",
+   "title": "Plate of 3 Anzac Biscuits",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "36",
+   "title": "Baked Slice, 3 pieces, 1 variety",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "37",
+   "title": "Unbaked Slice, 3 pieces, 1 variety",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "38",
+   "title": "Loaf of Oven Baked White Bread",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "39",
+   "title": "Loaf of Sourdough Bread",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "40",
+   "title": "Plate of 3 Pikelets",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "41",
+   "title": "Cake of any Variety - top iced only",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "42",
+   "title": "Chocolate Cake - top iced only",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "43",
+   "title": "Boiled Fruit Cake",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "44",
+   "title": "Decorated Novelty Cake",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "45",
+   "title": "Jam Drops",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "46",
+   "title": "Morning Smoko for the Shearing Shed",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "47",
+   "title": "Trio of Treats",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "49",
+   "title": "Preschool - Ages 0-5 - 3 Pieces of Any Cooking",
+   "sec": "s1b",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c1d",
+   "code": "50",
+   "title": "Plate of 3 Decorated Marie Biscuits-Gr P, 1, 2, 3",
+   "sec": "s1b",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c1e",
+   "code": "51",
+   "title": "Plate of 3 Decorated Marie Biscuits-Gr 4, 5, 6",
+   "sec": "s1b",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c1f",
+   "code": "52",
+   "title": "Plate of 3 Honey Joys",
+   "sec": "s1b",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c1g",
+   "code": "53",
+   "title": "Packet Cake- top iced only, not decorated, any variety.",
+   "sec": "s1b",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c1h",
+   "code": "54",
+   "title": "Decorated Cake",
+   "sec": "s1b",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c1i",
+   "code": "55",
+   "title": "Plate of 3 Muffins, one variety only per plate",
+   "sec": "s1b",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c1j",
+   "code": "56",
+   "title": "Plate of 3 Biscuits, one variety",
+   "sec": "s1b",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c1k",
+   "code": "57",
+   "title": "Plate of 3 Unbaked Slice, one variety",
+   "sec": "s1b",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c1l",
+   "code": "58",
+   "title": "Decorated Cake",
+   "sec": "s1b",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c1n",
+   "code": "60",
+   "title": "VAS Ltd Carrot Cake",
+   "sec": "s1m",
+   "money": [
+    4000,
+    1500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "61",
+   "title": "VAS Ltd Rich Fruit Cake",
+   "sec": "s1m",
+   "money": [
+    4000,
+    1500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "62",
+   "title": "VAS LTD JUNIOR CARROT & SULTANA MUFFINS",
+   "sec": "s1m",
+   "money": [
+    2500,
+    1500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1q",
+   "code": "63",
+   "title": "VAS LTD JUNIOR BOILED FRUIT CAKE",
+   "sec": "s1m",
+   "money": [
+    2500,
+    1500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1s",
+   "code": "64",
+   "title": "Omeo & District Street Photography",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "65",
+   "title": "Your Best Photo of 2025 Show",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "66",
+   "title": "District Stream Scenes",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "67",
+   "title": "VAS OPEN PHOTOGRAPHY ARCHITECTURE (Bridge, Building or Structure in Australia)",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "68",
+   "title": "Omeo & District Street Photography",
+   "sec": "s1w",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c1y",
+   "code": "69",
+   "title": "Your Best Photo of 2025 Show",
+   "sec": "s1w",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c1z",
+   "code": "70",
+   "title": "My Favourite Pet",
+   "sec": "s1w",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c20",
+   "code": "71",
+   "title": "VAS JUNIOR PHOTOGRAPHY ARCHITECTURE (Bridge, Building or Structure in Australia)",
+   "sec": "s1w",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c22",
+   "code": "75",
+   "title": "Drawing - any medium",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "76",
+   "title": "Painting - any medium",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "77",
+   "title": "Portrait - any medium",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "78",
+   "title": "Zentangle - any medium",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "79",
+   "title": "Pouring Paint - any medium",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "80",
+   "title": "Recycled Art Competition",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "81",
+   "title": "Drawing - any medium",
+   "sec": "s28",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2a",
+   "code": "82",
+   "title": "Painting - any medium",
+   "sec": "s28",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2b",
+   "code": "83",
+   "title": "Recycled Art Competition",
+   "sec": "s28",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2d",
+   "code": "84",
+   "title": "Drawing - any medium",
+   "sec": "s2c",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2e",
+   "code": "85",
+   "title": "Painting - any medium",
+   "sec": "s2c",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2f",
+   "code": "86",
+   "title": "Recycled Art Competition",
+   "sec": "s2c",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2h",
+   "code": "87",
+   "title": "Drawing - any medium",
+   "sec": "s2g",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2i",
+   "code": "88",
+   "title": "Painting - any medium",
+   "sec": "s2g",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2j",
+   "code": "89",
+   "title": "Recycled Art Competition",
+   "sec": "s2g",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2l",
+   "code": "90",
+   "title": "Drawing - any medium",
+   "sec": "s2k",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2m",
+   "code": "91",
+   "title": "Painting - any medium",
+   "sec": "s2k",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2n",
+   "code": "92",
+   "title": "Recycled Art Competition",
+   "sec": "s2k",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2p",
+   "code": "93",
+   "title": "Drawing - any medium",
+   "sec": "s2o",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2q",
+   "code": "94",
+   "title": "Painting - any medium",
+   "sec": "s2o",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2r",
+   "code": "95",
+   "title": "Recycled Art Competition",
+   "sec": "s2o",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2t",
+   "code": "96",
+   "title": "Diorama – My Country Lifestyle",
+   "sec": "s2s",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2v",
+   "code": "100",
+   "title": "Single Stem Rose of any Colour/Variety",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "101",
+   "title": "Single Stem Bearded Iris",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "102",
+   "title": "Any one Bloom (not a Rose or Bearded Iris)",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "103",
+   "title": "A Vase of One Variety of Roses",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "104",
+   "title": "A Vase of Mixed Roses",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "105",
+   "title": "A Vase of Mixed Flowers",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "106",
+   "title": "A Collection of Foliage (3 or more varieties, no flowers)",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "107",
+   "title": "A Vase of Natives",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "108",
+   "title": "Pot Plant Flowering",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "109",
+   "title": "Pot Plant Foliage",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "110",
+   "title": "'As I Like It' (Floral Art Display)",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "111",
+   "title": "Vase of Flowers",
+   "sec": "s36",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c38",
+   "code": "112",
+   "title": "Posie of Natives",
+   "sec": "s36",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c3a",
+   "code": "115",
+   "title": "VAS KNITTING COMPETITION",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "116",
+   "title": "VAS SEWING COMPETITION",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "117",
+   "title": "VAS PATCHWORK COMPETITION",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "118",
+   "title": "VAS CROCHET COMPETITION",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "119",
+   "title": "Knitting Competition",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "120",
+   "title": "Crochet Competition",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "121",
+   "title": "A piece of Diamond Art Work",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "122",
+   "title": "Piece of Embroidery, Tapestry, Cross Stitch, Latch Hook or Long Stitch",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "123",
+   "title": "Sewing Competition",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "124",
+   "title": "Craft Article of your Choice",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "125",
+   "title": "Gift Wrapped Parcel",
+   "sec": "s39",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "126",
+   "title": "Prep, Grade 1, 2 & 3 - A Piece or Collection of Hand Craft/s.",
+   "sec": "s3l",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c3n",
+   "code": "127",
+   "title": "Grades 4, 5 & 6 - A Piece or Collection of Hand Craft/s.",
+   "sec": "s3l",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c3o",
+   "code": "128",
+   "title": "Primary School Student - Gift Wrapped Parcel",
+   "sec": "s3l",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c3p",
+   "code": "129",
+   "title": "Secondary School Student - A Piece or Collection of Hand Craft/s",
+   "sec": "s3l",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c3q",
+   "code": "130",
+   "title": "Secondary School Student - Gift Wrapped Parcel",
+   "sec": "s3l",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c3s",
+   "code": "131",
+   "title": "Christmas Decoration of your own choice - OPEN",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "132",
+   "title": "Christmas Decoration of your own choice - UNDER 18 ON SHOW DAY",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 137,
+ "preset": {
+  "id": "omeo-2026",
+  "year": 2026,
+  "scope": "Main Pavilion sections of the 2026 schedule (pp.10-22), classes 5-132: Garden Produce, Jams & Preserves, Cup Cake Decorating, Open/Special/Junior/VAS Cookery, Photography, Art, Flowers, Hand Crafts & Garments. Left out: Show Person parade 1-4, not-judged Hobby/General exhibits 26-27 and School Art 28, fleece wool, horses, dogs, woodchop, shears, ambassadors.",
+  "src": [
+   "https://www.omeoshow.com.au/_files/ugd/a45602_fec35aca03dc493db445f6a5528786ad.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ssb-0047",
+  "utc": "2026-12-24T13:13Z"
+ }
+}

@@ -1,0 +1,5386 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Esk Show",
+  "date": "2026-05-22",
+  "cur": "AUD",
+  "fee": 100,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "4th",
+    "money": 0,
+    "pts": 0,
+    "off": false
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Section Four: Farm Produce – Div 1 Maize - Shelled",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "sd",
+   "code": "",
+   "name": "Section Four: Farm Produce – Div 1 Maize - Cob Classes",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "sp",
+   "code": "",
+   "name": "Section Four: Farm Produce – Div 1 Seeds",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s10",
+   "code": "",
+   "name": "Section Four: Farm Produce – Div 1 Potatoes",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s16",
+   "code": "",
+   "name": "Section Four: Farm Produce – Div 2 Chaff, Hay and Fodder Crops",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s1s",
+   "code": "",
+   "name": "Section Four: Farm Produce – Div 2 Green Fodder Crops",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s2d",
+   "code": "",
+   "name": "Section Four: Farm Produce – Div 3 Pumpkins",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s35",
+   "code": "",
+   "name": "Section Four: Farm Produce – Div 3 Sweet Potatoes",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s3e",
+   "code": "",
+   "name": "Section Four: Farm Produce – Div 3 Miscellaneous",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s3w",
+   "code": "",
+   "name": "Section Five: Vegetables and Fruit – Vegetables",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s55",
+   "code": "",
+   "name": "Section Five: Vegetables and Fruit – Citrus Fruit - Oranges",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s59",
+   "code": "",
+   "name": "Section Five: Vegetables and Fruit – Citrus Fruit - Mandarins",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s5e",
+   "code": "",
+   "name": "Section Five: Vegetables and Fruit – Citrus Fruit - Lemons",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s5j",
+   "code": "",
+   "name": "Section Five: Vegetables and Fruit – Citrus Fruit - Other Citrus",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s5p",
+   "code": "",
+   "name": "Section Five: Vegetables and Fruit – Miscellaneous Fruit",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s68",
+   "code": "",
+   "name": "Section Five: Vegetables and Fruit – Kindy and School Age Children",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "s6c",
+   "code": "",
+   "name": "Section Seven: Horticulture – Roses",
+   "money": [
+    300,
+    250
+   ]
+  },
+  {
+   "id": "s6o",
+   "code": "",
+   "name": "Section Seven: Horticulture – Cut Flowers",
+   "money": [
+    300,
+    250
+   ]
+  },
+  {
+   "id": "s7o",
+   "code": "",
+   "name": "Section Seven: Horticulture – Floral Work",
+   "money": [
+    300,
+    250
+   ]
+  },
+  {
+   "id": "s80",
+   "code": "",
+   "name": "Section Seven: Horticulture – Pot Plants",
+   "money": [
+    300,
+    250
+   ]
+  },
+  {
+   "id": "s8g",
+   "code": "",
+   "name": "Section Seven: Horticulture – Kindy and Primary School Children",
+   "money": null
+  },
+  {
+   "id": "s8l",
+   "code": "",
+   "name": "Section Seven: Horticulture – Secondary School Children",
+   "money": [
+    300,
+    250,
+    200
+   ]
+  },
+  {
+   "id": "s8p",
+   "code": "",
+   "name": "Section Eight: Cookery – Cake Classes - Open Category",
+   "money": [
+    1000,
+    750,
+    500
+   ]
+  },
+  {
+   "id": "s9g",
+   "code": "",
+   "name": "Section Eight: Cookery – Confectionery",
+   "money": [
+    1000,
+    750,
+    500
+   ]
+  },
+  {
+   "id": "s9m",
+   "code": "",
+   "name": "Section Eight: Cookery – School Age Section (under 18 years) - Cakes and Slices",
+   "money": [
+    700,
+    500,
+    300
+   ]
+  },
+  {
+   "id": "sa0",
+   "code": "",
+   "name": "Section Eight: Cookery – School Age Section (under 18 years) - Sweets",
+   "money": [
+    700,
+    500,
+    300
+   ]
+  },
+  {
+   "id": "sa5",
+   "code": "",
+   "name": "Section 8A: Jams & Preserves",
+   "money": [
+    1000,
+    750,
+    500
+   ]
+  },
+  {
+   "id": "saj",
+   "code": "",
+   "name": "Section Nine: Needlework – Machine Sewing",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "sau",
+   "code": "",
+   "name": "Section Nine: Needlework – Hand Embroidery",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "sb3",
+   "code": "",
+   "name": "Section Nine: Needlework – Tapestry and Cross Stitch",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "sba",
+   "code": "",
+   "name": "Section Nine: Needlework – Patchwork and Quilting",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "sbm",
+   "code": "",
+   "name": "Section Nine: Needlework – Hand Knitting",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "sbw",
+   "code": "",
+   "name": "Section Nine: Needlework – Crochet",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "sc6",
+   "code": "",
+   "name": "Section Nine: Needlework – Craft Work",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "scg",
+   "code": "",
+   "name": "Section Nine: Needlework – 70 Years & Over Section",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "sci",
+   "code": "",
+   "name": "Section Nine: Needlework – Novice Section",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "sco",
+   "code": "",
+   "name": "Section Nine: Needlework – Teenage Section – 13 to 18 Years",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "scz",
+   "code": "",
+   "name": "Section Nine: Needlework – Juvenile Section – 9 to 12 Years",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "sd7",
+   "code": "",
+   "name": "Section Nine: Needlework – Junior Section – 8 Years and Under",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "sdf",
+   "code": "",
+   "name": "Section Nine: Needlework – Specials",
+   "money": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "sdi",
+   "code": "",
+   "name": "Section Ten: Visual Arts – Open Art Section",
+   "money": [
+    1500,
+    1000,
+    500
+   ]
+  },
+  {
+   "id": "sdm",
+   "code": "",
+   "name": "Section Ten: Visual Arts – Novice Art Section",
+   "money": [
+    1500,
+    1000,
+    500
+   ]
+  },
+  {
+   "id": "sdr",
+   "code": "",
+   "name": "Section Ten: Visual Arts – Art Feature Section",
+   "money": [
+    5000,
+    2500,
+    1500,
+    1000
+   ]
+  },
+  {
+   "id": "sdt",
+   "code": "",
+   "name": "Section Ten: Visual Arts – Pre-School/Kindy or under Art Section",
+   "money": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "sdv",
+   "code": "",
+   "name": "Section Ten: Visual Arts – Primary School Art Section (Years Prep - 3)",
+   "money": [
+    800,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "se0",
+   "code": "",
+   "name": "Section Ten: Visual Arts – Primary School Art Section (Years 4 - 6)",
+   "money": [
+    800,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "se5",
+   "code": "",
+   "name": "Section Ten: Visual Arts – High School Art Section (Junior: Years 7 – 9)",
+   "money": [
+    1500,
+    1000,
+    500
+   ]
+  },
+  {
+   "id": "se9",
+   "code": "",
+   "name": "Section Ten: Visual Arts – High School Art Section (Senior: Years 10-12)",
+   "money": [
+    1500,
+    1000,
+    500
+   ]
+  },
+  {
+   "id": "sed",
+   "code": "",
+   "name": "Section Ten: Visual Arts – LEGO Section",
+   "money": [
+    1000,
+    700,
+    500
+   ]
+  },
+  {
+   "id": "seh",
+   "code": "",
+   "name": "Section Eleven: Photography – Primary School Students (prep - grade 6)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "sel",
+   "code": "",
+   "name": "Section Eleven: Photography – Junior Photography (secondary school students)",
+   "money": [
+    500,
+    250
+   ]
+  },
+  {
+   "id": "ser",
+   "code": "",
+   "name": "Section Eleven: Photography – Novice Prints",
+   "money": [
+    500,
+    250
+   ]
+  },
+  {
+   "id": "sex",
+   "code": "",
+   "name": "Section Eleven: Photography – Colour Prints (not Hand-coloured) Open Class",
+   "money": [
+    500,
+    250
+   ]
+  },
+  {
+   "id": "sfn",
+   "code": "",
+   "name": "Section Eleven: Photography – Monochrome Prints",
+   "money": [
+    500,
+    250
+   ]
+  },
+  {
+   "id": "sft",
+   "code": "",
+   "name": "Section Eleven: Photography – Enlargements",
+   "money": [
+    500,
+    250
+   ]
+  },
+  {
+   "id": "sfz",
+   "code": "",
+   "name": "Section Eleven: Photography – Group of Colour Prints",
+   "money": [
+    600,
+    300
+   ]
+  },
+  {
+   "id": "sg3",
+   "code": "",
+   "name": "Section Eleven: Photography – Special Class – Amateur Colour Prints",
+   "money": [
+    1500,
+    1000,
+    500
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "4.1",
+   "title": "Collection of Maize - not less than 3 varieties, 6 cobs of each",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "4.2",
+   "title": "Collection of Maize - to consist of 6 stalks, 12 cobs and a quarter of a bushel shelled",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "4.3",
+   "title": "Yellow Dent - 5kg",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4.4",
+   "title": "Early Leaming - 5kg",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "4.5",
+   "title": "Hybrid Maize - 3-4 months, 5kg",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "4.6",
+   "title": "Hybrid Maize - 5-6 months, 5 kg",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "4.7",
+   "title": "Any Yellow Variety Not Mentioned - 5kg",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "4.8",
+   "title": "Red Maize - any variety, 5kg",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "4.9",
+   "title": "White Maize - any variety, 5kg",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "4.10",
+   "title": "Commercial Maize - any variety, not topped or tailed, 5kg",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "4.11",
+   "title": "Yellow Dent - 6 cobs",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "4.12",
+   "title": "Early Leaming - 6 cobs",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "4.13",
+   "title": "Hybrid Maize - 3-4 months, 6 cobs",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "4.14",
+   "title": "Hybrid Maize - 5-6 months, 6 cobs",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "4.15",
+   "title": "Any Yellow Variety Not Mentioned - 6 cobs",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "4.16",
+   "title": "Red Maize - any variety, 6 cobs",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "4.17",
+   "title": "White Maize - any variety, 6 cobs",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "4.18",
+   "title": "Heaviest 6 Cobs - any variety",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "4.19",
+   "title": "6 Cornstalks with 2 Cobs - dry",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "4.20",
+   "title": "6 Cornstalks with 1 Cob - dry",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "4.21",
+   "title": "6 Cornstalks – green",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "4.22",
+   "title": "Wheat - 5kg",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "4.23",
+   "title": "Barley - 5kg",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "4.24",
+   "title": "Soya Bean - 5kg",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "4.25",
+   "title": "Grain Sorghum - 5kg",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "4.26",
+   "title": "Sunflower - 3 heads",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "4.27",
+   "title": "Pumpkin Seed - 1 kg",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "4.28",
+   "title": "Grain Sorghum - 6 heads, open head variety",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "4.29",
+   "title": "Grain Sorghum - 6 heads, close head variety",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "4.30",
+   "title": "Grain Sorghum - bundle of 12, stalks in seed",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "4.31",
+   "title": "Grain Sorghum - collection of seed heads, not less than 5 varieties, 6 heads in each",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "4.32",
+   "title": "Collection of English - not less than 3 varieties, 3kg of each",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "4.33",
+   "title": "20kg Bag of Potatoes",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "4.34",
+   "title": "Sebago - 7kg",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "4.35",
+   "title": "Sequoia - 7kg",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "4.36",
+   "title": "Any Other Variety - 7kg",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "4.37",
+   "title": "Chaff - 1 bag, oaten",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "4.38",
+   "title": "Chaff - 1 bag, lucerne green",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "4.39",
+   "title": "Chaff - 1 bag, lucerne shredded",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "4.40",
+   "title": "Hay - 1 bale, oaten",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "4.41",
+   "title": "Hay - 1 bale, lucerne green",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "4.42",
+   "title": "Hay - 1 bale, lucerne shredded",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "4.43",
+   "title": "Hay - 1 bale, jumbo",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "4.44",
+   "title": "Clover - 2 sheaves",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "4.45",
+   "title": "Oats - 2 sheaves",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "4.46",
+   "title": "Wheat - 2 sheaves",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "4.47",
+   "title": "Barley - 2 sheaves",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "4.48",
+   "title": "Rhodes Grass - 2 sheaves",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "4.49",
+   "title": "Rhodes Grass Hay - 2 sheaves",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "4.50",
+   "title": "Sudan Grass - 2 sheaves",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "4.51",
+   "title": "Forage Sorghum - 2 sheaves",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "4.52",
+   "title": "Green Panic - 2 sheaves",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "4.53",
+   "title": "Panicum (white) - 2 sheaves",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "4.54",
+   "title": "Millet (Japanese) - 2 sheaves",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "4.55",
+   "title": "Millet (any other) - 2 sheaves",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "4.56",
+   "title": "Any Other Improved Pasture Grass - 2 sheaves",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "4.57",
+   "title": "Collection of one small bundle of each variety cultivated fodder crop and improved pasture grass - dry, not less than 6 varieties to be named",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "4.58",
+   "title": "Lucerne - bundle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "4.59",
+   "title": "Lucerne - dry",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "4.60",
+   "title": "Clover - bundle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "4.61",
+   "title": "Oats - bundle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "4.62",
+   "title": "Wheat - bundle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "4.63",
+   "title": "Barley - bundle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "4.64",
+   "title": "Rhodes Grass - bundle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "4.65",
+   "title": "Rhodes Grass Collide - bundle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "4.66",
+   "title": "Sudan Grass - bundle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "4.67",
+   "title": "Forage Sorghum - bundle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "4.68",
+   "title": "Green Panic - bundle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "4.69",
+   "title": "Gatton Panic - bundle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "4.70",
+   "title": "Suatra - bundle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "4.71",
+   "title": "White Panicum - bundle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "4.72",
+   "title": "Millet (Japanese) - bundle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "4.73",
+   "title": "Millet (non-Japanese) - bundle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "4.74",
+   "title": "Any Other Improved Pasture Grass Not Mentioned - bundle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "4.75",
+   "title": "Cow Cane -bundle of 6 sticks",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "4.76",
+   "title": "Sugar Cane - bundle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "4.77",
+   "title": "Collection of one small bundle of each variety cultivated fodder crop and improved grass - not less than 6 varieties to be named",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "4.78",
+   "title": "Pumpkin - table, 1, heaviest",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "4.79",
+   "title": "Pumpkin - gramma, 1, heaviest",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "4.80",
+   "title": "PUMPKIN - CATTLE, 1 HEAVIEST",
+   "sec": "s2d",
+   "money": [
+    10000,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "4.81",
+   "title": "Crown Pumpkin - 2",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "4.82",
+   "title": "Beaudesert Type Pumpkin - 2",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "4.83",
+   "title": "Queensland Blue - 2",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "4.84",
+   "title": "Pumpkin For Table Use - 1 (to be cut)",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "4.85",
+   "title": "Pumpkin For Table Use - 2",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "4.86",
+   "title": "Pumpkin For Table Use - 1, nominated by school child",
+   "sec": "s2d",
+   "money": [
+    2000,
+    1500,
+    1000,
+    500
+   ],
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c2n",
+   "code": "4.87",
+   "title": "Triamble Pumpkin - 2",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "4.88",
+   "title": "Jap Pumpkin - 2",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "4.89",
+   "title": "Kent Special Pumpkin - 2",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "4.90",
+   "title": "Pawpaw Pumpkin - 2",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "4.91",
+   "title": "Butternut Pumpkin - 2",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "4.92",
+   "title": "Pumpkin - 1 bag, suitable for market",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "4.93",
+   "title": "Pumpkin - any other variety for table use, 2",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "4.94",
+   "title": "Bugle Pumpkin",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "4.95",
+   "title": "Gramma (round) - 2",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "4.96",
+   "title": "Gramma (pear shaped) - 2",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "4.97",
+   "title": "Gramma - 1, long",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "4.98",
+   "title": "Pie Melon - 1, heaviest",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "4.99",
+   "title": "Pie Melons (for jam) – 2",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "4.100",
+   "title": "Collection of Pie Melons - lot less than four varieties one of each",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "4.101",
+   "title": "Jarrahdale Pumpkin – 2",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "4.102",
+   "title": "Jarrahdale Pumpkin - 1 bag suitable for market",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "4.103",
+   "title": "Watermelon – 3",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "4.104",
+   "title": "Collection of Pumpkins - not less than 3 varieties, one of each",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "4.105",
+   "title": "Collection of Sweet Potatoes - not less than 3 varieties, 1kg of each",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "4.106",
+   "title": "Red Skin - for table use",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "4.107",
+   "title": "White - for table use",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c39",
+   "code": "4.108",
+   "title": "Yellow - for table use",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "4.109",
+   "title": "Centennial Gold",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "4.110",
+   "title": "Cream",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "4.111",
+   "title": "Any Other Variety",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "4.112",
+   "title": "Three Heaviest",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "4.113",
+   "title": "Peanuts - 1kg",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "4.114",
+   "title": "Onions - white pickling 2kg",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "4.115",
+   "title": "Onions - brown pickling 2kg",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "4.116",
+   "title": "Onions - white seed grown 2kg",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "4.117",
+   "title": "Onions - brown seed grown 2kg",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "4.118",
+   "title": "Onions - white bulb grown 2kg",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "4.119",
+   "title": "Onions - brown bulb grown 2kg",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "4.120",
+   "title": "Hen Eggs - 6 white",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "4.121",
+   "title": "Hen Eggs - 6 brown",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "4.122",
+   "title": "Duck Eggs - 6",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "4.123",
+   "title": "Most Varied Assortment of Farm Eggs - 1 of each kind, at least 4 varieties",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "4.124",
+   "title": "Honey - 2 jars, light plain",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "4.125",
+   "title": "Honey - 2 jars, dark plain",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "4.126",
+   "title": "Honey - 2 jars, granulated",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "4.127",
+   "title": "Bees Wax - 1kg",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "4.128",
+   "title": "Frame of Honey - one",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3v",
+   "code": "4.129",
+   "title": "Products of Hive Display",
+   "sec": "s3e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3x",
+   "code": "5.1",
+   "title": "Button Squash – green or gold, 2",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "5.2",
+   "title": "Squash – any other variety, 1",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3z",
+   "code": "5.3",
+   "title": "Marrow - any variety, 1",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c40",
+   "code": "5.4",
+   "title": "Cabbage - drumhead, 1",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c41",
+   "code": "5.5",
+   "title": "Cabbage - sugarloaf, 1",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c42",
+   "code": "5.6",
+   "title": "Cauliflower, 1",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c43",
+   "code": "5.7",
+   "title": "Head of Broccoli, 1",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c44",
+   "code": "5.8",
+   "title": "Zucchini - green, 2",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c45",
+   "code": "5.9",
+   "title": "Zucchini - gold, 2",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c46",
+   "code": "5.10",
+   "title": "Apple Cucumber – white or green, 1",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c47",
+   "code": "5.11",
+   "title": "Cucumber – long green, 1",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c48",
+   "code": "5.12",
+   "title": "Cucumber - long white, 1",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c49",
+   "code": "5.13",
+   "title": "Cucumber - horned, 1",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4a",
+   "code": "5.14",
+   "title": "Choko - smooth green, 1",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4b",
+   "code": "5.15",
+   "title": "Choko - rough green, 1",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4c",
+   "code": "5.16",
+   "title": "Choko - smooth white, 1",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4d",
+   "code": "5.17",
+   "title": "Butter Beans, 10",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4e",
+   "code": "5.18",
+   "title": "Green Beans, 10",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4f",
+   "code": "5.19",
+   "title": "Beans- any other variety, 10",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4g",
+   "code": "5.20",
+   "title": "Kohl - rabi, 1",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4h",
+   "code": "5.21",
+   "title": "Rhubarb, 3 sticks",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4i",
+   "code": "5.22",
+   "title": "Peas in Pod, 25",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4j",
+   "code": "5.23",
+   "title": "Silverbeet, 3 stems",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4k",
+   "code": "5.24",
+   "title": "Sweet Corn - cob, 1",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4l",
+   "code": "5.25",
+   "title": "Lettuce - any variety, 1 head",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4m",
+   "code": "5.26",
+   "title": "Celery, 3 stems",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4n",
+   "code": "5.27",
+   "title": "Carrot, 3",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4o",
+   "code": "5.28",
+   "title": "Turnip - any variety, 2",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4p",
+   "code": "5.29",
+   "title": "Beetroot, 2",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4q",
+   "code": "5.30",
+   "title": "Radish - long, 2",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4r",
+   "code": "5.31",
+   "title": "Radish - round, 2",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4s",
+   "code": "5.32",
+   "title": "Tomato - red, 2",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4t",
+   "code": "5.33",
+   "title": "Tomato - green, 2",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4u",
+   "code": "5.34",
+   "title": "Tomato - egg, 2",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4v",
+   "code": "5.35",
+   "title": "Tomato - cherry, 6",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4w",
+   "code": "5.36",
+   "title": "Tomato - heaviest, 1",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4x",
+   "code": "5.37",
+   "title": "Eshallot, 3 stems",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4y",
+   "code": "5.38",
+   "title": "Onion -white, 2",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4z",
+   "code": "5.39",
+   "title": "Onion - brown, 2",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c50",
+   "code": "5.40",
+   "title": "Capsicum - red, 1",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c51",
+   "code": "5.41",
+   "title": "Capsicum - green, 1",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c52",
+   "code": "5.42",
+   "title": "Chilli, 10",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c53",
+   "code": "5.43",
+   "title": "Collection of Herbs - minimum of 2 varieties",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c54",
+   "code": "5.44",
+   "title": "Any Other Vegetable - not previously mentioned, 2",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c56",
+   "code": "5.45",
+   "title": "Navel, 2",
+   "sec": "s55",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c57",
+   "code": "5.46",
+   "title": "Valencia, 2",
+   "sec": "s55",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c58",
+   "code": "5.47",
+   "title": "Any Other Variety, 2",
+   "sec": "s55",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5a",
+   "code": "5.48",
+   "title": "Emperor, 2",
+   "sec": "s59",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5b",
+   "code": "5.49",
+   "title": "Ellendale, 2",
+   "sec": "s59",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5c",
+   "code": "5.50",
+   "title": "Imperial, 2",
+   "sec": "s59",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5d",
+   "code": "5.51",
+   "title": "Any Other Variety, 2",
+   "sec": "s59",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5f",
+   "code": "5.52",
+   "title": "Bush - rough, 2",
+   "sec": "s5e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5g",
+   "code": "5.53",
+   "title": "Lisbon, 2",
+   "sec": "s5e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5h",
+   "code": "5.54",
+   "title": "Myer, 2",
+   "sec": "s5e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5i",
+   "code": "5.55",
+   "title": "Any Other Variety, 2",
+   "sec": "s5e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5k",
+   "code": "5.56",
+   "title": "Cumquats, 10",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5l",
+   "code": "5.57",
+   "title": "Grapefruits, 2",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5m",
+   "code": "5.58",
+   "title": "Limes, 3",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5n",
+   "code": "5.59",
+   "title": "Spray of Limes – any variety",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5o",
+   "code": "5.60",
+   "title": "Lemonades, 2",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5q",
+   "code": "5.61",
+   "title": "Avocado - Hass, 2",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5r",
+   "code": "5.62",
+   "title": "Avocado – Reed, 2",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5s",
+   "code": "5.63",
+   "title": "Avocado – Other Variety, 2",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5t",
+   "code": "5.64",
+   "title": "Avocado - heaviest, 1",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5u",
+   "code": "5.65",
+   "title": "Passionfruit – any variety, 2",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5v",
+   "code": "5.66",
+   "title": "Strawberries, 4",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5w",
+   "code": "5.67",
+   "title": "Pineapple - rough, 1",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5x",
+   "code": "5.68",
+   "title": "Pineapple - smooth, 1",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5y",
+   "code": "5.69",
+   "title": "Banana - 3",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5z",
+   "code": "5.70",
+   "title": "Rockmelon, 1",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c60",
+   "code": "5.71",
+   "title": "Pawpaw, 1",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c61",
+   "code": "5.72",
+   "title": "Custard Apple, 2",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c62",
+   "code": "5.73",
+   "title": "Rosella, 10",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c63",
+   "code": "5.74",
+   "title": "Persimmons - 1",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c64",
+   "code": "5.75",
+   "title": "Queensland Nuts, 10",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c65",
+   "code": "5.76",
+   "title": "Nuts - any other variety, 10",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c66",
+   "code": "5.77",
+   "title": "Olives - any variety, 10",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c67",
+   "code": "5.78",
+   "title": "Any Other Fruit - not mentioned",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c69",
+   "code": "5.79",
+   "title": "Exhibit of 1 Fruit by kindy and primary school children",
+   "sec": "s68",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "c6a",
+   "code": "5.80",
+   "title": "Exhibit of 1 Vegetable by kindy and primary school children",
+   "sec": "s68",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "c6b",
+   "code": "5.81",
+   "title": "Any Creation Using Fruits and/or Vegetables exhibited by primary school student (Fruit and Vegetables may be grown or purchased by Exhibitor)",
+   "sec": "s68",
+   "money": [
+    2500,
+    2000,
+    1500,
+    1000
+   ],
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "c6d",
+   "code": "7.1",
+   "title": "In 3 Stages – 1",
+   "sec": "s6c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6e",
+   "code": "7.2",
+   "title": "In Full Bloom – 1",
+   "sec": "s6c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6f",
+   "code": "7.3",
+   "title": "White or Cream – 1",
+   "sec": "s6c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6g",
+   "code": "7.4",
+   "title": "Red – 1",
+   "sec": "s6c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6h",
+   "code": "7.5",
+   "title": "Pink – 1",
+   "sec": "s6c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6i",
+   "code": "7.6",
+   "title": "Yellow – 1",
+   "sec": "s6c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6j",
+   "code": "7.7",
+   "title": "Bi-Colour-1",
+   "sec": "s6c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6k",
+   "code": "7.8",
+   "title": "Miniature -1",
+   "sec": "s6c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6l",
+   "code": "7.9",
+   "title": "Any Colour - not mentioned – 1",
+   "sec": "s6c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6m",
+   "code": "7.10",
+   "title": "Hybrid Tea Any Colour – 1",
+   "sec": "s6c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6n",
+   "code": "7.11",
+   "title": "Bud Any Colour – 1",
+   "sec": "s6c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6p",
+   "code": "7.12",
+   "title": "Camellia - 1 stem",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6q",
+   "code": "7.13",
+   "title": "Flowering Shrub - 1 stem",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6r",
+   "code": "7.14",
+   "title": "Native Shrub",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6s",
+   "code": "7.15",
+   "title": "Hibiscus - single, 1 stem",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6t",
+   "code": "7.16",
+   "title": "Hibiscus - double, 1 stem",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6u",
+   "code": "7.17",
+   "title": "Geranium/Pelargonium - 1 stem",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6v",
+   "code": "7.18",
+   "title": "Geranium/Pelargonium - 3 stems",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6w",
+   "code": "7.19",
+   "title": "Chrysanthemums - single, 3 stems",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6x",
+   "code": "7.20",
+   "title": "Chrysanthemums - double, 3 stems",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6y",
+   "code": "7.21",
+   "title": "Chrysanthemums - button, 3 stems",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6z",
+   "code": "7.22",
+   "title": "Carnation - garden, 1 stem",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c70",
+   "code": "7.23",
+   "title": "Carnations - distinct colours, 3 stems",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c71",
+   "code": "7.24",
+   "title": "Carnations - 1 colour, 3 stems",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c72",
+   "code": "7.25",
+   "title": "Carnations - 1 spray",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c73",
+   "code": "7.26",
+   "title": "Carnation - bi-colour, 1 stem",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c74",
+   "code": "7.27",
+   "title": "Carnation - red, 1 stem",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c75",
+   "code": "7.28",
+   "title": "Carnation - pink, 1 stem",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c76",
+   "code": "7.29",
+   "title": "Carnation - colour not mentioned, 1 stem",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c77",
+   "code": "7.30",
+   "title": "Orchid - any variety",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c78",
+   "code": "7.31",
+   "title": "Crusifix - 1 stem",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c79",
+   "code": "7.32",
+   "title": "Crusifix - 3 stem",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7a",
+   "code": "7.33",
+   "title": "Gerbera - hybrid, single, 1",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7b",
+   "code": "7.34",
+   "title": "Gerbera - hybrid, single, 3 colours",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7c",
+   "code": "7.35",
+   "title": "Gerbera - any colour, double, 1",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7d",
+   "code": "7.36",
+   "title": "Gerbera - white double, 1 stem",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7e",
+   "code": "7.37",
+   "title": "Gerbera - orange double, 1 stem",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7f",
+   "code": "7.38",
+   "title": "Gerberas - double, 3 colours",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7g",
+   "code": "7.39",
+   "title": "Gerbera - variegated double, 1 stem",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7h",
+   "code": "7.40",
+   "title": "Gerbera - any other variety, 1 stem",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7i",
+   "code": "7.41",
+   "title": "Gerbera - largest in show",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7j",
+   "code": "7.42",
+   "title": "Bougainvillea - 1 stem",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7k",
+   "code": "7.43",
+   "title": "Poinsettia - 1 stem",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7l",
+   "code": "7.44",
+   "title": "Cut Flowers - 3 distinct",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7m",
+   "code": "7.45",
+   "title": "Cut Flowers - 6 distinct",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7n",
+   "code": "7.46",
+   "title": "Any Flower - not mentioned - 1",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7p",
+   "code": "7.47",
+   "title": "Bowl of Mixed Flowers for Dining Table - bowl and flowers n/e 25cm in height",
+   "sec": "s7o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7q",
+   "code": "7.48",
+   "title": "'That’s Hats' - fresh, dried or artificial flowers arranged in an old hat",
+   "sec": "s7o",
+   "money": [
+    1000,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7r",
+   "code": "7.49",
+   "title": "Miniature Arrangement - n/e 15cm in height",
+   "sec": "s7o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7s",
+   "code": "7.50",
+   "title": "Basket of Berries or Chillies and Foliage",
+   "sec": "s7o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7t",
+   "code": "7.51",
+   "title": "Log or Trough of Flowers - front view",
+   "sec": "s7o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7u",
+   "code": "7.52",
+   "title": "Focusing on Fruit - fruit/flower/foliage, accessories own choice.",
+   "sec": "s7o",
+   "money": [
+    1500,
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7v",
+   "code": "7.53",
+   "title": "Arrangement of Flowers Suitable for Lounge",
+   "sec": "s7o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7w",
+   "code": "7.54",
+   "title": "Arrangement of Flowers in a Novel Container",
+   "sec": "s7o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7x",
+   "code": "7.55",
+   "title": "Arrangement of Weeds, Flowers, Sticks and Stones",
+   "sec": "s7o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7y",
+   "code": "7.56",
+   "title": "Arrangement of Australian Natives",
+   "sec": "s7o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7z",
+   "code": "7.57",
+   "title": "Ladies Wristband",
+   "sec": "s7o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c81",
+   "code": "7.58",
+   "title": "Flowering Pot Plant - container n/e 25cm",
+   "sec": "s80",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c82",
+   "code": "7.59",
+   "title": "Fern - any variety, potted container n/e 30cm",
+   "sec": "s80",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c83",
+   "code": "7.60",
+   "title": "Cacti or Succulent - 1 container n/e 30cm",
+   "sec": "s80",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c84",
+   "code": "7.61",
+   "title": "Indoor Plant - container n/e 25cm",
+   "sec": "s80",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c85",
+   "code": "7.62",
+   "title": "Plant Suitable for Patio - container n/e 30cm",
+   "sec": "s80",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c86",
+   "code": "7.63",
+   "title": "Orchid - any variety in container",
+   "sec": "s80",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c87",
+   "code": "7.64",
+   "title": "Hanging Basket - container n/e 30cm",
+   "sec": "s80",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c88",
+   "code": "7.65",
+   "title": "Hanging Basket - flowering up to 3 plants, container n/e 30cm",
+   "sec": "s80",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c89",
+   "code": "7.66",
+   "title": "Begonia - hanging basket, any variety, n/e 30cm",
+   "sec": "s80",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8a",
+   "code": "7.67",
+   "title": "Begonia - in a pot, any variety, n/e 30cm",
+   "sec": "s80",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8b",
+   "code": "7.68",
+   "title": "Bromeliad - container n/e 30cm",
+   "sec": "s80",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8c",
+   "code": "7.69",
+   "title": "African Violet - container n/e 20cm",
+   "sec": "s80",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8d",
+   "code": "7.70",
+   "title": "Bonsai - container n/e 30cm",
+   "sec": "s80",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8e",
+   "code": "7.71",
+   "title": "Mini Garden of Mixed Plants - in a cake tin, any size",
+   "sec": "s80",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8f",
+   "code": "7.72",
+   "title": "Sunflower Pot Plant – container n/e 30cm",
+   "sec": "s80",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8h",
+   "code": "7.73",
+   "title": "Arrangement Using One Flower - accessories allowed",
+   "sec": "s8g",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c8i",
+   "code": "7.74",
+   "title": "Arrangement Using a Cup and Saucer - cup must be upside down",
+   "sec": "s8g",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c8j",
+   "code": "7.75",
+   "title": "Arrangement Using a Saucer - must be embedded in sand",
+   "sec": "s8g",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c8k",
+   "code": "7.76",
+   "title": "Arrangement using Foliage and Flowers for Dressing Table",
+   "sec": "s8g",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c8m",
+   "code": "7.S1",
+   "title": "Arrangement - front facing",
+   "sec": "s8l",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c8n",
+   "code": "7.S2",
+   "title": "Arrangement - foliage only",
+   "sec": "s8l",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c8o",
+   "code": "7.S3",
+   "title": "Arrangement Using Saucer - must be embedded in sand",
+   "sec": "s8l",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "c8q",
+   "code": "8.1",
+   "title": "Anzac Biscuits - 6",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c8r",
+   "code": "8.2",
+   "title": "Coconut Biscuits - 6",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c8s",
+   "code": "8.3",
+   "title": "Date Loaf",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c8t",
+   "code": "8.4",
+   "title": "Plain Scones - 6",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c8u",
+   "code": "8.5",
+   "title": "Ginger Nuts - 6",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c8v",
+   "code": "8.6",
+   "title": "Pumpkin Scones - 6",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c8w",
+   "code": "8.7",
+   "title": "Pikelets - 6",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c8x",
+   "code": "8.8",
+   "title": "Muffins - any variety - 6",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c8y",
+   "code": "8.9",
+   "title": "Small Cakes - iced plainly, 6",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c8z",
+   "code": "8.10",
+   "title": "Banana Cake - 8' round tin, lemon icing on top only",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c90",
+   "code": "8.11",
+   "title": "Cornflour Sponge - jam filling not iced on top",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c91",
+   "code": "8.12",
+   "title": "Butter Sponge - with butter icing filling, not iced on top",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c92",
+   "code": "8.13",
+   "title": "Plain Sponge - jam filling, not iced on top",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c93",
+   "code": "8.14",
+   "title": "Orange Bar Cake - iced on top",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c94",
+   "code": "8.15",
+   "title": "Carrot Cake - round tin 8\"",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c95",
+   "code": "8.16",
+   "title": "Chocolate Cake - 8' round tin, iced on top",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c96",
+   "code": "8.17",
+   "title": "Slice - any variety – 6 pieces",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c97",
+   "code": "8.18",
+   "title": "Boiled Fruit Cake - 375g fruit only",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c98",
+   "code": "8.19",
+   "title": "Pumpkin Fruit Cake",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c99",
+   "code": "8.20",
+   "title": "Sultana Cake",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c9a",
+   "code": "8.21",
+   "title": "Plum Pudding",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c9b",
+   "code": "8.22",
+   "title": "Dark Rich Fruit Cake",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c9c",
+   "code": "8.23",
+   "title": "Light Fruit Cake",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c9d",
+   "code": "8.24",
+   "title": "Iced Fruit Cake",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c9e",
+   "code": "8.25",
+   "title": "Special Class - Marble Cake 8' round, iced pink on top",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c9f",
+   "code": "8.26",
+   "title": "Special Class – Cranberry Orange Muffin made to recipe, 4",
+   "sec": "s8p",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c9h",
+   "code": "8.27",
+   "title": "Russian Caramel – 6 pieces",
+   "sec": "s9g",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c9i",
+   "code": "8.28",
+   "title": "Chocolate Fudge - 6 pieces",
+   "sec": "s9g",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c9j",
+   "code": "8.29",
+   "title": "Peanut Toffee - 6 pieces",
+   "sec": "s9g",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c9k",
+   "code": "8.30",
+   "title": "Coconut Ice - 6 pieces",
+   "sec": "s9g",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c9l",
+   "code": "8.31",
+   "title": "Marshmallows - in toasted coconut, 6 pieces",
+   "sec": "s9g",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "c9n",
+   "code": "8.32",
+   "title": "Plain Scones – 6",
+   "sec": "s9m",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c9o",
+   "code": "8.33",
+   "title": "Pikelets - 6",
+   "sec": "s9m",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c9p",
+   "code": "8.34",
+   "title": "Anzac Biscuits - 6",
+   "sec": "s9m",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c9q",
+   "code": "8.35",
+   "title": "Chocolate Slice – 6 pieces",
+   "sec": "s9m",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c9r",
+   "code": "8.36",
+   "title": "Small cakes with Papers - plainly iced, 6",
+   "sec": "s9m",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c9s",
+   "code": "8.37",
+   "title": "Orange Bar - iced",
+   "sec": "s9m",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c9t",
+   "code": "8.38",
+   "title": "Party Cake - butter icing and decorated",
+   "sec": "s9m",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c9u",
+   "code": "8.39",
+   "title": "Jam Drops - 6",
+   "sec": "s9m",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c9v",
+   "code": "8.40",
+   "title": "Chocolate Cake Packet Mix",
+   "sec": "s9m",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c9w",
+   "code": "8.41",
+   "title": "Special Class - Yoghurt Fruit Slice, made as per below recipe - 6 pieces",
+   "sec": "s9m",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c9x",
+   "code": "8.42",
+   "title": "Decorated Biscuit - plate of two Arrowroot Biscuits, prep - grade 3",
+   "sec": "s9m",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c9y",
+   "code": "8.43",
+   "title": "Decorated Cupcake - one cupcake iced and decorated, primary school years 4-6",
+   "sec": "s9m",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "c9z",
+   "code": "8.44",
+   "title": "Party Cake - butter icing and decorated, high school years 7-12",
+   "sec": "s9m",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "ca1",
+   "code": "8.45",
+   "title": "Marshmallows - rolled in toasted coconut, 6 pieces",
+   "sec": "sa0",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "ca2",
+   "code": "8.46",
+   "title": "Coconut Ice - 6 pieces",
+   "sec": "sa0",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "ca3",
+   "code": "8.47",
+   "title": "Russian Caramel - 6 pieces",
+   "sec": "sa0",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "ca4",
+   "code": "8.48",
+   "title": "Chocolate Fudge - 6 pieces",
+   "sec": "sa0",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "ca6",
+   "code": "8A.1",
+   "title": "Chutney - any variety",
+   "sec": "sa5",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "ca7",
+   "code": "8A.2",
+   "title": "Mustard Pickles",
+   "sec": "sa5",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "ca8",
+   "code": "8A.3",
+   "title": "Tomato Relish",
+   "sec": "sa5",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "ca9",
+   "code": "8A.4",
+   "title": "Relish - any variety",
+   "sec": "sa5",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "caa",
+   "code": "8A.5",
+   "title": "Gooseberry Jam",
+   "sec": "sa5",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cab",
+   "code": "8A.6",
+   "title": "Rosella Jam",
+   "sec": "sa5",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cac",
+   "code": "8A.7",
+   "title": "Strawberry Jam",
+   "sec": "sa5",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cad",
+   "code": "8A.8",
+   "title": "Jam - any variety",
+   "sec": "sa5",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cae",
+   "code": "8A.9",
+   "title": "Jelly - any variety",
+   "sec": "sa5",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "caf",
+   "code": "8A.10",
+   "title": "Orange Marmalade",
+   "sec": "sa5",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cag",
+   "code": "8A.11",
+   "title": "Marmalade - any variety",
+   "sec": "sa5",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cah",
+   "code": "8A.12",
+   "title": "Lemon Butter",
+   "sec": "sa5",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cai",
+   "code": "8A.13",
+   "title": "Sauce - own choice",
+   "sec": "sa5",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cak",
+   "code": "9.1",
+   "title": "Adult or Child Garment",
+   "sec": "saj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cal",
+   "code": "9.2",
+   "title": "Child’s Soft Toy – machine sewn",
+   "sec": "saj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cam",
+   "code": "9.3",
+   "title": "Machine Embroidery – any article",
+   "sec": "saj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "can",
+   "code": "9.4",
+   "title": "Machine Applique – any article",
+   "sec": "saj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cao",
+   "code": "9.5",
+   "title": "Bags or Backpacks – must have a pocket",
+   "sec": "saj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cap",
+   "code": "9.6",
+   "title": "Cushion Cover – (must be filled)",
+   "sec": "saj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "caq",
+   "code": "9.7",
+   "title": "Stretch Sewing Adult/Child",
+   "sec": "saj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "car",
+   "code": "9.8",
+   "title": "Any Useful Household Item",
+   "sec": "saj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cas",
+   "code": "9.9",
+   "title": "Christmas article – Machine made",
+   "sec": "saj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cat",
+   "code": "9.10",
+   "title": "Any Other Machine Work – not mentioned",
+   "sec": "saj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cav",
+   "code": "9.11",
+   "title": "Centre Piece or Runner",
+   "sec": "sau",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "caw",
+   "code": "9.12",
+   "title": "Sashiko/Boro",
+   "sec": "sau",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cax",
+   "code": "9.13",
+   "title": "Stitchery in one colour – eg. red, blue etc",
+   "sec": "sau",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cay",
+   "code": "9.14",
+   "title": "Article Cross Stitched – not framed",
+   "sec": "sau",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "caz",
+   "code": "9.15",
+   "title": "Creative embroidery – any medium",
+   "sec": "sau",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb0",
+   "code": "9.16",
+   "title": "Bead Work as used in Embroidery or Cross Stitch",
+   "sec": "sau",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb1",
+   "code": "9.17",
+   "title": "Item of Embroidery in Gingham",
+   "sec": "sau",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb2",
+   "code": "9.18",
+   "title": "Any Other Hand Embroidery – not mentioned",
+   "sec": "sau",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb4",
+   "code": "9.19",
+   "title": "Large Cross Stitch Picture – mounted and framed (46cm and over)",
+   "sec": "sb3",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb5",
+   "code": "9.20",
+   "title": "Small Cross Stitch Picture – mounted and framed (45cm and under)",
+   "sec": "sb3",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb6",
+   "code": "9.21",
+   "title": "Large Tapestry – mounted and framed (46cm and over)",
+   "sec": "sb3",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb7",
+   "code": "9.22",
+   "title": "Small Tapestry – mounted and framed (45cm and under)",
+   "sec": "sb3",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb8",
+   "code": "9.23",
+   "title": "Large Long Stitch Tapestry – mounted and framed (46cm and over)",
+   "sec": "sb3",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb9",
+   "code": "9.24",
+   "title": "Small Long Stitch Tapestry – mounted and framed (45cm and under)",
+   "sec": "sb3",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbb",
+   "code": "9.25",
+   "title": "Wall Hanging",
+   "sec": "sba",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbc",
+   "code": "9.26",
+   "title": "Bed Quilt – hand appliqued",
+   "sec": "sba",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbd",
+   "code": "9.27",
+   "title": "Bed Quilt – machine pieced and quilted",
+   "sec": "sba",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbe",
+   "code": "9.28",
+   "title": "Bed Quilt – commercially quilted",
+   "sec": "sba",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbf",
+   "code": "9.29",
+   "title": "Table Runner",
+   "sec": "sba",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbg",
+   "code": "9.30",
+   "title": "Hand Applique – any item",
+   "sec": "sba",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbh",
+   "code": "9.31",
+   "title": "Patchwork Bag",
+   "sec": "sba",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbi",
+   "code": "9.32",
+   "title": "Patchwork Cushion – must have an insert",
+   "sec": "sba",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbj",
+   "code": "9.33",
+   "title": "Any Other Article of Patchwork or Quilting – not mentioned",
+   "sec": "sba",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbk",
+   "code": "9.34",
+   "title": "Esk Show Challenge",
+   "sec": "sba",
+   "money": [
+    0,
+    0,
+    0
+   ],
+   "fee": 700,
+   "junior": false
+  },
+  {
+   "id": "cbl",
+   "code": "9.35",
+   "title": "QCWA Section - Any Item of Crafting – any medium",
+   "sec": "sba",
+   "money": [
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbn",
+   "code": "9.36",
+   "title": "Adult/Child Garment",
+   "sec": "sbm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbo",
+   "code": "9.37",
+   "title": "Baby Set",
+   "sec": "sbm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbp",
+   "code": "9.38",
+   "title": "Lace Knitting",
+   "sec": "sbm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbq",
+   "code": "9.39",
+   "title": "Bed Socks or Slippers",
+   "sec": "sbm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbr",
+   "code": "9.40",
+   "title": "Knee Rug – lap size",
+   "sec": "sbm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbs",
+   "code": "9.41",
+   "title": "Knitted Toy",
+   "sec": "sbm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbt",
+   "code": "9.42",
+   "title": "Knitted Cap or Beanie",
+   "sec": "sbm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbu",
+   "code": "9.43",
+   "title": "Knitted Scarf/Shawl",
+   "sec": "sbm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbv",
+   "code": "9.44",
+   "title": "Any Other Article of Hand Knitting – not mentioned",
+   "sec": "sbm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbx",
+   "code": "9.45",
+   "title": "Adult/Child Garment",
+   "sec": "sbw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cby",
+   "code": "9.46",
+   "title": "Crochet ladies handkerchief, crochet edge",
+   "sec": "sbw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbz",
+   "code": "9.47",
+   "title": "Bed Socks or Slippers",
+   "sec": "sbw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc0",
+   "code": "9.48",
+   "title": "Knee Rug – lap size",
+   "sec": "sbw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc1",
+   "code": "9.49",
+   "title": "Crochet Toy",
+   "sec": "sbw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc2",
+   "code": "9.50",
+   "title": "Table Centre/Runner or Tray Cloth",
+   "sec": "sbw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc3",
+   "code": "9.51",
+   "title": "Two Dollies- different designs measuring 20-25cm (8-10 inches)",
+   "sec": "sbw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc4",
+   "code": "9.52",
+   "title": "Crochet Scarf/Shawl",
+   "sec": "sbw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc5",
+   "code": "9.53",
+   "title": "Any Other Article of Crochet – not mentioned",
+   "sec": "sbw",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc7",
+   "code": "9.54",
+   "title": "Clothes Hanger – adult or child, any medium",
+   "sec": "sc6",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc8",
+   "code": "9.55",
+   "title": "Kitchen Item",
+   "sec": "sc6",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc9",
+   "code": "9.56",
+   "title": "Wall Hanging",
+   "sec": "sc6",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cca",
+   "code": "9.57",
+   "title": "Something New from Something Old",
+   "sec": "sc6",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ccb",
+   "code": "9.58",
+   "title": "Christmas Decoration",
+   "sec": "sc6",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ccc",
+   "code": "9.59",
+   "title": "Decorative Pin Cushion",
+   "sec": "sc6",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ccd",
+   "code": "9.60",
+   "title": "Diamond Dotz – full picture - framed",
+   "sec": "sc6",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cce",
+   "code": "9.61",
+   "title": "Diamond Dotz – printed background - framed",
+   "sec": "sc6",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ccf",
+   "code": "9.62",
+   "title": "Any Other Article of Craft Work – not mentioned",
+   "sec": "sc6",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cch",
+   "code": "9.63",
+   "title": "Any Item of Crafting – any medium",
+   "sec": "scg",
+   "money": null,
+   "fee": 0,
+   "junior": false
+  },
+  {
+   "id": "ccj",
+   "code": "9.64",
+   "title": "Article of Hand Embroidery",
+   "sec": "sci",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cck",
+   "code": "9.65",
+   "title": "Article of Knitting",
+   "sec": "sci",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ccl",
+   "code": "9.66",
+   "title": "Article of Crochet",
+   "sec": "sci",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ccm",
+   "code": "9.67",
+   "title": "Article of Machine Sewing",
+   "sec": "sci",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ccn",
+   "code": "9.68",
+   "title": "Article of Patchwork/Quilting",
+   "sec": "sci",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ccp",
+   "code": "9.69",
+   "title": "Article with Embroidery/Cross Stich",
+   "sec": "sco",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "ccq",
+   "code": "9.70",
+   "title": "Toy – any medium",
+   "sec": "sco",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "ccr",
+   "code": "9.71",
+   "title": "Article of Crochet",
+   "sec": "sco",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "ccs",
+   "code": "9.72",
+   "title": "Article of Knitting",
+   "sec": "sco",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cct",
+   "code": "9.73",
+   "title": "Machine Sewn Item",
+   "sec": "sco",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "ccu",
+   "code": "9.74",
+   "title": "Christmas Decoration – any medium",
+   "sec": "sco",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "ccv",
+   "code": "9.75",
+   "title": "Wall Hanging – any medium",
+   "sec": "sco",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "ccw",
+   "code": "9.76",
+   "title": "Diamond Dotz",
+   "sec": "sco",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "ccx",
+   "code": "9.77",
+   "title": "Recycled Item",
+   "sec": "sco",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "ccy",
+   "code": "9.78",
+   "title": "Any Other Article – not mentioned",
+   "sec": "sco",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cd0",
+   "code": "9.79",
+   "title": "Article of Embroidery/Cross Stich",
+   "sec": "scz",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cd1",
+   "code": "9.80",
+   "title": "Toy – any medium",
+   "sec": "scz",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cd2",
+   "code": "9.81",
+   "title": "Wall Hanging",
+   "sec": "scz",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cd3",
+   "code": "9.82",
+   "title": "Recycled Item",
+   "sec": "scz",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cd4",
+   "code": "9.83",
+   "title": "Christmas Decoration",
+   "sec": "scz",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cd5",
+   "code": "9.84",
+   "title": "Diamond Dotz",
+   "sec": "scz",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cd6",
+   "code": "9.85",
+   "title": "Any Other Article – not mentioned",
+   "sec": "scz",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cd8",
+   "code": "9.86",
+   "title": "Article of Thread Work",
+   "sec": "sd7",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cd9",
+   "code": "9.87",
+   "title": "Decorated Greeting Card – any medium",
+   "sec": "sd7",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cda",
+   "code": "9.88",
+   "title": "Christmas Decoration",
+   "sec": "sd7",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cdb",
+   "code": "9.89",
+   "title": "Wall Hanging – any medium",
+   "sec": "sd7",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cdc",
+   "code": "9.90",
+   "title": "Recycled Item",
+   "sec": "sd7",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cdd",
+   "code": "9.91",
+   "title": "Diamond Dotz",
+   "sec": "sd7",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cde",
+   "code": "9.92",
+   "title": "Any Other Article – not mentioned",
+   "sec": "sd7",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cdg",
+   "code": "9.93",
+   "title": "Best Decorated Hat",
+   "sec": "sdf",
+   "money": [
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cdh",
+   "code": "9.94",
+   "title": "Best Decorated Bra",
+   "sec": "sdf",
+   "money": [
+    5000,
+    2000,
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cdj",
+   "code": "10.1",
+   "title": "Painting – oil, acrylic",
+   "sec": "sdi",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cdk",
+   "code": "10.2",
+   "title": "Water Colour/Drawing including pastels, pencil",
+   "sec": "sdi",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cdl",
+   "code": "10.3",
+   "title": "Sculpture, Decorative Arts – jewellery, pottery, woodwork, any other",
+   "sec": "sdi",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cdn",
+   "code": "10.4",
+   "title": "Painting – oil, acrylic",
+   "sec": "sdm",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cdo",
+   "code": "10.5",
+   "title": "Water Colour/Drawing including pastels, pencil",
+   "sec": "sdm",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cdp",
+   "code": "10.6",
+   "title": "Sculpture, Decorative Arts - jewellery, pottery, woodwork, any other",
+   "sec": "sdm",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cdq",
+   "code": "10.7",
+   "title": "Paint By Numbers – Must include flowers or fruit",
+   "sec": "sdm",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cds",
+   "code": "10.8",
+   "title": "Open. Subject: EXERCISE IN ESK - any medium, 2D or 3D featuring the exercise in Esk",
+   "sec": "sdr",
+   "money": null,
+   "fee": 300,
+   "junior": false
+  },
+  {
+   "id": "cdu",
+   "code": "10.9",
+   "title": "Colouring In (Supplied Image) – Farm Animal Theme by Little Country Lane Coloured Pencil, Coloured Pens, Crayon, pastels, paint.",
+   "sec": "sdt",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "cdw",
+   "code": "10.10",
+   "title": "Painting/Drawing - any medium",
+   "sec": "sdv",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cdx",
+   "code": "10.11",
+   "title": "Collage",
+   "sec": "sdv",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cdy",
+   "code": "10.12",
+   "title": "Object (3D) - any medium",
+   "sec": "sdv",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cdz",
+   "code": "10.13",
+   "title": "Colouring In (Supplied Image) - Queensland Police supplied artwork. Coloured Pencil, Coloured Pens, Crayon, pastels, paint.",
+   "sec": "sdv",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "ce1",
+   "code": "10.14",
+   "title": "Painting/Drawing - any medium",
+   "sec": "se0",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "ce2",
+   "code": "10.15",
+   "title": "Collage",
+   "sec": "se0",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "ce3",
+   "code": "10.16",
+   "title": "Object (3D) - any medium",
+   "sec": "se0",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "ce4",
+   "code": "10.17",
+   "title": "Colouring In (Supplied Image) - Rual Fire Service supplied artwork. Coloured Pencil, Coloured Pens, Crayon, pastels, paint.",
+   "sec": "se0",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "ce6",
+   "code": "10.18",
+   "title": "Painting - any medium",
+   "sec": "se5",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "ce7",
+   "code": "10.19",
+   "title": "Drawing- any medium",
+   "sec": "se5",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "ce8",
+   "code": "10.20",
+   "title": "Object/Sculpture - any medium",
+   "sec": "se5",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cea",
+   "code": "10.21",
+   "title": "Painting - any medium",
+   "sec": "se9",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "ceb",
+   "code": "10.22",
+   "title": "Drawing- any medium",
+   "sec": "se9",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cec",
+   "code": "10.23",
+   "title": "Object/Sculpture - any medium",
+   "sec": "se9",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cee",
+   "code": "10.24",
+   "title": "Junior 12years and under – Lego creation of any kind",
+   "sec": "sed",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "cef",
+   "code": "10.25",
+   "title": "Senior 13years to 17years – Lego creation of any kind.",
+   "sec": "sed",
+   "money": null,
+   "fee": 100,
+   "junior": true
+  },
+  {
+   "id": "ceg",
+   "code": "10.26",
+   "title": "OPEN AGE – Lego creation that MUST include a BIKE (this could be a scenery that includes a bike/s or objects/sculptures that includes bike/s as build piece with an approximate brick count of 250-300)",
+   "sec": "sed",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cei",
+   "code": "11.1",
+   "title": "Photo - Landscape",
+   "sec": "seh",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "cej",
+   "code": "11.2",
+   "title": "Photo – My Favourite Pet",
+   "sec": "seh",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "cek",
+   "code": "11.3",
+   "title": "Photo - Any Other Subject",
+   "sec": "seh",
+   "money": null,
+   "fee": 0,
+   "junior": true
+  },
+  {
+   "id": "cem",
+   "code": "11.4",
+   "title": "Pictorial Scene",
+   "sec": "sel",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "cen",
+   "code": "11.5",
+   "title": "My Favourite Pet",
+   "sec": "sel",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "ceo",
+   "code": "11.6",
+   "title": "Grandparents",
+   "sec": "sel",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "cep",
+   "code": "11.7",
+   "title": "Domestic Farm Animal(s)",
+   "sec": "sel",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "ceq",
+   "code": "11.8",
+   "title": "Any Other Subject",
+   "sec": "sel",
+   "money": null,
+   "fee": 50,
+   "junior": true
+  },
+  {
+   "id": "ces",
+   "code": "11.9",
+   "title": "Pictorial Scene",
+   "sec": "ser",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cet",
+   "code": "11.10",
+   "title": "People",
+   "sec": "ser",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ceu",
+   "code": "11.11",
+   "title": "Children with Pets",
+   "sec": "ser",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cev",
+   "code": "11.12",
+   "title": "Animals/Birds/Insects",
+   "sec": "ser",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cew",
+   "code": "11.13",
+   "title": "Any Other Subject",
+   "sec": "ser",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cey",
+   "code": "11.14",
+   "title": "Scene Featuring Water",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cez",
+   "code": "11.15",
+   "title": "Scene Featuring Seascape",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf0",
+   "code": "11.16",
+   "title": "Scene (open)",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf1",
+   "code": "11.17",
+   "title": "People",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf2",
+   "code": "11.18",
+   "title": "Person (close up)",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf3",
+   "code": "11.19",
+   "title": "Family Fun",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf4",
+   "code": "11.20",
+   "title": "Special Occasion",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf5",
+   "code": "11.21",
+   "title": "Baby (up to 18 months)",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf6",
+   "code": "11.22",
+   "title": "Child Portrait",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf7",
+   "code": "11.23",
+   "title": "Children",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf8",
+   "code": "11.24",
+   "title": "Garden",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf9",
+   "code": "11.25",
+   "title": "Flower - single bloom (close up)",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfa",
+   "code": "11.26",
+   "title": "Bird(s)",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfb",
+   "code": "11.27",
+   "title": "Insect(s)",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfc",
+   "code": "11.28",
+   "title": "Domestic/Farm Animals",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfd",
+   "code": "11.29",
+   "title": "Wild Animals/Amphibians",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfe",
+   "code": "11.30",
+   "title": "Sunrise/Sunset",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cff",
+   "code": "11.31",
+   "title": "Weather (storm/rain/fog/rainbow)",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfg",
+   "code": "11.32",
+   "title": "Action (sport)",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfh",
+   "code": "11.33",
+   "title": "Reflections",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfi",
+   "code": "11.34",
+   "title": "Typically, Australiana",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfj",
+   "code": "11.35",
+   "title": "Photo with The Best Caption",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfk",
+   "code": "11.36",
+   "title": "Building(s) (main subject)",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfl",
+   "code": "11.37",
+   "title": "Nature Study (nothing manmade)",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfm",
+   "code": "11.38",
+   "title": "Any Other Subject",
+   "sec": "sex",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfo",
+   "code": "11.39",
+   "title": "Scene Open",
+   "sec": "sfn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfp",
+   "code": "11.40",
+   "title": "Waterscape/Landscape",
+   "sec": "sfn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfq",
+   "code": "11.41",
+   "title": "People/Person",
+   "sec": "sfn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfr",
+   "code": "11.42",
+   "title": "Buildings",
+   "sec": "sfn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfs",
+   "code": "11.43",
+   "title": "Any Other Subject",
+   "sec": "sfn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfu",
+   "code": "11.44",
+   "title": "Monochrome – Any subject",
+   "sec": "sft",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfv",
+   "code": "11.45",
+   "title": "Colour - Waterscape",
+   "sec": "sft",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfw",
+   "code": "11.46",
+   "title": "Colour - Landscape",
+   "sec": "sft",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfx",
+   "code": "11.47",
+   "title": "Colour - Portrait",
+   "sec": "sft",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cfy",
+   "code": "11.48",
+   "title": "Colour - Any Other Subject",
+   "sec": "sft",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg0",
+   "code": "11.49",
+   "title": "Any Subject - theme ‘Gum Trees’ - 2 prints mounted as a pair (must be titled on the front of the exhibit) (Theme for 2027 is ‘Animals/Birds’)",
+   "sec": "sfz",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cg1",
+   "code": "11.50",
+   "title": "Any Subject - one theme, 3 prints mounted as a group (must be titled on the front of the exhibit)",
+   "sec": "sfz",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cg2",
+   "code": "11.51",
+   "title": "Before and After - any subject, two prints mounted as a pair (must be titled on the front of the exhibit)",
+   "sec": "sfz",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cg4",
+   "code": "11.52",
+   "title": "Scene - featuring water in the Somerset Region",
+   "sec": "sg3",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cg5",
+   "code": "11.53",
+   "title": "Landscape in the Somerset Region",
+   "sec": "sg3",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cg6",
+   "code": "11.54",
+   "title": "Heritage Buildings in the Somerset Region (2027 Towns)",
+   "sec": "sg3",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  },
+  {
+   "id": "cg7",
+   "code": "11.55",
+   "title": "Promoting Tourism in the Somerset Region",
+   "sec": "sg3",
+   "money": null,
+   "fee": 200,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 583,
+ "preset": {
+  "id": "esk-2026",
+  "year": 2026,
+  "scope": "All 2026 pavilion section schedules: Section 4 Farm Produce (1-129), 5 Vegetables and Fruit (1-81), 7 Horticulture (1-76 + secondary school 1-3), 8 Cookery (1-48), 8A Jams & Preserves (1-13), 9 Needlework (1-94), 10 Visual Arts incl. Lego (1-26), 11 Photography (1-55). Left out: horses, cattle, goats & sheep, poultry, chainsaw, ute competition, unnumbered trophies and the cookery Sub Chamber items.",
+  "src": [
+   "https://www.eskshow.com.au/wp-content/uploads/2026/03/2026-Farm-Produce-Schedule.pdf",
+   "https://www.eskshow.com.au/wp-content/uploads/2026/03/2026-Fruit-and-Vegetables-Schedule.pdf",
+   "https://www.eskshow.com.au/wp-content/uploads/2026/03/2026-Horticulture-Schedule.pdf",
+   "https://www.eskshow.com.au/wp-content/uploads/2026/03/2026-Cookery-Schedule.pdf",
+   "https://www.eskshow.com.au/wp-content/uploads/2026/03/2026-Jams-Preserves-Schedule.pdf",
+   "https://www.eskshow.com.au/wp-content/uploads/2026/03/2026-Needlework-Schedule.pdf",
+   "https://www.eskshow.com.au/wp-content/uploads/2026/03/Section-10-Visual-Arts-including-Lego.pdf",
+   "https://www.eskshow.com.au/wp-content/uploads/2026/03/2026-Photography-Schedule.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss309",
+  "utc": "2026-12-24T13:16Z"
+ }
+}

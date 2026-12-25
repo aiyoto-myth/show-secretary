@@ -1,0 +1,373 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Benhill Summer Show",
+  "date": "2026-07-12",
+  "cur": "GBP",
+  "fee": 20,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 6,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-07-10"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Summer Show",
+   "money": null
+  },
+  {
+   "id": "sv",
+   "code": "",
+   "name": "Junior Section - Up to 12 Years of Age on 1st Jan 2026",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "a vase of flowers",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "9 stems of sweet peas",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "6 beans (French), with stalks",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "6 beans (runner), with stalks",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "5",
+   "title": "3 beetroots, one variety, with at least 7.5cm tops",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "6",
+   "title": "1 cabbage, with at least 7.5cm stalk",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "7",
+   "title": "3 carrots, with at least 7.5cm tops",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "8",
+   "title": "3 courgettes, between 13cm – 20cm long (length requirement excluding round varieties)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "9",
+   "title": "1 cucumber",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "10",
+   "title": "3 garlic bulbs",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "11",
+   "title": "2 lettuces, with roots",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "12",
+   "title": "6 mangetout or sugar snap peas, with stalks",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "13",
+   "title": "6 pods of peas, with stalks",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "14",
+   "title": "1 marrow, not to exceed 45cm in length",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "15",
+   "title": "4 onions (autumn sown), as grown (not tied or trimmed)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "16",
+   "title": "10 onions (salad)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "17",
+   "title": "4 potatoes, any variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "18",
+   "title": "10 radishes",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "19",
+   "title": "10 spinach / beet / chard leaves",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "20",
+   "title": "3 sticks of rhubarb, no leaves, with 7.5cm tops",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "21",
+   "title": "any other vegetable not mentioned above",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "22",
+   "title": "10 strawberries with stalks (one dish)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "23",
+   "title": "10 raspberries with stalks (one dish)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "24",
+   "title": "10 blackberries with stalks (one dish)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "25",
+   "title": "10 gooseberries with stalks (one dish)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "26",
+   "title": "any other soft fruit",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "27",
+   "title": "“Beet It” competition (Beetroot seed supplied for small fee – see over for rules)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "28",
+   "title": "A selection of 4 kinds of vegetables, one of each variety, 30cm x 30cm, board provided",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "29",
+   "title": "a grown vegetable",
+   "sec": "sv",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cx",
+   "code": "30",
+   "title": "a miniature garden made from grown material",
+   "sec": "sv",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cy",
+   "code": "31",
+   "title": "an arrangement of wild flowers or leaves",
+   "sec": "sv",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 34,
+ "preset": {
+  "id": "benhill-summer-2026",
+  "year": 2026,
+  "scope": "Whole Summer Show from the 2026 Show Schedule (12 July 2026): classes 1-31 incl. the Junior Section 29-31. Spud-in-a-Tub (weigh-in, no class number) and the Best Allotment awards left out.",
+  "src": [
+   "https://www.benhillcrescent.co.uk/_files/ugd/4a2012_6dcc1833b00d480db8bfe96114d4e09d.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss206",
+  "utc": "2026-12-24T13:11Z"
+ }
+}

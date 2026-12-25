@@ -1,0 +1,830 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Cheltenham Horticultural Society Summer Show",
+  "date": "2026-08-23",
+  "cur": "GBP",
+  "fee": 20,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 100,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 70,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 50,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-08-21"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Section A Cut Flowers (Open)",
+   "money": null
+  },
+  {
+   "id": "sk",
+   "code": "",
+   "name": "Section A Cut Flowers: Novice Section",
+   "money": null
+  },
+  {
+   "id": "sn",
+   "code": "",
+   "name": "Section B Pot Plants (Open)",
+   "money": null
+  },
+  {
+   "id": "s10",
+   "code": "",
+   "name": "Section C Floral Art (Open)",
+   "money": [
+    500,
+    300,
+    100
+   ]
+  },
+  {
+   "id": "s15",
+   "code": "",
+   "name": "Section D Vegetables & Fruit (Open)",
+   "money": null
+  },
+  {
+   "id": "s1u",
+   "code": "",
+   "name": "Section E Cookery (CHS Members Only)",
+   "money": null
+  },
+  {
+   "id": "s21",
+   "code": "",
+   "name": "Section F Junior Exhibits (Open, ages 4 - 12 years)",
+   "money": null
+  },
+  {
+   "id": "s27",
+   "code": "",
+   "name": "Section G Photography (Open)",
+   "money": null
+  },
+  {
+   "id": "s2c",
+   "code": "",
+   "name": "Section J Seasonal Fun (Open, ages 4 - 100 years)",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "ROSES Three stems - One or more varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "ROSES One Specimen Hybrid Tea or 1 spray of a floribunda",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "ROSES A large single bloom floating in a bowl supplied by CHS",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "GLADIOLUS One Specimen Spike",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "5",
+   "title": "DAHLIAS Five stems. One or more varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "6",
+   "title": "DAHLIAS Three stems. One variety only",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "7",
+   "title": "FUCHSIA Three stems of one or more varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "8",
+   "title": "HOSTAS Five of one or more varieties of Hosta leaves",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "9",
+   "title": "PERENNIALS Five stems, one or more varieties.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "10",
+   "title": "ANNUALS Five Stems. Any one variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "11",
+   "title": "MIXED FLOWERS Five Stems. All different varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "12",
+   "title": "AUTUMN COLOURS Five to nine stems of mixed species/ cultivars in autumnal shades.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "13",
+   "title": "FLOWERING SHRUB/TREE Three stems in flower, fruit or seed. One or more varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "14",
+   "title": "FOLIAGE SHRUB/TREE Three stems. All different varieties.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "15",
+   "title": "CLEMATIS Three Blooms. One or more varieties displayed on a cloth or in your own vase.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "16",
+   "title": "A SINGLE FLOWERING STEM To be judged for its perfume",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "17",
+   "title": "HYDRANGEAS One flowering head.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "18",
+   "title": "MIXED VASE Three stems of one or more varieties of cut flowers from your garden.",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "19",
+   "title": "DAHLIAS One stem, any variety.",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "31",
+   "title": "PELARGONIUM Zonal",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "32",
+   "title": "PELARGONIUM Any other Pelargonium",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "33",
+   "title": "FUCHSIA Any type",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "34",
+   "title": "ANY ORCHID",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "35",
+   "title": "CACTUS",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "36",
+   "title": "SUCCULENT",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "37",
+   "title": "PLANT IN FLOWER In a pot NOT exceeding 15cm diameter Inside the rim. Excluding scheduled classes",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "38",
+   "title": "PLANT OR PLANTS. IN FLOWER In a pot measuring between 15 - 30cm diameter inside the rim Excluding scheduled classes",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "39",
+   "title": "PLANT GROWN FOR FOLIAGE. Excluding scheduled classes. Including Grasses.",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "40",
+   "title": "MIXED POT. Two or more plant varieties judged for overall effect.",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "41",
+   "title": "A MARGUERITE PLANT GROWN ON Provided by the Society (Members only).",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "42",
+   "title": "A CHILLI PLANT Must have fruit and /or flowers",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "50",
+   "title": "‘A SUMMER BALL’ An arrangement viewed and judged from the front. Space allowed 50 cm x 50 cm. Height unrestricted.",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "51",
+   "title": "‘AN ARRANGEMENT INSPIRED BY JUNGLE BOOK’ An arrangement viewed and judged from the front. Space allowed 30cm x 30cm. Height unrestricted.",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "52",
+   "title": "‘A FLOWER ARRANGEMENT IN A CAN ARRANGEMENT TO COMPLEMENT THE CAN USED’ Space Allowed 25 x 25cm. Height unrestricted.",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "53",
+   "title": "‘AN ARRANGEMENT IN A BOWL’ (Novice) To be judged and viewed from the front. Space allowed 25cm x 25cm. Height unrestricted.",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "60",
+   "title": "THREE POTATOES any one variety",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "61",
+   "title": "FIVE CHERRY TOMATOES any one variety include calyx",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "62",
+   "title": "FIVE TOMATOES any other one variety to include calyx",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "63",
+   "title": "THREE CARROTS Any one variety tops trimmed to 75mm",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "64",
+   "title": "THREE ONIONS Any one variety",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "65",
+   "title": "SIX RUNNER BEANS With some stalk",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "66",
+   "title": "ONE MARROW",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "67",
+   "title": "PAIR OF LETTUCES Both lettuces with their roots",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "68",
+   "title": "TWO CUCUMBERS",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "69",
+   "title": "TWO COURGETTES Both with a flower",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "70",
+   "title": "TWO SQUASH Both same variety",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "71",
+   "title": "THREE BEETROOT With some stalk neatly trimmed",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "72",
+   "title": "FIVE SHALLOTS",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "73",
+   "title": "TWO PEPPERS With stalks",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "74",
+   "title": "FIVE FRENCH BEANS With stalks",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "75",
+   "title": "SIX PEA PODS 6 Full Pods with stalks",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "76",
+   "title": "ONE CABBAGE With roots",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "77",
+   "title": "THREE SPRING ONIONS With roots",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "78",
+   "title": "TRAY OF VEGETABLES A selection of vegetables to be displayed within a standard seed tray measuring no more than 37cm x 24cm",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "79",
+   "title": "THE LONGEST RUNNER BEAN With stalk",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "80",
+   "title": "THE HEAVIEST POTATO",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "81",
+   "title": "1 DISH OF 10 RASPBERRIES With calyx",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "82",
+   "title": "ONE DISH OF OTHER SOFT OR STONED FRUIT No more than 10 fruits. With calyx",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "83",
+   "title": "COLLECTION OF CULINARY HERBS 5 different varieties in your own vase",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "90",
+   "title": "A JAR OF RED CURRENT JELLY one jar to be dated",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "91",
+   "title": "A JAR OF RASPBERRY JAM one jar to be dated",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "92",
+   "title": "FOCACCIA BREAD Any variety of flour and ingredients. to own recipe no bread maker to be used",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "93",
+   "title": "THREE GLUTEN FREE BISCUITS",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "94",
+   "title": "COFEE AND WALNUT CAKE (Recipe provided)",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "95",
+   "title": "BOTTLE OF HOME MADE FLAVOURED WINE/SPIRIT",
+   "sec": "s1u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "100",
+   "title": "COLOURING THE PICTURE ON PAGE 16 Ages 4-7 Years only",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c23",
+   "code": "101",
+   "title": "A DRAWING OF A WELL KNOWN CARTOON CHARACTER",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c24",
+   "code": "102",
+   "title": "DISPLAY SOMETHING YOU HAVE GROWN YOURSELF",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c25",
+   "code": "103",
+   "title": "A PHOTOGRAPH OF A FLOWER",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c26",
+   "code": "104",
+   "title": "3 CHOCOLATE CRISPIES To own recipe and displayed on a plate covered in clingfilm",
+   "sec": "s21",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c28",
+   "code": "110",
+   "title": "A LADYBIRD",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "111",
+   "title": "A PATCH OF SUNLIGHT",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "112",
+   "title": "A SECRET PATHWAY",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "113",
+   "title": "DIAGONALS",
+   "sec": "s27",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "120",
+   "title": "A VEHICLE MADE FROM VEGETABLES AND/OR FRUIT",
+   "sec": "s2c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "121",
+   "title": "MAKE A MINIATURE VERSION OF A HEDGEHOG HOME",
+   "sec": "s2c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "122",
+   "title": "THE UGLIEST VEGETABLE",
+   "sec": "s2c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 87,
+ "preset": {
+  "id": "cheltenham-summer-2026",
+  "year": 2026,
+  "scope": "Whole 2026 Summer Show schedule: Sections A Cut Flowers (1-19), B Pot Plants (31-42), C Floral Art (50-53), D Vegetables & Fruit (60-83), E Cookery (90-95, members only), F Junior Exhibits (100-104), G Photography (110-113), J Seasonal Fun (120-122). Front Garden Competition (separate form) and the cups/trophies not entered.",
+  "src": [
+   "http://www.cheltenhamhorticultural.co.uk/files/downloads//2026_Summer_Show_Schedule.pdf",
+   "http://www.cheltenhamhorticultural.co.uk/files/downloads//2026_Summer_Show_Entry_Form_.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss236",
+  "utc": "2026-12-24T13:14Z"
+ }
+}

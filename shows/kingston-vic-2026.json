@@ -1,0 +1,494 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Kingston Agricultural Show",
+  "date": "2026-12-05",
+  "cur": "AUD",
+  "fee": 200,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Best Weeds Competition",
+   "money": null
+  },
+  {
+   "id": "s4",
+   "code": "",
+   "name": "Home Gardener's Produce Basket Competition",
+   "money": null
+  },
+  {
+   "id": "s7",
+   "code": "",
+   "name": "Cookery Competitions - Open Cooking Classes",
+   "money": null
+  },
+  {
+   "id": "se",
+   "code": "",
+   "name": "Cookery Competitions - Children's Cooking Classes",
+   "money": null
+  },
+  {
+   "id": "sk",
+   "code": "",
+   "name": "Crafts Competition",
+   "money": null
+  },
+  {
+   "id": "sz",
+   "code": "",
+   "name": "Children's Competitions – Arts & Crafts",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "W1",
+   "title": "Open Competition",
+   "sec": "s2",
+   "money": null,
+   "fee": 0,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "B1",
+   "title": "Open Competition",
+   "sec": "s4",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "B2",
+   "title": "Children aged 12 years and under",
+   "sec": "s4",
+   "money": null,
+   "fee": 200,
+   "junior": true
+  },
+  {
+   "id": "c8",
+   "code": "C1",
+   "title": "VAS RICH FRUIT CAKE COMPETITION",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "C2",
+   "title": "VAS CARROT CAKE COMPETITION",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "C3",
+   "title": "MIDLANDS* GROUP 5 PLAIN SCONES",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "C4",
+   "title": "NEW CLASS - MIDLANDS* GROUP PLAIN SPONGE SANDWICH CAKE",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "C5",
+   "title": "MIDLANDS* GROUP BLOKES’ CHOCOLATE CAKE",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "C6",
+   "title": "NEW CLASS – BEST JAM OR MARMALADE OR PICKLE OR CHUTNEY",
+   "sec": "s7",
+   "money": [
+    5000,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "C7",
+   "title": "MIDLANDS* GROUP - 4 DECORATED CUP CAKES (CHILDREN UNDER 10 YEARS)",
+   "sec": "se",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cg",
+   "code": "C8",
+   "title": "MIDLANDS* GROUP - 4 DECORATED CUP CAKES (CHILDREN 10 TO 16 YEARS)",
+   "sec": "se",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ch",
+   "code": "C9",
+   "title": "VAS GROUP - JUNIOR CARROT AND SULTANA MUFFINS (UNDER 18 YEARS)",
+   "sec": "se",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ci",
+   "code": "C10",
+   "title": "THREE (3) DECORATED TEDDY BEAR BISCUITS (PRESCHOOL, FOUNDATION AND GRADES 1/2)",
+   "sec": "se",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cj",
+   "code": "C11",
+   "title": "TWO (2) GINGERBREAD PEOPLE MADE AND DECORATED (GRADES 3/4 AND 5/6)",
+   "sec": "se",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cl",
+   "code": "CR1",
+   "title": "Piece of mosaic work - 2D",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "CR2",
+   "title": "Piece of mosaic work - 3D",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "CR3",
+   "title": "Article of tapestry",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "CR4",
+   "title": "Cushion",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "CR5",
+   "title": "Apron",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "CR6",
+   "title": "Hand knitted article",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "CR7",
+   "title": "Hand embroidered article",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "CR8",
+   "title": "Article of patchwork",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "CR9",
+   "title": "Article of cross stitch",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "CR10",
+   "title": "Scarf and cap to match",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "CR11",
+   "title": "Stuffed toy",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "CR12",
+   "title": "Hat",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "CR13",
+   "title": "Article made from hand spun fibre",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "CR14",
+   "title": "3D article using craft materials.",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "K1",
+   "title": "3D article of mixed materials",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c11",
+   "code": "K2",
+   "title": "A posy of flowers and leaves standing in a jar. Can be held with a rubber band",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c12",
+   "code": "K3",
+   "title": "Christmas card",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c13",
+   "code": "K4",
+   "title": "*Decorated rock",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c14",
+   "code": "K5",
+   "title": "*Photography - theme ‘My Happy Place’",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c15",
+   "code": "K6",
+   "title": "Painting any subject",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c16",
+   "code": "K7",
+   "title": "Drawing any subject",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c17",
+   "code": "K8",
+   "title": "Pastel any subject",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c18",
+   "code": "K9",
+   "title": "Mixed media",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c19",
+   "code": "K10",
+   "title": "LegoTM. Article of Lego, made from kit displayed on a solid base no bigger than 30 x 30 cm",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1a",
+   "code": "K11",
+   "title": "LegoTM. Article of Lego, own design displayed on a solid base no bigger than 30 x 30 cm.",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1b",
+   "code": "K12",
+   "title": "DuploTM. Article made from Duplo (classes for preschool and foundation, grades one and two only)",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1c",
+   "code": "K13",
+   "title": "Midlands* Decorated Boot – Under 10 Years",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1d",
+   "code": "K14",
+   "title": "Midlands* Decorated Boot – 10 To 16 Years",
+   "sec": "sz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 49,
+ "preset": {
+  "id": "kingston-vic-2026",
+  "year": 2026,
+  "scope": "Pavilion competitions of the 157th Show program (5-6 December 2026, Issue V4): Best Weeds, Home Gardener's Produce Basket, Open and Children's Cooking (1-11), Crafts (1-14), Children's Arts & Crafts (1-14). Left out: the Midlands Group posy (no class number), cardboard box tractor, colouring-in, rural schools challenge, gumboot throw, ute, dogs, goats, pets, sheep and horses.",
+  "src": [
+   "https://www.kingstonagsociety.org.au/s/V4-KAS-157th-Agricultural-Show-2026.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ssb-0031",
+  "utc": "2026-12-24T13:06Z"
+ }
+}

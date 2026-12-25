@@ -1,0 +1,2228 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Tunbridge World’s Fair",
+  "date": "",
+  "cur": "USD",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "Letter",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-09-01"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "100 Forages and Grains: Section 1 Forages",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s7",
+   "code": "",
+   "name": "100 Forages and Grains: Section 2 Dried Grains (one quart glass jars)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "sd",
+   "code": "",
+   "name": "100 Forages and Grains: Section 3 Dried Corn",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "sh",
+   "code": "",
+   "name": "100 Forages and Grains: Section 4 Field Corn",
+   "money": [
+    1500,
+    1000,
+    0
+   ]
+  },
+  {
+   "id": "sk",
+   "code": "",
+   "name": "110 Fruits and Nuts: Section 1 Apples (5 each)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "sx",
+   "code": "",
+   "name": "110 Fruits and Nuts: Section 2 Nuts (5 each, home-grown)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s13",
+   "code": "",
+   "name": "110 Fruits and Nuts: Section 3 Miscellaneous Fruit",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s1a",
+   "code": "",
+   "name": "120 Garden Vegetables: Section 1 Vegetables",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s4k",
+   "code": "",
+   "name": "120 Garden Vegetables: Section 2 Potatoes (plate of 5)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s53",
+   "code": "",
+   "name": "120 Garden Vegetables: Section 3 Herbs",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s5j",
+   "code": "",
+   "name": "120 Garden Vegetables: Section 4 Fun Harvest",
+   "money": [
+    1500,
+    1000,
+    500
+   ]
+  },
+  {
+   "id": "s6h",
+   "code": "",
+   "name": "120 Garden Vegetables: Section 5 Honey",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "100.1",
+   "title": "Hay-Legumes 80% or More",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "100.2",
+   "title": "Hay-Grass 20% or Less Legumes",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "100.3",
+   "title": "Hay-Mixed (In between)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "100.4",
+   "title": "Haylage Exhibit in quart jar",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "100.5",
+   "title": "Barley",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "100.6",
+   "title": "Buckwheat",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "100.7",
+   "title": "Oats",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "100.8",
+   "title": "Wheat, Spring",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "100.9",
+   "title": "Wheat, Winter",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "100.10",
+   "title": "Dent-6 ears",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "100.11",
+   "title": "Flint-6 ears",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "100.12",
+   "title": "Largest Ear Dent Field Corn",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "100.13",
+   "title": "Tallest stalk of field corn",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "100.14",
+   "title": "Longest ear of field corn",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "110.1",
+   "title": "Delicious",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "110.2",
+   "title": "Dutchess",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "110.3",
+   "title": "Sweet Apples (any)",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "110.4",
+   "title": "Macintosh",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "110.5",
+   "title": "Northern Spy",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "110.6",
+   "title": "Rhode Island Greening",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "110.7",
+   "title": "Macoun",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "110.8",
+   "title": "Wealthy",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "110.9",
+   "title": "Cortland",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "110.10",
+   "title": "Yellow Transparent",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "110.11",
+   "title": "Baldwin",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "110.12",
+   "title": "Any other variety- not more than 5 additional",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "110.13",
+   "title": "Butternuts",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "110.14",
+   "title": "Filberts",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "110.15",
+   "title": "Walnuts",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "110.16",
+   "title": "Peanuts",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "110.17",
+   "title": "Any other edible nuts. Must name Other.",
+   "sec": "sx",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "110.18",
+   "title": "Crab Apples-Plate of 5",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "110.19",
+   "title": "Grapes-3 Bunches",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "110.20",
+   "title": "Pears-Plate of 3",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "110.21",
+   "title": "Plums-Plate of 3",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "110.25",
+   "title": "Any Other Fruit",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "110.26",
+   "title": "Best & Greatest Variety of Fruit correctly labeled and grown by one exhibitor, with a minimum of 6 varieties entered in the above classes.",
+   "sec": "s13",
+   "money": [
+    1000,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "120.1",
+   "title": "Globe Artichoke (2)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "120.2",
+   "title": "Shell Beans Dried in Pod (6 Pods)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "120.3",
+   "title": "Dry Beans: Black-eye Peas (1 Pint)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "120.4",
+   "title": "Dry Beans: Chick Peas (1 Pint)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "120.5",
+   "title": "Dry Beans: Cranberry Beans (1 Pint)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "120.6",
+   "title": "Dry Beans: Mung Beans (1 Pint)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "120.7",
+   "title": "Dry Beans: Pinto Beans (1 Pint)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "120.8",
+   "title": "Dry Beans: Red Kidney Beans (1 Pint)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "120.9",
+   "title": "Dry Beans: Soldier Beans (1 Pint)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "120.10",
+   "title": "Dry Beans: Soy Beans (1 Pint)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "120.11",
+   "title": "Dry Beans: Yellow Eye Beans (1 Pint)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "120.12",
+   "title": "Dry Beans: Trout Beans (1 Pint)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "120.13",
+   "title": "Dry Beans: Other Variety, not more than 3 (1 Pint) Must name Other",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "120.14",
+   "title": "Beans, Fresh: Green Snap (6)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "120.15",
+   "title": "Beans, Fresh: Purple Snap (6)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "120.16",
+   "title": "Beans, Fresh: Yellow Snap (6)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "120.17",
+   "title": "Beans, Fresh: Lima (6)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "120.18",
+   "title": "Beans, Fresh: Fava (6)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "120.19",
+   "title": "Beans, Fresh: Soybeans (6)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "120.20",
+   "title": "Beets: Large (1-1/2” - 2-1/2” diameter) (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "120.21",
+   "title": "Beets: Small (less than 1-1/2” diameter) (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "120.22",
+   "title": "Beets: Cylindrical (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "120.23",
+   "title": "Broccoli (1 head)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "120.24",
+   "title": "Brussel Sprouts (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "120.25",
+   "title": "Round Cabbage (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "120.26",
+   "title": "Flat Dutch Cabbage (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "120.27",
+   "title": "Savoy Cabbage (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "120.28",
+   "title": "Red Cabbage (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "120.29",
+   "title": "Chinese Cabbage (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "120.30",
+   "title": "Other Cabbage, must name (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "120.31",
+   "title": "Carrot: Short Root, Under 7” (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "120.32",
+   "title": "Carrot: Long Root, Over 7” (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "120.33",
+   "title": "Carrot: Scarlet Nantes Yellow (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "120.34",
+   "title": "Cauliflower (1 Head)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "120.35",
+   "title": "Celery (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "120.36",
+   "title": "Celeriac (2)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "120.37",
+   "title": "Corn: Sweet Yellow (5 ears)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "120.38",
+   "title": "Corn: Sweet Bicolor (5 ears)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "120.39",
+   "title": "Corn: Sweet White (5 ears)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "120.40",
+   "title": "Corn: Ornamental (12 ears)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "120.41",
+   "title": "Corn: Popcorn (12 ears)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "120.42",
+   "title": "Broom corn, 10 tied to a bunch",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "120.43",
+   "title": "Cucumbers: Under 3” (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "120.44",
+   "title": "Cucumbers: 3”-6” (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "120.45",
+   "title": "Cucumbers: Over 6”, not over 2” diameter (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "120.46",
+   "title": "Cucumbers: Ripe, pickling (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "120.47",
+   "title": "Cucumbers: Chinese (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "120.48",
+   "title": "Cucumbers: Lemon Apple (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "120.49",
+   "title": "Cucumbers: Burpless (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "120.50",
+   "title": "Eggplant (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "120.51",
+   "title": "Endive (2)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "120.52",
+   "title": "Garlic (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "120.53",
+   "title": "Garlic, braid (one variety to be hung. Braid not to exceed 18” long.) (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "120.55",
+   "title": "Kohlrabi (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "120.56",
+   "title": "Leeks (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "120.57",
+   "title": "Lettuce: Leaf (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "120.58",
+   "title": "Lettuce: Loose Head (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "120.59",
+   "title": "Lettuce: Romaine (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "120.60",
+   "title": "Melons: Cantaloupe and Muskmelon (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "120.61",
+   "title": "Melons: Crenshaw (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "120.62",
+   "title": "Melons: Honeydew (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "120.63",
+   "title": "Okra (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "120.64",
+   "title": "Onion, Dried for Storage: Red (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "120.65",
+   "title": "Onion, Dried for Storage: White (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "120.66",
+   "title": "Onion, Dried for Storage: Yellow (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "120.67",
+   "title": "Onion Braid (One variety. To be hung. Braid not to exceed 18” long.) (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "120.68",
+   "title": "Onion, Green, for Fresh Table Use: Red (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "120.69",
+   "title": "Onion, Green, for Fresh Table Use: White (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "120.70",
+   "title": "Onion, Green, for Fresh Table Use: Yellow (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "120.71",
+   "title": "Onion, Green, for Fresh Table Use: Scallion or bunching types (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c39",
+   "code": "120.72",
+   "title": "Parsnip (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "120.73",
+   "title": "Peas: Snap (4)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "120.74",
+   "title": "Peas: Snow (4)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "120.75",
+   "title": "Peppers: Hot: Jalapeno, Cayenne, Portugal, Hungarian and Habanero (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "120.76",
+   "title": "Peppers: Hot mini: Cajun Bell, Thai Hot and Habanero (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "120.77",
+   "title": "Peppers: Sweet non-bell: red, yellow, green& orange (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "120.78",
+   "title": "Peppers: Sweet Bell: red/yellow/green/ orange & purple (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "120.79",
+   "title": "Pumpkins: Sugar-type, under 8” (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "120.80",
+   "title": "Pumpkins: Field Type, over 8” (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "120.81",
+   "title": "Pumpkins: Jack-Be-Little (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "120.82",
+   "title": "Pumpkins: Cinderella (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "120.83",
+   "title": "Radish: Round (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "120.84",
+   "title": "Radish: Long Rooted (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "120.85",
+   "title": "Rhubarb (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "120.86",
+   "title": "Horseradish (roots not over 8 inches long, clean, dirt free) (2)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "120.87",
+   "title": "Shallots (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "120.88",
+   "title": "Spinach (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "120.89",
+   "title": "Squash, Summer: Yellow, Straight (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "120.90",
+   "title": "Squash, Summer: Yellow, Crookneck (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "120.91",
+   "title": "Squash, Summer: Zucchini, green, yellow marrow or eight ball (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "120.92",
+   "title": "Squash, Summer: Scalloped, Patty-pan Types (3)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "120.93",
+   "title": "Squash, Winter: Green Hubbard (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3v",
+   "code": "120.94",
+   "title": "Squash, Winter: Spaghetti, or small wondoer (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3w",
+   "code": "120.95",
+   "title": "Squash, Winter: Sweet Dumpling Types (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3x",
+   "code": "120.96",
+   "title": "Squash, Winter: Buttercup (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "120.97",
+   "title": "Squash, Winter: Blue Hubbard (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3z",
+   "code": "120.99",
+   "title": "Squash, Winter: Orange Hubbard (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c40",
+   "code": "120.100",
+   "title": "Squash, Winter: Acorn or Carnival (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c41",
+   "code": "120.101",
+   "title": "Squash, Winter: Butternut (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c42",
+   "code": "120.102",
+   "title": "Squash, Winter: Autumn Cup (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c43",
+   "code": "120.103",
+   "title": "Squash, Winter: Other, must name (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c44",
+   "code": "120.104",
+   "title": "Swiss Chard: Green (2)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c45",
+   "code": "120.105",
+   "title": "Swiss Chard: Red (2)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c46",
+   "code": "120.106",
+   "title": "Swiss Chard: Mixed: red, yellow & green (2)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c47",
+   "code": "120.107",
+   "title": "Tomato: Cherry red/yellow &green (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c48",
+   "code": "120.108",
+   "title": "Tomato: Plum/Roma type red/yellow &green (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c49",
+   "code": "120.109",
+   "title": "Tomato: Slicer red/yellow &green (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4a",
+   "code": "120.110",
+   "title": "Tomato: Pear red/yellow & green (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4b",
+   "code": "120.111",
+   "title": "Tomato: Grape red/yellow & green (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4c",
+   "code": "120.112",
+   "title": "Tomato: Heirloom: Brandywine, Cherokee Purple, Old German and Mr. Stripy (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4d",
+   "code": "120.113",
+   "title": "Tomato: Husk: Tomatillo (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4e",
+   "code": "120.114",
+   "title": "Tomato: Name Other (5)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4f",
+   "code": "120.115",
+   "title": "Turnip (2)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4g",
+   "code": "120.116",
+   "title": "Rutabaga (2)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4h",
+   "code": "120.117",
+   "title": "Watermelon: Small, Ice Box Types, round (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4i",
+   "code": "120.118",
+   "title": "Watermelon: Standard, oblong (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4j",
+   "code": "120.119",
+   "title": "Watermelon: Name Other (1)",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4l",
+   "code": "120P.1",
+   "title": "All Blue",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4m",
+   "code": "120P.2",
+   "title": "Bonnie Blue Eyes",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4n",
+   "code": "120P.3",
+   "title": "Cowhorn",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4o",
+   "code": "120P.4",
+   "title": "Green Mountain",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4p",
+   "code": "120P.5",
+   "title": "Irish Cobblers",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4q",
+   "code": "120P.6",
+   "title": "Katahdin",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4r",
+   "code": "120P.7",
+   "title": "Norkatah Russet",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4s",
+   "code": "120P.8",
+   "title": "Norking Russet",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4t",
+   "code": "120P.9",
+   "title": "Red Chieftain",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4u",
+   "code": "120P.10",
+   "title": "Burbank Russet",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4v",
+   "code": "120P.11",
+   "title": "Sweet Potato/Yam",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4w",
+   "code": "120P.12",
+   "title": "Butte",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4x",
+   "code": "120P.13",
+   "title": "Red Norland",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4y",
+   "code": "120P.14",
+   "title": "Red Pontiac",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4z",
+   "code": "120P.15",
+   "title": "Shepody",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c50",
+   "code": "120P.16",
+   "title": "Superior",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c51",
+   "code": "120P.17",
+   "title": "Yukon Gold",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c52",
+   "code": "120P.18",
+   "title": "Other Variety, not more than 3, must name other",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c54",
+   "code": "120H.1",
+   "title": "Parsley",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c55",
+   "code": "120H.2",
+   "title": "Chives",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c56",
+   "code": "120H.3",
+   "title": "Mint",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c57",
+   "code": "120H.4",
+   "title": "Dill",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c58",
+   "code": "120H.5",
+   "title": "Basil",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c59",
+   "code": "120H.6",
+   "title": "Catnip",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5a",
+   "code": "120H.7",
+   "title": "Cilantro",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5b",
+   "code": "120H.8",
+   "title": "Oregano",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5c",
+   "code": "120H.9",
+   "title": "Marjoram",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5d",
+   "code": "120H.10",
+   "title": "Lavender",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5e",
+   "code": "120H.11",
+   "title": "Rosemary",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5f",
+   "code": "120H.12",
+   "title": "Stevia",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5g",
+   "code": "120H.13",
+   "title": "Thyme",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5h",
+   "code": "120H.14",
+   "title": "Sage",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5i",
+   "code": "120H.15",
+   "title": "Lemon Balm",
+   "sec": "s53",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5k",
+   "code": "120F.1",
+   "title": "Window Garden",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5l",
+   "code": "120F.2",
+   "title": "Container Grown Edible Fruits: Any Hardy",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5m",
+   "code": "120F.3",
+   "title": "Container Grown Edible Fruits: Any Non-Hardy",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5n",
+   "code": "120F.4",
+   "title": "Container Grown Edible Fruits: Collection of fruits in one container. Two or more varieties.",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5o",
+   "code": "120F.5",
+   "title": "Container Grown Vegetables: Cabbage",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5p",
+   "code": "120F.6",
+   "title": "Container Grown Vegetables: Ornamental Kale or Cabbage",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5q",
+   "code": "120F.7",
+   "title": "Container Grown Vegetables: Squash",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5r",
+   "code": "120F.8",
+   "title": "Container Grown Vegetables: Eggplant",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5s",
+   "code": "120F.9",
+   "title": "Container Grown Vegetables: Legume",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5t",
+   "code": "120F.10",
+   "title": "Container Grown Vegetables: Lettuce",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5u",
+   "code": "120F.11",
+   "title": "Container Grown Vegetables: Hot Pepper",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5v",
+   "code": "120F.12",
+   "title": "Container Grown Vegetables: Sweet Pepper",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5w",
+   "code": "120F.13",
+   "title": "Container Grown Vegetables: Tomato",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5x",
+   "code": "120F.14",
+   "title": "Container Grown Vegetables: Any Other",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5y",
+   "code": "120F.15",
+   "title": "Container Grown Vegetables: Peanut, Whole Plant",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5z",
+   "code": "120F.16",
+   "title": "Collection of vegetables (in one container which may include herbs. Two or more varieties.)",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c60",
+   "code": "120F.17",
+   "title": "Gourds (Table arrangement, minimum of 5.)",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c61",
+   "code": "120F.18",
+   "title": "Vegetable Basket",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c62",
+   "code": "120F.19",
+   "title": "Market Basket. (What you think a pioneer of the early settlements would have to purchase when they went to the nearest trading post.)",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c63",
+   "code": "120F.20",
+   "title": "Weirdest and Strangest Vegetable (Unusual growth)",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c64",
+   "code": "120F.21",
+   "title": "Decorated Vegetable",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c65",
+   "code": "120F.22",
+   "title": "Carved Pumpkin",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c66",
+   "code": "120F.23",
+   "title": "Largest Sunflower Head",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c67",
+   "code": "120F.24",
+   "title": "Tallest Sunflower – (Cut roots off at soil line, single flower.)",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c68",
+   "code": "120F.25",
+   "title": "Largest Tomato",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c69",
+   "code": "120F.26",
+   "title": "Largest Zucchini",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6a",
+   "code": "120F.28",
+   "title": "Largest Cantaloupe",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6b",
+   "code": "120F.29",
+   "title": "Largest Hubbard Squash",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6c",
+   "code": "120F.30",
+   "title": "Largest Potato",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6d",
+   "code": "120F.31",
+   "title": "Largest Field Pumpkin (Hard fluted Stem)",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6e",
+   "code": "120F.32",
+   "title": "Largest Pumpkin/Squash Cross Atlantic-Giant Type.",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6f",
+   "code": "120F.33",
+   "title": "Largest Watermelon",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6g",
+   "code": "120F.34",
+   "title": "Scarecrow (A life sized scarecrow designed and assembled by exhibitor. Judged according to design suitability for garden and originality.)",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6i",
+   "code": "120Y.1",
+   "title": "Clover, Pint Jar (strained)",
+   "sec": "s6h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6j",
+   "code": "120Y.2",
+   "title": "Dark, Pint Jar (strained)",
+   "sec": "s6h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6k",
+   "code": "120Y.3",
+   "title": "Honey-Box Clover",
+   "sec": "s6h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6l",
+   "code": "120Y.4",
+   "title": "Honey-Box Dark",
+   "sec": "s6h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6m",
+   "code": "120Y.5",
+   "title": "Honey-Other, must name",
+   "sec": "s6h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 238,
+ "preset": {
+  "id": "tunbridge-garden-2026",
+  "year": 2026,
+  "scope": "2026 Premium Book, Garden & Harvest pages: Dept 100 Forages and Grains (1-14), Dept 110 Fruits and Nuts (1-26), Dept 120 Garden Vegetables Section 1 Vegetables (1-119), Section 2 Potatoes, Section 3 Herbs, Section 4 Fun Harvest (1-34) and Section 5 Honey. Codes: 100.N, 110.N, 120.N for Section 1; 120P/120H/120F/120Y for Potatoes, Herbs, Fun Harvest, Honey. Left out: Section 7 Fleece & Fiber (see Sheep & Goats), the cancelled raspberry classes 110.22-24 ('Sorry No Raspberries'), Fun Harvest 35-37 (best-and-greatest / judges' choice awards), Floral Hall, Junior Division, Maple, Eggs and all livestock.",
+  "src": [
+   "https://www.tunbridgeworldsfair.com/cms/wp-content/uploads/2026-Garden-Harvest.pdf",
+   "https://www.tunbridgeworldsfair.com/cms/wp-content/uploads/2026-Entry-Form-Garden-Harvest-Floral-Hall-Junior-Division.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss4-ss411",
+  "utc": "2026-12-24T13:16Z"
+ }
+}

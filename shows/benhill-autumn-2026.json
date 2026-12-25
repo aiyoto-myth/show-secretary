@@ -1,0 +1,988 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Benhill Autumn Show",
+  "date": "2026-09-06",
+  "cur": "GBP",
+  "fee": 20,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 6,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-09-04"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Flowers - Chrysanthemum",
+   "money": null
+  },
+  {
+   "id": "s7",
+   "code": "",
+   "name": "Flowers - Dahlias",
+   "money": null
+  },
+  {
+   "id": "sc",
+   "code": "",
+   "name": "Flowers - Fuchsias",
+   "money": null
+  },
+  {
+   "id": "se",
+   "code": "",
+   "name": "Flowers - Other Flowers",
+   "money": null
+  },
+  {
+   "id": "sk",
+   "code": "",
+   "name": "Plants",
+   "money": null
+  },
+  {
+   "id": "su",
+   "code": "",
+   "name": "Vegetables",
+   "money": null
+  },
+  {
+   "id": "s1m",
+   "code": "",
+   "name": "Fruit",
+   "money": null
+  },
+  {
+   "id": "s1s",
+   "code": "",
+   "name": "Novelty",
+   "money": null
+  },
+  {
+   "id": "s20",
+   "code": "",
+   "name": "Domestic - Baking",
+   "money": null
+  },
+  {
+   "id": "s2a",
+   "code": "",
+   "name": "Domestic - Preserved Foods",
+   "money": null
+  },
+  {
+   "id": "s2i",
+   "code": "",
+   "name": "Photographic",
+   "money": null
+  },
+  {
+   "id": "s2o",
+   "code": "",
+   "name": "Handicraft",
+   "money": null
+  },
+  {
+   "id": "s2s",
+   "code": "",
+   "name": "Junior Section - Up to 12 Years of Age on 1st Jan 2026",
+   "money": [
+    50,
+    40,
+    30
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "1 vase, 3 chrysanthemum blooms",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "1 chrysanthemum bloom, any classification",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "1 vase containing 3 stems of spray chrysanthemums, 1 or more cultivars",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "Novice Class: 1 vase, 3 chrysanthemum blooms",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "5",
+   "title": "3 dahlia blooms, medium",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "6",
+   "title": "3 dahlia blooms, small",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "7",
+   "title": "a vase of no more than 12 quality dahlias, any container",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "8",
+   "title": "Novice Class: 3 dahlia blooms",
+   "sec": "s7",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "9",
+   "title": "6 florets, a minimum of 2 different varieties (container supplied)",
+   "sec": "sc",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "10",
+   "title": "1 specimen rose",
+   "sec": "se",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "11",
+   "title": "1 vase, 3 stems, any flowering shrub, any variety or varieties.",
+   "sec": "se",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "12",
+   "title": "1 vase mixed garden flowers.",
+   "sec": "se",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "13",
+   "title": "1 vase, 6 stems, annuals, 1 cultivar only",
+   "sec": "se",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "14",
+   "title": "1 vase, 6 stems, perennials, 1 cultivar, excluding Dahlia and Chrysanthemum",
+   "sec": "se",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "15",
+   "title": "1 single flowered fuchsia",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "16",
+   "title": "1 double or semi-double flowered fuchsia",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "17",
+   "title": "1 fuchsia not mentioned above",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "18",
+   "title": "1 pot plant, flowering, excluding fuchsia and pelargonium",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "19",
+   "title": "1 pot plant, pelargonium",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "20",
+   "title": "1 pot plant, coleus",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "21",
+   "title": "1 pot plant, foliage, excluding coleus",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "22",
+   "title": "1 cactus or succulent, any container",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "23",
+   "title": "1 pot containing cacti or succulents not exceeding 30cm",
+   "sec": "sk",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "24",
+   "title": "The BCHS Premier Tray",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "25",
+   "title": "6 beans (French), with stalks",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "26",
+   "title": "6 beans (runner), with stalks",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "27",
+   "title": "3 beetroots, round or cylindrical, with at least 7.5cm tops",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "28",
+   "title": "2 cabbages, or savoys, with at least 7.5cm stalks",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "29",
+   "title": "3 carrots with at least 7.5cm tops",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "30",
+   "title": "2 cobs of sweetcorn, with outer leaves peeled back at the top",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "31",
+   "title": "3 courgettes grown between 12cm – 20cm in length",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "32",
+   "title": "1 cucumber",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "33",
+   "title": "2 mini / small cucumbers between 10-20cm",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "34",
+   "title": "3 garlic bulbs",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "35",
+   "title": "2 leeks, shown as grown",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "36",
+   "title": "2 marrows, not to exceed 45cm in length",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "37",
+   "title": "5 onions, 1 cultivar, not to exceed 250grms each",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "38",
+   "title": "3 onions, 1 cultivar, over 250grms each",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "39",
+   "title": "2 parsnips, with at least 7.5cm tops",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "40",
+   "title": "3 sweet peppers, with stalks",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "41",
+   "title": "6 chilli peppers, with stalks",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "42",
+   "title": "4 potatoes, white, on a dish",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "43",
+   "title": "4 potatoes, coloured, on a dish (includes coloured eyes)",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "44",
+   "title": "10 tomatoes (cherry), not exceeding 3.5cm diameter, with stalks, on a dish",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "45",
+   "title": "5 tomatoes, with stalks, on a dish",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "46",
+   "title": "5 plum tomatoes, with stalks, on a dish",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "47",
+   "title": "10 shallots on a dish",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "48",
+   "title": "1 squash",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "49",
+   "title": "3 sticks of rhubarb, no leaves, with 7.5cm tops",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "50",
+   "title": "any other vegetable not listed above",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "51",
+   "title": "3 dessert apples",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "52",
+   "title": "3 cooking apples",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "53",
+   "title": "3 pears, any variety",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "54",
+   "title": "10 blackberries with stalks on a dish",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "55",
+   "title": "any other fruit not mentioned above",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "56",
+   "title": "1 green runner bean, judged by length",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "57",
+   "title": "1 green runner bean, judged by curliness",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "58",
+   "title": "1 onion, judged by weight",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "59",
+   "title": "1 potato, judged by weight",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "60",
+   "title": "1 pumpkin, judged by weight",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "61",
+   "title": "1 truss of tomatoes, judged by weight",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "62",
+   "title": "most amusing shaped veg",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "63",
+   "title": "a large Victoria sandwich, jam filled (not dusted with sugar)",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "64",
+   "title": "a large fruit cake (not iced)",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "65",
+   "title": "6 chocolate chip muffins",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "66",
+   "title": "3 fruit scones",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "67",
+   "title": "6 Flapjacks",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "68",
+   "title": "any other sweet baked item not listed above, presented with a list of ingredients and method",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "69",
+   "title": "a large vegetable savoury flan, not to exceed 25cm",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "70",
+   "title": "a loaf of bread with a list of ingredients made without using a bread machine, can be made the day before",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "71",
+   "title": "any other savoury baked item not listed above",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "72",
+   "title": "jar of soft fruit jam, made in the current year",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "73",
+   "title": "jar of stone fruit jam, made in the current year",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "74",
+   "title": "jar of any other fruit jam, made in the current year",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "75",
+   "title": "jar of marmalade, made in the current year",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "76",
+   "title": "jar of jelly, made in the current year",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "77",
+   "title": "jar of chutney, made since September 2025",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "78",
+   "title": "jar of relish, chili jam, pickle or ketchup, made since Sept 2025",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "79",
+   "title": "a photograph of dawn light",
+   "sec": "s2i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "80",
+   "title": "a photograph of something colourful",
+   "sec": "s2i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "81",
+   "title": "a photograph with the theme “landscape” excl rivers",
+   "sec": "s2i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "82",
+   "title": "a photograph of a riverside scene",
+   "sec": "s2i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "83",
+   "title": "a photograph of a close-up portrait",
+   "sec": "s2i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "84",
+   "title": "any hand knitted article",
+   "sec": "s2o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "85",
+   "title": "any machine, hand sewn or embroidered article",
+   "sec": "s2o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "86",
+   "title": "any piece of handicraft not listed above, made without using a kit with sketches/notes showing idea development.",
+   "sec": "s2o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "87",
+   "title": "a flower or vegetable grown from seed",
+   "sec": "s2s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2u",
+   "code": "88",
+   "title": "any model constructed from Plasticine, Clay or Lego",
+   "sec": "s2s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2v",
+   "code": "89",
+   "title": "a vegetable monster",
+   "sec": "s2s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2w",
+   "code": "90",
+   "title": "a coloured picture drawn freehand, no bigger than A4",
+   "sec": "s2s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2x",
+   "code": "91",
+   "title": "any baked item",
+   "sec": "s2s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2y",
+   "code": "92",
+   "title": "a plate of 5 decorated ‘rich tea’ biscuits",
+   "sec": "s2s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 106,
+ "preset": {
+  "id": "benhill-autumn-2026",
+  "year": 2026,
+  "scope": "Whole Autumn Show from the 2026 Show Schedule (6 September 2026): classes 1-92, from Flowers, Plants, Vegetables, Fruit, Novelty, Domestic, Photographic and Handicraft to the Junior Section.",
+  "src": [
+   "https://www.benhillcrescent.co.uk/_files/ugd/4a2012_6dcc1833b00d480db8bfe96114d4e09d.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss206",
+  "utc": "2026-12-24T13:11Z"
+ }
+}

@@ -1,0 +1,951 @@
+{
+ "v": 2,
+ "show": {
+  "name": "VDHS Spring Show",
+  "date": "2026-03-21",
+  "cur": "GBP",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Section A – Daffodils",
+   "money": null
+  },
+  {
+   "id": "si",
+   "code": "",
+   "name": "Section B – Daffodils - Advanced",
+   "money": null
+  },
+  {
+   "id": "s13",
+   "code": "",
+   "name": "Section C – Flowers and Plants",
+   "money": null
+  },
+  {
+   "id": "s1y",
+   "code": "",
+   "name": "Section D – Flower Arranging",
+   "money": null
+  },
+  {
+   "id": "s24",
+   "code": "",
+   "name": "Section E – Homecraft",
+   "money": null
+  },
+  {
+   "id": "s2b",
+   "code": "",
+   "name": "Section F – Photography",
+   "money": null
+  },
+  {
+   "id": "s2g",
+   "code": "",
+   "name": "Section G – Handicraft",
+   "money": null
+  },
+  {
+   "id": "s2m",
+   "code": "",
+   "name": "Section H – Junior Classes",
+   "money": null
+  },
+  {
+   "id": "s2s",
+   "code": "",
+   "name": "Section I – Scarecrow Competition",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "3 vases of Narcissus / Daffodil, 3 different varieties, 1 stem in each vase",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "A vase of Trumpet Narcissus / Daffodil, 1 stem, any colour",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "A vase of Trumpet Narcissi / Daffodils, 3 stems, 1 variety, yellow",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "A vase of Trumpet Narcissi / Daffodils, 3 stems, 1 variety, white",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "5",
+   "title": "A vase of Trumpet Narcissi / Daffodils, 3 stems, 1 variety, bi-coloured",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "6",
+   "title": "A vase of Large Cupped Narcissus / Daffodil, 1 stem",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "7",
+   "title": "A vase of Large Cupped Narcissi / Daffodils, 3 stems, 1 or more varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "8",
+   "title": "A vase of Small Cupped Narcissus / Daffodil, 1 stem",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "9",
+   "title": "A vase of Small Cupped Narcissi / Daffodils, 3 stems, 1 or more varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "10",
+   "title": "A vase of Double Narcissus / Daffodil, 1 stem",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "11",
+   "title": "A vase of Double Narcissi / Daffodils, 3 stems, 1 or more varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "12",
+   "title": "A vase of Multi-Headed Narcissus / Daffodil, 1 stem",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "13",
+   "title": "A vase of Multi-Headed Narcissi / Daffodils, 3 stems, 1 or more varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "14",
+   "title": "A vase of Narcissi / Daffodils, 3 stems, any varieties not falling into classes 2 – 13",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "15",
+   "title": "A vase of Narcissi / Daffodils, any varieties, any number for all round effect",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "16",
+   "title": "6 vases of Narcissus / Daffodil, 6 different varieties from Divisions 1 to 4, 1 stem in each vase",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "17",
+   "title": "A vase of Trumpet Narcissus / Daffodil, 1 stem – any colour",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "18",
+   "title": "A vase of Trumpet Narcissi / Daffodils, 3 stems, 1 variety – yellow",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "19",
+   "title": "A vase of Trumpet Narcissi / Daffodils, 3 stems, 1 variety – white",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "20",
+   "title": "A vase of Trumpet Narcissi / Daffodils, 3 stems, 1 variety – bi-colour",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "21",
+   "title": "A vase of Large Cupped Narcissus / Daffodil, 1 stem – any colour",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "22",
+   "title": "A vase of Large Cupped Narcissi / Daffodils, 3 stems, 1 variety - single colour",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "23",
+   "title": "A vase of Large Cupped Narcissi / Daffodils, 3 stems, 1 variety - bi-colour",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "24",
+   "title": "A vase of Small Cupped Narcissus / Daffodil, 1 stem – any colour",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "25",
+   "title": "A vase of Small Cupped Narcissi / Daffodils, 3 stems, 1 or more varieties",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "26",
+   "title": "A vase of Double Narcissus / Daffodil, 1 stem – any colour",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "27",
+   "title": "A vase of Double Narcissi / Daffodils, 3 stems, 1 or more varieties",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "28",
+   "title": "A vase of Multi-Headed Cupped Narcissus / Daffodil, 1 stem – any colour",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "29",
+   "title": "A vase of Multi-Headed Narcissi / Daffodils, 3 stems, 1 or more varieties",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "30",
+   "title": "A vase of Multi-Headed Narcissi / Daffodils, 3 stems, 1 or more varieties – miniature",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "31",
+   "title": "A vase of Narcissus / Daffodil, 1 stem, variety not falling into classes 17 – 30",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "32",
+   "title": "A vase of Narcissi / Daffodils, 3 stems, 1 or more varieties not falling into classes 17 – 30",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "33",
+   "title": "A vase of Narcissi / Daffodils, 5 stems, any one variety",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "34",
+   "title": "2 vases of Narcissi / Daffodil, 2 different varieties, 3 stems in each vase",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "35",
+   "title": "A vase of Narcissi / Daffodils, any varieties, any number for all round effect",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "36",
+   "title": "A vase of Tulips, 3, 1 variety",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "37",
+   "title": "A vase of Tulips, 5, 1 variety",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "38",
+   "title": "A vase of Tulips, 3, 2 or more varieties",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "39",
+   "title": "A vase of Polyanthus, 5 stems, mixed colours",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "40",
+   "title": "A vase or bowl of Heathers, 1 or more varieties",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "41",
+   "title": "A vase of Grape Hyacinths (Muscari), 5 stems",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "42",
+   "title": "A vase of Hellebores, 5 stems, any varieties",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "43",
+   "title": "Flowerheads of 3 Hellebores, any varieties, floating in a container max dia. 20cm",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "44",
+   "title": "A vase of Wallflowers, 5 stems, any colour",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "45",
+   "title": "A vase of any flowers not mentioned in Classes 1 – 27 but must not include flowering shrubs",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "46",
+   "title": "A vase of mixed foliage and flowers, may include shrubs, max 5 stems",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "47",
+   "title": "Narcissi / Daffodils, 1 variety, any number, grown in a container or pot max dia. 25cm",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "48",
+   "title": "1 bulb of Amaryllis grown in pot or container",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "49",
+   "title": "Hyacinths, 3 in a pot max dia. 25cm",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "50",
+   "title": "Hyacinth, 1 in a pot max dia. 10cm",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "51",
+   "title": "Tulips, 1 variety, any number grown in a pot max dia. 25cm",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "52",
+   "title": "Other flowering bulbs, not mentioned above, grown in a container or pot max dia. 25cm",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "53",
+   "title": "Primrose / Polyanthus, 1 plant grown in pot max dia. 10cm",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "54",
+   "title": "Primrose / Polyanthus, up to 5 plants, 1 or more varieties, grown in a pot max dia. 25cm",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "55",
+   "title": "Flowering Pot Plant, max dia. 25cm (excluding bulbs & orchids)",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "56",
+   "title": "Pot Grown Orchid, pot max dia. 20cm",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "57",
+   "title": "Foliage pot plant, pot max dia. 25cm",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "58",
+   "title": "1 Cactus or 1 Succulent, in a pot or pan max dia. 25cm",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "59",
+   "title": "Cacti and/or Succulents, 2 or more varieties, grown in one pot or one pan max dia. 25cm",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "60",
+   "title": "A vase of Camellia, 1 stem not exceeding 25cm overall length",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "61",
+   "title": "A vase of Camellias, 3 stems, 1 or more varieties",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "62",
+   "title": "Camellia, 1 bloom, floating in a dish not exceeding 15cm",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "63",
+   "title": "A vase of a flowering shrub, 1 stem",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "64",
+   "title": "A vase of cut flowering shrubs, max 5 stems, 1 variety",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "65",
+   "title": "A vase of cut flowering shrubs, max 5 stems, of mixed kinds/varieties",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "66",
+   "title": "NOVICE – “Spring Sensation.” An exhibit. Space allowed 60cm wide x 60cm deep, height optional",
+   "sec": "s1y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "67",
+   "title": "“Recycled.” An exhibit without Oasis. Space allowed 60cm wide x 60cm deep, height optional",
+   "sec": "s1y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "68",
+   "title": "“Dorset Life.” – to be named. An exhibit. Space allowed 60cm wide x 60cm deep, height optional",
+   "sec": "s1y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "69",
+   "title": "“It’s a Small World.” A petite exhibit. Space allowed not exceeding 25cm in width and depth. Height up to 37cm.",
+   "sec": "s1y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "70",
+   "title": "“An Arrangement Incorporating a Tool from your Toolbox.” An exhibit. Space allowed 60cm wide x 60cm deep, height optional. MEN-ONLY.",
+   "sec": "s1y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "71",
+   "title": "Treacle Tart, recipe provided",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "72",
+   "title": "Chilli Jam, 1 jar, named and dated, own recipe",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "73",
+   "title": "A decorated Celebration Cake, own recipe",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "74",
+   "title": "A loaf of bread, made by hand, own recipe",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "75",
+   "title": "Cheese and Bacon Scones, 3 on a plate, recipe provided",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "76",
+   "title": "Decorated Easter biscuits, 5 on a plate, recipe provided",
+   "sec": "s24",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "77",
+   "title": "1 colour print : ‘A Winter Scene’",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "78",
+   "title": "1 colour print : ‘Distortion’",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "79",
+   "title": "1 colour print : ‘Still Life’",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "80",
+   "title": "1 black and white print : ‘Weather’",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "81",
+   "title": "A painting, any medium, any subject",
+   "sec": "s2g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "82",
+   "title": "A knitted article",
+   "sec": "s2g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "83",
+   "title": "A piece of embroidery or tapestry",
+   "sec": "s2g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "84",
+   "title": "Decorate a blown egg for Easter",
+   "sec": "s2g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "85",
+   "title": "Any other handicraft not mentioned above",
+   "sec": "s2g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "86",
+   "title": "A decorated stone – any subject",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2o",
+   "code": "87",
+   "title": "A funny person from vegetables or fruit",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2p",
+   "code": "88",
+   "title": "A Lego model (own design)",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2q",
+   "code": "89",
+   "title": "Colouring Competition – A4, download image appropriate to age category from VDHS website",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2r",
+   "code": "90",
+   "title": "Signature Bake – bake your favourite flapjack, own recipe, 3 on a plate",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2t",
+   "code": "91",
+   "title": "Build a scarecrow – theme : “A Person from History”",
+   "sec": "s2s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 101,
+ "preset": {
+  "id": "verwood-spring-2026",
+  "year": 2026,
+  "scope": "Whole Spring Show 2026 schedule (website handbook page): Sections A-I, classes 1-91, Daffodils to Junior Classes and the Scarecrow Competition",
+  "src": [
+   "https://www.verwoodhorticulturalsociety.co.uk/spring-show-2026-handbook",
+   "https://www.verwoodhorticulturalsociety.co.uk/copy-of-spring-show-2026-1"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss239",
+  "utc": "2026-12-24T13:13Z"
+ }
+}

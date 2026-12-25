@@ -1,0 +1,1233 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Trempealeau County Fair",
+  "date": "2026-07-15",
+  "cur": "USD",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "Letter",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "Blue",
+    "money": 175,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "Red",
+    "money": 150,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "White",
+    "money": 125,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "Pink",
+    "money": 100,
+    "pts": 0,
+    "off": false
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-06-20"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Class A ~ Cut Flowers - Annuals",
+   "money": [
+    175,
+    150,
+    125,
+    100
+   ]
+  },
+  {
+   "id": "sy",
+   "code": "",
+   "name": "Class A ~ Cut Flowers - Perennials",
+   "money": [
+    175,
+    150,
+    125,
+    100
+   ]
+  },
+  {
+   "id": "s1i",
+   "code": "",
+   "name": "Class B ~ Gladiolus & Dahlia - Dahlia",
+   "money": [
+    175,
+    150,
+    125,
+    100
+   ]
+  },
+  {
+   "id": "s1o",
+   "code": "",
+   "name": "Class B ~ Gladiolus & Dahlia - Gladiolus, Regular or Miniature",
+   "money": [
+    175,
+    150,
+    125,
+    100
+   ]
+  },
+  {
+   "id": "s1w",
+   "code": "",
+   "name": "Class C ~ Flower Arrangements - All flowers exhibitor grown",
+   "money": [
+    300,
+    250,
+    200,
+    150
+   ]
+  },
+  {
+   "id": "s29",
+   "code": "",
+   "name": "Class D ~ Houseplants",
+   "money": [
+    250,
+    175,
+    150,
+    125
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "A1",
+   "title": "Ageratum, 3 stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "A2",
+   "title": "Sunflower, 1 Stem",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "A3",
+   "title": "Bachelor Buttons, 3 blooms",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "A4",
+   "title": "Bells of Ireland, 3 stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "A5",
+   "title": "Calendula, 3 blooms",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "A6",
+   "title": "Calibrachoa, 3 stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "A7",
+   "title": "Celosia/Cockscomb (2” and greater), 3 blooms",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "A8",
+   "title": "Cleome, 1 stem",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "A9",
+   "title": "Cosmos, single, 3 blooms",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "A10",
+   "title": "Dianthus, 3 blossoms",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "A11",
+   "title": "Larkspur, 3 stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "A12",
+   "title": "Marigold, large, (2” and greater), 3 stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "A13",
+   "title": "Marigold, small, (smaller than 2”), 3 stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "A14",
+   "title": "Marigold, bicolor, 3 stems (3” and greater)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "A15",
+   "title": "Marigold, bicolor, 3 stems (2” and less)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "A16",
+   "title": "Nasturtiums, 3 blooms",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "A17",
+   "title": "Pansies, 3 blooms",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "A18",
+   "title": "Petunia, single, 3 stems, single color",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "A19",
+   "title": "Petunia, single, 3 stems, multi-color",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "A20",
+   "title": "Petunia, double, 3 stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "A21",
+   "title": "Salvia, red/peach, 3 spikes",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "A22",
+   "title": "Salvia, blue, 3 spikes",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "A23",
+   "title": "Snapdragons, 3 spikes under 6”",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "A24",
+   "title": "Snapdragons, 3 spikes over 6”",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "A25",
+   "title": "Strawflowers, 3 stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "A26",
+   "title": "Verbena, 3 stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "A27",
+   "title": "Vinca, 3 stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "A28",
+   "title": "Zinnia, large, (greater than 3”), 3 stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "A29",
+   "title": "Zinnia, medium, (2”-3”) 3 stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "A30",
+   "title": "Zinnia, dwarf, (smaller than 2”), 3 stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "A31",
+   "title": "Any Other Annual not listed above, labeled, 3 stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "A32",
+   "title": "Coreopsis, 3 stems",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "A33",
+   "title": "Daisy, 3 stems",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "A34",
+   "title": "Black Eyed Susan (Rudbeckia), 3 stems",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "A35",
+   "title": "Phlox, 1 stem",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "A36",
+   "title": "Coneflower, 1 stem",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "A37",
+   "title": "Violas, 3 stems",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "A38",
+   "title": "Day Lilies, 1 stem",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "A39",
+   "title": "Asiatic Lilies, 1 stem, (Straight stem-many blooms at tip of stem. Bloom has smooth edges on the petals.)",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "A40",
+   "title": "Oriental Lilies, 1 stem, (Has blooms along the stem. Blooms have ruffled edges.)",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "A41",
+   "title": "Hybrid Day Lily – 1 stem",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "A42",
+   "title": "Hybrid Stella d’ora Day Lilly – 1 stem",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "A43",
+   "title": "Any other Lily, 1 stem",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "A44",
+   "title": "Rose, hybrid Tea, any color, 1 blossom",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "A45",
+   "title": "Rose, any color, 1 spray",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "A46",
+   "title": "Delphinium, 1 stem",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "A47",
+   "title": "Calla Lilly, 1 stem (one leaf allowed with flower)",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "A48",
+   "title": "Yarrow – 1 stem",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "A49",
+   "title": "Hydrangeas – 1 stem",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "A50",
+   "title": "Any Other Perennial, not listed above (using common name), 3 stems—must be labelecd",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "B1",
+   "title": "Under 4”, 3 blooms",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "B2",
+   "title": "4” to 8”, 1 bloom",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "B3",
+   "title": "Over 8”, 1 bloom",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "B4",
+   "title": "Collection of cactus, 3 blooms",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "B5",
+   "title": "Collection of one variety (4” & over), 3 blooms",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "B6",
+   "title": "White or Cream, 1 spike",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "B7",
+   "title": "Yellow, 1 spike",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "B8",
+   "title": "Salmon or pink, 1 spike",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "B9",
+   "title": "Scarlet or red, 1 spike",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "B10",
+   "title": "Lavender or purple, 1 spike",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "B11",
+   "title": "Any other color, 1 spike",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "B12",
+   "title": "Collection of one variety, 3 spikes",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "C1",
+   "title": "Flower Arrangement -Mantle (one sided)",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "C2",
+   "title": "Flower Arrangement/bouquet -Wild flowers",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "C3",
+   "title": "Flower Arrangement -Dried flowers",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "C4",
+   "title": "Flower Arrangement -Patriotic theme",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "C5",
+   "title": "Flower Arrangement -Monochromatic theme, one color",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "C6",
+   "title": "Flower Arrangement -Basket theme",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "C7",
+   "title": "Flower Arrangement -Christmas theme",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "C8",
+   "title": "Flower Bouquet -6 different kinds of annuals",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "C9",
+   "title": "Flower Bouquet -6 different kinds of perennials",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "C10",
+   "title": "Miniature Flower Arrangement -Not more than 3” high, includes flowers and container",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "C11",
+   "title": "Flower Arrangement -Petite theme -over 3” to 5” high, including container.",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "C12",
+   "title": "Arrangement-Any Theme-Commercial (Purchased) Flowers",
+   "sec": "s1w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "D1",
+   "title": "African Violet, double flower",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "D2",
+   "title": "African Violet, single flower",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "D3",
+   "title": "African Violet, miniature",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "D4",
+   "title": "Aluminum Plant",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "D5",
+   "title": "Amaryllis Lily",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "D6",
+   "title": "Begonia, Tuberous rooted",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "D7",
+   "title": "Begonia, Fibrous rooted, in flower",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "D8",
+   "title": "Begonia, Rex or foliage",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "D9",
+   "title": "Cactus garden, desert variety & succulents, 6 different varieties",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "D10",
+   "title": "Christmas Cactus (all varieties)",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "D11",
+   "title": "Cactus Plants",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "D12",
+   "title": "Caladium",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "D13",
+   "title": "Calla Lily",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "D14",
+   "title": "Coleus, single plant",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "D15",
+   "title": "Dieffenbachia",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "D16",
+   "title": "Fern, (Boston or Sword)",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "D17",
+   "title": "Fern, (any other variety)",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "D18",
+   "title": "Fushia in flower",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "D19",
+   "title": "Geranium in flower, single plant",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "D20",
+   "title": "Gerbera Daisy",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "D21",
+   "title": "Hibiscus",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "D22",
+   "title": "Impatiens, single plant",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "D23",
+   "title": "Ivy, English",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "D24",
+   "title": "Ivy, Grape",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "D25",
+   "title": "Ivy, Swedish",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "D26",
+   "title": "Jade Plant",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "D27",
+   "title": "Any Other Succulents",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "D28",
+   "title": "Parlor Palms",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "D29",
+   "title": "Peperomia",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "D30",
+   "title": "Philodendron",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "D31",
+   "title": "Pothos",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "D32",
+   "title": "Rubber Plant, Ficus",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "D33",
+   "title": "Prayer Plant",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "D34",
+   "title": "Sansevieria",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "D35",
+   "title": "Strawberry Begonia",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c39",
+   "code": "D36",
+   "title": "Wax Plant, Hoya",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "D37",
+   "title": "Hanging Potted Houseplant (all plants with hangers must be entered in this lot, except lot 16 & 17)",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "D38",
+   "title": "Hanging Potted Outdoor plant – 1 plant",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "D39",
+   "title": "Hanging outdoor basket-combination of plants",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "D40",
+   "title": "Terrarium, closed container, excluding cacti & succulents",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "D41",
+   "title": "Fairy Garden",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "D42",
+   "title": "Dish Garden, open container, excluding cacti & succulents",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "D43",
+   "title": "Outdoor Bag Planter",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "D44",
+   "title": "Outdoor Patio Planter (container must be 15” or less) combination 2 or more plant varieties",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "D45",
+   "title": "Outdoor Garden Decoration with living plant material",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "D46",
+   "title": "Any Other Flowering Plant not listed above, must be labeled.",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "D47",
+   "title": "Any Other Foliage Plant not listed above, must be labeled.",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 128,
+ "preset": {
+  "id": "trempealeau-flowers-2026",
+  "year": 2026,
+  "scope": "Department 115 - Open Class Flowers & Plants only (FairBook pp.70-71): Class A Cut Flowers (annuals lots 1-31, perennials 32-50), Class B Gladiolus & Dahlia (1-12), Class C Flower Arrangements (1-12), Class D Houseplants (1-47). Codes are Class letter + Lot. All other open and junior departments left out.",
+  "src": [
+   "https://www.trempealeaucountyfair.com/s/2026-Trempealeau-County-FairBook-7pxr.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss372",
+  "utc": "2026-12-24T13:01Z"
+ }
+}

@@ -1,0 +1,3062 @@
+{
+ "v": 2,
+ "show": {
+  "name": "140th Kerang Annual Show",
+  "date": "2026-10-05",
+  "cur": "AUD",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-10-01"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "H Farm & Garden Produce",
+   "money": null
+  },
+  {
+   "id": "sw",
+   "code": "",
+   "name": "H Junior Classes - 15 years and under",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s12",
+   "code": "",
+   "name": "H Citrus Fruit",
+   "money": null
+  },
+  {
+   "id": "s1a",
+   "code": "",
+   "name": "H Collections",
+   "money": null
+  },
+  {
+   "id": "s1d",
+   "code": "",
+   "name": "M Preserved Fruits & Jams",
+   "money": null
+  },
+  {
+   "id": "s2d",
+   "code": "",
+   "name": "M Novice Classes",
+   "money": null
+  },
+  {
+   "id": "s2n",
+   "code": "",
+   "name": "MA Cooking",
+   "money": null
+  },
+  {
+   "id": "s3r",
+   "code": "",
+   "name": "MA Men’s Section",
+   "money": null
+  },
+  {
+   "id": "s3x",
+   "code": "",
+   "name": "MA People with Disabilities",
+   "money": null
+  },
+  {
+   "id": "s41",
+   "code": "",
+   "name": "MA Decorated Cakes",
+   "money": null
+  },
+  {
+   "id": "s43",
+   "code": "",
+   "name": "MB Children’s Cooking",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s4n",
+   "code": "",
+   "name": "MB Primary School Children – Preps to Grade 3",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s4t",
+   "code": "",
+   "name": "MB Primary School Children – Grade 4 to 6",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s52",
+   "code": "",
+   "name": "N Cut Flower – Roses",
+   "money": null
+  },
+  {
+   "id": "s5g",
+   "code": "",
+   "name": "N Cut Flower – Novice",
+   "money": null
+  },
+  {
+   "id": "s5l",
+   "code": "",
+   "name": "N Cut Flower – Quality",
+   "money": null
+  },
+  {
+   "id": "s6t",
+   "code": "",
+   "name": "N Cut Flower – Orchids",
+   "money": null
+  },
+  {
+   "id": "s6y",
+   "code": "",
+   "name": "N Cut Flower – Bearded Iris",
+   "money": null
+  },
+  {
+   "id": "s74",
+   "code": "",
+   "name": "NA Potted Plants",
+   "money": null
+  },
+  {
+   "id": "s7r",
+   "code": "",
+   "name": "NA Orchids",
+   "money": null
+  },
+  {
+   "id": "s7w",
+   "code": "",
+   "name": "NA Children’s Sections 13 Years and Under",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s82",
+   "code": "",
+   "name": "NB Floral Arrangements – Open",
+   "money": null
+  },
+  {
+   "id": "s89",
+   "code": "",
+   "name": "NB Intermediate",
+   "money": null
+  },
+  {
+   "id": "s8g",
+   "code": "",
+   "name": "NB Beginners",
+   "money": null
+  },
+  {
+   "id": "s8m",
+   "code": "",
+   "name": "NB Student Classes – Secondary Students",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s8s",
+   "code": "",
+   "name": "NB Student Classes – Primary School Children",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s8y",
+   "code": "",
+   "name": "NB Student Classes – 9 Years and Under",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  },
+  {
+   "id": "s94",
+   "code": "",
+   "name": "NB Student Classes – 6 Years and Under",
+   "money": [
+    200,
+    100,
+    50
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "4001",
+   "title": "One dozen Hen eggs – Mixed Colours",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "4002",
+   "title": "One dozen Hen eggs – coloured",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "4003",
+   "title": "One dozen Hen eggs – white",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4004",
+   "title": "Half dozen Duck eggs",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "4005",
+   "title": "Half dozen Turkey eggs",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "4006",
+   "title": "Half dozen Bantam eggs",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "4007",
+   "title": "Homemade soap",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "4011",
+   "title": "Bunch of Carrots – (3 make a bunch, show with tops)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "4012",
+   "title": "Bunch of root vegetables - OAV e.g. turnips, parsnips, beetroot (3 make a bunch, show with tops)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "4013",
+   "title": "One Lettuce",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "4014",
+   "title": "Three New Season’s Onions",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "4015",
+   "title": "Five Spring Onions",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "4016",
+   "title": "Five Sticks Rhubarb",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "4017",
+   "title": "One Cabbage",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "4018",
+   "title": "One Cauliflower",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "4019",
+   "title": "Five Stalks Silver Beet",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "4020",
+   "title": "Dish Green Peas (10)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "4021",
+   "title": "Dish Broad Beans (10)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "4022",
+   "title": "Dish Strawberries (10)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "4023",
+   "title": "Nuts – one variety (10)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "4024",
+   "title": "One bundle Asparagus",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "4025",
+   "title": "Six Tomato Plants",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "4026",
+   "title": "Head of Broccoli",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "4027",
+   "title": "Container of growing Herbs – 2 or more varieties to be named",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "4028",
+   "title": "Bunch of Herbs in water – up to six varieties – to be named",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "4029",
+   "title": "Pot containing one variety of Herbs – to be named",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "4030",
+   "title": "“Tussie Mussie” - (posy of herbs and flowers in water)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "4031",
+   "title": "Any other Vegetable not on Schedule",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "4032",
+   "title": "Any other Fruit not on Schedule (3)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "4041",
+   "title": "Six Tomato Plants",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cy",
+   "code": "4042",
+   "title": "Pot of growing herb/s",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cz",
+   "code": "4043",
+   "title": "Any Vegetable – one variety",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c10",
+   "code": "4044",
+   "title": "Any Fruit – one variety – may be citrus (3)",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c11",
+   "code": "4045",
+   "title": "Half dozen eggs, displayed in a basket.",
+   "sec": "sw",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c13",
+   "code": "4051",
+   "title": "Three Navel Oranges",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "4052",
+   "title": "Three Oranges other than Navel – variety to be named",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "4053",
+   "title": "Three Meyer Lemons",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "4054",
+   "title": "Three Lemons – variety to be named",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "4055",
+   "title": "Three Mandarins",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "4056",
+   "title": "Three Grapefruit",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "4057",
+   "title": "Any other Citrus Fruit (3) – variety to be named",
+   "sec": "s12",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "4061",
+   "title": "Collection of Vegetables",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "4062",
+   "title": "Farm or Garden Exhibit – District exhibit of produce/goods grown or manufactured from produce on any one farm or garden in the Shire of Gannawarra",
+   "sec": "s1a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "4101",
+   "title": "NDAS Preserves - “From my Pantry”",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "4102",
+   "title": "Pickled Onions",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "4103",
+   "title": "Chutney – any variety",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "4104",
+   "title": "Tomato Relish",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "4105",
+   "title": "Bottle of Tomato Sauce - “Ezy Sauce” or “Johnno’s Sauce”",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "4106",
+   "title": "Bottle of Sauce – any variety - to be named",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "4107",
+   "title": "Collection of 3 products using tomatoes (excluding preserves)",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "4108",
+   "title": "Collection of Homemade Sauces –Three varieties",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "4109",
+   "title": "Collection of Homemade Chutney - Three varieties",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "4110",
+   "title": "Collection of Homemade Pickles – Three varieties",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "4111",
+   "title": "Apricot Jam",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "4112",
+   "title": "Fig Jam – any flavour",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "4113",
+   "title": "Plum Jam",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "4114",
+   "title": "Berry Jam",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "4115",
+   "title": "Jam – any other variety, to be named",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "4116",
+   "title": "Collection Homemade Jams, Three varieties",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "4117",
+   "title": "Lemon Butter",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "4118",
+   "title": "Quince Jelly",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "4119",
+   "title": "Apple Jelly",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "4120",
+   "title": "Collection Homemade Jellies, three varieties",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "4121",
+   "title": "Lemon, Orange or Lime Marmalade",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "4122",
+   "title": "Marmalade, any other variety",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "4123",
+   "title": "Collection of Homemade Marmalades, three varieties",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "4124",
+   "title": "Bottle of Preserved Fruit",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "4125",
+   "title": "Bottle of Preserved vegetables",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "4126",
+   "title": "Collection of Preserved Fruits, three kinds only",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "4127",
+   "title": "Collection of Preserved Vegetables, three kinds only",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "4128",
+   "title": "Homemade Cordial",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "4129",
+   "title": "Homemade Topping",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "4130",
+   "title": "Modern preserve – i.e. fruit in liqueur",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "4131",
+   "title": "Herb Vinegar",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "4132",
+   "title": "Collection of flavoured oil and or vinegar – three varieties.",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "4133",
+   "title": "Fruit Paste - any variety – named",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "4134",
+   "title": "Honey",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "4135",
+   "title": "Any other preserve not in schedule",
+   "sec": "s1d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "4140",
+   "title": "Boiled Salad Dressing",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "4141",
+   "title": "Pickles, Relish or Chutney",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "4142",
+   "title": "Bottle of Sauce- any variety, to be named",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "4143",
+   "title": "Marmalade, any variety – to be named",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "4144",
+   "title": "Lemon Butter",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "4145",
+   "title": "Bottle of Preserved Fruit –any variety",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "4146",
+   "title": "Bottle of Vegetables – any variety",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "4147",
+   "title": "Collection of Preserved Vegetables, any variety/varieties,",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "4148",
+   "title": "Collection of Preserved Fruits, three kinds only",
+   "sec": "s2d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "4201",
+   "title": "VAS Rich Fruit Cake",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "4202",
+   "title": "VAS Carrot Cake",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "4203",
+   "title": "NDAS Anzac Biscuits (4)",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "4204",
+   "title": "NDAS Chocolate Mud Cake Un-Iced",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "4205",
+   "title": "Fruit and Nut Loaf – Loaf Tin",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "4206",
+   "title": "Sweet Fruit Scones (4)",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "4207",
+   "title": "Plain Scones (4)",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "4208",
+   "title": "Scones (4) - any other variety - named",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "4209",
+   "title": "Pikelets (4)",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "4210",
+   "title": "Loaf of White/ Wholemeal/ Grain Bread/Sour Dough",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "4211",
+   "title": "Loaf of machine-made Bread",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "4212",
+   "title": "Slices, cooked, (1 variety 4 pieces - 5 cms max size) filled (4)",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "4213",
+   "title": "Uncooked Slice, (1 variety 4 pieces - 5 cms max Size)",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "4214",
+   "title": "Shortbread (4 pieces), cut",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "4215",
+   "title": "Biscuits (1 variety, 4)",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "4216",
+   "title": "Yo – Yo’s, filled (4)",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "4217",
+   "title": "Decorated biscuits (4)",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "4218",
+   "title": "Jam drops (4)",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "4219",
+   "title": "Decorated Cup Cakes (4)",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "4220",
+   "title": "Lamingtons (4) approx. 5cms square, not sponge",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "4221",
+   "title": "Cream Puffs (4) shell only",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c39",
+   "code": "4222",
+   "title": "Apple Slice (4) 5cms max size",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "4223",
+   "title": "Chocolate Cake (top iced only)",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "4224",
+   "title": "Orange Cake (top iced only)",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "4225",
+   "title": "Banana Cake (un-iced)",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "4226",
+   "title": "Hedgehog Cake - not a slice – uncut",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "4227",
+   "title": "Plain Sponge Sandwich – not iced and no filling",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "4228",
+   "title": "Sponge Sandwich – any other variety - named - not iced no filling",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "4229",
+   "title": "Cake – any other variety not listed in schedule",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "4230",
+   "title": "Plate of Afternoon Tea for One – 4 pieces",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "4231",
+   "title": "Plum Pudding – Boiled or steamed in a basin",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "4232",
+   "title": "Light Fruit Cake",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "4233",
+   "title": "Boiled Fruit Cake",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "4234",
+   "title": "Plate of Coconut Ice (4)",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "4235",
+   "title": "Jar of Homemade Toffee (1 kind)",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "4236",
+   "title": "Home craft Exhibit – Scones (4), Biscuits -1 variety (4) Butter Cake, Jar of Jam, Marmalade or Jelly",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "4237",
+   "title": "Meringues",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "4238",
+   "title": "Muffins sweet – any variety (4) - no paper -flavour to be named",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "4239",
+   "title": "Muffins Savoury – any variety (4) - no paper - flavour to be named, no meat",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "4251",
+   "title": "Chocolate Cake – top iced only – no ring tin – exhibitors to be residents of Gannawarra Shire",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "4252",
+   "title": "Muffins, any variety (4) - no paper - flavour to be named, no meat",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "4253",
+   "title": "Biscuits- any variety (4)",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3v",
+   "code": "4254",
+   "title": "Scones – plain",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3w",
+   "code": "4255",
+   "title": "Uncooked slice",
+   "sec": "s3r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "4261",
+   "title": "Cake, any variety",
+   "sec": "s3x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3z",
+   "code": "4262",
+   "title": "Biscuits, any variety (4)",
+   "sec": "s3x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c40",
+   "code": "4263",
+   "title": "Teddy Bear biscuit decorated",
+   "sec": "s3x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c42",
+   "code": "4271",
+   "title": "Decorated Cake",
+   "sec": "s41",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c44",
+   "code": "4301",
+   "title": "VAS Junior Carrot & Sultana Muffins (4)",
+   "sec": "s43",
+   "money": [
+    500,
+    300,
+    100
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c45",
+   "code": "4302",
+   "title": "VAS Junior Boiled Fruit Cake",
+   "sec": "s43",
+   "money": [
+    1000,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c46",
+   "code": "4303",
+   "title": "NDAS Anzac Biscuits",
+   "sec": "s43",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c47",
+   "code": "4304",
+   "title": "NDAS - Junior Chocolate Cake competition",
+   "sec": "s43",
+   "money": [
+    300,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c48",
+   "code": "4305",
+   "title": "NDAS – Students 12 years & under Decorated Marie Biscuits (3)",
+   "sec": "s43",
+   "money": [
+    200,
+    100,
+    50
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c49",
+   "code": "4306",
+   "title": "Decorated Cup Cake (Judged on decoration only)",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4a",
+   "code": "4307",
+   "title": "Orange Cake Un-iced – as per recipe on page 17",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4b",
+   "code": "4308",
+   "title": "Uncooked Slice – one variety (4 pieces) 5cm x 5cm max size",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4c",
+   "code": "4309",
+   "title": "Cooked Slice – one variety (4 pieces) 5cm x 5 cm max size",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4d",
+   "code": "4310",
+   "title": "Small Cakes (4) not decorated – basic recipe",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4e",
+   "code": "4311",
+   "title": "Scones – any variety (4) - no meat",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4f",
+   "code": "4312",
+   "title": "Sponge Sandwich Plain – not iced and no filling",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4g",
+   "code": "4313",
+   "title": "Biscuits – one variety (4)",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4h",
+   "code": "4314",
+   "title": "Fancy Biscuits – one variety – iced and/or filled (4)",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4i",
+   "code": "4315",
+   "title": "Chocolate Cake – top iced only",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4j",
+   "code": "4316",
+   "title": "My favourite Cake – any variety not in schedule",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4k",
+   "code": "4317",
+   "title": "Pikelets (4)",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4l",
+   "code": "4318",
+   "title": "Truffles (6)",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4m",
+   "code": "4319",
+   "title": "Muffins – any variety (4) - no meat",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4o",
+   "code": "4321",
+   "title": "Uncooked Slice – one variety (4 pieces) 5cm x 5cm max size",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4p",
+   "code": "4322",
+   "title": "Decorated Patty cakes (4)",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4q",
+   "code": "4323",
+   "title": "Honey Joys (4)",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4r",
+   "code": "4324",
+   "title": "Patty Cakes – not iced (4) Chocolate",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4s",
+   "code": "4325",
+   "title": "Crackles (4)",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4u",
+   "code": "4331",
+   "title": "Biscuits – one variety - not iced (4)",
+   "sec": "s4t",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4v",
+   "code": "4332",
+   "title": "Decorated Patty cakes (4)",
+   "sec": "s4t",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4w",
+   "code": "4333",
+   "title": "Truffles (6)",
+   "sec": "s4t",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4x",
+   "code": "4334",
+   "title": "My favourite Cake – any variety not in schedule, Sponge accepted",
+   "sec": "s4t",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4y",
+   "code": "4335",
+   "title": "Muffins – any variety (4) - no meat",
+   "sec": "s4t",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4z",
+   "code": "4336",
+   "title": "Scones – any variety (4) - not meat",
+   "sec": "s4t",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c50",
+   "code": "4337",
+   "title": "Any packet cake, round tin, top only iced, packet top to be attached",
+   "sec": "s4t",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c51",
+   "code": "4340",
+   "title": "Novelty Decorated Cake",
+   "sec": "s4t",
+   "money": [
+    500,
+    200,
+    100
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c53",
+   "code": "4401",
+   "title": "Three Roses, different varieties",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c54",
+   "code": "4402",
+   "title": "Three Roses, one variety, in three stages",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c55",
+   "code": "4403",
+   "title": "Rose - red",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c56",
+   "code": "4404",
+   "title": "Rose – yellow shades",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c57",
+   "code": "4405",
+   "title": "Rose – pink shades",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c58",
+   "code": "4406",
+   "title": "*Miniature Rose – one cut",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c59",
+   "code": "4407",
+   "title": "*One Full Bloom Rose – stamens showing",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5a",
+   "code": "4408",
+   "title": "One Rose – bi-colour or fancy colour",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5b",
+   "code": "4409",
+   "title": "One Rose – any other colour",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5c",
+   "code": "4410",
+   "title": "*One cut climbing Rose – showing at least two blooms; (length no more than 45cm from top of bottle)",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5d",
+   "code": "4411",
+   "title": "*One cut Floribunda Rose – at least one flower and two buds showing colour",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5e",
+   "code": "4412",
+   "title": "Container of Miniature roses - mixed varieties - any number of stems.",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5f",
+   "code": "4413",
+   "title": "Container of Roses - mixed varieties - any number of stems",
+   "sec": "s52",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5h",
+   "code": "4421",
+   "title": "Rose",
+   "sec": "s5g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5i",
+   "code": "4422",
+   "title": "Three Roses – different varieties",
+   "sec": "s5g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5j",
+   "code": "4423",
+   "title": "One cut Floribunda Rose –at least one flower and two buds showing colour",
+   "sec": "s5g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5k",
+   "code": "4424",
+   "title": "*One cut miniature Rose",
+   "sec": "s5g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5m",
+   "code": "4431",
+   "title": "*One Spike of Iris – any other variety",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5n",
+   "code": "4432",
+   "title": "*Container of any other Irises",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5o",
+   "code": "4433",
+   "title": "*Specimen of Flowering Shrub or Tree – not native",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5p",
+   "code": "4434",
+   "title": "*Specimen of Flowering Shrub or Tree – native to Australia. Exhibit to have name tag",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5q",
+   "code": "4435",
+   "title": "*Collection of Flowering Shrubs and/or Trees – one stalk of each kind",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5r",
+   "code": "4436",
+   "title": "Container of Sweet Peas",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5s",
+   "code": "4437",
+   "title": "*Collection of Sweet Peas – one stem of each variety",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5t",
+   "code": "4438",
+   "title": "*Container of Nasturtiums – not more than ten stems",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5u",
+   "code": "4439",
+   "title": "*Container of Lilac – one variety",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5v",
+   "code": "4440",
+   "title": "*Three varieties of Geranium Foliage in one container",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5w",
+   "code": "4441",
+   "title": "*Container of Stocks – three Spikes – laterals accepted",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5x",
+   "code": "4442",
+   "title": "Collection of Pansies – four blooms",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5y",
+   "code": "4443",
+   "title": "*One cut Spike or Truss",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5z",
+   "code": "4444",
+   "title": "*One Flower – single bloom – not creeper",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c60",
+   "code": "4445",
+   "title": "*One cut Creeper in flower",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c61",
+   "code": "4446",
+   "title": "*Collection of Bulbous Flowers and Rhizomes –three distinct kinds",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c62",
+   "code": "4447",
+   "title": "*Container of one kind of flower not in Schedule",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c63",
+   "code": "4448",
+   "title": "*Collection of cut flowers –one stem each – up to ten varieties",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c64",
+   "code": "4449",
+   "title": "*Container of Calendulas",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c65",
+   "code": "4450",
+   "title": "*Three different cuts of flower – most perfect match of colour",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c66",
+   "code": "4451",
+   "title": "*Three to Six Anemones",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c67",
+   "code": "4452",
+   "title": "*Container of Verbena – not more than six stems",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c68",
+   "code": "4453",
+   "title": "*Collection of Miniature Flowers",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c69",
+   "code": "4454",
+   "title": "*Collection of Cut Flowers – Six kinds – 2 stems of each kind, in separate containers, shrubs excluded– Marguerites and Geraniums accepted",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6a",
+   "code": "4455",
+   "title": "*One Cut Geranium in flower",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6b",
+   "code": "4456",
+   "title": "*Three cuts Grey Foliage – different varieties. Not to exceed 40 cm above container.",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6c",
+   "code": "4457",
+   "title": "*Container of Marguerites – eight blooms – one variety",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6d",
+   "code": "4458",
+   "title": "*Container of Marguerites – six blooms –six varieties",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6e",
+   "code": "4459",
+   "title": "*Collection of Geraniums – not necessarily distinct",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6f",
+   "code": "4460",
+   "title": "*Collection of Pelargoniums – three or more",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6g",
+   "code": "4461",
+   "title": "*One Camelia",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6h",
+   "code": "4462",
+   "title": "*One Carnation",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6i",
+   "code": "4463",
+   "title": "*Three Carnations",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6j",
+   "code": "4464",
+   "title": "*Three to Six Ranunculi",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6k",
+   "code": "4465",
+   "title": "*Three to six Gerberas",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6l",
+   "code": "4466",
+   "title": "*Iceland Poppies – one bloom of each colour",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6m",
+   "code": "4467",
+   "title": "*Container of Bulbous Flowers – mixed",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6n",
+   "code": "4468",
+   "title": "*Container of Aquilegias not necessarily distinct",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6o",
+   "code": "4469",
+   "title": "*Cut of Scented Geranium",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6p",
+   "code": "4470",
+   "title": "*Container of Snapdragons",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6q",
+   "code": "4471",
+   "title": "*Container of Alstroemeria",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6r",
+   "code": "4472",
+   "title": "*One cut not on Schedule",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6s",
+   "code": "4473",
+   "title": "*Container of Foliage – different – minimum of three stems",
+   "sec": "s5l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6u",
+   "code": "4481",
+   "title": "*One cut Cymbidium Orchid in bloom",
+   "sec": "s6t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6v",
+   "code": "4482",
+   "title": "*One cut Slipper Orchid in bloom",
+   "sec": "s6t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6w",
+   "code": "4483",
+   "title": "*One cut Native Orchid in bloom",
+   "sec": "s6t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6x",
+   "code": "4484",
+   "title": "*One cut any other variety Orchid in bloom",
+   "sec": "s6t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6z",
+   "code": "4491",
+   "title": "*One stem – Blue, Purple, Violet, Black – or blends there of",
+   "sec": "s6y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c70",
+   "code": "4492",
+   "title": "*One stem – Red, Brown, Tan – or blends there of",
+   "sec": "s6y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c71",
+   "code": "4493",
+   "title": "*One Stem – Apricot, Orange, Pink – or blends there of",
+   "sec": "s6y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c72",
+   "code": "4494",
+   "title": "*One stem – White or Yellow",
+   "sec": "s6y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c73",
+   "code": "4495",
+   "title": "*One stem – any other colour",
+   "sec": "s6y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c75",
+   "code": "4501",
+   "title": "Fine Maiden Hair Fern",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c76",
+   "code": "4502",
+   "title": "Coarse Maiden Hair",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c77",
+   "code": "4503",
+   "title": "Fern Fish Bone",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c78",
+   "code": "4504",
+   "title": "Fern Asparagus Fern",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c79",
+   "code": "4505",
+   "title": "Fern – any other variety",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7a",
+   "code": "4506",
+   "title": "Bonsai",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7b",
+   "code": "4507",
+   "title": "Cyclamen in Bloom",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7c",
+   "code": "4508",
+   "title": "Any other Pot Plant in Bloom",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7d",
+   "code": "4509",
+   "title": "Hanging Container in Bloom",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7e",
+   "code": "4510",
+   "title": "Hanging Container not in bloom",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7f",
+   "code": "4511",
+   "title": "Mounted Plant – any variety",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7g",
+   "code": "4512",
+   "title": "Multiple Planting in Bloom –in a pot or container",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7h",
+   "code": "4513",
+   "title": "Multiple Planting not in Bloom – in a pot or container",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7i",
+   "code": "4514",
+   "title": "Pot of Geranium – not climber",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7j",
+   "code": "4515",
+   "title": "Pot of Geranium – climbing",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7k",
+   "code": "4516",
+   "title": "Pot of Begonia",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7l",
+   "code": "4517",
+   "title": "Foliage Plant other than fern – may be variegated",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7m",
+   "code": "4518",
+   "title": "Cactus in a Pot – side shoots allowed",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7n",
+   "code": "4519",
+   "title": "Succulent in a Pot – side shoots allowed",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7o",
+   "code": "4520",
+   "title": "Cacti/succulent Garden – not to exceed 45cm",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7p",
+   "code": "4521",
+   "title": "Pot of Cacti/Succulents in flower",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7q",
+   "code": "4522",
+   "title": "Azalea in Bloom – pot not to exceed 45cms",
+   "sec": "s74",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7s",
+   "code": "4531",
+   "title": "Cymbidium Orchid in Bloom",
+   "sec": "s7r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7t",
+   "code": "4532",
+   "title": "Slipper Orchid in Bloom Australian Native",
+   "sec": "s7r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7u",
+   "code": "4533",
+   "title": "Orchid in Bloom",
+   "sec": "s7r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7v",
+   "code": "4534",
+   "title": "Any Other Variety Orchid in Bloom",
+   "sec": "s7r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7x",
+   "code": "4541",
+   "title": "Pot Plant in Bloom",
+   "sec": "s7w",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c7y",
+   "code": "4542",
+   "title": "Foliage Plant",
+   "sec": "s7w",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c7z",
+   "code": "4543",
+   "title": "Growing fairy garden accessories allowed",
+   "sec": "s7w",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c80",
+   "code": "4544",
+   "title": "Cactus in a Pot",
+   "sec": "s7w",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c81",
+   "code": "4545",
+   "title": "Succulent in a Pot",
+   "sec": "s7w",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c83",
+   "code": "4601",
+   "title": "Arrangement using Roses",
+   "sec": "s82",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c84",
+   "code": "4602",
+   "title": "Arrangement using Spring flowers",
+   "sec": "s82",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c85",
+   "code": "4603",
+   "title": "Arrangement of two colours only",
+   "sec": "s82",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c86",
+   "code": "4604",
+   "title": "“Something Simple”",
+   "sec": "s82",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c87",
+   "code": "4605",
+   "title": "Arrangement using artificial flowers and foliage",
+   "sec": "s82",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c88",
+   "code": "4606",
+   "title": "My Choice",
+   "sec": "s82",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8a",
+   "code": "4612",
+   "title": "Arrangement to match a plate.",
+   "sec": "s89",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8b",
+   "code": "4613",
+   "title": "Arrangement including wood",
+   "sec": "s89",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8c",
+   "code": "4614",
+   "title": "Pink and Pretty.",
+   "sec": "s89",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8d",
+   "code": "4615",
+   "title": "A day to Remember",
+   "sec": "s89",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8e",
+   "code": "4616",
+   "title": "Arrangement using foliage",
+   "sec": "s89",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8f",
+   "code": "4617",
+   "title": "My choice",
+   "sec": "s89",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8h",
+   "code": "4621",
+   "title": "Green and Red Arrangement",
+   "sec": "s8g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8i",
+   "code": "4622",
+   "title": "Small basket of flowers",
+   "sec": "s8g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8j",
+   "code": "4623",
+   "title": "Small arrangement under 15cms",
+   "sec": "s8g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8k",
+   "code": "4624",
+   "title": "My Choice",
+   "sec": "s8g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8l",
+   "code": "4625",
+   "title": "Arrangement using dried material",
+   "sec": "s8g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8n",
+   "code": "4631",
+   "title": "Green & Gold arrangement",
+   "sec": "s8m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c8o",
+   "code": "4632",
+   "title": "Basket of Flowers",
+   "sec": "s8m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c8p",
+   "code": "4633",
+   "title": "Roadside arrangement",
+   "sec": "s8m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c8q",
+   "code": "4634",
+   "title": "Floating Arrangement in a bowl",
+   "sec": "s8m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c8r",
+   "code": "4635",
+   "title": "My Choice",
+   "sec": "s8m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c8t",
+   "code": "4641",
+   "title": "Floral Saucer (saucer edges to be covered)",
+   "sec": "s8s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c8u",
+   "code": "4642",
+   "title": "Decorated hat",
+   "sec": "s8s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c8v",
+   "code": "4643",
+   "title": "Fairy Garden (max size 30 cm)",
+   "sec": "s8s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c8w",
+   "code": "4644",
+   "title": "Three flowers and a Toy",
+   "sec": "s8s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c8x",
+   "code": "4645",
+   "title": "Best decorated orange or potato - no pins allowed",
+   "sec": "s8s",
+   "money": [
+    500,
+    200,
+    0
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c8z",
+   "code": "4651",
+   "title": "Floral Saucer, (saucer edges to be covered)",
+   "sec": "s8y",
+   "money": [
+    300,
+    200,
+    0
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c90",
+   "code": "4652",
+   "title": "Fairy Garden (Max. size 30 cm)",
+   "sec": "s8y",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c91",
+   "code": "4653",
+   "title": "Decorated Footwear",
+   "sec": "s8y",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c92",
+   "code": "4654",
+   "title": "Creature made from anything that grows in the garden",
+   "sec": "s8y",
+   "money": [
+    500,
+    200,
+    0
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c93",
+   "code": "4655",
+   "title": "Collection of gum nuts",
+   "sec": "s8y",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c95",
+   "code": "4661",
+   "title": "Floral Saucer, (saucer edges to be covered)",
+   "sec": "s94",
+   "money": [
+    500,
+    200,
+    0
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c96",
+   "code": "4662",
+   "title": "Free Choice",
+   "sec": "s94",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c97",
+   "code": "4663",
+   "title": "Collection of Leaves",
+   "sec": "s94",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c98",
+   "code": "4664",
+   "title": "Creature made from anything that grows in the garden.",
+   "sec": "s94",
+   "money": [
+    500,
+    200,
+    0
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c99",
+   "code": "4665",
+   "title": "Collection of gum nuts",
+   "sec": "s94",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 333,
+ "preset": {
+  "id": "kerang-2026",
+  "year": 2026,
+  "scope": "Pavilion sections H Farm & Garden Produce (4001-4062), M Preserved Fruits & Jams (4101-4148), MA Cooking (4201-4271), MB Children's Cooking (4301-4340), N Cut Flowers (4401-4495), NA Potted Plants (4501-4545) and NB Floral Arrangements (4601-4665) of the 2026 schedule. Left out: wool, cereals & fodders, poultry, needlework/handcraft/knitting/crochet (PA-PD), photography (QA), primary school art/craft (RA, RC), secondary student work (S), ambassador/teenager awards, dogs, yard dogs, horses.",
+  "src": [
+   "https://www.kerangshow.com/wp-content/uploads/2026/09/KDAS-2026-Schedule-v3.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ssb-0030",
+  "utc": "2026-12-24T13:22Z"
+ }
+}

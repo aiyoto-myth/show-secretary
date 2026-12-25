@@ -1,0 +1,564 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Spring Show",
+  "date": "2026-03-21",
+  "cur": "GBP",
+  "fee": 50,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 100,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 75,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 50,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-03-19"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Division B – Flowers",
+   "money": null
+  },
+  {
+   "id": "st",
+   "code": "",
+   "name": "Division H – Flower Arranging",
+   "money": null
+  },
+  {
+   "id": "sy",
+   "code": "",
+   "name": "Division J – Home Fare",
+   "money": null
+  },
+  {
+   "id": "s17",
+   "code": "",
+   "name": "Division K – Handicraft",
+   "money": null
+  },
+  {
+   "id": "s1e",
+   "code": "",
+   "name": "Division M – Young Persons, Ages 4 - 8 inclusive",
+   "money": null
+  },
+  {
+   "id": "s1i",
+   "code": "",
+   "name": "Division N – Young Persons, Ages 9 - 14 inclusive",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "B1",
+   "title": "Vase of three stems of double daffodils",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "B2",
+   "title": "Vase of mixed daffodil varieties (not more than 9 stems) locally grown",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "B3",
+   "title": "One specimen stem daffodil, Division 1",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "B4",
+   "title": "One specimen stem daffodil, Division 2",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "B5",
+   "title": "One specimen stem daffodil, Division 3",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "B6",
+   "title": "Vase of three stems white petal daffodils, any Division (see RHS Show Handbook)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "B7",
+   "title": "Vase of three stems daffodils, white excluded, Division 1",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "B8",
+   "title": "Vase of three stems daffodils, Division 2",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "B9",
+   "title": "Vase of three stems daffodils, Division 3",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "B10",
+   "title": "Vase of three stems of Jonquilla or Tazetta daffodil Divisions 7/8",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "B11",
+   "title": "Vase of three stems Cyclamen type daffodil (see RHS Show Handbook)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "B12",
+   "title": "Three vases each of three daffodils, three distinct varieties",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "B13",
+   "title": "Display of five Hellebore flower heads in water (your own bowl or dish)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "B14",
+   "title": "A Cactus or succulent plant",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "B15",
+   "title": "Vase of not more than six polyanthus flowers",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "B16",
+   "title": "One planted pot of spring flowers",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "B17",
+   "title": "Vase of mixed bulb or corm flowers (not more than seven stems)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "B18",
+   "title": "Vase of one variety of any flowering shrub or tree (max. five stems)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "B19",
+   "title": "Vase of any one kind of hardy flower, excluding daffodil (max. nine stems)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "B20",
+   "title": "One pot plant - foliage",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "B21",
+   "title": "One pot plant - flowering",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "B22",
+   "title": "Vase of not more than six Primroses",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "B23",
+   "title": "Vase of mixed flowers, with or without foliage, not more than nine stems, bulbs excluded",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "B24",
+   "title": "Vase of one variety of any other narcissi",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "B25",
+   "title": "One spray Camellia blooms (grown in open)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "B26",
+   "title": "RICHARD TABOR DAFFODIL CHALLENGE CLASS. One Specimen stem daffodil, any division.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "H1",
+   "title": "“Easter Egg” – An Exhibit of shop-bought flowers",
+   "sec": "st",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "H2",
+   "title": "“Easter Egg” – An Exhibit of home-grown flowers",
+   "sec": "st",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "H3",
+   "title": "“Spring Symphony”– a planted basket",
+   "sec": "st",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "H4",
+   "title": "“Spring” A Miniature Exhibit, max size 100mm W x 100mm D x 100mm",
+   "sec": "st",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "J1",
+   "title": "Novice Class: (for new exhibitors) Five plain flapjacks",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "J2",
+   "title": "Celebrating Easter: Simnel cake using recipe on the next page",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "J3",
+   "title": "Gluten free 7” lemon drizzle cake",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "J4",
+   "title": "Six hot cross buns",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "J5",
+   "title": "A savoury red onion tart (round, 8”)",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "J6",
+   "title": "Six Easter garibaldi biscuits",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "J7",
+   "title": "My Favourite vinegar preserve (including pickle or chutney) Min.3 months old to allow flavours to develop. Use new screw-top lid",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "J8",
+   "title": "A jar of orange marmalade Jar size min. 12oz/340g",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "K1",
+   "title": "An item of Decoupage",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "K2",
+   "title": "A crochet shoulder bag",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "K3",
+   "title": "A hanging basket holder made using Macramé for a 6” pot",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "K4",
+   "title": "A hand-made item of hard material - pottery or wood",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "K5",
+   "title": "A knitted item of clothing for a baby or child",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "K6",
+   "title": "A pencil sketch of a typical garden scene of your choice, 8” x 10”",
+   "sec": "s17",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "M1",
+   "title": "Make an Easter card",
+   "sec": "s1e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1g",
+   "code": "M2",
+   "title": "Three Easter nest cakes",
+   "sec": "s1e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1h",
+   "code": "M3",
+   "title": "Decorate an egg for Easter",
+   "sec": "s1e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1j",
+   "code": "N1",
+   "title": "Make an Easter-themed collage using garden materials",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1k",
+   "code": "N2",
+   "title": "Draw a picture of your favourite garden bird",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1l",
+   "code": "N3",
+   "title": "Five Easter-themed fairy cakes",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 57,
+ "preset": {
+  "id": "egrga-spring-2026",
+  "year": 2026,
+  "scope": "Whole Spring Show schedule from the 2026 Members’ Handbook: 6 divisions, 50 classes (B, H, J, K, M, N).",
+  "src": [
+   "https://www.gardenreg.org/_files/ugd/3e32e2_2235ee089e21491d8fca40db26903c41.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss247",
+  "utc": "2026-12-24T13:08Z"
+ }
+}

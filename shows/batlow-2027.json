@@ -1,0 +1,4196 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Batlow Agricultural Show",
+  "date": "2027-04-03",
+  "cur": "AUD",
+  "fee": 100,
+  "juniorFee": 50,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2027-04-01"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "A Fruit: Apples Open Class",
+   "money": null
+  },
+  {
+   "id": "s7",
+   "code": "",
+   "name": "A Fruit: The Largest",
+   "money": null
+  },
+  {
+   "id": "s9",
+   "code": "",
+   "name": "A Fruit: Other Fruit & Nuts",
+   "money": null
+  },
+  {
+   "id": "sg",
+   "code": "",
+   "name": "A Fruit: Plate or Bowl of Apples",
+   "money": null
+  },
+  {
+   "id": "si",
+   "code": "",
+   "name": "A Fruit: Collection",
+   "money": null
+  },
+  {
+   "id": "sk",
+   "code": "",
+   "name": "A Fruit: 14 – under 18 Years",
+   "money": [
+    200,
+    100
+   ]
+  },
+  {
+   "id": "sm",
+   "code": "",
+   "name": "C Garden and Farm Produce",
+   "money": null
+  },
+  {
+   "id": "s1r",
+   "code": "",
+   "name": "D Jams, Jellies & Sauces: Jam",
+   "money": null
+  },
+  {
+   "id": "s20",
+   "code": "",
+   "name": "D Jams, Jellies & Sauces: Jelly and Marmalade",
+   "money": null
+  },
+  {
+   "id": "s29",
+   "code": "",
+   "name": "D Jams, Jellies & Sauces: Sauces and Pickles",
+   "money": null
+  },
+  {
+   "id": "s2o",
+   "code": "",
+   "name": "D Jams, Jellies & Sauces: Collections and Miscellaneous",
+   "money": null
+  },
+  {
+   "id": "s2w",
+   "code": "",
+   "name": "D Jams, Jellies & Sauces: 14 – under 18 Years",
+   "money": [
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s2z",
+   "code": "",
+   "name": "F Flowers and Plants: Dahlias",
+   "money": null
+  },
+  {
+   "id": "s3h",
+   "code": "",
+   "name": "F Flowers and Plants: Roses",
+   "money": null
+  },
+  {
+   "id": "s3q",
+   "code": "",
+   "name": "F Flowers and Plants: Miscellaneous",
+   "money": null
+  },
+  {
+   "id": "s4d",
+   "code": "",
+   "name": "F Flowers and Plants: Pot Plants",
+   "money": null
+  },
+  {
+   "id": "s4w",
+   "code": "",
+   "name": "F Flowers and Plants: Decorative",
+   "money": null
+  },
+  {
+   "id": "s56",
+   "code": "",
+   "name": "H Photography: Black & White, not over 18cm x 13cm",
+   "money": null
+  },
+  {
+   "id": "s5a",
+   "code": "",
+   "name": "H Photography: Colour Prints, not over 18cm x 13cm",
+   "money": null
+  },
+  {
+   "id": "s5n",
+   "code": "",
+   "name": "H Photography: Black & White or Colour, must be 18cm x 13cm",
+   "money": null
+  },
+  {
+   "id": "s5s",
+   "code": "",
+   "name": "H Photography: Enlargements, not over 41cm x 31cm",
+   "money": null
+  },
+  {
+   "id": "s5z",
+   "code": "",
+   "name": "H Photography: 14 – under 18 Years",
+   "money": [
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s67",
+   "code": "",
+   "name": "I Needlework",
+   "money": null
+  },
+  {
+   "id": "s76",
+   "code": "",
+   "name": "I Needlework: Local Residents (within 15km radius of Batlow)",
+   "money": null
+  },
+  {
+   "id": "s7c",
+   "code": "",
+   "name": "I Needlework: 14 – under 18 Years",
+   "money": [
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s7g",
+   "code": "",
+   "name": "L Knitting & Crochet",
+   "money": null
+  },
+  {
+   "id": "s84",
+   "code": "",
+   "name": "L Knitting & Crochet: Natural Fibres",
+   "money": null
+  },
+  {
+   "id": "s89",
+   "code": "",
+   "name": "L Knitting & Crochet: Home Spun",
+   "money": null
+  },
+  {
+   "id": "s8e",
+   "code": "",
+   "name": "L Knitting & Crochet: Cotton",
+   "money": null
+  },
+  {
+   "id": "s8j",
+   "code": "",
+   "name": "L Knitting & Crochet: 14 – under 18 Years",
+   "money": [
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s8n",
+   "code": "",
+   "name": "M Craftwork",
+   "money": null
+  },
+  {
+   "id": "s9g",
+   "code": "",
+   "name": "M Craftwork: 14 – under 18 Years",
+   "money": [
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s9l",
+   "code": "",
+   "name": "P Juniors: Fruit & Vegetable Open Juniors (All ages under 14 years)",
+   "money": [
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s9u",
+   "code": "",
+   "name": "P Juniors 11-under14 Years",
+   "money": [
+    200,
+    100
+   ]
+  },
+  {
+   "id": "sal",
+   "code": "",
+   "name": "P Juniors 10 Years & Under",
+   "money": [
+    200,
+    100
+   ]
+  },
+  {
+   "id": "sb5",
+   "code": "",
+   "name": "P Juniors 5 Years and Under",
+   "money": [
+    200,
+    100
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "A1",
+   "title": "Licensed Variety, 6 apples of ANY licensed variety: Bravo, Cosmic Crisp, Envy, Smitten, Kanzi, Pink Lady as examples",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "A2",
+   "title": "Heritage or Heirloom Variety, 6 apples of any heritage/heirloom variety eg Bonza, Jonathon, Granny Smith",
+   "sec": "s2",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "A3",
+   "title": "Any other Variety, 6 apples of any other variety",
+   "sec": "s2",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "A4",
+   "title": "Collection of Apples, 6 of four varieties (Ted Griffin Memorial)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "A5",
+   "title": "Three Largest Apples any variety (not less than 2nd grade)",
+   "sec": "s7",
+   "money": [
+    1000,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "A6",
+   "title": "Six Pears (sv)",
+   "sec": "s9",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "A7",
+   "title": "Six Quinces",
+   "sec": "s9",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "A8",
+   "title": "Plate of Berries",
+   "sec": "s9",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "A9",
+   "title": "Any other fruit not mentioned in schedule",
+   "sec": "s9",
+   "money": [
+    2000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "A10",
+   "title": "Plate of Chestnuts",
+   "sec": "s9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "A11",
+   "title": "Any other Nut not mentioned",
+   "sec": "s9",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "A12",
+   "title": "Plate of Apples using any variety of Apples. Quality and display to be the basis of judging.",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "A13",
+   "title": "Collection of Fruit - Home Gardeners",
+   "sec": "si",
+   "money": [
+    2000,
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "A14",
+   "title": "Six Apples -any single named variety",
+   "sec": "sk",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cn",
+   "code": "C1",
+   "title": "Champion Collection of Vegetables of Commercial Value",
+   "sec": "sm",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "C2",
+   "title": "Three White Turnips, A.V.",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "C3",
+   "title": "Three Carrots, long",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "C4",
+   "title": "Three Carrots, short",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "C5",
+   "title": "Largest Carrot",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "C6",
+   "title": "Three Parsnips",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "C7",
+   "title": "Three Table Beets, A.V.",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "C8",
+   "title": "Three Zucchini not over 18cm",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "C9",
+   "title": "Three pieces of Silver Beet",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "C10",
+   "title": "Three Cucumbers, apple shaped",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "C11",
+   "title": "Three Cucumbers, long",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "C12",
+   "title": "Largest Onion",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "C13",
+   "title": "Three Onions, white",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "C14",
+   "title": "Three Onions, brown",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "C15",
+   "title": "Three Onions, odourless",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "C16",
+   "title": "Collection of Onions, three of each variety",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "C17",
+   "title": "Collection of Tomatoes, coloured, three of each variety",
+   "sec": "sm",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "C18",
+   "title": "Six Tomatoes, ripe, any variety",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "C19",
+   "title": "Largest Tomato, to be judged by size and quality",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "C20",
+   "title": "Home Gardener’s Collection: All produce to be grown by the exhibitor.",
+   "sec": "sm",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "C21",
+   "title": "New Exhibitor’s Collection: All produce to be grown by the exhibitor",
+   "sec": "sm",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "C22",
+   "title": "Plate Green Beans",
+   "sec": "sm",
+   "money": [
+    2000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "C23",
+   "title": "Bunch Rhubarb, 10 stalks",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "C24",
+   "title": "One Vegetable Marrow",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "C25",
+   "title": "One Hubbard Squash, green or yellow",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "C26",
+   "title": "One Table Pumpkin",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "C27",
+   "title": "One Butternut Pumpkin",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "C28",
+   "title": "Best Largest Pumpkin",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "C29",
+   "title": "Three Table Pumpkins",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "C30",
+   "title": "One Squash, white or yellow",
+   "sec": "sm",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "C31",
+   "title": "Collection of Culinary Herbs",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "C32",
+   "title": "Any other Vegetable, three of each",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "C33",
+   "title": "Three Cobs Sweet Corn",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "C34",
+   "title": "Three Button Squash, any variety",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "C35",
+   "title": "1kg No 1 grade potatoes",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "C36",
+   "title": "Largest Potato",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "C37",
+   "title": "3 bulbs Garlic",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "C38",
+   "title": "Twelve Hen Eggs, any colour",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "C39",
+   "title": "Six Hen Eggs, any colour",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "C40",
+   "title": "Six Duck Eggs, any colour",
+   "sec": "sm",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "D1",
+   "title": "Jar Apricot Jam",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "D2",
+   "title": "Jar Plum Jam, light or dark",
+   "sec": "s1r",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "D3",
+   "title": "Jar Fig Jam",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "D4",
+   "title": "Jar Boysenberry Jam",
+   "sec": "s1r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "D5",
+   "title": "Jar Raspberry Jam",
+   "sec": "s1r",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "D6",
+   "title": "Jar Blackberry Jam",
+   "sec": "s1r",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "D7",
+   "title": "Jar Strawberry Jam",
+   "sec": "s1r",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "D8",
+   "title": "Any other Jam",
+   "sec": "s1r",
+   "money": [
+    2000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "D9",
+   "title": "Jar Apple Jelly",
+   "sec": "s20",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "D10",
+   "title": "Jar Quince Jelly",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "D11",
+   "title": "Jar Mint Jelly",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "D12",
+   "title": "Jar Cumquat Marmalade",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "D13",
+   "title": "Jar Orange Marmalade",
+   "sec": "s20",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "D14",
+   "title": "Jar Three Fruit Marmalade",
+   "sec": "s20",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "D15",
+   "title": "Jar Two Fruit Marmalade",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "D16",
+   "title": "Jar Lime Marmalade",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "D17",
+   "title": "Bottle Tomato Sauce",
+   "sec": "s29",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "D18",
+   "title": "Bottle Plum Sauce",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "D19",
+   "title": "Bottle Chilli Sauce",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "D20",
+   "title": "Bottle Apple Sauce",
+   "sec": "s29",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "D21",
+   "title": "Bottle Any other Sauce",
+   "sec": "s29",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "D22",
+   "title": "Jar Mustard Pickles",
+   "sec": "s29",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "D23",
+   "title": "Jar Green Tomato Pickles",
+   "sec": "s29",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "D24",
+   "title": "Jar Apple Chutney",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "D25",
+   "title": "Jar Bread & Butter Pickles",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "D26",
+   "title": "Jar Tomato Relish",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "D27",
+   "title": "Jar Corn Relish",
+   "sec": "s29",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "D28",
+   "title": "Jar Mixed Pickles",
+   "sec": "s29",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "D29",
+   "title": "Jar Zucchini Relish",
+   "sec": "s29",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "D30",
+   "title": "Any other Relish",
+   "sec": "s29",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "D31",
+   "title": "Jams, three varieties",
+   "sec": "s2o",
+   "money": [
+    1500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "D32",
+   "title": "Jelly, three varieties",
+   "sec": "s2o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "D33",
+   "title": "Marmalade, three varieties",
+   "sec": "s2o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "D34",
+   "title": "Jar Extracted Honey",
+   "sec": "s2o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "D35",
+   "title": "Jar Lemon Butter",
+   "sec": "s2o",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "D36",
+   "title": "Jar of preserved vegetable or fruit",
+   "sec": "s2o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "D37",
+   "title": "Bottle of soft drink or cordial",
+   "sec": "s2o",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "D38",
+   "title": "Jar Raspberry Jam",
+   "sec": "s2w",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2y",
+   "code": "D39",
+   "title": "Jar Tomato Relish",
+   "sec": "s2w",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c30",
+   "code": "F1",
+   "title": "1 Red Decorative Dahlia",
+   "sec": "s2z",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "F2",
+   "title": "1 White Decorative Dahlia",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "F3",
+   "title": "1 Yellow Decorative Dahlia",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "F4",
+   "title": "1 Pink Dahlia",
+   "sec": "s2z",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "F5",
+   "title": "1 another colour or shading Decorative Dahlia",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "F6",
+   "title": "1 vase 5 Decorative Dahlias",
+   "sec": "s2z",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "F7",
+   "title": "1 Red Cactus Dahlia",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "F8",
+   "title": "1 White Cactus Dahlia",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "F9",
+   "title": "1 Yellow Cactus Dahlia",
+   "sec": "s2z",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c39",
+   "code": "F10",
+   "title": "1 Pink Cactus Dahlia",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "F11",
+   "title": "1 Another colour or shading Cactus Dahlia",
+   "sec": "s2z",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "F12",
+   "title": "1 vase of 5 Cactus Dahlias",
+   "sec": "s2z",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "F13",
+   "title": "1 Ball or Pompon Dahlia",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "F14",
+   "title": "1 vase of 3 Ball or Pompon Dahlias",
+   "sec": "s2z",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "F15",
+   "title": "1 vase 5 mixed Ball or Pompon Dahlias",
+   "sec": "s2z",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "F16",
+   "title": "1 vase 3 Blooms any variety NND",
+   "sec": "s2z",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "F17",
+   "title": "1 vase 3 Blooms any variety NND (First Time Dahlia Exhibitor)",
+   "sec": "s2z",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "F18",
+   "title": "One Hybrid Tea Rose, long stem",
+   "sec": "s3h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "F19",
+   "title": "Three Roses, distinct",
+   "sec": "s3h",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "F20",
+   "title": "Three Roses, NND",
+   "sec": "s3h",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "F21",
+   "title": "Four (4) stages of Bloom, any variety",
+   "sec": "s3h",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "F22",
+   "title": "Bunch Roses (container to hold no more than 10 blooms)",
+   "sec": "s3h",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "F23",
+   "title": "Three Cuts Miniature Rose",
+   "sec": "s3h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "F24",
+   "title": "One Cut Floribunda Rose",
+   "sec": "s3h",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "F25",
+   "title": "Any other rose not mentioned in the schedule",
+   "sec": "s3h",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "F26",
+   "title": "Six Fuchsia Flowers, single type, NND",
+   "sec": "s3q",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "F27",
+   "title": "Six Fuchsia Flowers, double or semi-double type, NND",
+   "sec": "s3q",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "F28",
+   "title": "Three Fuchsia cuts, NND",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "F29",
+   "title": "Three cuts Gerberas",
+   "sec": "s3q",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3v",
+   "code": "F30",
+   "title": "Three cuts Crocus",
+   "sec": "s3q",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3w",
+   "code": "F31",
+   "title": "Six Blooms Nasturtium",
+   "sec": "s3q",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3x",
+   "code": "F32",
+   "title": "Six cuts Verbena",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "F33",
+   "title": "Six Petunia flowers",
+   "sec": "s3q",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3z",
+   "code": "F34",
+   "title": "Three cuts Salvia",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c40",
+   "code": "F35",
+   "title": "One cut Geranium",
+   "sec": "s3q",
+   "money": [
+    2000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c41",
+   "code": "F36",
+   "title": "One Spike Delphinium",
+   "sec": "s3q",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c42",
+   "code": "F37",
+   "title": "Three cuts Marigold",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c43",
+   "code": "F38",
+   "title": "Three cuts Zinnia",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c44",
+   "code": "F39",
+   "title": "One cut or head Hydrangea, av.",
+   "sec": "s3q",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c45",
+   "code": "F40",
+   "title": "Six cut Daisies, any one variety",
+   "sec": "s3q",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c46",
+   "code": "F41",
+   "title": "Amaryllis",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c47",
+   "code": "F42",
+   "title": "Nerine",
+   "sec": "s3q",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c48",
+   "code": "F43",
+   "title": "Lycoris",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c49",
+   "code": "F44",
+   "title": "Any other Lily",
+   "sec": "s3q",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4a",
+   "code": "F45",
+   "title": "One cut Australian Native Blossom",
+   "sec": "s3q",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4b",
+   "code": "F46",
+   "title": "One cut or bloom of any other flower not previously mentioned",
+   "sec": "s3q",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4c",
+   "code": "F47",
+   "title": "Collection of autumn flowers, at least 6 different cuts in a single vase (vase supplied)",
+   "sec": "s3q",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4e",
+   "code": "F48",
+   "title": "Hanging Basket",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4f",
+   "code": "F49",
+   "title": "Pot Plant Foliage",
+   "sec": "s4d",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4g",
+   "code": "F50",
+   "title": "Pot Plant Flowering",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4h",
+   "code": "F51",
+   "title": "Potted Fern",
+   "sec": "s4d",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4i",
+   "code": "F52",
+   "title": "African Violet",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4j",
+   "code": "F53",
+   "title": "Potted Geranium",
+   "sec": "s4d",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4k",
+   "code": "F54",
+   "title": "Potted Cactus",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4l",
+   "code": "F55",
+   "title": "Three Potted different Cacti in a single pot",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4m",
+   "code": "F56",
+   "title": "Potted Succulent",
+   "sec": "s4d",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4n",
+   "code": "F57",
+   "title": "Potted cactus/cacti and Succulent/s",
+   "sec": "s4d",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4o",
+   "code": "F58",
+   "title": "Potted Bonsai, group planting",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4p",
+   "code": "F59",
+   "title": "Potted Bonsai, evergreen",
+   "sec": "s4d",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4q",
+   "code": "F60",
+   "title": "Potted Bonsai, deciduous",
+   "sec": "s4d",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4r",
+   "code": "F61",
+   "title": "Potted Conifer",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4s",
+   "code": "F62",
+   "title": "Potted Begonia, av",
+   "sec": "s4d",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4t",
+   "code": "F63",
+   "title": "Potted Fuchsia, av",
+   "sec": "s4d",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4u",
+   "code": "F64",
+   "title": "Potted Australian Native",
+   "sec": "s4d",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4v",
+   "code": "F65",
+   "title": "Pot Plant. To be judged on its novelty/fun value or most unusual container",
+   "sec": "s4d",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4x",
+   "code": "F66",
+   "title": "Round bowl of flowers using dahlias, any colour, and any embellishment",
+   "sec": "s4w",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4y",
+   "code": "F67",
+   "title": "Green and Gorgeous. Arrangement of foliage and leaves only (including vase)",
+   "sec": "s4w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4z",
+   "code": "F68",
+   "title": "Arrangements of flowers in a miniature container (max. height of container & flowers 10cm)",
+   "sec": "s4w",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c50",
+   "code": "F69",
+   "title": "Arrangement of flowers in petite container (max. height of container and flowers 25cm)",
+   "sec": "s4w",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c51",
+   "code": "F70",
+   "title": "Arrangement of Roses and Buds, own foliage",
+   "sec": "s4w",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c52",
+   "code": "F71",
+   "title": "Autumn Harvest featuring apples. Other fruits, foliage & organic material can be included to embellish apples",
+   "sec": "s4w",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c53",
+   "code": "F72",
+   "title": "Native Beauty –an arrangement using native bloom/s, bud/s or foliage",
+   "sec": "s4w",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c54",
+   "code": "F73",
+   "title": "Arrangement of artificial flowers",
+   "sec": "s4w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c55",
+   "code": "F74",
+   "title": "Floral arrangement featuring Candles",
+   "sec": "s4w",
+   "money": [
+    2000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c57",
+   "code": "H1",
+   "title": "Open Subject",
+   "sec": "s56",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c58",
+   "code": "H2",
+   "title": "Portrait",
+   "sec": "s56",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c59",
+   "code": "H3",
+   "title": "Study of animal, bird, insect etc.",
+   "sec": "s56",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5b",
+   "code": "H4",
+   "title": "Open Subject",
+   "sec": "s5a",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5c",
+   "code": "H5",
+   "title": "Still Life",
+   "sec": "s5a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5d",
+   "code": "H6",
+   "title": "Action",
+   "sec": "s5a",
+   "money": [
+    2000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5e",
+   "code": "H7",
+   "title": "Landscape/Seascape",
+   "sec": "s5a",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5f",
+   "code": "H8",
+   "title": "Portrait",
+   "sec": "s5a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5g",
+   "code": "H9",
+   "title": "Child Study",
+   "sec": "s5a",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5h",
+   "code": "H10",
+   "title": "Single Bloom",
+   "sec": "s5a",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5i",
+   "code": "H11",
+   "title": "Multiple Flowers",
+   "sec": "s5a",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5j",
+   "code": "H12",
+   "title": "Animal Study",
+   "sec": "s5a",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5k",
+   "code": "H13",
+   "title": "Collection of three photos",
+   "sec": "s5a",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5l",
+   "code": "H14",
+   "title": "Baby Boy under 18 months",
+   "sec": "s5a",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5m",
+   "code": "H15",
+   "title": "Baby Girl under 18 months",
+   "sec": "s5a",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5o",
+   "code": "H16",
+   "title": "People of Ag shows Images capturing the people, personalities and community spirit of agricultural Shows.",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5p",
+   "code": "H17",
+   "title": "Agriculture in action Images showcasing agriculture, livestock, rural life, farming activities or agricultural practices.",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5q",
+   "code": "H18",
+   "title": "Agricultural Show Spirit Images reflecting the atmosphere, excitement and traditions of agricultural Shows",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5r",
+   "code": "H19",
+   "title": "Before and after photo of historical interest within the Snowy Valley Shire, to be mounted on a single sheet of card",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5t",
+   "code": "H20",
+   "title": "Black & White Enlargement: Open Subject",
+   "sec": "s5s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5u",
+   "code": "H21",
+   "title": "Black & White Enlargement: Portrait",
+   "sec": "s5s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5v",
+   "code": "H22",
+   "title": "Colour Enlargement: Open Subject",
+   "sec": "s5s",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5w",
+   "code": "H23",
+   "title": "Colour Enlargement: Portrait",
+   "sec": "s5s",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5x",
+   "code": "H24",
+   "title": "Colour Enlargement: Floral Study",
+   "sec": "s5s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5y",
+   "code": "H25",
+   "title": "Colour Enlargement: Animal Study",
+   "sec": "s5s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c60",
+   "code": "H26",
+   "title": "Humorous",
+   "sec": "s5z",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c61",
+   "code": "H27",
+   "title": "Action",
+   "sec": "s5z",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c62",
+   "code": "H28",
+   "title": "Animal/bird/insect",
+   "sec": "s5z",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c63",
+   "code": "H29",
+   "title": "Open subject",
+   "sec": "s5z",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c64",
+   "code": "H30",
+   "title": "Selfies",
+   "sec": "s5z",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c65",
+   "code": "H31",
+   "title": "Selfie with a friend",
+   "sec": "s5z",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c66",
+   "code": "H32",
+   "title": "Selfie with a pet",
+   "sec": "s5z",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c68",
+   "code": "I1",
+   "title": "Machine made adult garment",
+   "sec": "s67",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c69",
+   "code": "I2",
+   "title": "Machine made child’s garment",
+   "sec": "s67",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6a",
+   "code": "I3",
+   "title": "Baby’s Dress",
+   "sec": "s67",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6b",
+   "code": "I4",
+   "title": "Machine made house item",
+   "sec": "s67",
+   "money": [
+    2000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6c",
+   "code": "I5",
+   "title": "Prettiest apron",
+   "sec": "s67",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6d",
+   "code": "I6",
+   "title": "Bought Kit embroidery (cross stitch etc.)",
+   "sec": "s67",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6e",
+   "code": "I7",
+   "title": "Item of counted cross stitch",
+   "sec": "s67",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6f",
+   "code": "I8",
+   "title": "Item of counted thread work, Hardanger etc not cross stitch",
+   "sec": "s67",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6g",
+   "code": "I9",
+   "title": "Best piece of tapestry, traditional",
+   "sec": "s67",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6h",
+   "code": "I10",
+   "title": "Best piece of long stitch",
+   "sec": "s67",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6i",
+   "code": "I11",
+   "title": "Patchwork Quilt",
+   "sec": "s67",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6j",
+   "code": "I12",
+   "title": "Applique quilt",
+   "sec": "s67",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6k",
+   "code": "I13",
+   "title": "Embroidered quilt",
+   "sec": "s67",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6l",
+   "code": "I14",
+   "title": "Patchwork Cot quilt",
+   "sec": "s67",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6m",
+   "code": "I15",
+   "title": "Applique cot quilt",
+   "sec": "s67",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6n",
+   "code": "I16",
+   "title": "Patchwork any other item",
+   "sec": "s67",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6o",
+   "code": "I17",
+   "title": "Patchwork Bag",
+   "sec": "s67",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6p",
+   "code": "I18",
+   "title": "Patchwork cushion",
+   "sec": "s67",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6q",
+   "code": "I19",
+   "title": "Mini Quilt no bigger the 12” x 8” excluding the border",
+   "sec": "s67",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6r",
+   "code": "I20",
+   "title": "Crazy Patchwork Item",
+   "sec": "s67",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6s",
+   "code": "I21",
+   "title": "Quilted article or garment",
+   "sec": "s67",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6t",
+   "code": "I22",
+   "title": "Smocked article or garment",
+   "sec": "s67",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6u",
+   "code": "I23",
+   "title": "Piece of creative embroidery, hand worked",
+   "sec": "s67",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6v",
+   "code": "I24",
+   "title": "Textured Embroidery – Stumpwork, Brazilian, Ribbon etc.",
+   "sec": "s67",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6w",
+   "code": "I25",
+   "title": "Embroidered picture or wall hanging, any medium",
+   "sec": "s67",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6x",
+   "code": "I26",
+   "title": "Embroidered table centre, cloth or duchess set.",
+   "sec": "s67",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6y",
+   "code": "I27",
+   "title": "Item of Wearable Art eg Felting, beading",
+   "sec": "s67",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6z",
+   "code": "I28",
+   "title": "Item of fabric painting, any medium",
+   "sec": "s67",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c70",
+   "code": "I29",
+   "title": "Item of creative machine embroidery",
+   "sec": "s67",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c71",
+   "code": "I30",
+   "title": "Item of computerised machine embroidery",
+   "sec": "s67",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c72",
+   "code": "I31",
+   "title": "Best constructed cushion, any medium",
+   "sec": "s67",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c73",
+   "code": "I32",
+   "title": "Novelty cushion",
+   "sec": "s67",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c74",
+   "code": "I33",
+   "title": "Soft toy",
+   "sec": "s67",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c75",
+   "code": "I34",
+   "title": "Any other form of needlework not mentioned",
+   "sec": "s67",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c77",
+   "code": "I35",
+   "title": "Item of work by person under 18 years",
+   "sec": "s76",
+   "money": [
+    500,
+    100
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c78",
+   "code": "I36",
+   "title": "Item of work by senior over 75 years",
+   "sec": "s76",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c79",
+   "code": "I37",
+   "title": "Item of work done by hand",
+   "sec": "s76",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7a",
+   "code": "I38",
+   "title": "Item of work done by machine",
+   "sec": "s76",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7b",
+   "code": "I39",
+   "title": "Cushion any medium",
+   "sec": "s76",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7d",
+   "code": "I40",
+   "title": "Any Machine-made garment",
+   "sec": "s7c",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c7e",
+   "code": "I41",
+   "title": "Any Handmade Item",
+   "sec": "s7c",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c7f",
+   "code": "I42",
+   "title": "Any Patchwork Item",
+   "sec": "s7c",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c7h",
+   "code": "L1",
+   "title": "Crochet or knitted rug",
+   "sec": "s7g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7i",
+   "code": "L2",
+   "title": "Best and daintiest baby set, knitted",
+   "sec": "s7g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7j",
+   "code": "L3",
+   "title": "Best and daintiest baby set, crochet",
+   "sec": "s7g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7k",
+   "code": "L4",
+   "title": "Best and daintiest baby frock, knitted",
+   "sec": "s7g",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7l",
+   "code": "L5",
+   "title": "Best baby frock, crochet",
+   "sec": "s7g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7m",
+   "code": "L6",
+   "title": "Best and daintiest bootees, one pair, crochet",
+   "sec": "s7g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7n",
+   "code": "L7",
+   "title": "Best and daintiest bootees, one pair, knitted",
+   "sec": "s7g",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7o",
+   "code": "L8",
+   "title": "Best baby jumper or cardigan",
+   "sec": "s7g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7p",
+   "code": "L9",
+   "title": "Baby matinee jacket or cardigan in pure wool (label to be attached)",
+   "sec": "s7g",
+   "money": [
+    700,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7q",
+   "code": "L10",
+   "title": "Baby matinee jacket",
+   "sec": "s7g",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7r",
+   "code": "L11",
+   "title": "Baby shawl, crochet or knitted",
+   "sec": "s7g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7s",
+   "code": "L12",
+   "title": "Child’s garment, knitted",
+   "sec": "s7g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7t",
+   "code": "L13",
+   "title": "Man’s garment, knitted",
+   "sec": "s7g",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7u",
+   "code": "L14",
+   "title": "Lady's garment, knitted",
+   "sec": "s7g",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7v",
+   "code": "L15",
+   "title": "Lady’s garment, crochet",
+   "sec": "s7g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7w",
+   "code": "L16",
+   "title": "Mans garment, crochet",
+   "sec": "s7g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7x",
+   "code": "L17",
+   "title": "Garment, machine knitted",
+   "sec": "s7g",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7y",
+   "code": "L18",
+   "title": "Lady's shawl or stole, crochet or knitted",
+   "sec": "s7g",
+   "money": [
+    2000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7z",
+   "code": "L19",
+   "title": "Wearable Accessory (eg hat, scarf, socks etc)",
+   "sec": "s7g",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c80",
+   "code": "L20",
+   "title": "Child's toy, crochet or knitted",
+   "sec": "s7g",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c81",
+   "code": "L21",
+   "title": "Set of doll's clothes, knitted",
+   "sec": "s7g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c82",
+   "code": "L22",
+   "title": "Set of doll's clothes, crochet",
+   "sec": "s7g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c83",
+   "code": "L23",
+   "title": "Any other article not previously mentioned",
+   "sec": "s7g",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c85",
+   "code": "L24",
+   "title": "Garment, knitted in natural fibres",
+   "sec": "s84",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c86",
+   "code": "L25",
+   "title": "Garment, crochet in natural fibres",
+   "sec": "s84",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c87",
+   "code": "L26",
+   "title": "Woven garment",
+   "sec": "s84",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c88",
+   "code": "L27",
+   "title": "Woven item",
+   "sec": "s84",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8a",
+   "code": "L28",
+   "title": "Garment, knitted",
+   "sec": "s89",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8b",
+   "code": "L29",
+   "title": "Garment, crochet",
+   "sec": "s89",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8c",
+   "code": "L30",
+   "title": "Three different hanks of home spun yarn",
+   "sec": "s89",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8d",
+   "code": "L31",
+   "title": "Garment or article of hand weaving",
+   "sec": "s89",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8f",
+   "code": "L32",
+   "title": "Garment, knitted or crochet",
+   "sec": "s8e",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8g",
+   "code": "L33",
+   "title": "Crochet duchess set",
+   "sec": "s8e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8h",
+   "code": "L34",
+   "title": "Item of crochet (tablecloth, doily, runner)",
+   "sec": "s8e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8i",
+   "code": "L35",
+   "title": "Item of filet crochet",
+   "sec": "s8e",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8k",
+   "code": "L36",
+   "title": "Knitted Beanie",
+   "sec": "s8j",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c8l",
+   "code": "L37",
+   "title": "Crochet item",
+   "sec": "s8j",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c8m",
+   "code": "L38",
+   "title": "Soft Toy",
+   "sec": "s8j",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c8o",
+   "code": "M1",
+   "title": "Pot Trivet",
+   "sec": "s8n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8p",
+   "code": "M2",
+   "title": "Best bag",
+   "sec": "s8n",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8q",
+   "code": "M3",
+   "title": "Best article made from recycled material",
+   "sec": "s8n",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8r",
+   "code": "M4",
+   "title": "Piece of leatherwork",
+   "sec": "s8n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8s",
+   "code": "M5",
+   "title": "Article made from wood",
+   "sec": "s8n",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8t",
+   "code": "M6",
+   "title": "Article made from metal",
+   "sec": "s8n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8u",
+   "code": "M7",
+   "title": "Wall plaque or picture using raw materials e.g. wool, bark or dried flowers",
+   "sec": "s8n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8v",
+   "code": "M8",
+   "title": "Wall plaque or hanging, any medium",
+   "sec": "s8n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8w",
+   "code": "M9",
+   "title": "Large article of folk art, larger than 30cm",
+   "sec": "s8n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8x",
+   "code": "M10",
+   "title": "Small article of folk art, smaller than 30 cm",
+   "sec": "s8n",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8y",
+   "code": "M11",
+   "title": "Childs Toy",
+   "sec": "s8n",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8z",
+   "code": "M12",
+   "title": "Novelty toy, any medium",
+   "sec": "s8n",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c90",
+   "code": "M13",
+   "title": "Any craft using paper e.g. decoupage, paper tole, quilling",
+   "sec": "s8n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c91",
+   "code": "M14",
+   "title": "One page of scrapbooking, theme “FAMILY”",
+   "sec": "s8n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c92",
+   "code": "M15",
+   "title": "Wire Art",
+   "sec": "s8n",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c93",
+   "code": "M16",
+   "title": "Decorative Book mark",
+   "sec": "s8n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c94",
+   "code": "M17",
+   "title": "Unique Jewellery - Wearable",
+   "sec": "s8n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c95",
+   "code": "M18",
+   "title": "Collection of three Christmas decorations, e.g. tree, table, etc.",
+   "sec": "s8n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c96",
+   "code": "M19",
+   "title": "Collection of six different techniques of craft made by the same entrant",
+   "sec": "s8n",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c97",
+   "code": "M20",
+   "title": "Article of garden art, any medium, for outdoor display",
+   "sec": "s8n",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c98",
+   "code": "M21",
+   "title": "Any mode of craft not mentioned",
+   "sec": "s8n",
+   "money": [
+    2000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c99",
+   "code": "M22",
+   "title": "Any item using a kit base eg. kit beading",
+   "sec": "s8n",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9a",
+   "code": "M23",
+   "title": "Any Painting using kit base eg Paint by numbers",
+   "sec": "s8n",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9b",
+   "code": "M24",
+   "title": "Handmade Wooden Jewellery Box",
+   "sec": "s8n",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9c",
+   "code": "M25",
+   "title": "Original Lego design built by person over 17years old",
+   "sec": "s8n",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9d",
+   "code": "M26",
+   "title": "Item of craft by Senior (over 80years)",
+   "sec": "s8n",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9e",
+   "code": "M27",
+   "title": "Household Item. Any Craft",
+   "sec": "s8n",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9f",
+   "code": "M28",
+   "title": "Sculpture or carving, any medium",
+   "sec": "s8n",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9h",
+   "code": "M29",
+   "title": "Any craft using paper",
+   "sec": "s9g",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c9i",
+   "code": "M30",
+   "title": "Any other craft item not made with computer design",
+   "sec": "s9g",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c9j",
+   "code": "M31",
+   "title": "Handmade Wooden Jewellery Box",
+   "sec": "s9g",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c9k",
+   "code": "M32",
+   "title": "Handmade Metal Item",
+   "sec": "s9g",
+   "money": [
+    1000
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c9m",
+   "code": "P1",
+   "title": "Any other fruit.",
+   "sec": "s9l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c9n",
+   "code": "P2",
+   "title": "Three carrots",
+   "sec": "s9l",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c9o",
+   "code": "P3",
+   "title": "A bowl of cherry tomatoes",
+   "sec": "s9l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c9p",
+   "code": "P4",
+   "title": "One table pumpkin",
+   "sec": "s9l",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c9q",
+   "code": "P5",
+   "title": "Largest tomato",
+   "sec": "s9l",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c9r",
+   "code": "P6",
+   "title": "Most unusual vegetable.",
+   "sec": "s9l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c9s",
+   "code": "P7",
+   "title": "Container of mixed vegetables",
+   "sec": "s9l",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c9t",
+   "code": "P8",
+   "title": "Any other vegetable",
+   "sec": "s9l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c9v",
+   "code": "P9",
+   "title": "Best cake, not packet, top iced only",
+   "sec": "s9u",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c9w",
+   "code": "P10",
+   "title": "6 decorated Arrowroot biscuits",
+   "sec": "s9u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c9x",
+   "code": "P11",
+   "title": "Best decorated cupcakes, 3 all the same",
+   "sec": "s9u",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c9y",
+   "code": "P12",
+   "title": "Art: Any Medium, maximum size of 42cm x 31cm",
+   "sec": "s9u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c9z",
+   "code": "P13",
+   "title": "Drawing in Black & White",
+   "sec": "s9u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ca0",
+   "code": "P14",
+   "title": "Painting – any subject",
+   "sec": "s9u",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ca1",
+   "code": "P15",
+   "title": "Any other work",
+   "sec": "s9u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ca2",
+   "code": "P16",
+   "title": "Humorous",
+   "sec": "s9u",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ca3",
+   "code": "P17",
+   "title": "Colour print-people/person",
+   "sec": "s9u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ca4",
+   "code": "P18",
+   "title": "Colour print - animal/bird/Insect",
+   "sec": "s9u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ca5",
+   "code": "P19",
+   "title": "Open",
+   "sec": "s9u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ca6",
+   "code": "P20",
+   "title": "Up Close photography study",
+   "sec": "s9u",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ca7",
+   "code": "P21",
+   "title": "Best article of metalwork",
+   "sec": "s9u",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ca8",
+   "code": "P22",
+   "title": "Best piece of woodwork",
+   "sec": "s9u",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ca9",
+   "code": "P23",
+   "title": "Item of handmade jewellery",
+   "sec": "s9u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "caa",
+   "code": "P24",
+   "title": "Greeting Card",
+   "sec": "s9u",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cab",
+   "code": "P25",
+   "title": "Collage page",
+   "sec": "s9u",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cac",
+   "code": "P26",
+   "title": "Item of needlework",
+   "sec": "s9u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cad",
+   "code": "P27",
+   "title": "Sculpture (any medium)",
+   "sec": "s9u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cae",
+   "code": "P28",
+   "title": "Handmade model – any material",
+   "sec": "s9u",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "caf",
+   "code": "P29",
+   "title": "Own poem/story (max 500 words on A4)",
+   "sec": "s9u",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cag",
+   "code": "P30",
+   "title": "Any other handiwork",
+   "sec": "s9u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cah",
+   "code": "P31",
+   "title": "Original Lego Item",
+   "sec": "s9u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cai",
+   "code": "P32",
+   "title": "Model using items of nature; Model using recycled material including egg carton",
+   "sec": "s9u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "caj",
+   "code": "P33",
+   "title": "Pinecone Person or ornament",
+   "sec": "s9u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cak",
+   "code": "P34",
+   "title": "Any Craft not mentioned",
+   "sec": "s9u",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cam",
+   "code": "P35",
+   "title": "Plate of six pikelets",
+   "sec": "sal",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "can",
+   "code": "P36",
+   "title": "Best packet cake - top iced only",
+   "sec": "sal",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cao",
+   "code": "P37",
+   "title": "Best decorated cup cake.",
+   "sec": "sal",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cap",
+   "code": "P38",
+   "title": "Plate of six cookies any variety",
+   "sec": "sal",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "caq",
+   "code": "P39",
+   "title": "Handmade mask.",
+   "sec": "sal",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "car",
+   "code": "P40",
+   "title": "Greeting card",
+   "sec": "sal",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cas",
+   "code": "P41",
+   "title": "Best Original Lego item",
+   "sec": "sal",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cat",
+   "code": "P42",
+   "title": "3 decorated hard boiled eggs",
+   "sec": "sal",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cau",
+   "code": "P43",
+   "title": "Best item of needlework",
+   "sec": "sal",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cav",
+   "code": "P44",
+   "title": "Sculpture made from Nature",
+   "sec": "sal",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "caw",
+   "code": "P45",
+   "title": "Model or robot made from recycled material",
+   "sec": "sal",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cax",
+   "code": "P46",
+   "title": "Best painting or drawing.",
+   "sec": "sal",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cay",
+   "code": "P47",
+   "title": "Artwork – any medium",
+   "sec": "sal",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "caz",
+   "code": "P48",
+   "title": "Mini Story including picture",
+   "sec": "sal",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cb0",
+   "code": "P49",
+   "title": "Paper Plate Craft",
+   "sec": "sal",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cb1",
+   "code": "P50",
+   "title": "Grass Head",
+   "sec": "sal",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cb2",
+   "code": "P51",
+   "title": "Model using items from nature",
+   "sec": "sal",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cb3",
+   "code": "P52",
+   "title": "Decorated flower pot (with or without plant)",
+   "sec": "sal",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cb4",
+   "code": "P53",
+   "title": "Novelty fruit &/or veg character",
+   "sec": "sal",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cb6",
+   "code": "P54",
+   "title": "Best picture any medium.",
+   "sec": "sb5",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cb7",
+   "code": "P55",
+   "title": "Best piece of craft work",
+   "sec": "sb5",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cb8",
+   "code": "P56",
+   "title": "Best item made from nature",
+   "sec": "sb5",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cb9",
+   "code": "P57",
+   "title": "1 decorated hard boiled egg",
+   "sec": "sb5",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cba",
+   "code": "P58",
+   "title": "Best dressed soft toy.",
+   "sec": "sb5",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cbb",
+   "code": "P59",
+   "title": "Best decorated cupcake",
+   "sec": "sb5",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cbc",
+   "code": "P60",
+   "title": "6 chocolate crackles",
+   "sec": "sb5",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cbd",
+   "code": "P61",
+   "title": "Best Puppet",
+   "sec": "sb5",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cbe",
+   "code": "P62",
+   "title": "Plate of nature",
+   "sec": "sb5",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cbf",
+   "code": "P63",
+   "title": "Pet Rock",
+   "sec": "sb5",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cbg",
+   "code": "P64",
+   "title": "Duplo or Lego item (must be original)",
+   "sec": "sb5",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cbh",
+   "code": "P65",
+   "title": "Sculpture from Plasticene, play dough or clay",
+   "sec": "sb5",
+   "money": [
+    500
+   ],
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cbi",
+   "code": "P66",
+   "title": "Item made from an egg carton",
+   "sec": "sb5",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cbj",
+   "code": "P67",
+   "title": "Paper Plate mask",
+   "sec": "sb5",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cbk",
+   "code": "P68",
+   "title": "Any other craft not mentioned",
+   "sec": "sb5",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 416,
+ "preset": {
+  "id": "batlow-2027",
+  "year": 2027,
+  "scope": "103rd show (3 April 2027), the nine 2027 pavilion section schedules on the website: A Fruit, C Garden and Farm Produce, D Jams Jellies & Sauces, F Flowers and Plants, H Photography, I Needlework, L Knitting & Crochet, M Craftwork, P Juniors (classes 1-68). Codes are the section letter + class number, as on the entry form. Left out: B Art (no schedule file on the site), E Cookery (the file on the site is still the 2026 one, closing 26 March 2026), G Poultry and P junior poultry 69-80, horses, Best Dress Young Show Person, the unnumbered Group/State wool competition, and champion / most successful exhibitor awards.",
+  "src": [
+   "https://www.batlowshow.com.au/_files/ugd/cafb02_2bcff4d538d347a98caf25c8f5953451.pdf",
+   "https://www.batlowshow.com.au/_files/ugd/cafb02_7218ab1cf1854e42a715e3f4c0f67d91.pdf",
+   "https://www.batlowshow.com.au/_files/ugd/cafb02_9b7bee9178014cb39e3eb6ccc05afc89.pdf",
+   "https://www.batlowshow.com.au/_files/ugd/cafb02_03706dcfd7814ee097275696dda33923.pdf",
+   "https://www.batlowshow.com.au/_files/ugd/cafb02_6a5c4334ef094c84b7932617e4dc6333.pdf",
+   "https://www.batlowshow.com.au/_files/ugd/cafb02_382e8310c7434ce981562256e578e140.pdf",
+   "https://www.batlowshow.com.au/_files/ugd/cafb02_76aee123837b4b3aa9e73e1497bf0463.pdf",
+   "https://www.batlowshow.com.au/_files/ugd/cafb02_aead79baae894e9a98c616d6b87cc007.pdf",
+   "https://www.batlowshow.com.au/_files/ugd/cafb02_49c8f757a21f445f96627fbe13168b02.pdf",
+   "https://www.batlowshow.com.au/_files/ugd/cafb02_ad515f8f45d244ab860e91eb733dc3ff.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ssb-0220",
+  "utc": "2026-12-24T13:22Z"
+ }
+}

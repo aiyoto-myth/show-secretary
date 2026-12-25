@@ -1,0 +1,709 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Great Baddow Horticultural Society Spring Show",
+  "date": "2027-04-08",
+  "cur": "GBP",
+  "fee": 10,
+  "juniorFee": 10,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 4,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Section I – Narcissi (Daffodils): Division 1 – Trumpet",
+   "money": null
+  },
+  {
+   "id": "s5",
+   "code": "",
+   "name": "Section I – Narcissi: Division 2 – Large Cup",
+   "money": null
+  },
+  {
+   "id": "s8",
+   "code": "",
+   "name": "Section I – Narcissi: Division 3 – Small Cup",
+   "money": null
+  },
+  {
+   "id": "sb",
+   "code": "",
+   "name": "Section I – Narcissi: Division 4 – Double",
+   "money": null
+  },
+  {
+   "id": "se",
+   "code": "",
+   "name": "Section I – Narcissi: Multihead Any Type",
+   "money": null
+  },
+  {
+   "id": "sg",
+   "code": "",
+   "name": "Section I – Narcissi: Miniature",
+   "money": null
+  },
+  {
+   "id": "si",
+   "code": "",
+   "name": "Section I – Narcissi: Any Other Narcissi Not Named in the Schedule",
+   "money": null
+  },
+  {
+   "id": "sm",
+   "code": "",
+   "name": "Section I – Narcissi: Novice",
+   "money": null
+  },
+  {
+   "id": "sp",
+   "code": "",
+   "name": "Section I – Narcissi: Special Class",
+   "money": null
+  },
+  {
+   "id": "sr",
+   "code": "",
+   "name": "Section II – General Flowers and Vegetables",
+   "money": null
+  },
+  {
+   "id": "s1g",
+   "code": "",
+   "name": "Section III – Floral Art",
+   "money": null
+  },
+  {
+   "id": "s1j",
+   "code": "",
+   "name": "Section III – Floral Art: Novice (see rule 15)",
+   "money": null
+  },
+  {
+   "id": "s1l",
+   "code": "",
+   "name": "Section III – Floral Art: Junior exhibitors (under 16)",
+   "money": null
+  },
+  {
+   "id": "s1n",
+   "code": "",
+   "name": "Section IV – Handicrafts",
+   "money": null
+  },
+  {
+   "id": "s20",
+   "code": "",
+   "name": "Section V – Photography",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "Narcissus, one bloom",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "Narcissi, three stems, one or more varieties, one vase",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "3",
+   "title": "Narcissus, one bloom",
+   "sec": "s5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "4",
+   "title": "Narcissi, three stems, one or more varieties, one vase",
+   "sec": "s5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "5",
+   "title": "Narcissus, one bloom",
+   "sec": "s8",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "6",
+   "title": "three stems, one or more varieties, one vase",
+   "sec": "s8",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "7",
+   "title": "Narcissus, one bloom",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "8",
+   "title": "Narcissi, three stems, one or more varieties, one vase",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "9",
+   "title": "Narcissi, three stems, one or more varieties, one vase",
+   "sec": "se",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "10",
+   "title": "Narcissi, three stems, one or more varieties, one vase",
+   "sec": "sg",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "11",
+   "title": "Narcissus, one bloom",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "12",
+   "title": "three stems, one or more varieties, one vase",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "13",
+   "title": "Narcissi, in a container as grown 30cm or less",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "14",
+   "title": "Narcissus, one bloom",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "15",
+   "title": "Narcissi, three stems, one or more varieties, one vase",
+   "sec": "sm",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "16",
+   "title": "Narcissus, one bloom from bulbs supplied to members in 2026",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "30",
+   "title": "Alpine, one in a pan or pot",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "31",
+   "title": "Camellia, one bloom",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "32",
+   "title": "Heathers, one or more varieties in a vase",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "33",
+   "title": "Pansies or Violas, five stems",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "34",
+   "title": "Polyanthus, and or auriculas multi-headed, five stems",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "35",
+   "title": "Tulips, single self-colour, three stems",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "36",
+   "title": "Tulips, one variety excluding self-colour, three stems",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "37",
+   "title": "Tulips, double, self-colour, three stems",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "38",
+   "title": "Tulips, double, excluding self-colour, three stems",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "39",
+   "title": "Foliage shrub or tree, one or more varieties, three stems, one vase",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "40",
+   "title": "Flowering shrub or tree, one or more varieties, three stems, one vase",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "41",
+   "title": "Flowers, other than Narcissi and those specifically named in the schedule, one vase",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "42",
+   "title": "Flowering bulbs or corms, other than narcissi in a container as grown",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "43",
+   "title": "Flowering plant, in a pot of 15cm in diameter or less",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "44",
+   "title": "Flowering plant, in a pot of over 15cm diameter",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "45",
+   "title": "Foliage plant, in a pot of 15cm diameter or less excluding Bonsai",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "46",
+   "title": "Foliage plant, in a pot of over 15cm diameter excluding Bonsai",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "47",
+   "title": "Cactus, in a pot of 15cm diameter or less",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "48",
+   "title": "Cactus, in a pot of over 15cm diameter",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "49",
+   "title": "Succulent",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "50",
+   "title": "Orchid",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "51",
+   "title": "Any Vegetable",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "52",
+   "title": "Rhubarb, two sticks, as grown or forced foliage trimmed to approx. 7.5cm",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "53",
+   "title": "Bonsai",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "60",
+   "title": "SPRING TIME – an exhibit of fresh flowers and foliage.",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "61",
+   "title": "FLOWER BASKET – an exhibit of fresh flowers and foliage with accessories",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "62",
+   "title": "Early Colour– an exhibit of fresh flowers and foliage",
+   "sec": "s1j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "63",
+   "title": "Easter Time– an exhibit of fresh flowers and foliage.",
+   "sec": "s1l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1o",
+   "code": "70",
+   "title": "Needlework, any article.",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "71",
+   "title": "Cross stitch picture or pattern.",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "72",
+   "title": "Item of Knitting",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "73",
+   "title": "Greetings card, any material approximately 15cm x 12.5cm",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "74",
+   "title": "Painting in any medium.",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "75",
+   "title": "Item of woodwork.",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "76",
+   "title": "A drawing in a single medium.",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "77",
+   "title": "Computer generated A4 poster, any subject.",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "78",
+   "title": "Computer generated picture A4.",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "79",
+   "title": "Item of jewellery",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "80",
+   "title": "A Model",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "81",
+   "title": "Any handicraft of merit",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "90",
+   "title": "Woodlands",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "91",
+   "title": "Essex Village.",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "92",
+   "title": "Winter Day",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "93",
+   "title": "By the River",
+   "sec": "s20",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 76,
+ "preset": {
+  "id": "gbhs-spring-2027",
+  "year": 2027,
+  "scope": "Whole Spring Show 2027 schedule from the society's Spring Show web page: Section I Narcissi (classes 1-16), II General Flowers and Vegetables (30-53), III Floral Art (60-63), IV Handicrafts (70-81), V Photography (90-93).",
+  "src": [
+   "http://www.greatbaddow-horticultural.co.uk/spring-show/",
+   "http://www.greatbaddow-horticultural.co.uk/show-info/",
+   "http://www.greatbaddow-horticultural.co.uk/show-rules/"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss232",
+  "utc": "2026-12-24T13:08Z"
+ }
+}

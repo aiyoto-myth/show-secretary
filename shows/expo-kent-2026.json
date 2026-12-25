@@ -1,0 +1,2169 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Kent County Agricultural Fair",
+  "date": "",
+  "cur": "CAD",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "Letter",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Section 20A – GRAINS – PEAS – BEANS / FORAGE SEEDS - ROOT SEEDS",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "si",
+   "code": "",
+   "name": "Section 20B – OEUFS / EGGS",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "sn",
+   "code": "",
+   "name": "Section 21 – BALLOTS DE FOIN (CARRÉ) / BALED HAY (SQUARE)",
+   "money": [
+    675,
+    525,
+    375
+   ]
+  },
+  {
+   "id": "sr",
+   "code": "",
+   "name": "Section 22 – POMMES DE TERRE / POTATOES",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s11",
+   "code": "",
+   "name": "Section 23 – RACINES / ROOTS",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s15",
+   "code": "",
+   "name": "Section 24 – LÉGUMES / VEGETABLES",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s2r",
+   "code": "",
+   "name": "Section 25 – POMMES, POIRES / APPLES, PEARS",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s2v",
+   "code": "",
+   "name": "Section 26 – POMMETTES, PRUNES, ETC / CRAB APPLES, PLUMS, ETC.",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s2z",
+   "code": "",
+   "name": "Section 27 – PETIT FRUITS / SMALL FRUIT",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s37",
+   "code": "",
+   "name": "Section 28 – BOUQUETS / CUT FLOWERS",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s3z",
+   "code": "",
+   "name": "Section 29 – PLANTES ET FLEURS EN POTS / PLANTS AND FLOWERS IN POTS",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s4g",
+   "code": "",
+   "name": "Section 30 – CONSERVES / PRESERVES",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s57",
+   "code": "",
+   "name": "Section 31 – CUISSON AU FOUR / BAKING",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "20A.1",
+   "title": "Blé, toutes variétés, 1 litre / Wheat, any variety, 1 quart",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "20A.2",
+   "title": "Avoine, toutes variétés blanches 1 litre / Oats, any white variety, 1 quart",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "20A.3",
+   "title": "Orge, à deux rangs, 1 litre / Barley, two-rowed, 1 quart",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "20A.4",
+   "title": "Orge, à six rangs, 1 litre / Barley, six-rowed, 1quart",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "20A.5",
+   "title": "Sarrasin, argenté, 1 litre / Buckwheat, smooth, 1 quart",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "20A.6",
+   "title": "Sarrasin, gris, 1 litre / Buckwheat, rough, 1 quart",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "20A.7",
+   "title": "Pois des champs, 1 litre / Peas, field, 1 quart",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "20A.8",
+   "title": "Fèves blanches, 1 litre / Beans, whites, 1 quart",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "20A.9",
+   "title": "Fèves, yellow eye, 1 litre / Beans, Yellow Eye, 1 quart",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "20A.10",
+   "title": "Fèves, toutes autres couleurs, 1 litre / Beans, any other colour, 1 quart",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "20A.11",
+   "title": "Graine de mil, 3 livres / Timothy seed, 3 lbs",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "20A.12",
+   "title": "Graine de trèfle rouge, 3 livres / Red Clover seed, 3 lbs",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "20A.13",
+   "title": "Graine de trèfle d'Alsike, 3 livres / Alsike Clover seed, 3 lbs",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "20A.14",
+   "title": "Graine de luzerne, 3 livres / Alfalfa seed, 3 lbs",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "20A.15",
+   "title": "Autre = article PAS déjà ci-dessus / Any other article NOT named SVP nommer l’article sur l’étiquette / Please name article on tag.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "20B.1",
+   "title": "Poule, blanc, 1/2 douz / Chicken, white, 1/2 doz",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "20B.2",
+   "title": "Poule, brun, 1/2 douz / Chicken, brown, 1/2 doz",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "20B.3",
+   "title": "Poule, autre couleur, 1/2 douz., identifier la race / Chicken, other colour, 1/2 doz, identify breed",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "20B.4",
+   "title": "Autre volaille, 1/2 douz,identifier l'espèce et la race Other type of poultry, 1/2 doz, identify species and breed",
+   "sec": "si",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "21.1",
+   "title": "Foin de graminées - pas plus de 15% de légumineuses - 2 ballots Grass hay - not more than 15% legume - 2 bales",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "21.2",
+   "title": "Foin de légumineuses - pas plus de 15% de graminées - 2 ballots Legume hay - not more than 15% grasses - 2 bales",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "21.3",
+   "title": "Foin mêlé - au moins 30% de graminées et 30% de légumineuses - 2 ballots Mixed legume - grass hay - at least 30% grass and 30% legumes - 2 bales",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "22.1",
+   "title": "Montagne verte, 10 unités / Green Mountain, 10 each",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "22.2",
+   "title": "Irish Cobblers, 10 unités/10 each",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "22.3",
+   "title": "Kennebec, 10 unités/10 each",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "22.4",
+   "title": "Katahdin, 10 unités/10 each",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "22.5",
+   "title": "Netted Gem, 10 unités/10 each",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "22.6",
+   "title": "Golden Yukon, 10 unités/10 each",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "22.7",
+   "title": "Toutes autres variétés blanches, 10 unités Any other white variety, 10 each",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "22.8",
+   "title": "Toutes variétés roses, 10 unités / Any rose variety, 10 each",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "22.9",
+   "title": "Toutes variétés bleues, 10 unités / Any blue variety, 10 each",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "23.1",
+   "title": "(6) Choux de siam fourragers, diamètre minimum 6 pouces / Forage Turnips, minimum diameter 6 inches",
+   "sec": "s11",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "23.2",
+   "title": "(6) Betteraves fourragères / Forage Beets",
+   "sec": "s11",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "23.3",
+   "title": "(6) Carottes fourragères / Forage Carrots",
+   "sec": "s11",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "24.1A",
+   "title": "(12) Fèves en cosses, jaunes, rondes, tiges attachées/ Beans in pods, yellow, round,stems attached",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "24.1B",
+   "title": "(12) Fèves en cosses, jaunes, plates, tiges attachées/ Beans in pods, yellow, flat,stems attached",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "24.2A",
+   "title": "(12) Fèves en cosses, vertes, rondes, tiges attachées/ Beans in pods, green, round,stems attached",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "24.2B",
+   "title": "(12) Fèves en cosses, vertes, plates, tiges attachées/ Beans in pods, green, flat,stems attached",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "24.3A",
+   "title": "(12) Fèves en cosses, violet mauve, rondes, tiges attachées/ Beans in pods, violet, round,stems attached",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "24.3B",
+   "title": "(12) Fèves en cosses, violet mauve, rondes, tiges attachées/ Beans in pods, violet, flat,stems attached",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "24.4A",
+   "title": "(6) Betteraves, couper la racine a 2cm/Beets, trim roots to 1in",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "24.4B",
+   "title": "(6) Betteraves, longues,couper la racine a 2cm/ Beets, Long,trim roots to 1in",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "24.5",
+   "title": "(1) Choux, hâtifs,feuilles lousses enlevées, base coupé carrée / Cabbage, summer,loose leaves removed, base square cut",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "24.6",
+   "title": "(1) Choux, rouge feuilles lousses enlevées, base coupé carrée/ Cabbage, purple, loose leaves removed, base square cut",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "24.7",
+   "title": "(1) Choux-fleurs, tige/feuilles inf. enlevées. Feuilles taillées a 1cm de la tête. Cauliflower stalk & lower leaves removed. Leaves trimmed to 1/2\" above head.",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "24.8",
+   "title": "(6) Carottes, longues, 15cm et plus /Carrots, long, 6 inches & up",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "24.9",
+   "title": "(6) Carottes, courtes, 15 cm et moins/Carrots, short, under 6 inches",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "24.10",
+   "title": "(1) Pied de Céleri/ Celery head",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "24.11",
+   "title": "(2) Laitue, pommée, / Lettuce, heading variety",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "24.12",
+   "title": "(2) Laitue, frisée / Lettuce, leaf",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "24.13",
+   "title": "(2) Maïs sucré (épis) 1/3 feuilles retirées/Corn on cob, sweet, 1/3 of husk rem.",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "24.14",
+   "title": "(3) Concombres, tiges attachées de 6 mm / Cucumbers, stems attached 1/4\"",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "24.15",
+   "title": "(6) Concombres à Cornichons / Cucumbers, pickling",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "24.16",
+   "title": "(1) Concombre, \"English\" - long / English Cucumber – long",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "24.17",
+   "title": "(6) Oignons, gros, ex.: espagnol, racines et 1er pelures (sale) retirer / Onions, large, ex.: Spanish, roots and outer scale (dirty) removed",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "24.18",
+   "title": "(6) Oignons, ordinaires à cuire, racines et 1er pelures (sale) retirer / Onions, cooking onions, roots and outer scale (dirty) removed",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "24.19",
+   "title": "(6) Oignons, violets, racines et 1er pelures (sale) retirer/ Purple onions, roots and outer scale (dirty) removed",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "24.20",
+   "title": "(12) Oignons, verts en botte, racines et 1er pelures (sale) retirer Green bunching onions, roots and outer scale (dirty) removed",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "24.21",
+   "title": "Échalot, 1 chopine, 1er pelures (sale) retirer/ Shallot, 1 pint, outer scale (dirty) removed",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "24.22",
+   "title": "(3) Ail, racines et verdure coupé a 1 cm, non lavé / Garlic, roots and tops trimmed to 1/2in, not washed",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "24.23",
+   "title": "(2) Panais, sans racines latérales / Parsnips, free of side roots",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "24.24",
+   "title": "(2) Poireaux, verdure couper a 12cm/Leeks, tops trimmed to 5in",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "24.25",
+   "title": "Pois verts, 1 chopine écossés / Peas, 1 pint shelled",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "24.26",
+   "title": "(12) Pois en cosses, avec tige et calice / Peas in pod, with stem and calyx",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "24.27",
+   "title": "(12) Pois, mange-tout,avec tige + calice / Peas, edible pods, with stem + calyx",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "24.28",
+   "title": "(1) Citrouille, queue 5-7cm / Pumpkin, stem 2-3in",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "24.29",
+   "title": "(2) Citrouilles à tarte, queue 5-7cm / Pie Pumpkin, stem 2-3in",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "24.30",
+   "title": "(2) Courges, même variété, queue 1cm /Summer squash, same variety, 1/2in stem",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "24.31",
+   "title": "(6) Tomates rouges, avec tige et calice / Tomatoes, red, with stem and calyx",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "24.32",
+   "title": "(6) Tomates miniatures, rouges, avec tige et calice / Miniature tomatoes, red, with stem and calyx",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "24.33",
+   "title": "(6) Tomates vertes, avec tige et calice / Tomatoes, green, with stem and calyx",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "24.34",
+   "title": "(6) Tomates miniatures, vertes, avec tige et calice / Miniature tomatoes, green, with stem and calyx",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "24.35",
+   "title": "(2) Navets de table - 10 a 13cm de diamètre, dessous couper a 1cm / Turnips, table - 4 to 5.5 inchs in diameter, bottom trimmed to 1/2in",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "24.36",
+   "title": "(2) Brocoli, tête, sans feuilles au pied / Broccoli, head, no leaves on stalk",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "24.37",
+   "title": "(1)Choux de Bruxelles, tige, racines taillées / Brussel sprouts, stalk, roots trimmed",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "24.38",
+   "title": "Choux de Bruxelles, 1 casseau / Brussel sprouts, one 1 - qt. Box",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "24.39",
+   "title": "(2)Bettes à cardes, racines taillées / Swiss Chard, roots trimmed",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "24.40",
+   "title": "(6) Rhubarbe, tiges non coupées, toute variété, feuilles taillées a 2cm / Rhubarb, stalks untrimmed, any variety, leaves trimmed at 1 in",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "24.41",
+   "title": "Sarriette d'été, attachée en botte / Summer Savory, tied",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "24.42A",
+   "title": "Herbes de jardin, fraîches, 3 sortes telles: fenouil, persil, menthe, romarin / Herbs, garden, fresh, 3 kinds, such as: dill, parsley, mint, sage",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "24.42B",
+   "title": "Herbes de jardin, sèches, 3 sortes telles: fenouil, persil, menthe, romarin Herbs, garden, dried, 3 kinds, such as: dill, parsley, mint, sage",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "24.43",
+   "title": "(3) Poivrons doux, avec tiges 1cm / Sweet Peppers, with stem 1/2in",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "24.44",
+   "title": "(3) Piments, avec tiges 1cm / Hot Peppers, with stem 1/2in",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "24.45",
+   "title": "(6) Radis, en botte / Radish, bunched",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "24.46",
+   "title": "(1) Melon d'eau, avec tige de 2cm / Water melon, with stem 1in",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "24.47",
+   "title": "(1) Courgette, avec tige de 1cm / Zucchini, with stem 1/2in",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "24.48",
+   "title": "(1) Légume décoré / Decorated vegetable",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "24.49",
+   "title": "(1) Citrouille ou courge, géante / Giant pumpkin or squash",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "24.50",
+   "title": "Autre variété de légume géant. Nommez l’item sur son étiquette Any other giant variety of vegetable; name item on tag",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "24.51",
+   "title": "Tout autre melon, nommez l’item sur l’étiquette. Other melons, name item on tag",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "24.52",
+   "title": "Tout autre légume = PAS déjà dans une classe inscrite Any other vegetable = NOT already in a class mentioned nommez l’item sur son étiquette / Name item on tag",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "25.1",
+   "title": "(5) Une variété de pommes / One variety of apples",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "25.2",
+   "title": "Collection de 3 variétés, 3 pommes de chaque Collection of 3 varieties, 3 apples in each",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "25.3",
+   "title": "(5) Poires / Pears",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "26.1",
+   "title": "(12) Pommettes / Crab Apples",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "26.2",
+   "title": "(12) Prunes / Plums",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "26.3",
+   "title": "(6) Tout autre fruit d'un arbre, Nommez le produit sur l’étiquette./ Any other tree fruit, Name product on tag.",
+   "sec": "s2v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "27.1",
+   "title": "(1)Fraises, chopine / Strawberries, pint",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "27.2",
+   "title": "(1)Framboises, chopine / Raspberries, pint",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "27.3",
+   "title": "(1)Bleuets, chopine / Blueberries, pint",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "27.4",
+   "title": "(1)Groseilles, chopine / Gooseberries, pint",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "27.5",
+   "title": "(1)Gadelles, chopine / Currants, pint",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "27.6",
+   "title": "(1)Cerises de terre, chopine / Ground cherries, pint",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "27.7",
+   "title": "(1) \"Tout autre\", chopine Nommez le produit sur l’étiquette / \"Any other \"kind, pint. Name product on tag",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "28.1",
+   "title": "Bouquet de fleurs assorties / Bouquet of garden flowers, any variety",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c39",
+   "code": "28.2A",
+   "title": "(3) Bouquet, Glaieuls, tiges / Bouquet, Gladioli, spikes",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "28.2B",
+   "title": "(1) Glaieul géant / giant Gladioli",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "28.3",
+   "title": "Bouquet, Dahlias gros, 3 fleurs / Bouquet, Dahlias large, 3 blooms",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "28.4",
+   "title": "Bouquet, Dahlias autres, 5 fleurs / Bouquet dahlias all others, 5 blooms",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "28.5",
+   "title": "Bouquet, pois d'odeur, 5 tiges / Bouquet, sweet peas, 5 sprays",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "28.6",
+   "title": "Bouquet, pétunias (simple), 5 fleurs / Bouquet, petunias (single), 5 blooms",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "28.7",
+   "title": "Bouquet, pétunias (double), 5 fleurs / Bouquet, petunias (double), 5 blooms",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "28.8",
+   "title": "Bouquet, pensées, 5 fleurs / Bouquet, pansies, 5 blooms",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "28.9",
+   "title": "Bouquet, zinnias, 5 fleurs / Bouquet, zinnias, 5 blooms",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "28.10",
+   "title": "Bouquet, asters, 5 fleurs / Bouquet, asters, 5 blooms",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "28.11",
+   "title": "Bouquet, oeillets, 5 fleurs / Bouquet, carnations, 5 blooms",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "28.12",
+   "title": "Bouquet, gueuls de lion, 5 fleurs / Bouquet, snapdragons, 5 blooms",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "28.13",
+   "title": "Bouquet, Stocks 3 tiges /3 spikes",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "28.14",
+   "title": "Bouquet, phlox 3 tiges /3 sprays",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "28.15A",
+   "title": "Bouquet, soucis, 5 tiges / Bouquet, marigolds, 5 stems",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "28.15B",
+   "title": "Bouquet, grands soucis, 3 tiges / Bouquet, large marigolds, 3 stems",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "28.16",
+   "title": "Bouquet, rose, 3 fleurs / Bouquet, roses, 3 blooms",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "28.17",
+   "title": "Bouquet, fleurs exotiques / Bouquet, exotic flowers",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "28.18",
+   "title": "Bouquet, toute autre variété - 1 variété / Bouquet, any other variety - 1 variety",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "28.19",
+   "title": "Arrangement pour table / Table centre",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "28.20",
+   "title": "Arrangement - tasse et soucoupe - naturel / Cup and saucer arrangement",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "28.21",
+   "title": "Arrangement spécial - 5 variétés, 1 couleur Special arrangement - 5 varieties, 1 colour",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3v",
+   "code": "28.22",
+   "title": "Arrangement de fleurs sèches / Dry flower arrangement",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3w",
+   "code": "28.23",
+   "title": "(3)Tournesols / Sunflowers",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3x",
+   "code": "28.24",
+   "title": "Arrangement de fleurs sauvage / Arrangement of wild flowers",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "28.25",
+   "title": "Tout autre article; Nommez l’item sur l’étiquette / Any other article; name item on tag",
+   "sec": "s37",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c40",
+   "code": "29.1",
+   "title": "Géraniums, 1 pot",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c41",
+   "code": "29.2A",
+   "title": "Begonias, simple, 1 pot/Begonias, single, 1 pot",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c42",
+   "code": "29.2B",
+   "title": "Begonias, double, 1 pot/Begonias, double, 1 pot",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c43",
+   "code": "29.3A",
+   "title": "Impatiens,simple 1 pot / Impatiens, single 1 pot",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c44",
+   "code": "29.3B",
+   "title": "Impatiens,double 1 pot / Impatiens, double 1 pot",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c45",
+   "code": "29.3C",
+   "title": "Impatiens,New Guinea 1 pot / Impatiens, New Guinea 1 pot",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c46",
+   "code": "29.4A",
+   "title": "Violette africaine,1 couronne / African Violet,1 crown",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c47",
+   "code": "29.4B",
+   "title": "Violette africaine,Plus d’une couronne / African Violet, more than crown",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c48",
+   "code": "29.5",
+   "title": "Fougères, 1 pot / Ferns, 1pot",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c49",
+   "code": "29.6",
+   "title": "Cactus, 1 pot",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4a",
+   "code": "29.7",
+   "title": "Caoutchoutier, 1 pot / Rubber plant, 1 pot",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4b",
+   "code": "29.8",
+   "title": "Coleus",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4c",
+   "code": "29.9A",
+   "title": "Toute autre variété, qui fleurit,1 pot, nommez l’item sur l’étiquette/ Any other variety,which blooms, 1 pot, name item on tag",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4d",
+   "code": "29.9B",
+   "title": "Toute autre variété qui ne fleurit pas,1 pot, nommez l’item sur l’étiquette/ Any other variety, which doesn't bloom, 1 pot, name item on tag",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4e",
+   "code": "29.10",
+   "title": "Jardinière suspendue / Hanging planter",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4f",
+   "code": "29.11",
+   "title": "Jardinière d'extérieur / Outdoor planter",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4h",
+   "code": "30.1",
+   "title": "Marinade, haricots à la moutarde / Mustard, pickled beans",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4i",
+   "code": "30.2",
+   "title": "Marinade, cornichons à la moutarde / Mustard pickles, cucumber",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4j",
+   "code": "30.3",
+   "title": "Marinade aux betteraves / Pickled beets",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4k",
+   "code": "30.4",
+   "title": "Marinades sucrées / Sweet mixed pickles",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4l",
+   "code": "30.5",
+   "title": "Cornichons au fenouil / Dill pickles",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4m",
+   "code": "30.6",
+   "title": "Marinades aux cornichons tranchés / Bread and butter pickles",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4n",
+   "code": "30.7",
+   "title": "Tout autre légume mariné. Nommez le produit sur l’étiquette / Any other pickled vegetable. Name item on tag",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4o",
+   "code": "30.8",
+   "title": "Chow-chow (tomates vertes) / Chow-chow, green tomatoes",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4p",
+   "code": "30.9",
+   "title": "Sauce Salsa / Salsa Sauce",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4q",
+   "code": "30.10",
+   "title": "Achards / Relish",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4r",
+   "code": "30.11",
+   "title": "Gelées, aux pommes / Apple Jelly",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4s",
+   "code": "30.12",
+   "title": "Gelées, toutes autres variétés / Jelly, any other kind",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4t",
+   "code": "30.13",
+   "title": "Marmelade / Marmelade",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4u",
+   "code": "30.14",
+   "title": "Confiture aux fraises / Strawberry jam",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4v",
+   "code": "30.15",
+   "title": "Confiture aux framboises / Raspberry jam",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4w",
+   "code": "30.16",
+   "title": "Confiture aux bleuets / Blueberry jam",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4x",
+   "code": "30.17",
+   "title": "Confiture à la rhubarbe / Rhubarb jam",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4y",
+   "code": "30.18",
+   "title": "Confiture aux canneberges (atocas) / Cranberry jam",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4z",
+   "code": "30.19",
+   "title": "Confiture conservée au congélateur / Freezer jam",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c50",
+   "code": "30.20",
+   "title": "Fruits en conserve, 1 variétés / Canned fruits, 1 varieties",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c51",
+   "code": "30.21",
+   "title": "Miel en liquide / Liquid honey",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c52",
+   "code": "30.22A",
+   "title": "Sirop d’érable / Maple Syrup",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c53",
+   "code": "30.22B",
+   "title": "Autre produit d'érable / Other maple product",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c54",
+   "code": "30.23",
+   "title": "Tout autre sirop – fruit, bouleau, etc. Nommez l’item sur l’étiquette / Any other syrup – fruit, birch, etc. Name item on tag",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c55",
+   "code": "30.24A",
+   "title": "Tout autre conserve de fruits; Nommez l’item sur l’étiquette / Any other fruit preserve; name item on tag",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c56",
+   "code": "30.24B",
+   "title": "Tout autre conserve de légumes; Nommez l’item sur l’étiquette / Any other vegetable preserve; name item on tag",
+   "sec": "s4g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c58",
+   "code": "31.1",
+   "title": "(1)Pain blanc, 1/2 miche / White bread, 1/2 loaf",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c59",
+   "code": "31.2",
+   "title": "(1)Pain au levain, toute variété, 1/2 miche / Sourdough bread, any variety, 1/2 loaf",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5a",
+   "code": "31.3",
+   "title": "(1)Pain de blé entier, 1/2 miche / Whole wheat bread, 1/2 loaf",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5b",
+   "code": "31.4A",
+   "title": "(4) Petits pains blanc, attachés ensemble / White rolls, attached together",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5c",
+   "code": "31.4B",
+   "title": "(4) Petits pains , blé entier attachés ensemble/ Whole wheat rolls, attached together",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5d",
+   "code": "31.5",
+   "title": "Pain doux, aux fruits / Quick fruit bread",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5e",
+   "code": "31.6",
+   "title": "(4) Biscuits à la poudre à pâte, sans apprêts / Tea biscuits, plain",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5f",
+   "code": "31.7",
+   "title": "(4) Muffin au son / Bran muffin",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5g",
+   "code": "31.8",
+   "title": "(4) Muffin avec fruits / Muffin with fruits",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5h",
+   "code": "31.9",
+   "title": "(4) Beignes, non enrobé de sucre / Doughnuts, without sugar coating",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5i",
+   "code": "31.10",
+   "title": "Gâteau blanc aux fruits, sans glaçage / Light fruit cake, without frosting",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5j",
+   "code": "31.11",
+   "title": "Gâteau brun aux fruits, sans glaçage / Dark fruit cake, without frosting",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5k",
+   "code": "31.12",
+   "title": "(1) gâteau blanc, 1 étage, avec glaçage, non-bouilli white cake, single layer, any frosting except boiled",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5l",
+   "code": "31.13",
+   "title": "(1) gâteau au chocolat, 1 étage avec glaçage non-bouilli chocolate cake, single layer, any frosting except boiled",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5m",
+   "code": "31.14",
+   "title": "(1) gâteau, toute autre sorte, avec glaçage non-bouilli / cake, any other kind, with frosting except boiled",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5n",
+   "code": "31.15",
+   "title": "(1) gâteau à la mélasse, sans glaçage / molasses cake, without frosting",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5o",
+   "code": "31.16",
+   "title": "(1) gâteau décoré, le gâteau et les décorations sont jugés, les décorations doivent être comestibles / decorated cake, judged on cake and decorations, decorations must be edible.",
+   "sec": "s57",
+   "money": [
+    1000,
+    700,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5p",
+   "code": "31.17",
+   "title": "Gâteau roulé à la gelée, entier / Jelly roll, entire roll",
+   "sec": "s57",
+   "money": [
+    1000,
+    700,
+    500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5q",
+   "code": "31.18",
+   "title": "(4) Carrés, cuits / Squares, cooked",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5r",
+   "code": "31.19",
+   "title": "(4) Carrés non-cuits / Squares, uncooked",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5s",
+   "code": "31.20",
+   "title": "(4) Biscuits à la farine d'avoine, roulés, sans apprêts / Oatmeal cookies, rolled, plain",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5t",
+   "code": "31.21",
+   "title": "(4) Biscuits à la farine d'avoine, à la cuillère, sans apprêts / dropped oatmeal cookies, plain",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5u",
+   "code": "31.22",
+   "title": "(4) Macarons (de type non cuit)/ Macaroons (type uncooked)",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5v",
+   "code": "31.23A",
+   "title": "(4) Biscuits au sucre, roulés, sans apprêts / Sugar cookies, rolled, plain",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5w",
+   "code": "31.23B",
+   "title": "(4) Biscuits au sucre, roulés, décorés/ Sugar cookies, rolled, decorated",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5x",
+   "code": "31.24",
+   "title": "(4) Biscuits à la mélasse, roulés, sans apprêts / Molasses cookies, rolled, plain",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5y",
+   "code": "31.25",
+   "title": "(4) Biscuits à la mélasse, à la cuillère, avec raisins / Dropped molasses cookies, with raisins",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5z",
+   "code": "31.26",
+   "title": "(4) Croustillants aux brisures de chocolat / Chocolate chip cookies",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c60",
+   "code": "31.27",
+   "title": "(4) Croustillants au gingembre / Ginger snaps",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c61",
+   "code": "31.28",
+   "title": "(4) Biscuits écossais / Scotch Cookies",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c62",
+   "code": "31.29",
+   "title": "(4) Biscuits au beurre d'arachides / Peanut butter cookies",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c63",
+   "code": "31.30",
+   "title": "Biscuits de fantaisie (Collection de 3 variétés - 2 chacun) Cookies, collection of 3 varieties, 2 of each",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c64",
+   "code": "31.31",
+   "title": "Tarte aux pommes, sans épices, croûte double / Apple pie, without spices, double crust",
+   "sec": "s57",
+   "money": [
+    400,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c65",
+   "code": "31.32",
+   "title": "Tarte aux bleuets, croûte double / Blueberry pie, double crust",
+   "sec": "s57",
+   "money": [
+    400,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c66",
+   "code": "31.33",
+   "title": "Tarte aux raisins, croûte double / Raisin pie, double crust",
+   "sec": "s57",
+   "money": [
+    400,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c67",
+   "code": "31.34",
+   "title": "Tarte aux fraises, croûte double / Strawberry pie, double crust",
+   "sec": "s57",
+   "money": [
+    400,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c68",
+   "code": "31.35",
+   "title": "Fudge, divinité, sans apprêts, 4 mcx / Divinity fudge, plain, 4 pcs",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c69",
+   "code": "31.36",
+   "title": "Fudge, avec sucre brun, sans noix, 4 morceaux Fudge, brown sugar, without nuts, 4 pieces",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6a",
+   "code": "31.37",
+   "title": "Fudge, chocolat, avec noix, 4 morceaux / Chocolate fudge, with nuts, 4 pieces",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6b",
+   "code": "31.38",
+   "title": "Fudge à l’érable, 4 morceaux / Maple fudge, 4 pieces",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6c",
+   "code": "31.39",
+   "title": "Boîte à lunch, préparée d'après le Guide alimentaire canadien Lunch Box, prepared considering Canada's Food Guide",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6d",
+   "code": "31.40",
+   "title": "Tout autre article; nommez l’item sur l’étiquette Any other article; name item on tag",
+   "sec": "s57",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 229,
+ "preset": {
+  "id": "expo-kent-2026",
+  "year": 2026,
+  "scope": "Interior Exhibits book (2025 book, valid for 2026 per the website): Divisions IV-VI, Sections 20A-29 (grains and seeds, eggs, baled hay, potatoes, roots, vegetables, apples/pears, crab apples/plums, small fruit, cut flowers, pot plants) plus Division VII Sections 30 Preserves and 31 Baking. Left out: knitting, crochet, sewing, weaving and the rest of Division VII, Division VIII Arts & Crafts, Division IX Youth, 4-H and livestock.",
+  "src": [
+   "https://www.expokent.ca/interior-exhibits",
+   "https://www.expokent.ca/_files/ugd/d66aec_f1561bff5962405c8485b1c3b4f215b5.pdf",
+   "https://www.expokent.ca/_files/ugd/d66aec_5ca3da628c67418391523ca97573d194.pdf",
+   "https://www.expokent.ca/_files/ugd/d66aec_025a9570eeb344e69db7be542d3d2875.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss4-ss550",
+  "utc": "2026-12-24T13:09Z"
+ }
+}

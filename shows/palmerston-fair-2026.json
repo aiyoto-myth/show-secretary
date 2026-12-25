@@ -1,0 +1,2794 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Palmerston Fair",
+  "date": "2026-08-21",
+  "cur": "CAD",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "Letter",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 500,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 400,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 300,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Class H – Roots, Fruits & Vegetables: Vegetables",
+   "money": null
+  },
+  {
+   "id": "s1h",
+   "code": "",
+   "name": "Class H – Roots, Fruits & Vegetables: Fruit",
+   "money": null
+  },
+  {
+   "id": "s1n",
+   "code": "",
+   "name": "Class I – Flowers & Plants: Cut Flowers",
+   "money": null
+  },
+  {
+   "id": "s2j",
+   "code": "",
+   "name": "Class I – Flowers & Plants: Potted Plants in Bloom (one plant per pot)",
+   "money": null
+  },
+  {
+   "id": "s2s",
+   "code": "",
+   "name": "Class I – Flowers & Plants: Foliage Plant",
+   "money": null
+  },
+  {
+   "id": "s2z",
+   "code": "",
+   "name": "Class I – Flowers & Plants: Arrangements",
+   "money": [
+    600,
+    500,
+    400
+   ]
+  },
+  {
+   "id": "s35",
+   "code": "",
+   "name": "Class J – Culinary Arts: Yeast Baking",
+   "money": null
+  },
+  {
+   "id": "s3b",
+   "code": "",
+   "name": "Class J – Culinary Arts: Quick Bread (no yeast) & Muffins",
+   "money": null
+  },
+  {
+   "id": "s3l",
+   "code": "",
+   "name": "Class J – Culinary Arts: Squares and Cookies",
+   "money": null
+  },
+  {
+   "id": "s3t",
+   "code": "",
+   "name": "Class J – Culinary Arts: Cakes: (in an 8” or 9” pan)",
+   "money": null
+  },
+  {
+   "id": "s3w",
+   "code": "",
+   "name": "Class J – Culinary Arts: Pies and Tarts",
+   "money": null
+  },
+  {
+   "id": "s40",
+   "code": "",
+   "name": "Class J – Culinary Arts: Candy",
+   "money": null
+  },
+  {
+   "id": "s44",
+   "code": "",
+   "name": "Class J – Culinary Arts: Miscellaneous",
+   "money": null
+  },
+  {
+   "id": "s49",
+   "code": "",
+   "name": "Class J – Culinary Arts: First Time Exhibitors Only",
+   "money": null
+  },
+  {
+   "id": "s4d",
+   "code": "",
+   "name": "Class J – Culinary Arts: Class J Specials",
+   "money": null
+  },
+  {
+   "id": "s4n",
+   "code": "",
+   "name": "Class K-1 – Canning",
+   "money": null
+  },
+  {
+   "id": "s5u",
+   "code": "",
+   "name": "Class K-1 – Canning: Class Specials",
+   "money": null
+  },
+  {
+   "id": "s5w",
+   "code": "",
+   "name": "Class K-3 – Home Brewing – Wine/Liqueur/Beer",
+   "money": [
+    1500,
+    1200,
+    1000
+   ]
+  },
+  {
+   "id": "s66",
+   "code": "",
+   "name": "Class L – Needlecrafts: Hand Quilting – minimum size 280” perimeter",
+   "money": [
+    1000,
+    800,
+    600
+   ]
+  },
+  {
+   "id": "s6b",
+   "code": "",
+   "name": "Class L – Needlecrafts: Machine Quilting – minimum size 280” perimeter",
+   "money": [
+    1000,
+    800,
+    600
+   ]
+  },
+  {
+   "id": "s6g",
+   "code": "",
+   "name": "Class L – Needlecrafts: Quilts, no size restrictions",
+   "money": null
+  },
+  {
+   "id": "s6x",
+   "code": "",
+   "name": "Class L – Needlecrafts: Hand Knit",
+   "money": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "s7c",
+   "code": "",
+   "name": "Class L – Needlecrafts: Crocheting",
+   "money": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "s7n",
+   "code": "",
+   "name": "Class L – Needlecrafts: Sewing",
+   "money": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "s8a",
+   "code": "",
+   "name": "Class L – Needlecrafts: Youth Section (Ages 12-18)",
+   "money": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "s8e",
+   "code": "",
+   "name": "Class L – Needlecrafts: Specials",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "H1",
+   "title": "Beans, 3 purple",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "H2",
+   "title": "Beans, 3 yellow",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "H3",
+   "title": "Beans, 3 green",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "H4",
+   "title": "Beets, 3 round",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "H5",
+   "title": "Beets, 3 long",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "H6",
+   "title": "Green Peas, 3 shelling",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "H7",
+   "title": "Cabbage, any colour, 1 head",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "H8",
+   "title": "Carrots, 3 of any variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "H9",
+   "title": "Sweet Corn – 3 yellow variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "H10",
+   "title": "Sweet Corn – 3 peaches and cream variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "H11",
+   "title": "Cucumbers – 3 slicing",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "H12",
+   "title": "Cucumbers – 3 pickling, 2” or less",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "H13",
+   "title": "Eggplant, 2 of any one variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "H14",
+   "title": "Garlic bulbs, 3 of any one variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "H15",
+   "title": "Kale, 3 leaves with stems of any one variety, in vase with water",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "H16",
+   "title": "Kohlrabi, 1 plant of any variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "H17",
+   "title": "Lettuce head, 1 named, in vase with water",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "H18",
+   "title": "Onions, 3 Spanish",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "H19",
+   "title": "Onions, 3 red",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "H20",
+   "title": "Onions, 3 multipliers",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "H21",
+   "title": "Onions, 3 Dutch set (cooking onion)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "H22",
+   "title": "Peppers, 3 sweet red",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "H23",
+   "title": "Peppers, 3 sweet green",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "H24",
+   "title": "Peppers, 3 hot variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "H25",
+   "title": "Potatoes, 3 white or yellow",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "H26",
+   "title": "Potatoes, 3 red",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "H27",
+   "title": "Squash, acorn or pepper",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "H28",
+   "title": "Squash, spaghetti",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "H29",
+   "title": "Pumpkin, one white, largest by weight",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "H30",
+   "title": "Pumpkin, one green, largest by weight",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "H31",
+   "title": "Pumpkin, one orange, largest by weight",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "H32",
+   "title": "Pie pumpkin, 1 of any variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "H33",
+   "title": "Ornamental Corn – 3 of the same, with the husk still on",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "H34",
+   "title": "Mini Pumpkins, 2 of any variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "H35",
+   "title": "Gourds, 3 of any variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "H36",
+   "title": "Swiss Chard, 3 leaves with stems, of any one variety, in vase with water",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "H37",
+   "title": "Tomatoes, 3 red with stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "H38",
+   "title": "Tomatoes, 3 green with stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "H39",
+   "title": "Tomatoes, 3 plum with stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "H40",
+   "title": "Tomatoes, 1 pint cherry with stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "H41",
+   "title": "Tomatoes, 3 of any other colour than above, with stems",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "H42",
+   "title": "Tomato, 1 green, largest by weight",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "H43",
+   "title": "Heaviest garlic bulb, by weight",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "H44",
+   "title": "Any other vegetable not listed",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "H45",
+   "title": "Strangest looking vegetable, named",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "H46",
+   "title": "Largest and unusual vegetable, not listed above",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "H47",
+   "title": "Edible flowers, 1 named",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "H48",
+   "title": "Any dehydrated vegetable, named",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "H49",
+   "title": "Dry beans, 3 any variety, named",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "H50",
+   "title": "Heaviest Beef, any kind",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "H51",
+   "title": "Apples, 3 litre basket, red variety",
+   "sec": "s1h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "H52",
+   "title": "Apples, 3 litre basket, not red variety",
+   "sec": "s1h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "H53",
+   "title": "Pears, 3 litre basket",
+   "sec": "s1h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "H54",
+   "title": "Watermelon, largest by weight",
+   "sec": "s1h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "H55",
+   "title": "Any other fruit not listed above, named",
+   "sec": "s1h",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "I1",
+   "title": "Asters, 5 blooms, any colour",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "I2",
+   "title": "Aster, 2 varieties, 3 blooms each",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "I3",
+   "title": "Begonia, 1 bloom, floated, no foliage",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "I4",
+   "title": "Calendula, 5 blooms, any colour",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "I5",
+   "title": "Chrysanthemum, 3 sprays, one colour",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "I6",
+   "title": "Black-eyed Susan, 5 stems",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "I7",
+   "title": "Cosmos, 3 long sprays, any colour",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "I8",
+   "title": "Dahlia, 1 large bloom, over 5” diameter",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "I9",
+   "title": "Dahlia, 3 blooms, ball type, under 3”",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "I10",
+   "title": "Gladioli, 1 spike, bi-colour",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "I11",
+   "title": "Gladioli, 1 spike, miniature, any colour",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "I12",
+   "title": "Hydrangea, 1 stem, any colour",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "I13",
+   "title": "Hydrangea, 1 stem, cone shaped",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "I14",
+   "title": "Lily, Canna, 2 stems",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "I15",
+   "title": "Marigold, 5 blooms, small, under 2 1/2” diameter",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "I16",
+   "title": "Marigold, French type, small, 5 blooms with foliage",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "I17",
+   "title": "Petunias, 3 sprays, single, plain, any colour",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "I18",
+   "title": "Petunias, 3 sprays, double",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "I19",
+   "title": "Sunflower, 1 bloom, over 6” diameter",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "I20",
+   "title": "Snapdragon, 3 stems",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "I21",
+   "title": "Sedum, 3 stems",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "I22",
+   "title": "Coneflower, 3 blooms",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "I23",
+   "title": "Zinnias, 5 blooms, small",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "I24",
+   "title": "Zinnias, 3 blooms, large, over 3” diameter",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "I25",
+   "title": "Rose, 1 bloom, scent to count",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "I26",
+   "title": "Rose, 1 long stem, hybrid tea",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "I27",
+   "title": "Rose, 1 bloom, floating in a bowl",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "I28",
+   "title": "Rose, 1 spray, miniature",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "I29",
+   "title": "Rose, 1 spray, Floribunda",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "I30",
+   "title": "Any other annual not listed, named, 1 stem or spray",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "I31",
+   "title": "Any other perennial not listed, named, 1 stem or spray",
+   "sec": "s1n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "I32",
+   "title": "Orchid in bloom",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "I33",
+   "title": "Gerbera Daisy",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "I34",
+   "title": "Geranium, single or double",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "I35",
+   "title": "Succulent, 1 type in a pot",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "I36",
+   "title": "Cactus, 1 type in a pot",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "I37",
+   "title": "Impatiens, single or double",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "I38",
+   "title": "Begonia, tuberous",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "I39",
+   "title": "Any other plant in bloom, named",
+   "sec": "s2j",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "I40",
+   "title": "Spider Plant",
+   "sec": "s2s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "I41",
+   "title": "Succulent",
+   "sec": "s2s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "I42",
+   "title": "Hanging basket, ready to hang",
+   "sec": "s2s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "I43",
+   "title": "Any blooming plants",
+   "sec": "s2s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "I44",
+   "title": "Foliage House plant",
+   "sec": "s2s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "I45",
+   "title": "Fern, named",
+   "sec": "s2s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "I46",
+   "title": "Theme arrangement: Barn Doors and Farm Chores",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "I47",
+   "title": "Table Centre: Grandma’s Favourite- arranged in an older style vase",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "I48",
+   "title": "Good Morning: Bright colours in a coffee mug",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "I49",
+   "title": "It’s Valentine’s Day: Arranged in a red container using red and white flowers",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "I50",
+   "title": "Bouquet of your best garden bloomers, include a least 4 different varieties",
+   "sec": "s2z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "J1",
+   "title": "1 Loaf white bread",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "J2",
+   "title": "1 Loaf 60% whole wheat bread",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "J3",
+   "title": "1 Loaf cheese bread",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c39",
+   "code": "J4",
+   "title": "English muffins (4)",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "J5",
+   "title": "Cinnamon rolls with icing (4)",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "J6",
+   "title": "Tea Biscuits (4)",
+   "sec": "s3b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "J7",
+   "title": "Lemon Loaf",
+   "sec": "s3b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "J8",
+   "title": "Zucchini loaf, with raisins, no nuts",
+   "sec": "s3b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "J9",
+   "title": "Beer Cheese quick bread",
+   "sec": "s3b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "J10",
+   "title": "Bran muffins, with raisins (4)",
+   "sec": "s3b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "J11",
+   "title": "Banana muffins (4)",
+   "sec": "s3b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "J12",
+   "title": "Carrot pineapple muffins (4)",
+   "sec": "s3b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "J13",
+   "title": "Chocolate Chip muffins (4)",
+   "sec": "s3b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "J14",
+   "title": "Sour dough bread",
+   "sec": "s3b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "J15",
+   "title": "Chocolate chip cookies, no nuts (4)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "J16",
+   "title": "Plain Oatmeal cookies, no raisins, dropped or flattened (4)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "J17",
+   "title": "Peanut butter cookies, dropped or flattened (4)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "J18",
+   "title": "Chocolate brownies, not nuts, no icing (4)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "J19",
+   "title": "Date squares (4)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "J20",
+   "title": "No bake square, your choice (4)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "J21",
+   "title": "Gingersnap cookie (4)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "J22",
+   "title": "No-bake cheesecake",
+   "sec": "s3t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3v",
+   "code": "J23",
+   "title": "Banana cake, iced",
+   "sec": "s3t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3x",
+   "code": "J24",
+   "title": "Butter tarts, no raisins, no fruit, no nuts (4)",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "J25",
+   "title": "Peach pie, covered",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3z",
+   "code": "J26",
+   "title": "Apple pie, covered",
+   "sec": "s3w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c41",
+   "code": "J27",
+   "title": "Chocolate fudge, no nuts (4)",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c42",
+   "code": "J28",
+   "title": "Caramel corn, 2 cups",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c43",
+   "code": "J29",
+   "title": "Nuts and Bolts, 2 cups",
+   "sec": "s40",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c45",
+   "code": "J30",
+   "title": "Decorated sugar cookies (4)",
+   "sec": "s44",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c46",
+   "code": "J31",
+   "title": "Homemade Bagels (4), flavour of your choice",
+   "sec": "s44",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c47",
+   "code": "J32",
+   "title": "Soft Pretzels (4)",
+   "sec": "s44",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c48",
+   "code": "J33",
+   "title": "Any appetizer of your choice – 4 pieces with recipe",
+   "sec": "s44",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4a",
+   "code": "J34",
+   "title": "Muffin, your choice (4)",
+   "sec": "s49",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4b",
+   "code": "J35",
+   "title": "No Bake cookies (4)",
+   "sec": "s49",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4c",
+   "code": "J36",
+   "title": "Loaf of Banana Bread",
+   "sec": "s49",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4e",
+   "code": "J37",
+   "title": "Ladies Directors’ Special – Rhubarb Pie – covered",
+   "sec": "s4d",
+   "money": [
+    2000,
+    1500,
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4f",
+   "code": "J38",
+   "title": "Covered Raisin Pie",
+   "sec": "s4d",
+   "money": [
+    1200,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4g",
+   "code": "J39",
+   "title": "Chocolate layer cake",
+   "sec": "s4d",
+   "money": [
+    1200,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4h",
+   "code": "J40",
+   "title": "Driscoll Farms – Pecan Pie 9”",
+   "sec": "s4d",
+   "money": [
+    1200,
+    500,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4i",
+   "code": "J41",
+   "title": "In Memory of Carolyn Heinmiller – Carrot Cakes with Cream Cheese icing (9×13 pan)",
+   "sec": "s4d",
+   "money": [
+    1200,
+    800,
+    300
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4j",
+   "code": "J42",
+   "title": "Copper Creek Pork – Elderberry Pie",
+   "sec": "s4d",
+   "money": [
+    10000,
+    7500,
+    5000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4k",
+   "code": "J43",
+   "title": "In Memory of Mary Cuculich – 9×13 no bake cheesecake",
+   "sec": "s4d",
+   "money": [
+    2500,
+    1500,
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4l",
+   "code": "J44",
+   "title": "Schneider Land and Cattle – Angel Food Cake, icing of your choice",
+   "sec": "s4d",
+   "money": [
+    2000,
+    1500,
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4m",
+   "code": "J45",
+   "title": "Not Your Average Butter Tart – (5 tarts)",
+   "sec": "s4d",
+   "money": [
+    5000,
+    3000,
+    2000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4o",
+   "code": "K1.1",
+   "title": "Apple Sauce",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4p",
+   "code": "K1.2",
+   "title": "Fruit Cocktail",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4q",
+   "code": "K1.3",
+   "title": "Plums",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4r",
+   "code": "K1.4",
+   "title": "Peaches",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4s",
+   "code": "K1.5",
+   "title": "Pears",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4t",
+   "code": "K1.6",
+   "title": "Freezer strawberry jam, uncooked",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4u",
+   "code": "K1.7",
+   "title": "Strawberry jam, cooked",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4v",
+   "code": "K1.8",
+   "title": "Peach jam",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4w",
+   "code": "K1.9",
+   "title": "Freezer peach jam, uncooked",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4x",
+   "code": "K1.10",
+   "title": "Rhubarb & Pineapple jam",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4y",
+   "code": "K1.11",
+   "title": "Freezer strawberry rhubarb jam, uncooked",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4z",
+   "code": "K1.12",
+   "title": "Strawberry Rhubarb jam, cooked",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c50",
+   "code": "K1.13",
+   "title": "Blueberry jam",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c51",
+   "code": "K1.14",
+   "title": "Marmalade",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c52",
+   "code": "K1.15",
+   "title": "Raspberry jam",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c53",
+   "code": "K1.16",
+   "title": "Freezer Raspberry jam, uncooked",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c54",
+   "code": "K1.17",
+   "title": "Any jam, labeled, not already listed",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c55",
+   "code": "K1.18",
+   "title": "Grape Jelly",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c56",
+   "code": "K1.19",
+   "title": "Red Pepper Jell – any flavour (name ingredients)",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c57",
+   "code": "K1.20",
+   "title": "Any jelly, labelled, not already listed",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c58",
+   "code": "K1.21",
+   "title": "Nine-day sweet pickles",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c59",
+   "code": "K1.22",
+   "title": "Icicle pickles",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5a",
+   "code": "K1.23",
+   "title": "Bread & Butter pickles",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5b",
+   "code": "K1.24",
+   "title": "Regular dill pickles",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5c",
+   "code": "K1.25",
+   "title": "Garlic dill pickles",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5d",
+   "code": "K1.26",
+   "title": "Dill pickles – sliced and ready for a hamburger",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5e",
+   "code": "K1.27",
+   "title": "Pickled Beets",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5f",
+   "code": "K1.28",
+   "title": "Pickled Eggs",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5g",
+   "code": "K1.29",
+   "title": "Corn Relish",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5h",
+   "code": "K1.30",
+   "title": "Hotdog/hamburger relish (no corn)",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5i",
+   "code": "K1.31",
+   "title": "Chili sauce",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5j",
+   "code": "K1.32",
+   "title": "Pickled hot peppers",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5k",
+   "code": "K1.33",
+   "title": "Pickled beans, no garlic",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5l",
+   "code": "K1.34",
+   "title": "Pickled beans, with garlic",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5m",
+   "code": "K1.35",
+   "title": "Salsa – mild",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5n",
+   "code": "K1.36",
+   "title": "Salsa – hot",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5o",
+   "code": "K1.37",
+   "title": "Tomato juice",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5p",
+   "code": "K1.38",
+   "title": "Canned tomatoes",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5q",
+   "code": "K1.39",
+   "title": "BBQ sauce",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5r",
+   "code": "K1.40",
+   "title": "Tomato Ketchup",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5s",
+   "code": "K1.41",
+   "title": "Spaghetti sauce",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5t",
+   "code": "K1.42",
+   "title": "Salad dressing, cooked",
+   "sec": "s4n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5v",
+   "code": "K1.43",
+   "title": "‘Gift Pack Competition”: 2026 Theme: Barn Doors and Farm Chores.",
+   "sec": "s5u",
+   "money": [
+    2000,
+    1500,
+    1000
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5x",
+   "code": "K3.1",
+   "title": "Red Wine",
+   "sec": "s5w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5y",
+   "code": "K3.2",
+   "title": "White Wine",
+   "sec": "s5w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5z",
+   "code": "K3.3",
+   "title": "White, dry",
+   "sec": "s5w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c60",
+   "code": "K3.4",
+   "title": "White, medium",
+   "sec": "s5w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c61",
+   "code": "K3.5",
+   "title": "Fruit wine, named",
+   "sec": "s5w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c62",
+   "code": "K3.6",
+   "title": "Blush wine",
+   "sec": "s5w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c63",
+   "code": "K3.7",
+   "title": "Liqueur, any flavour",
+   "sec": "s5w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c64",
+   "code": "K3.8",
+   "title": "Liqueur, cream",
+   "sec": "s5w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c65",
+   "code": "K3.9",
+   "title": "Liqueur, clear",
+   "sec": "s5w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c67",
+   "code": "L1",
+   "title": "Pieced Quilt",
+   "sec": "s66",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c68",
+   "code": "L2",
+   "title": "Appliqued Quilt",
+   "sec": "s66",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c69",
+   "code": "L3",
+   "title": "Pieced and Appliqued Quilt",
+   "sec": "s66",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6a",
+   "code": "L4",
+   "title": "Quilt, any type not mentioned above",
+   "sec": "s66",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6c",
+   "code": "L5",
+   "title": "Pieced Quilt",
+   "sec": "s6b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6d",
+   "code": "L6",
+   "title": "Quilt stared with a panel",
+   "sec": "s6b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6e",
+   "code": "L7",
+   "title": "Sampler Quilt",
+   "sec": "s6b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6f",
+   "code": "L8",
+   "title": "Quilt, any type no mentioned above",
+   "sec": "s6b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6h",
+   "code": "L9",
+   "title": "Rag Quilt",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6i",
+   "code": "L10",
+   "title": "Tied quilt or comforter",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6j",
+   "code": "L11",
+   "title": "Couch throw or lap quilt, machine or hand quilted",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6k",
+   "code": "L12",
+   "title": "Quilt top, any design",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6l",
+   "code": "L13",
+   "title": "Crib quilt, panel, machine or hand quilted",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6m",
+   "code": "L14",
+   "title": "Quilt or wall hanging, depicting the theme of the fair: Barn Doors and Farm Chores, machine or hand quilted",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6n",
+   "code": "L15",
+   "title": "Crib quilt pieced and/or appliqued, machine or hand quilted",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6o",
+   "code": "L16",
+   "title": "Wall hanging, pieced and/or appliqued, machine or hand quilted",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6p",
+   "code": "L17",
+   "title": "Wall hanging panel, machine or hand quilted",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6q",
+   "code": "L18",
+   "title": "Miniature quilt, machine or hand quilted, max 40” perimeter",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6r",
+   "code": "L19",
+   "title": "Paper-pieced item",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6s",
+   "code": "L20",
+   "title": "Quilted cushion, any style, machine or hand quilted",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6t",
+   "code": "L21",
+   "title": "Set of 2 placemats, machine quilted",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6u",
+   "code": "L22",
+   "title": "Table runner/centre, machine or hand quilted",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6v",
+   "code": "L23",
+   "title": "Any article, quilt as you go",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6w",
+   "code": "L24",
+   "title": "Quilted casserole or pie carrier",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6y",
+   "code": "L25",
+   "title": "Baby Afghan, maximum size 45” wide",
+   "sec": "s6x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6z",
+   "code": "L26",
+   "title": "Baby sweater or hoodie, 6-18 months, no strings",
+   "sec": "s6x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c70",
+   "code": "L27",
+   "title": "Child’s sweater or hoodie, no strings",
+   "sec": "s6x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c71",
+   "code": "L28",
+   "title": "Any stuffed animal",
+   "sec": "s6x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c72",
+   "code": "L29",
+   "title": "Headband",
+   "sec": "s6x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c73",
+   "code": "L30",
+   "title": "Mittens",
+   "sec": "s6x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c74",
+   "code": "L31",
+   "title": "Socks",
+   "sec": "s6x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c75",
+   "code": "L32",
+   "title": "Hat or Toque",
+   "sec": "s6x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c76",
+   "code": "L33",
+   "title": "Leg warmers or boot toppers",
+   "sec": "s6x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c77",
+   "code": "L34",
+   "title": "Slippers",
+   "sec": "s6x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c78",
+   "code": "L35",
+   "title": "Scarf",
+   "sec": "s6x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c79",
+   "code": "L36",
+   "title": "Dishcloths, 2",
+   "sec": "s6x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7a",
+   "code": "L37",
+   "title": "Fingerless gloves",
+   "sec": "s6x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7b",
+   "code": "L38",
+   "title": "Afghan, minimum size 45” wide",
+   "sec": "s6x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7d",
+   "code": "L39",
+   "title": "Baby Afghan, maximum size 45” wide",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7e",
+   "code": "L40",
+   "title": "Crocheted item for décor purposes",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7f",
+   "code": "L41",
+   "title": "Dishcloths, 2",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7g",
+   "code": "L42",
+   "title": "Stove towel with crochet top",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7h",
+   "code": "L43",
+   "title": "Article of ladies’ apparel",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7i",
+   "code": "L44",
+   "title": "Slippers",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7j",
+   "code": "L45",
+   "title": "Hat or Toque",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7k",
+   "code": "L46",
+   "title": "Scarf",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7l",
+   "code": "L47",
+   "title": "Set of 3 Christmas ornaments",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7m",
+   "code": "L48",
+   "title": "Afghan, minimum size 45” wide",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7o",
+   "code": "L49",
+   "title": "Tote/grocery bag",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7p",
+   "code": "L50",
+   "title": "Wall hanging depicting Snowman or Winter scene",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7q",
+   "code": "L51",
+   "title": "Set of 2 potholders or hot pads",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7r",
+   "code": "L52",
+   "title": "Purse or cosmetic bag with zipper",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7s",
+   "code": "L53",
+   "title": "Pyjama pants",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7t",
+   "code": "L54",
+   "title": "Child’s sleepwear (pjs or nightgown)",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7u",
+   "code": "L55",
+   "title": "Pillowcase",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7v",
+   "code": "L56",
+   "title": "Receiving blanket and bib, flannel",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7w",
+   "code": "L57",
+   "title": "Child’s apron",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7x",
+   "code": "L58",
+   "title": "Soup bowl Koozie for microwave",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7y",
+   "code": "L59",
+   "title": "Article with hand embroidery",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7z",
+   "code": "L60",
+   "title": "Set of 2 placemats, spring theme",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c80",
+   "code": "L61",
+   "title": "Spring/Easter table runner or table centre",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c81",
+   "code": "L62",
+   "title": "Stove towel for any season",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c82",
+   "code": "L63",
+   "title": "Adult apron",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c83",
+   "code": "L64",
+   "title": "Doll quilt and matching pillow",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c84",
+   "code": "L65",
+   "title": "Jelly roll rug, any size",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c85",
+   "code": "L66",
+   "title": "Article made from a quilt",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c86",
+   "code": "L67",
+   "title": "Article using recycled materials",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c87",
+   "code": "L68",
+   "title": "Recycled/repurposed crochet edging or doily",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c88",
+   "code": "L69",
+   "title": "Mitts from recycled materials",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c89",
+   "code": "L70",
+   "title": "Memory quilt, any size",
+   "sec": "s7n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8b",
+   "code": "L71",
+   "title": "Any sewn item",
+   "sec": "s8a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c8c",
+   "code": "L72",
+   "title": "Any article knitted",
+   "sec": "s8a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c8d",
+   "code": "L73",
+   "title": "Any article crocheted",
+   "sec": "s8a",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c8f",
+   "code": "L78",
+   "title": "Any item, sewn, quilted, crocheted or knitted: depicting the theme of the fair “Barn Doors and Farm Chores”",
+   "sec": "s8e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 303,
+ "preset": {
+  "id": "palmerston-fair-2026",
+  "year": 2026,
+  "scope": "From the 2026 Advanced Prize List pages: Class H Roots, Fruits & Vegetables (H1-H55), Class I Flowers & Plants (I1-I50), Class J Culinary Arts (J1-J45), Class K-1 Canning (1-43) and K-3 Home Brewing (1-9), Class L Needlecrafts (L1-L73, L78). Left out: sponsored specials without amounts, Junior and Family Canning, and the other prize-list classes (Hobbies & Crafts, Photography, Seniors, Treasures of the Past, Junior Flowers, Junior Vegetables, Youth, School, 4-H).",
+  "src": [
+   "http://palmerstonfair.ca/schedule/advanced-prize-list/roots-fruits-and-vegetables/",
+   "http://palmerstonfair.ca/schedule/advanced-prize-list/flowers-and-plants/",
+   "http://palmerstonfair.ca/culinary-arts/",
+   "http://palmerstonfair.ca/schedule/advanced-prize-list/canning/",
+   "http://palmerstonfair.ca/schedule/advanced-prize-list/needlecrafts/",
+   "http://palmerstonfair.ca/schedule/"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ssb-0139",
+  "utc": "2026-12-24T13:10Z"
+ }
+}

@@ -1,0 +1,3861 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Lorain County Fair",
+  "date": "2026-08-24",
+  "cur": "USD",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "Letter",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 300,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 200,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 100,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-08-05"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Book 12 - Potatoes",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "sd",
+   "code": "",
+   "name": "Book 13 - Green Beans (exhibit 12 pods)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "sn",
+   "code": "",
+   "name": "Book 14 - Yellow Beans (exhibit 12 pods)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "sp",
+   "code": "",
+   "name": "Book 15 - Lima Beans (exhibit 12 pods)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "sr",
+   "code": "",
+   "name": "Book 16 - Shell Beans (exhibit 12 pods)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "st",
+   "code": "",
+   "name": "Book 17 - Carrots (exhibit 5 with 1” tops)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "sy",
+   "code": "",
+   "name": "Book 18 - Beets (exhibit 5 with 1” tops)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s13",
+   "code": "",
+   "name": "Book 19 - Sweet Green Peppers (exhibit 5)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s1b",
+   "code": "",
+   "name": "Book 20 - Sweet Yellow Peppers (exhibit 5)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s1g",
+   "code": "",
+   "name": "Book 21 - Hot Peppers (exhibit 5)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s1m",
+   "code": "",
+   "name": "Book 22 - Tomatoes (exhibit 5)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s28",
+   "code": "",
+   "name": "Book 23 - Cabbage & Cauliflower (exhibit 1 head with wrapper leaves)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s2e",
+   "code": "",
+   "name": "Book 24 - Onions & Garlic (exhibit 5)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s2k",
+   "code": "",
+   "name": "Book 25 - Summer Squash (exhibit 2)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s2u",
+   "code": "",
+   "name": "Book 26 - Winter Squash (exhibit 1)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s34",
+   "code": "",
+   "name": "Book 27 - Pumpkins (exhibit 1)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s3f",
+   "code": "",
+   "name": "Book 28 - Cucumbers (exhibit 3)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s3l",
+   "code": "",
+   "name": "Book 29 - Miscellaneous",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s3x",
+   "code": "",
+   "name": "Book 30 - Sweet Corn (exhibit 6 ears, husked)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s41",
+   "code": "",
+   "name": "Book 31 - Melons (exhibit 1)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s4e",
+   "code": "",
+   "name": "Book 32 - Displays (Adult)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s4k",
+   "code": "",
+   "name": "Book 33 - For Children Only (8 Years and Under)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s4o",
+   "code": "",
+   "name": "Book 35 - Apples (exhibit 5)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s5a",
+   "code": "",
+   "name": "Book 36 - Peaches (exhibit 5)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s5n",
+   "code": "",
+   "name": "Book 37 - Pears (exhibit 5)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s5t",
+   "code": "",
+   "name": "Book 38 - Grapes (exhibit 4 bunches)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s5z",
+   "code": "",
+   "name": "Book 39 - Plums & Prunes (exhibit 8)",
+   "money": [
+    300,
+    200,
+    100
+   ]
+  },
+  {
+   "id": "s65",
+   "code": "",
+   "name": "Book 701 - Decorated Cakes - Foam Cake Dummy Required",
+   "money": [
+    1000,
+    800,
+    500
+   ]
+  },
+  {
+   "id": "s6b",
+   "code": "",
+   "name": "Book 702 - Decorated Cupcakes and Food Items",
+   "money": [
+    1000,
+    800,
+    500
+   ]
+  },
+  {
+   "id": "s6g",
+   "code": "",
+   "name": "Book 703 - Single Glass Jar: Fruits (one quart or pint size)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s6n",
+   "code": "",
+   "name": "Book 703 - Single Glass Jar: Vegetables (one quart or pint size)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s73",
+   "code": "",
+   "name": "Book 703 - Single Glass Jar: Pickled (must be canned, no refrigerator pickles)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s7c",
+   "code": "",
+   "name": "Book 703 - Single Glass Jar: Jellies (8-ounce jar plus tiny sample jar)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s7m",
+   "code": "",
+   "name": "Book 703 - Single Glass Jar: Jam (8-ounce jar plus tiny sample jar)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s7y",
+   "code": "",
+   "name": "Book 704 - Vegan Baking (recipe must be displayed)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s83",
+   "code": "",
+   "name": "Book 705 - Gluten Free (recipe must be displayed)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s89",
+   "code": "",
+   "name": "Book 706 - Double Crust Pies (8” or 9”)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s8i",
+   "code": "",
+   "name": "Book 706 - Single Crust Pies (8” or 9”)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s8p",
+   "code": "",
+   "name": "Book 707 - Single or Layer Cakes (no larger than 9” x 9” x 5”)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s8x",
+   "code": "",
+   "name": "Book 708 - Tube Cakes",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s92",
+   "code": "",
+   "name": "Book 709 - Cakes",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s9a",
+   "code": "",
+   "name": "Book 710 - Yeast Goods",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "s9m",
+   "code": "",
+   "name": "Book 711 - Cookies (four on 6” plate)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "sa5",
+   "code": "",
+   "name": "Book 712 - Quick Breads (approximately 7” x 3” x 2”)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "saj",
+   "code": "",
+   "name": "Book 713 - Candy (four on 6” plate)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "sas",
+   "code": "",
+   "name": "Book 714 - For Children 8 Years and Under",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "saz",
+   "code": "",
+   "name": "Book 715 - For Youths (9-17 Years)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "sb9",
+   "code": "",
+   "name": "Book 716 - Cheesecake (four 2” pieces, no box mixes)",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  },
+  {
+   "id": "sbe",
+   "code": "",
+   "name": "Book 717 - Refrigerator Pies",
+   "money": [
+    500,
+    300,
+    200
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "12.1",
+   "title": "Irish Cobblers",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "12.2",
+   "title": "Katahdins",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "12.3",
+   "title": "Kennebec",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "12.4",
+   "title": "Pontiac Red",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "12.5",
+   "title": "Yukon Gold",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "12.6",
+   "title": "Any Other, Variety Named",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "12.7",
+   "title": "Sweet Potato, Variety Named (exhibit 6)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "12.8",
+   "title": "Fingerlings, Variety Named (exhibit 6)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "12.9",
+   "title": "Largest Sweet Potato by Weight (exhibit 1)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "12.10",
+   "title": "Largest Potato by Weight (exhibit 1)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "13.1",
+   "title": "Blue Lake",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "13.2",
+   "title": "Kentucky Wonder",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "13.3",
+   "title": "Provider",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "13.4",
+   "title": "Tendercrop",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "13.5",
+   "title": "Tenderette",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "13.6",
+   "title": "Tendergreen",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "13.7",
+   "title": "Jade",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "13.8",
+   "title": "Any Other Green Bean, Variety Named",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "13.9",
+   "title": "Royal Burgundy (Purple Pod)",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "14.1",
+   "title": "Any Other Yellow Bean, Variety Named",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "15.1",
+   "title": "Any Other Lima Bean, Variety Named",
+   "sec": "sp",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "16.1",
+   "title": "Any Other Shell Bean, Variety Named",
+   "sec": "sr",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "17.1",
+   "title": "Imperator Type",
+   "sec": "st",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "17.2",
+   "title": "Nantes Type",
+   "sec": "st",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "17.3",
+   "title": "Any Other Carrot, Variety Named",
+   "sec": "st",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "17.4",
+   "title": "Longest Carrot",
+   "sec": "st",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "18.1",
+   "title": "Detroit Dark Red",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "18.2",
+   "title": "Any Other, Variety Named",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "18.3",
+   "title": "Cylindrical Shaped, Variety Named",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "18.4",
+   "title": "Largest Beet by Weight (exhibit 1)",
+   "sec": "sy",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "19.1",
+   "title": "California Wonder",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "19.2",
+   "title": "Big Bertha",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "19.3",
+   "title": "Pimento",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "19.4",
+   "title": "Yolo Wonder",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "19.5",
+   "title": "Bell Tower",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "19.6",
+   "title": "Any Other Green, Variety Named",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "19.7",
+   "title": "Novelty Class for Color Peppers (Purple, Brown, etc.)",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "20.1",
+   "title": "Sweet Banana",
+   "sec": "s1b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "20.2",
+   "title": "Gypsy",
+   "sec": "s1b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "20.3",
+   "title": "Golden Calwonder",
+   "sec": "s1b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "20.4",
+   "title": "Any Other Yellow, Variety Named",
+   "sec": "s1b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "21.1",
+   "title": "Hungarian Long Wax",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "21.2",
+   "title": "Jalapeno",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "21.3",
+   "title": "Long Red Cayenne",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "21.4",
+   "title": "Habanero",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "21.5",
+   "title": "Any Other Hot, Variety Named",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "22.1",
+   "title": "Beefmaster",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "22.2",
+   "title": "Better Boy",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "22.3",
+   "title": "Big Boy",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "22.4",
+   "title": "Celebrity",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "22.5",
+   "title": "Early Girl",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "22.6",
+   "title": "Jet Star",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "22.7",
+   "title": "Marglobe",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "22.8",
+   "title": "Rutgers",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "22.9",
+   "title": "Supersonic",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "22.10",
+   "title": "Any Other Red, Variety Named",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "22.11",
+   "title": "Any Pink, Variety Named",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "22.12",
+   "title": "Roma",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "22.13",
+   "title": "Any Other Paste, Variety Named",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "22.14",
+   "title": "Yellow Pear Type (exhibit 12)",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "22.15",
+   "title": "Solid Yellow Cherry Type, Variety Named (exhibit 12)",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "22.16",
+   "title": "Any Other Yellow, Variety Named",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "22.17",
+   "title": "Sweet 100 (exhibit 12)",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "22.18",
+   "title": "Solid Red Cherry, Variety Named (exhibit 12)",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "22.19",
+   "title": "Grape, Variety Named (exhibit 12)",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "22.20",
+   "title": "Cherry Tomato, Any Other Color, Variety Named (exhibit 12)",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "22.21",
+   "title": "Largest Tomato by Weight (exhibit 1)",
+   "sec": "s1m",
+   "money": [
+    500,
+    300,
+    200
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "23.1",
+   "title": "Flat Dutch",
+   "sec": "s28",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "23.2",
+   "title": "Golden Acre",
+   "sec": "s28",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "23.3",
+   "title": "Any Other Green, Variety Named",
+   "sec": "s28",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "23.4",
+   "title": "Any Red Cabbage, Variety Named",
+   "sec": "s28",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "23.5",
+   "title": "Any Cauliflower, Variety Named",
+   "sec": "s28",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "24.1",
+   "title": "Any Yellow Onion",
+   "sec": "s2e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "24.2",
+   "title": "Any White Onion",
+   "sec": "s2e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "24.3",
+   "title": "Any Red Onion",
+   "sec": "s2e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "24.4",
+   "title": "Largest Onion, Any Variety",
+   "sec": "s2e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "24.5",
+   "title": "Garlic",
+   "sec": "s2e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "25.1",
+   "title": "Crookneck Type",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "25.2",
+   "title": "Straightneck Type",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "25.3",
+   "title": "Cocozelle",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "25.4",
+   "title": "Scallop (Patty Pan)",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "25.5",
+   "title": "Baby Zucchini",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "25.6",
+   "title": "Golden Zucchini",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "25.7",
+   "title": "Zucchini",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "25.8",
+   "title": "Any Other Summer, Variety Named",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "25.9",
+   "title": "Largest Zucchini by Weight (exhibit 1)",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "26.1",
+   "title": "Acorn, Green Type",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "26.2",
+   "title": "Any Other Acorn, Variety Named",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "26.3",
+   "title": "Buttercup Type",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "26.4",
+   "title": "Butternut Type",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "26.5",
+   "title": "Hubbard Type",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "26.6",
+   "title": "Spaghetti Type",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "26.7",
+   "title": "Sweet Dumpling Type",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "26.8",
+   "title": "Turban Type",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "26.9",
+   "title": "Any Other Winter, Variety Named",
+   "sec": "s2u",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "27.1",
+   "title": "Jack-O-Lantern",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "27.2",
+   "title": "Sugar",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "27.3",
+   "title": "Big Max",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "27.4",
+   "title": "Jack Be Little (exhibit 3)",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c39",
+   "code": "27.5",
+   "title": "Any Other White Pumpkin, Variety Named",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "27.6",
+   "title": "Any Other Pumpkin, Variety Named",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "27.7",
+   "title": "Any Other Novelty Squash, Variety Named",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "27.8",
+   "title": "Mini Pumpkins, Orange, Variety Named (exhibit 3)",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "27.9",
+   "title": "Mini Pumpkins, White, Variety Named (exhibit 3)",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "27.10",
+   "title": "Largest Pumpkin (by weight)",
+   "sec": "s34",
+   "money": [
+    2500,
+    2000,
+    1500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "28.1",
+   "title": "Burpless, Variety Named",
+   "sec": "s3f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "28.2",
+   "title": "Marketmore",
+   "sec": "s3f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "28.3",
+   "title": "Straight Eight",
+   "sec": "s3f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "28.4",
+   "title": "Any Other Slicing, Variety Named",
+   "sec": "s3f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "28.5",
+   "title": "Pickling, Variety Named (exhibit 6)",
+   "sec": "s3f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "29.1",
+   "title": "Broccoli (exhibit 1)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "29.2",
+   "title": "Eggplant, Purple Variety, Pear Shaped (exhibit 3)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "29.3",
+   "title": "Eggplant, Elongated Shape (exhibit 3)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "29.4",
+   "title": "Eggplant, Any Other Color (exhibit 3)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "29.5",
+   "title": "Kohlrabi (exhibit 5)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "29.6",
+   "title": "Swiss Chard (exhibit 1 bunch)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "29.7",
+   "title": "Popcorn, Yellow or White (exhibit 5) - 2024 Crop",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "29.8",
+   "title": "Popcorn, Strawberry (exhibit 5) - 2024 Crop",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "29.9",
+   "title": "Ornamental Corn with Husks (exhibit 5)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3v",
+   "code": "29.10",
+   "title": "Mini-Ornamental Corn with Husks (exhibit 5)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3w",
+   "code": "29.11",
+   "title": "Tomatillos (exhibit 10)",
+   "sec": "s3l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "30.1",
+   "title": "Any Yellow, Variety Named",
+   "sec": "s3x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3z",
+   "code": "30.2",
+   "title": "Any Bi-Color, Variety Named",
+   "sec": "s3x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c40",
+   "code": "30.3",
+   "title": "Any White, Variety Named",
+   "sec": "s3x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c42",
+   "code": "31.1",
+   "title": "Sugar Baby Watermelon",
+   "sec": "s41",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c43",
+   "code": "31.2",
+   "title": "Crimson Sweet",
+   "sec": "s41",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c44",
+   "code": "31.3",
+   "title": "Any Other Red Watermelon, Variety Named",
+   "sec": "s41",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c45",
+   "code": "31.4",
+   "title": "Any Yellow Watermelon, Variety Named",
+   "sec": "s41",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c46",
+   "code": "31.5",
+   "title": "Largest Watermelon by Weight",
+   "sec": "s41",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c47",
+   "code": "31.6",
+   "title": "Gold Star Muskmelon",
+   "sec": "s41",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c48",
+   "code": "31.7",
+   "title": "Heart of Gold Muskmelon",
+   "sec": "s41",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c49",
+   "code": "31.8",
+   "title": "Honey Rock Muskmelon",
+   "sec": "s41",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4a",
+   "code": "31.9",
+   "title": "Any Other Muskmelon, Variety Named",
+   "sec": "s41",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4b",
+   "code": "31.10",
+   "title": "Largest Muskmelon by Weight",
+   "sec": "s41",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4c",
+   "code": "31.11",
+   "title": "Any Honey Dew, Variety Named",
+   "sec": "s41",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4d",
+   "code": "31.12",
+   "title": "Largest Honey Dew by Weight",
+   "sec": "s41",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4f",
+   "code": "32.1",
+   "title": "Mixed Vegetable Display",
+   "sec": "s4e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4g",
+   "code": "32.2",
+   "title": "Harvest Display",
+   "sec": "s4e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4h",
+   "code": "32.3",
+   "title": "Pepper Display",
+   "sec": "s4e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4i",
+   "code": "32.4",
+   "title": "Gourd Display (Current Year)",
+   "sec": "s4e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4j",
+   "code": "32.5",
+   "title": "Vegetable Sculpture",
+   "sec": "s4e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4l",
+   "code": "33.1",
+   "title": "Mixed Vegetable Display",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4m",
+   "code": "33.2",
+   "title": "Best Dressed Pumpkin",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4n",
+   "code": "33.3",
+   "title": "Vegetable/Fruit Animal",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c4p",
+   "code": "35.1",
+   "title": "Fuji",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4q",
+   "code": "35.2",
+   "title": "Northern Spy",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4r",
+   "code": "35.3",
+   "title": "Braeburn",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4s",
+   "code": "35.4",
+   "title": "Liberty or Freedom",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4t",
+   "code": "35.5",
+   "title": "Melrose",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4u",
+   "code": "35.6",
+   "title": "Stayman Winesap",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4v",
+   "code": "35.7",
+   "title": "Golden Delicious",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4w",
+   "code": "35.8",
+   "title": "Red Delicious",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4x",
+   "code": "35.9",
+   "title": "Jonagold",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4y",
+   "code": "35.10",
+   "title": "Jonathan",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4z",
+   "code": "35.11",
+   "title": "Paulared",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c50",
+   "code": "35.12",
+   "title": "McIntosh",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c51",
+   "code": "35.13",
+   "title": "Cortland",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c52",
+   "code": "35.14",
+   "title": "Empire",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c53",
+   "code": "35.15",
+   "title": "Gallia Beauty or Red Rome",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c54",
+   "code": "35.16",
+   "title": "Gala",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c55",
+   "code": "35.17",
+   "title": "Granny Smith",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c56",
+   "code": "35.18",
+   "title": "Honey Crisp",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c57",
+   "code": "35.19",
+   "title": "Ginger Gold",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c58",
+   "code": "35.20",
+   "title": "Ida Red",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c59",
+   "code": "35.21",
+   "title": "Any Other Apple, Variety Named",
+   "sec": "s4o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5b",
+   "code": "36.1",
+   "title": "Flaming Fury",
+   "sec": "s5a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5c",
+   "code": "36.2",
+   "title": "Loring",
+   "sec": "s5a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5d",
+   "code": "36.3",
+   "title": "Redhaven",
+   "sec": "s5a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5e",
+   "code": "36.4",
+   "title": "Reliance",
+   "sec": "s5a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5f",
+   "code": "36.5",
+   "title": "Sunhaven",
+   "sec": "s5a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5g",
+   "code": "36.6",
+   "title": "Redskin",
+   "sec": "s5a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5h",
+   "code": "36.7",
+   "title": "Cresthaven",
+   "sec": "s5a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5i",
+   "code": "36.8",
+   "title": "Glow Haven",
+   "sec": "s5a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5j",
+   "code": "36.9",
+   "title": "Elberta",
+   "sec": "s5a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5k",
+   "code": "36.10",
+   "title": "Rich Haven",
+   "sec": "s5a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5l",
+   "code": "36.11",
+   "title": "Bounty",
+   "sec": "s5a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5m",
+   "code": "36.12",
+   "title": "Any Other Peach, Variety Named",
+   "sec": "s5a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5o",
+   "code": "37.1",
+   "title": "Bartlett",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5p",
+   "code": "37.2",
+   "title": "Bosc",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5q",
+   "code": "37.3",
+   "title": "Seckel",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5r",
+   "code": "37.4",
+   "title": "Asian Pear",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5s",
+   "code": "37.5",
+   "title": "Any Other Pear, Variety Named",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5u",
+   "code": "38.1",
+   "title": "Reliance",
+   "sec": "s5t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5v",
+   "code": "38.2",
+   "title": "Niagara",
+   "sec": "s5t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5w",
+   "code": "38.3",
+   "title": "Concord",
+   "sec": "s5t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5x",
+   "code": "38.4",
+   "title": "Canadice",
+   "sec": "s5t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5y",
+   "code": "38.5",
+   "title": "Any Other Grape, Variety Named",
+   "sec": "s5t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c60",
+   "code": "39.1",
+   "title": "Stanley",
+   "sec": "s5z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c61",
+   "code": "39.2",
+   "title": "Italian",
+   "sec": "s5z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c62",
+   "code": "39.3",
+   "title": "Green Gage",
+   "sec": "s5z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c63",
+   "code": "39.4",
+   "title": "Bluefre",
+   "sec": "s5z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c64",
+   "code": "39.5",
+   "title": "Any Other Prune, Variety Named",
+   "sec": "s5z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c66",
+   "code": "701.1",
+   "title": "Tiered Cake, minimum of 12”",
+   "sec": "s65",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c67",
+   "code": "701.2",
+   "title": "Technique Palette Knife Design",
+   "sec": "s65",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c68",
+   "code": "701.3",
+   "title": "Technique: Hand Painted Design",
+   "sec": "s65",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c69",
+   "code": "701.4",
+   "title": "Sculpted: Designer Handbag",
+   "sec": "s65",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6a",
+   "code": "701.5",
+   "title": "Theme: 250th Anniversary of USA",
+   "sec": "s65",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6c",
+   "code": "702.1",
+   "title": "Decorated Cupcakes: 4 per plate: Theme: Flowers",
+   "sec": "s6b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6d",
+   "code": "702.2",
+   "title": "Decorated Cupcakes: 4 per plate: Theme: Ohio Wild Animals",
+   "sec": "s6b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6e",
+   "code": "702.3",
+   "title": "Character Theme: Holiday",
+   "sec": "s6b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6f",
+   "code": "702.4",
+   "title": "Gingerbread House 20” x 20” or less. Theme: Lorain County Fair",
+   "sec": "s6b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6h",
+   "code": "703.1",
+   "title": "Peaches",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6i",
+   "code": "703.2",
+   "title": "Pears",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6j",
+   "code": "703.3",
+   "title": "Cherries",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6k",
+   "code": "703.4",
+   "title": "Plums",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6l",
+   "code": "703.5",
+   "title": "Berries",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6m",
+   "code": "703.6",
+   "title": "Any Other, Variety Named",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6o",
+   "code": "703.7",
+   "title": "Beets",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6p",
+   "code": "703.8",
+   "title": "Carrots",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6q",
+   "code": "703.9",
+   "title": "Sauerkraut",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6r",
+   "code": "703.10",
+   "title": "Beans, Green",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6s",
+   "code": "703.11",
+   "title": "Beans, Yellow",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6t",
+   "code": "703.12",
+   "title": "Corn",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6u",
+   "code": "703.13",
+   "title": "Tomatoes (whole)",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6v",
+   "code": "703.14",
+   "title": "Tomato Juice",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6w",
+   "code": "703.15",
+   "title": "Tomato Sauce",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6x",
+   "code": "703.16",
+   "title": "Spaghetti Sauce",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6y",
+   "code": "703.17",
+   "title": "Peppers (any kind)",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6z",
+   "code": "703.18",
+   "title": "Any other vegetable (named)",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c70",
+   "code": "703.19",
+   "title": "Salsa (sample jar required)",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c71",
+   "code": "703.20",
+   "title": "Barbeque Sauce (sample jar required)",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c72",
+   "code": "703.21",
+   "title": "Mustard (sample jar required)",
+   "sec": "s6n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c74",
+   "code": "703.22",
+   "title": "Pickled Beans",
+   "sec": "s73",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c75",
+   "code": "703.23",
+   "title": "Pickled Beets",
+   "sec": "s73",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c76",
+   "code": "703.24",
+   "title": "Gherkin – type (whole)",
+   "sec": "s73",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c77",
+   "code": "703.25",
+   "title": "Pickle Spears",
+   "sec": "s73",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c78",
+   "code": "703.26",
+   "title": "Cucumber, sliced",
+   "sec": "s73",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c79",
+   "code": "703.27",
+   "title": "Bread and Butter",
+   "sec": "s73",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7a",
+   "code": "703.28",
+   "title": "Any other pickle, variety named",
+   "sec": "s73",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7b",
+   "code": "703.29",
+   "title": "Relish (any kind)",
+   "sec": "s73",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7d",
+   "code": "703.30",
+   "title": "Strawberry",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7e",
+   "code": "703.31",
+   "title": "Peach",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7f",
+   "code": "703.32",
+   "title": "Grape",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7g",
+   "code": "703.33",
+   "title": "Apple",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7h",
+   "code": "703.34",
+   "title": "Blackberry",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7i",
+   "code": "703.35",
+   "title": "Black Raspberry",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7j",
+   "code": "703.36",
+   "title": "Red Raspberry",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7k",
+   "code": "703.37",
+   "title": "Any other single fruit, Variety Named",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7l",
+   "code": "703.38",
+   "title": "Any Other Fruit, Herb, Wine Vegetable or Combination Jelly, Variety Named",
+   "sec": "s7c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7n",
+   "code": "703.39",
+   "title": "Blackberry",
+   "sec": "s7m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7o",
+   "code": "703.40",
+   "title": "Red Raspberry",
+   "sec": "s7m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7p",
+   "code": "703.41",
+   "title": "Strawberry",
+   "sec": "s7m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7q",
+   "code": "703.42",
+   "title": "Peach",
+   "sec": "s7m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7r",
+   "code": "703.43",
+   "title": "Blueberry",
+   "sec": "s7m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7s",
+   "code": "703.44",
+   "title": "Plum",
+   "sec": "s7m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7t",
+   "code": "703.45",
+   "title": "Fruit Butter",
+   "sec": "s7m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7u",
+   "code": "703.46",
+   "title": "Fruit/Pepper Combo: Jam, Variety Named",
+   "sec": "s7m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7v",
+   "code": "703.47",
+   "title": "Any Other Fruits or Combinations, Variety Named",
+   "sec": "s7m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7w",
+   "code": "703.48",
+   "title": "Strawberry Freezer Jam",
+   "sec": "s7m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7x",
+   "code": "703.49",
+   "title": "Peach Freezer Jam",
+   "sec": "s7m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7z",
+   "code": "704.1",
+   "title": "Cake",
+   "sec": "s7y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c80",
+   "code": "704.2",
+   "title": "Brownie",
+   "sec": "s7y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c81",
+   "code": "704.3",
+   "title": "Cookie",
+   "sec": "s7y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c82",
+   "code": "704.4",
+   "title": "Muffin",
+   "sec": "s7y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c84",
+   "code": "705.1",
+   "title": "Cake (any kind)",
+   "sec": "s83",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c85",
+   "code": "705.2",
+   "title": "Cookie (any kind)",
+   "sec": "s83",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c86",
+   "code": "705.3",
+   "title": "Pie (any kind)",
+   "sec": "s83",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c87",
+   "code": "705.4",
+   "title": "Cheesecake",
+   "sec": "s83",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c88",
+   "code": "705.5",
+   "title": "Bread",
+   "sec": "s83",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8a",
+   "code": "706.1",
+   "title": "Apple",
+   "sec": "s89",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8b",
+   "code": "706.2",
+   "title": "Peach",
+   "sec": "s89",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8c",
+   "code": "706.3",
+   "title": "Blueberry",
+   "sec": "s89",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8d",
+   "code": "706.4",
+   "title": "Blackberry",
+   "sec": "s89",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8e",
+   "code": "706.5",
+   "title": "Cherry",
+   "sec": "s89",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8f",
+   "code": "706.6",
+   "title": "Red Raspberry",
+   "sec": "s89",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8g",
+   "code": "706.7",
+   "title": "Mixed Berry, Variety Named",
+   "sec": "s89",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8h",
+   "code": "706.8",
+   "title": "Any Other, Variety Named",
+   "sec": "s89",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8j",
+   "code": "706.9",
+   "title": "Apple Crumb Top",
+   "sec": "s8i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8k",
+   "code": "706.10",
+   "title": "Peach Crumb Top",
+   "sec": "s8i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8l",
+   "code": "706.11",
+   "title": "Cherry Crumb Top",
+   "sec": "s8i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8m",
+   "code": "706.12",
+   "title": "Pumpkin - Plain",
+   "sec": "s8i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8n",
+   "code": "706.13",
+   "title": "Any Nut",
+   "sec": "s8i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8o",
+   "code": "706.14",
+   "title": "Any other variety named – Does not have to be crumb topped.",
+   "sec": "s8i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8q",
+   "code": "707.1",
+   "title": "White",
+   "sec": "s8p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8r",
+   "code": "707.2",
+   "title": "Yellow",
+   "sec": "s8p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8s",
+   "code": "707.3",
+   "title": "Chocolate",
+   "sec": "s8p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8t",
+   "code": "707.4",
+   "title": "Carrot",
+   "sec": "s8p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8u",
+   "code": "707.5",
+   "title": "Nut Cake",
+   "sec": "s8p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8v",
+   "code": "707.6",
+   "title": "Coconut Cake",
+   "sec": "s8p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8w",
+   "code": "707.7",
+   "title": "Any Other (variety named)",
+   "sec": "s8p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8y",
+   "code": "708.1",
+   "title": "Plain Bundt (not iced)",
+   "sec": "s8x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8z",
+   "code": "708.2",
+   "title": "Fancy Bundt (variety named)",
+   "sec": "s8x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c90",
+   "code": "708.3",
+   "title": "Foam Type Cake (not iced)",
+   "sec": "s8x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c91",
+   "code": "708.4",
+   "title": "Pound Cake: Plain - no nuts, berries, or sweet bits",
+   "sec": "s8x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c93",
+   "code": "709.1",
+   "title": "Pound Cake (9” x 5” x 3” pan)",
+   "sec": "s92",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c94",
+   "code": "709.2",
+   "title": "Coffee Cake (no yeast) (8” or 9” pan)",
+   "sec": "s92",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c95",
+   "code": "709.3",
+   "title": "Chocolate Swiss Roll (whole)",
+   "sec": "s92",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c96",
+   "code": "709.4",
+   "title": "Pumpkin Roll (whole)",
+   "sec": "s92",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c97",
+   "code": "709.5",
+   "title": "Cake Pops or Balls (4 to a plate)",
+   "sec": "s92",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c98",
+   "code": "709.6",
+   "title": "Cupcakes (4 to a plate) plainly iced",
+   "sec": "s92",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c99",
+   "code": "709.7",
+   "title": "Any Other, Variety Named",
+   "sec": "s92",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9b",
+   "code": "710.1",
+   "title": "White Bread",
+   "sec": "s9a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9c",
+   "code": "710.2",
+   "title": "Whole Wheat",
+   "sec": "s9a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9d",
+   "code": "710.3",
+   "title": "Rye Bread",
+   "sec": "s9a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9e",
+   "code": "710.4",
+   "title": "Sourdough - Plain",
+   "sec": "s9a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9f",
+   "code": "710.5",
+   "title": "Sourdough – (any other named)",
+   "sec": "s9a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9g",
+   "code": "710.6",
+   "title": "Herb",
+   "sec": "s9a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9h",
+   "code": "710.7",
+   "title": "Dinner Rolls (4 to a plate)",
+   "sec": "s9a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9i",
+   "code": "710.8",
+   "title": "Any Other Savory, Variety Named",
+   "sec": "s9a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9j",
+   "code": "710.9",
+   "title": "Sweet Rolls (4 to a plate)",
+   "sec": "s9a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9k",
+   "code": "710.10",
+   "title": "Any Other Sweet, Variety Named",
+   "sec": "s9a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9l",
+   "code": "710.11",
+   "title": "Bagels (4 to a plate)",
+   "sec": "s9a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9n",
+   "code": "711.1",
+   "title": "Rolled - Cutout",
+   "sec": "s9m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9o",
+   "code": "711.2",
+   "title": "Rolled - Decorated Holiday",
+   "sec": "s9m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9p",
+   "code": "711.3",
+   "title": "Drop - with Fruit and/or Nuts",
+   "sec": "s9m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9q",
+   "code": "711.4",
+   "title": "Drop - with Oatmeal",
+   "sec": "s9m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9r",
+   "code": "711.5",
+   "title": "Drop – Traditional Toll House",
+   "sec": "s9m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9s",
+   "code": "711.6",
+   "title": "Drop - Any Other Kind",
+   "sec": "s9m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9t",
+   "code": "711.7",
+   "title": "Bar - Plain",
+   "sec": "s9m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9u",
+   "code": "711.8",
+   "title": "Bar - with Fruit and/or Nuts",
+   "sec": "s9m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9v",
+   "code": "711.9",
+   "title": "Bar, Any Other, Variety Named",
+   "sec": "s9m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9w",
+   "code": "711.10",
+   "title": "Pressed - Spritz or Press",
+   "sec": "s9m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9x",
+   "code": "711.11",
+   "title": "Refrigerator - Sliced",
+   "sec": "s9m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9y",
+   "code": "711.12",
+   "title": "Filled",
+   "sec": "s9m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9z",
+   "code": "711.13",
+   "title": "Peanut Butter",
+   "sec": "s9m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca0",
+   "code": "711.14",
+   "title": "Scotch Bread",
+   "sec": "s9m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca1",
+   "code": "711.15",
+   "title": "Pizzelle",
+   "sec": "s9m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca2",
+   "code": "711.16",
+   "title": "Cake Box Cookies",
+   "sec": "s9m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca3",
+   "code": "711.17",
+   "title": "Brownie – Plain (no nuts or icing)",
+   "sec": "s9m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca4",
+   "code": "711.18",
+   "title": "Brownie - Fancy",
+   "sec": "s9m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca6",
+   "code": "712.1",
+   "title": "Nut Bread",
+   "sec": "sa5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca7",
+   "code": "712.2",
+   "title": "Banana Bread - Plain",
+   "sec": "sa5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca8",
+   "code": "712.3",
+   "title": "Banana Bread - Fancy",
+   "sec": "sa5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca9",
+   "code": "712.4",
+   "title": "Zucchini Bread - Plain",
+   "sec": "sa5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "caa",
+   "code": "712.5",
+   "title": "Zucchini Bread - Fancy",
+   "sec": "sa5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cab",
+   "code": "712.6",
+   "title": "Blueberry Bread",
+   "sec": "sa5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cac",
+   "code": "712.7",
+   "title": "Ginger Bread (8” x 8” square)",
+   "sec": "sa5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cad",
+   "code": "712.8",
+   "title": "Baking Powder Biscuits (4 on 6” plate)",
+   "sec": "sa5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cae",
+   "code": "712.9",
+   "title": "Muffins - Blueberry (4 to a plate)",
+   "sec": "sa5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "caf",
+   "code": "712.10",
+   "title": "Muffins - Corn (4 to a plate)",
+   "sec": "sa5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cag",
+   "code": "712.11",
+   "title": "Muffins - Any Other (4 to a plate)",
+   "sec": "sa5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cah",
+   "code": "712.12",
+   "title": "Any Other, Variety Named (square or loaf)",
+   "sec": "sa5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cai",
+   "code": "712.13",
+   "title": "Scones",
+   "sec": "sa5",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cak",
+   "code": "713.1",
+   "title": "Chocolate Fudge - Plain",
+   "sec": "saj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cal",
+   "code": "713.2",
+   "title": "Peanut Butter Fudge",
+   "sec": "saj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cam",
+   "code": "713.3",
+   "title": "Buckeyes",
+   "sec": "saj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "can",
+   "code": "713.4",
+   "title": "Peppermint Bark",
+   "sec": "saj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cao",
+   "code": "713.5",
+   "title": "Peanut Brittle",
+   "sec": "saj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cap",
+   "code": "713.6",
+   "title": "Turtles",
+   "sec": "saj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "caq",
+   "code": "713.7",
+   "title": "Truffles",
+   "sec": "saj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "car",
+   "code": "713.8",
+   "title": "Any Other, Variety Named",
+   "sec": "saj",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cat",
+   "code": "714.1",
+   "title": "Cookies (any kind)",
+   "sec": "sas",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cau",
+   "code": "714.2",
+   "title": "Cookies with Sweet Bits",
+   "sec": "sas",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cav",
+   "code": "714.3",
+   "title": "Decorated Holiday Cookies",
+   "sec": "sas",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "caw",
+   "code": "714.4",
+   "title": "Cake (any kind), 9” x 9” only",
+   "sec": "sas",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cax",
+   "code": "714.5",
+   "title": "Candy (any kind)",
+   "sec": "sas",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cay",
+   "code": "714.6",
+   "title": "6 Cupcakes, decorated (4 to a disposable plate)",
+   "sec": "sas",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cb0",
+   "code": "715.1",
+   "title": "Cookies (any kind)",
+   "sec": "saz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cb1",
+   "code": "715.2",
+   "title": "Decorated Cookies",
+   "sec": "saz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cb2",
+   "code": "715.3",
+   "title": "Bar Cookies",
+   "sec": "saz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cb3",
+   "code": "715.4",
+   "title": "Candy (any kind)",
+   "sec": "saz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cb4",
+   "code": "715.5",
+   "title": "Cake (any kind)",
+   "sec": "saz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cb5",
+   "code": "715.6",
+   "title": "Pie (fruit – any kind)",
+   "sec": "saz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cb6",
+   "code": "715.7",
+   "title": "Bread",
+   "sec": "saz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cb7",
+   "code": "715.8",
+   "title": "Cupcakes, decorated (4 to a plate)",
+   "sec": "saz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cb8",
+   "code": "715.9",
+   "title": "Decorated Cakes 9” x 9” only",
+   "sec": "saz",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "cba",
+   "code": "716.1",
+   "title": "Baked - Plain",
+   "sec": "sb9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbb",
+   "code": "716.2",
+   "title": "Baked - Fancy",
+   "sec": "sb9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbc",
+   "code": "716.3",
+   "title": "Non-Baked - Plain",
+   "sec": "sb9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbd",
+   "code": "716.4",
+   "title": "Non-Baked - Fancy",
+   "sec": "sb9",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbf",
+   "code": "717.1",
+   "title": "Chocolate Cream",
+   "sec": "sbe",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbg",
+   "code": "717.2",
+   "title": "Coconut Cream",
+   "sec": "sbe",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbh",
+   "code": "717.3",
+   "title": "Lemon Meringue",
+   "sec": "sbe",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbi",
+   "code": "717.4",
+   "title": "Peanut Butter Cream",
+   "sec": "sbe",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cbj",
+   "code": "717.5",
+   "title": "Any Other, Variety Named",
+   "sec": "sbe",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 415,
+ "preset": {
+  "id": "lorain-county-fair-2026",
+  "year": 2026,
+  "scope": "2026 Premium Book, Open Class Dept 8 Vegetables and Fruits (Entry Books 12-33 and 35-39) and Dept 9 Culinary Arts (Entry Books 701-717). Left out: Book 34 Special Contests (scarecrow/painted pumpkin, numbering repeats), Books 1-11 grain/hay, Bees (40-43), Maple Syrup (719), Wines (721), Antiques, Lapidary, Needlework, Dept 10 flowers/arts, all livestock and Junior Fair.",
+  "src": [
+   "https://cdn.saffire.com/files.ashx?t=fg&rid=LorainCountyFair&f=PREMIUM_BOOK_2026_v7.pdf&cb=9b7c034b"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss375",
+  "utc": "2026-12-24T13:09Z"
+ }
+}

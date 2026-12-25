@@ -1,0 +1,942 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Ashtead Horticultural Society Summer Show",
+  "date": "2026-07-18",
+  "cur": "GBP",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 100,
+    "pts": 5,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 50,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 20,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Section 1: Flowers (members only)",
+   "money": null
+  },
+  {
+   "id": "s10",
+   "code": "",
+   "name": "Section 2: Vegetables (members only)",
+   "money": null
+  },
+  {
+   "id": "s1l",
+   "code": "",
+   "name": "Section 3: Fruit (members only)",
+   "money": null
+  },
+  {
+   "id": "s1t",
+   "code": "",
+   "name": "Section 4: Culinary",
+   "money": null
+  },
+  {
+   "id": "s23",
+   "code": "",
+   "name": "Section 5: Craft",
+   "money": null
+  },
+  {
+   "id": "s2e",
+   "code": "",
+   "name": "Section 6: Junior – open to children aged under 9 years",
+   "money": null
+  },
+  {
+   "id": "s2k",
+   "code": "",
+   "name": "Section 6: Junior – open to children aged 9 – 14 years",
+   "money": null
+  },
+  {
+   "id": "s2q",
+   "code": "",
+   "name": "Section 6: Junior – open to groups of children up to 14 years",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1",
+   "title": "Premier Vase. Mixed Garden Flowers, 5 kinds, maximum 4 stems of each.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "2",
+   "title": "Sweet Peas, 2 vases, distinct variety in each, 5 sprays of each with own foliage.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "3",
+   "title": "Sweet Peas, vase of 12 mixed sprays with own foliage.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "4",
+   "title": "Sweet Peas, 3 sprays, any variety or varieties with own foliage.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "5",
+   "title": "Hydrangea, 3 blooms, 1 vase.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "6",
+   "title": "Orchid, 1 pot.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "7",
+   "title": "Roses, 3 blooms on individual stems, 1 vase, 1 or more varieties.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "8",
+   "title": "Roses, cluster, 1 vase, not more than 5 stems.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "9",
+   "title": "Roses, 5 blooms on individual stems. Exhibited in a bowl.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "10",
+   "title": "Climber, Rambler or Shrub roses, 3 stems, 1 vase.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "11",
+   "title": "Rose, 1 bloom. To be shown in frame supplied at the show by the Society.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "12",
+   "title": "Patio pot or container with 1 or more flowers planted by exhibitor. This will be judged online as a virtual class using a photo taken in situ.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "13",
+   "title": "Antirrhinums, 5 stems, 1 vase.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "14",
+   "title": "Pansies or Violas, 6 blooms. Exhibited on a card supplied by the Society.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "15",
+   "title": "Phlox, perennial, 3 spikes, 1 vase.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "16",
+   "title": "Flowering Pot Plant (excluding Fuchsias, Pelargoniums and Orchids), pot not exceeding 200mm diameter.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "17",
+   "title": "Foliage Pot Plant, pot not exceeding 200mm diameter.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "18",
+   "title": "Garden Flowers, 1 vase, 1 kind, 5 stems.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "19",
+   "title": "Dahlias, 3 blooms on individual stems, 1 vase.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "20",
+   "title": "Mixed annuals, 1 vase, not more than 3 kinds, maximum 4 stems of each.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "21",
+   "title": "Bush Fuchsia, in pot not exceeding 200mm diameter. Up to 3 plants of the same variety may be included in the pot. (No standards.)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "22",
+   "title": "Bush Fuchsias, 3 different varieties in separate pots up to 200mm diameter. Up to 3 plants of the same variety may be included in each pot. (No standards.)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "23",
+   "title": "Fuchsias, 6 blooms. Exhibited on a card supplied by the Society.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "24",
+   "title": "Saintpaulia, (African Violet), 1 pot.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "25",
+   "title": "Pelargonium (1), Zonal, in pot not exceeding 200mm diameter.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "26",
+   "title": "Pelargonium, (1), Bi or Tri coloured leaf, in pot not exceeding 200mm diameter.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "27",
+   "title": "Pelargonium (1), Regal, in pot not exceeding 200mm diameter.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "28",
+   "title": "Pelargonium (1), Ivy Leaf, in pot not exceeding 200mm diameter.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "29",
+   "title": "Pelargonium (1), Scented Leaf, in pot not exceeding 200mm diameter.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "30",
+   "title": "Spike or Spray, with or without laterals.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "31",
+   "title": "Mixed Flowers, 1 stem of each of 5 different kinds in 1 vase.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "32",
+   "title": "Hanging Basket in flower. Basket not exceeding 350mm diameter.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "33",
+   "title": "Streptocarpus, 1 pot.",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "51",
+   "title": "Vegetables, collection of 4 kinds.",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "52",
+   "title": "Salad Vegetables, collection of 3 kinds.",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "53",
+   "title": "Potatoes (5).",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "54",
+   "title": "Onions, (4), no bulb to exceed 250gm.",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "55",
+   "title": "Onions (4), any weight, as grown, showing foliage and roots.",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "56",
+   "title": "Tomatoes, (5), with stalks.",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "57",
+   "title": "Peas, (10 pods), with stalks.",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "58",
+   "title": "Carrots, (3).",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "59",
+   "title": "Lettuces, Cabbage, (2).",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "60",
+   "title": "Lettuces, Cos, (2).",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "61",
+   "title": "Beetroots (3).",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "62",
+   "title": "Beans, Broad, (10 pods), with stalks.",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "63",
+   "title": "Beans, French, (10), with stalks.",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "64",
+   "title": "Rhubarb, (3 sticks).",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "65",
+   "title": "Shallots, (10).",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "66",
+   "title": "Cabbage, (1), with approximately 75mm of stalk.",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "67",
+   "title": "Courgettes, (3).",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "68",
+   "title": "Cucumbers, (2).",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "69",
+   "title": "Herbs, Culinary, 3 kinds, 2 or more stems of each in separate vases.",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "70",
+   "title": "Any other vegetable.",
+   "sec": "s10",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "101",
+   "title": "Soft Fruits, 3 kinds, 3 plates, number per plate as for classes 102 to 106.",
+   "sec": "s1l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "102",
+   "title": "Currants, black, 15 strings.",
+   "sec": "s1l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "103",
+   "title": "Currants, red or white, 15 strings.",
+   "sec": "s1l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "104",
+   "title": "Gooseberries, (15), with stalks.",
+   "sec": "s1l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "105",
+   "title": "Raspberries, (15), with stalks.",
+   "sec": "s1l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "106",
+   "title": "Strawberries, (5), with stalks.",
+   "sec": "s1l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "107",
+   "title": "Any other fruit. All entries carry equal points.",
+   "sec": "s1l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "151",
+   "title": "1 Jar of home-made Marmalade.",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "152",
+   "title": "1 Quiche, diameter 170 mm to 250 mm.",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "153",
+   "title": "1 Jar of home-made Lemon Curd.",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "154",
+   "title": "Cake made with any vegetable with topping. Max. diameter 180mm.",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "155",
+   "title": "Chocolate Sandwich Cake, exhibitor’s own recipe. Two 180mm tins.",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "156",
+   "title": "Cheese Straws (10), on a plate.",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "157",
+   "title": "Shortbread, 6 pieces.",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "158",
+   "title": "Swiss Roll.",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "159",
+   "title": "Bread Rolls (3), shaped.",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "201",
+   "title": "Needlework, 1 piece, (e.g. quilting, tapestry, cross-stitch, embroidery).",
+   "sec": "s23",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "202",
+   "title": "Knitting or crocheting, 1 piece.",
+   "sec": "s23",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "203",
+   "title": "Woodcraft, 1 piece.",
+   "sec": "s23",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "204",
+   "title": "Modelmaking, 1 piece. Made or assembled by the exhibitor.",
+   "sec": "s23",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "205",
+   "title": "A Limerick, ‘Wonderful Weather’.",
+   "sec": "s23",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "206",
+   "title": "Drawing, with pastel, pencil, or pen and ink.",
+   "sec": "s23",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "207",
+   "title": "Painting, original.",
+   "sec": "s23",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "208",
+   "title": "An invitation to a Celebration of 100 years of Winnie the Pooh. Can be produced by hand or computer.",
+   "sec": "s23",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "209",
+   "title": "A Photograph, ‘In Flight’. To be printed and displayed at the Show. Max size A5 (148 x 210 mm)",
+   "sec": "s23",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "210",
+   "title": "A Photograph, ‘Trees’. To be printed and displayed at the Show. Max size A5 (148 x 210 mm)",
+   "sec": "s23",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "261",
+   "title": "A photograph, ‘An Animal’. To be printed and displayed at the Show.",
+   "sec": "s2e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2g",
+   "code": "262",
+   "title": "A painting or collage, ‘A Superhero’.",
+   "sec": "s2e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2h",
+   "code": "263",
+   "title": "A painted pebble or stone.",
+   "sec": "s2e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2i",
+   "code": "264",
+   "title": "A picture made using natural materials, approx. 250mm x 200mm.",
+   "sec": "s2e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2j",
+   "code": "265",
+   "title": "A model of an animal made with vegetables.",
+   "sec": "s2e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2l",
+   "code": "271",
+   "title": "A painted pebble or stone",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2m",
+   "code": "272",
+   "title": "An arrangement of flowers with foliage and/ or grasses in a container, to be arranged at the show table by the exhibitor.",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2n",
+   "code": "273",
+   "title": "A model made using vegetables.",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2o",
+   "code": "274",
+   "title": "A photograph of A Flower or Flowers. To be printed and displayed at the Show.",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2p",
+   "code": "275",
+   "title": "A plant grown from a seed.",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2r",
+   "code": "276",
+   "title": "A planter made from any recycled item or combination of items, assembled or decorated by the exhibitor and planted with one or more edible plants.",
+   "sec": "s2q",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 99,
+ "preset": {
+  "id": "ashtead-summer-2026",
+  "year": 2026,
+  "scope": "Whole Summer Show class list from the society's website section pages (no PDF schedule online): Section 1 Flowers 1-33, Section 2 Vegetables 51-70, Section 3 Fruit 101-107, Section 4 Culinary 151-159, Section 5 Craft 201-210, Section 6 Junior 261-265, 271-276. Show date from the 2026 Programme of Events (141st Summer Show, Sat 18th July). Cups/medals left out.",
+  "src": [
+   "https://ashteadhorticulturalsociety.co.uk/summer-show-2022/",
+   "https://ashteadhorticulturalsociety.co.uk/show-regulations/section-1-flowers-summer/",
+   "https://ashteadhorticulturalsociety.co.uk/show-regulations/section-2-vegetables-summer/",
+   "https://ashteadhorticulturalsociety.co.uk/show-regulations/section-3-fruit-summer/",
+   "https://ashteadhorticulturalsociety.co.uk/show-regulations/section-4-culinary-summer/",
+   "https://ashteadhorticulturalsociety.co.uk/show-regulations/section-5-craft-summer-classes/",
+   "https://ashteadhorticulturalsociety.co.uk/show-regulations/section-6-junior-summer/",
+   "https://ashteadhorticulturalsociety.co.uk/events/"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss257",
+  "utc": "2026-12-24T13:00Z"
+ }
+}

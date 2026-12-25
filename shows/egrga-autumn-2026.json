@@ -1,0 +1,651 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Autumn Show",
+  "date": "2026-09-12",
+  "cur": "GBP",
+  "fee": 50,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 100,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 75,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 50,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-09-10"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Division D – Vegetables",
+   "money": null
+  },
+  {
+   "id": "sn",
+   "code": "",
+   "name": "Division E – Fruit",
+   "money": null
+  },
+  {
+   "id": "su",
+   "code": "",
+   "name": "Division J – Home Fare",
+   "money": null
+  },
+  {
+   "id": "s15",
+   "code": "",
+   "name": "Division F – Flowers",
+   "money": null
+  },
+  {
+   "id": "s1i",
+   "code": "",
+   "name": "Division H – Flower Arranging",
+   "money": null
+  },
+  {
+   "id": "s1o",
+   "code": "",
+   "name": "Division M – Young Persons, Ages 4 - 8 inclusive",
+   "money": null
+  },
+  {
+   "id": "s1s",
+   "code": "",
+   "name": "Division N – Young Persons, Ages 9 - 14 inclusive",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "D1",
+   "title": "Collection of three kinds of vegetables in a space not to exceed 760mm x 760mm. Tray, backcloth or similar may be used and accessories for display are accepted. (See Rule 13)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "D2",
+   "title": "Four potatoes, a white variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "D3",
+   "title": "Four potatoes, a coloured variety",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "D4",
+   "title": "Three courgettes - approx. 150mm in length",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "D5",
+   "title": "Three globe beetroot, with tops trimmed to approx.75mm",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "D6",
+   "title": "Three carrots, any variety, with tops trimmed to approx.75mm",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "D7",
+   "title": "Six tomatoes, small fruited, cherry or small plum, with calyx (see page 36 for size)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "D8",
+   "title": "Three tomatoes, medium, with calyx (see page 36 for size)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "D9",
+   "title": "Three tomatoes, large/speciality",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "D10",
+   "title": "Four onions, no bulb to exceed 250g",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "D11",
+   "title": "Four onions, each bulb exceeding 250g",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "D12",
+   "title": "Six shallots",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "D13",
+   "title": "Three leeks, intermediate with roots, foliage bound in",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "D14",
+   "title": "Six runner beans",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "D15",
+   "title": "Two cucumbers",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "D16",
+   "title": "Two marrows",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "D17",
+   "title": "Four peppers, hot (chilli)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "D18",
+   "title": "Any other vegetable. Quantities: minimum of two, or five if small",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "D19",
+   "title": "A brassica of your choice",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "D20",
+   "title": "A wonky vegetable",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "E1",
+   "title": "Three dessert apples (only include stalk)",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "E2",
+   "title": "Three cooking apples (only include stalk)",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "E3",
+   "title": "Twelve raspberries (with hull)",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "E4",
+   "title": "Twelve blackberries (with hull)",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "E5",
+   "title": "Six plums, any single variety",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "E6",
+   "title": "Any other fruit - one variety, min. of two pieces if large, five pieces if small",
+   "sec": "sn",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "J1",
+   "title": "Novice Class: Five chocolate brownies",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "J2",
+   "title": "Celebrating Sussex: Sussex pond pudding (see recipes provided)",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "J3",
+   "title": "Moist chocolate fudge sandwich cake, 7”",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "J4",
+   "title": "A tea loaf, using 900g tin",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "J5",
+   "title": "Five decorated cup cakes",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "J6",
+   "title": "A Jar of Jam. Show date of making (see rule on Preserves and curd)",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "J7",
+   "title": "A Jar of fruit Jelly. Show date of making (see rule on Preserves and curd)",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "J8",
+   "title": "A Jar of mincemeat",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "J9",
+   "title": "A Jar of one type of pickled vegetable",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "J10",
+   "title": "Six Rosemary crackers, 5cm square",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "F1",
+   "title": "One pot plant with foliage only",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "F2",
+   "title": "One pot plant with flowers, fruit or berries",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "F3",
+   "title": "A vase of mixed Roses - five stems",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "F4",
+   "title": "Three decorative Dahlias of one or more varieties",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "F5",
+   "title": "Three Cactus or semi-Cactus Dahlias of one or more varieties",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "F6",
+   "title": "Three pompon or ball Dahlias of one or more varieties",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "F7",
+   "title": "Three single or Collerette Dahlias of one or more varieties",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "F8",
+   "title": "Three Dahlias, any other type not mentioned above",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "F9",
+   "title": "One vase of any shrub, foliage, berried or flowering of one or more varieties, not more than five stems.",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "F10",
+   "title": "One vase of any other flower, excluding Dahlias, not more than seven stems and of one or more varieties",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "F11",
+   "title": "A vase of ornamental grasses of three varieties, no more than seven stems",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "F12",
+   "title": "A vase of mixed Dahlias, not more than five stems",
+   "sec": "s15",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "H1",
+   "title": "“Reflections” - an exhibit featuring shop-bought flowers",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "H2",
+   "title": "“Reflections” - an exhibit featuring home-grown flowers",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "H3",
+   "title": "“Celebrating Autumn” - a table centrepiece made in a pumpkin featuring shop-bought flowers",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "H4",
+   "title": "“Celebrating Autumn” - a table centrepiece made in a pumpkin featuring home-grown flowers",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "H5",
+   "title": "\"Autumn\" - a miniature exhibit 100mm W x 100mm D x 100mm H",
+   "sec": "s1i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "M1",
+   "title": "Make a Mr Pumpkin Head",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1q",
+   "code": "M2",
+   "title": "Autumn collage picture, up to A4 in size",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1r",
+   "code": "M3",
+   "title": "Five decorated Autumn fairy cakes",
+   "sec": "s1o",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1t",
+   "code": "N1",
+   "title": "Make a pumpkin lantern",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1u",
+   "code": "N2",
+   "title": "Make a firework picture using leaves twigs and seeds (no flowers)",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1v",
+   "code": "N3",
+   "title": "Make five cheese straws",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 67,
+ "preset": {
+  "id": "egrga-autumn-2026",
+  "year": 2026,
+  "scope": "Whole Autumn Show schedule from the 2026 Members’ Handbook: 7 divisions, 59 classes (D, E, J, F, H, M, N).",
+  "src": [
+   "https://www.gardenreg.org/_files/ugd/3e32e2_2235ee089e21491d8fca40db26903c41.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss247",
+  "utc": "2026-12-24T13:08Z"
+ }
+}

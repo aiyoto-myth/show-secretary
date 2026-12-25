@@ -1,0 +1,2227 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Alexandra Show",
+  "date": "2026-11-14",
+  "cur": "AUD",
+  "fee": 100,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "A4",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Section F – Fruit & Vegetables, Open",
+   "money": null
+  },
+  {
+   "id": "sb",
+   "code": "",
+   "name": "Section F – Fruit & Vegetables, Under 14 Years",
+   "money": null
+  },
+  {
+   "id": "sd",
+   "code": "",
+   "name": "Section E – Eggs",
+   "money": null
+  },
+  {
+   "id": "sh",
+   "code": "",
+   "name": "Section H – Horticulture, Open",
+   "money": null
+  },
+  {
+   "id": "s16",
+   "code": "",
+   "name": "Section H – Potted Plant",
+   "money": null
+  },
+  {
+   "id": "s19",
+   "code": "",
+   "name": "Section H – Floral Art",
+   "money": null
+  },
+  {
+   "id": "s1e",
+   "code": "",
+   "name": "Section H – 14 to 17 Years",
+   "money": null
+  },
+  {
+   "id": "s1h",
+   "code": "",
+   "name": "Section H – 10 to 13 Years",
+   "money": null
+  },
+  {
+   "id": "s1k",
+   "code": "",
+   "name": "Section H – 6 to 9 Years",
+   "money": null
+  },
+  {
+   "id": "s1p",
+   "code": "",
+   "name": "Section H – 5 Years & Under",
+   "money": null
+  },
+  {
+   "id": "s1t",
+   "code": "",
+   "name": "Section C – Cooking, Open",
+   "money": null
+  },
+  {
+   "id": "s2a",
+   "code": "",
+   "name": "Section C – Jams and Preserves",
+   "money": null
+  },
+  {
+   "id": "s2n",
+   "code": "",
+   "name": "Section C – Cooking, 14 to 17 Years",
+   "money": null
+  },
+  {
+   "id": "s2t",
+   "code": "",
+   "name": "Section C – Cooking, 10 to 13 Years",
+   "money": null
+  },
+  {
+   "id": "s2y",
+   "code": "",
+   "name": "Section C – Cooking, 6 to 9 Years",
+   "money": null
+  },
+  {
+   "id": "s34",
+   "code": "",
+   "name": "Section C – Cooking, 5 Years & Under",
+   "money": null
+  },
+  {
+   "id": "s38",
+   "code": "",
+   "name": "Section X – Patchwork, Applique and Quilting",
+   "money": null
+  },
+  {
+   "id": "s3m",
+   "code": "",
+   "name": "Section X – Junior, Under 18 Years",
+   "money": null
+  },
+  {
+   "id": "s3o",
+   "code": "",
+   "name": "Section X – Novice",
+   "money": null
+  },
+  {
+   "id": "s3v",
+   "code": "",
+   "name": "Section X – Knitting",
+   "money": null
+  },
+  {
+   "id": "s47",
+   "code": "",
+   "name": "Section X – Crocheting",
+   "money": null
+  },
+  {
+   "id": "s4f",
+   "code": "",
+   "name": "Section X – Threadwork, Needlecraft & Embroidery",
+   "money": null
+  },
+  {
+   "id": "s4m",
+   "code": "",
+   "name": "Section X – Spinning",
+   "money": null
+  },
+  {
+   "id": "s4s",
+   "code": "",
+   "name": "Section X – Miscellaneous",
+   "money": null
+  },
+  {
+   "id": "s58",
+   "code": "",
+   "name": "Section X – 14 to 17 Years",
+   "money": null
+  },
+  {
+   "id": "s5d",
+   "code": "",
+   "name": "Section X – 10 to 13 Years",
+   "money": null
+  },
+  {
+   "id": "s5j",
+   "code": "",
+   "name": "Section X – 6 to 9 Years",
+   "money": null
+  },
+  {
+   "id": "s5p",
+   "code": "",
+   "name": "Section X – 5 Years & Under",
+   "money": null
+  },
+  {
+   "id": "s5t",
+   "code": "",
+   "name": "Section P – Photography, VAS Competitions",
+   "money": null
+  },
+  {
+   "id": "s5w",
+   "code": "",
+   "name": "Section P – Photography, Open",
+   "money": null
+  },
+  {
+   "id": "s65",
+   "code": "",
+   "name": "Section P – Photography, 14 to 17 Years",
+   "money": null
+  },
+  {
+   "id": "s6d",
+   "code": "",
+   "name": "Section P – Photography, 10 to 13 Years",
+   "money": null
+  },
+  {
+   "id": "s6l",
+   "code": "",
+   "name": "Section P – Photography, 6 to 9 Years",
+   "money": null
+  },
+  {
+   "id": "s6t",
+   "code": "",
+   "name": "Section P – Photography, 5 Years & Under",
+   "money": null
+  },
+  {
+   "id": "s6v",
+   "code": "",
+   "name": "Section P – Special Photo, open to everyone",
+   "money": null
+  },
+  {
+   "id": "s6z",
+   "code": "",
+   "name": "Section S – School Work",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "F1",
+   "title": "1 FANCY LETTUCE",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "F2",
+   "title": "1 PUMPKIN",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "F3",
+   "title": "COLLECTION OF VEGETABLES, not less than 3 varieties, presentation taken into consideration",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "F4",
+   "title": "5 STICKS RHUBARB, 10cm leaf left on, pulled from the plant",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "F5",
+   "title": "10 PODS OF BROAD BEANS",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "F6",
+   "title": "3 LEMONS, stems left on",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "F7",
+   "title": "5 STALKS OF SILVERBEET to be staged in water",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "F8",
+   "title": "BUNCH OF CURLY PARSLEY",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "F9",
+   "title": "DECORATED PET ROCK, no bigger than 15cm, no kits",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "ce",
+   "code": "E1",
+   "title": "6 HEN EGGS, one colour/any colour",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "E2",
+   "title": "6 DUCK EGGS",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "E3",
+   "title": "6 BANTAM EGGS",
+   "sec": "sd",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "H1",
+   "title": "1 STEM OF FLORIBUNDA ROSE",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "H2",
+   "title": "1 DAVID AUSTIN ROSE",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "H3",
+   "title": "1 ROSE OTHER THAN DAVID AUSTIN",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "H4",
+   "title": "1 FULL BLOWN ROSE, stamen must be showing",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "H5",
+   "title": "1 DAVID AUSTIN FULL BLOWN ROSE",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "H6",
+   "title": "A CONTAINER OF MINIATURE ROSES WITH BUDS",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "H7",
+   "title": "A CONTAINER OF FULL BLOWN ROSES, not David Austin, stamens must be showing",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "H8",
+   "title": "A CONTAINER OF FULL BLOWN DAVID AUSTIN ROSES, stamen must be showing",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "H9",
+   "title": "SAME ROSE, BUD TO FULL BLOOM, 3 roses staged separately",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "H10",
+   "title": "A FRAGRANT ROSE",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "H11",
+   "title": "LARGEST ROSE any variety",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "H12",
+   "title": "A CONTAINER OF SAME COLOUR ROSES",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "H13",
+   "title": "A CONTAINER OF MARIGOLDS/CALENDULAS",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "H14",
+   "title": "A CONTAINER OF AUSTRALIAN FLORA, no more than 46cm above container",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "H15",
+   "title": "1 CUT OF AUSTRALIAN FLORA",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "H16",
+   "title": "A CONTAINER OF FLOWERING SHRUBS, no roses",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "H17",
+   "title": "A CONTAINER OF FOLIAGE",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "H18",
+   "title": "A VASE OF CUT FLOWERS, 3 VARIETIES, one stem of each",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "H19",
+   "title": "A CONTAINER OF SPRING BULBS, CORMS, RHIZOMES OR TUBERS",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "H20",
+   "title": "A CONTAINER OF FLOWERS, not mentioned in schedule",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "H21",
+   "title": "A COLLECTION OF HERBS – at least 3 varieties",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "H22",
+   "title": "A CONTAINER OF IRISES, at least 3 stems",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "H23",
+   "title": "1 BLOOM, TRUSS OR SPIKE",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "H24",
+   "title": "1 SPECIMEN FLOWER, no roses or irises",
+   "sec": "sh",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "H25",
+   "title": "POTTED SUCCULENT/CACTUS",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "H26",
+   "title": "POTTED HERB",
+   "sec": "s16",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "H27",
+   "title": "BASKET OF BEAUTY",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "H28",
+   "title": "POSY USING 3 COLOURS",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "H29",
+   "title": "ARRANGEMENT IN A TEA CUP",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "H30",
+   "title": "MINIATURE ARRANGEMENT OF FOLIAGE and/or GRASSES",
+   "sec": "s19",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "H31",
+   "title": "ARRANGEMENT USING WOOD & NATIVE PLANTS",
+   "sec": "s1e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1g",
+   "code": "H32",
+   "title": "SUCCULENT GARDEN, no larger than 20cm",
+   "sec": "s1e",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1i",
+   "code": "H33",
+   "title": "CREATURE MADE FROM HORTICULTURAL MATERIAL",
+   "sec": "s1h",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1j",
+   "code": "H34",
+   "title": "CONTAINER OF MIXED FLOWERS",
+   "sec": "s1h",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1l",
+   "code": "H35",
+   "title": "BLOOM OF CHOICE",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1m",
+   "code": "H36",
+   "title": "MINIATURE GARDEN IN A ICE CREAM CONTAINER, sides cut down to 5-10cms",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1n",
+   "code": "H37",
+   "title": "BIRD OR ANIMAL MADE FROM FRUIT AND/OR VEGETABLES no toothpicks showing, presented on a solid surface not cardboard",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1o",
+   "code": "H38",
+   "title": "DECORATED BOOT or SHOE CONTAINING FLOWERS",
+   "sec": "s1k",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1q",
+   "code": "H39",
+   "title": "BLOOM OF CHOICE",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1r",
+   "code": "H40",
+   "title": "DECORATED PINE CONE",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1s",
+   "code": "H41",
+   "title": "MOST COLOURFUL LEAF – 1 only",
+   "sec": "s1p",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c1u",
+   "code": "C1",
+   "title": "4 LAMINGTONS",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "C2",
+   "title": "4 ANZAC BISCUITS",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "C3",
+   "title": "6 PIECES SHORTBREAD",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "C4",
+   "title": "4 YO YOS",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "C5",
+   "title": "4 FRUIT SCONES",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "C6",
+   "title": "4 PLAIN SCONES",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "C7",
+   "title": "4 PIECES OF UNCOOKED SLICE, 5cm x 3cm",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "C8",
+   "title": "4 PIECES COOKED SLICE icing optional, 5cm x 3cm",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "C9",
+   "title": "BOILED FRUIT CAKE",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "C10",
+   "title": "CHOCOLATE CAKE iced top only no decorations",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "C11",
+   "title": "ORANGE CAKE iced",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c25",
+   "code": "C12",
+   "title": "BANANA CAKE",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "C13",
+   "title": "GLUTEN FREE CAKE",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "C14",
+   "title": "UNFILLED AND UNICED PLAIN SANDWICH SPONGE, round tins",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "C15",
+   "title": "VAS CARROT CAKE COMPETITION uniced, recipe supplied",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "C16",
+   "title": "VAS RICH FRUIT CAKE COMPETITION, recipe supplied",
+   "sec": "s1t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "C17",
+   "title": "JAR OF BERRY JAM",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "C18",
+   "title": "JAR OF MARMALADE JAM",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "C19",
+   "title": "JAR OF PLUM JAM",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "C20",
+   "title": "JAR OF FRUIT JELLY",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "C21",
+   "title": "JAR OF RELISH",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "C22",
+   "title": "JAR OF PICKLES",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "C23",
+   "title": "JAR OF CHUTNEY",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "C24",
+   "title": "BOTTLE OF TOMATO SAUCE",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "C25",
+   "title": "BOTTLE OF PLUM SAUCE",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "C26",
+   "title": "JAR OF LEMON BUTTER",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "C27",
+   "title": "BOTTLE OF CORDIAL",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "C28",
+   "title": "JAR OF JAM OR PRESERVES not mentioned in schedule",
+   "sec": "s2a",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "C29",
+   "title": "3 DECORATED CUP CAKES",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2p",
+   "code": "C30",
+   "title": "4 PIECES UNCOOKED SLICE. 5cm x 2.5cm",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2q",
+   "code": "C31",
+   "title": "CAKE OF OWN CHOICE",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2r",
+   "code": "C32",
+   "title": "VAS JUNIOR BOILED FRUIT CAKE COMPETITION, recipe supplied",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2s",
+   "code": "C33",
+   "title": "VAS CARROT & SULTANA MUFFINS COMPETITION, 4 muffins to be entered, recipe supplied",
+   "sec": "s2n",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2u",
+   "code": "C34",
+   "title": "3 DECORATE CUP CAKES/MUFFINS",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2v",
+   "code": "C35",
+   "title": "4 PLAIN SCONES",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2w",
+   "code": "C36",
+   "title": "PACKET MIX CAKE, include the packet",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2x",
+   "code": "C37",
+   "title": "4 PIECES UNCOOKED SLICE",
+   "sec": "s2t",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c2z",
+   "code": "C38",
+   "title": "3 DECORATED CUP CAKES",
+   "sec": "s2y",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c30",
+   "code": "C39",
+   "title": "4 HONEY JOYS",
+   "sec": "s2y",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c31",
+   "code": "C40",
+   "title": "4 PIECES UNCOOKED SLICE",
+   "sec": "s2y",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c32",
+   "code": "C41",
+   "title": "1 DECORATED TEDDY BEAR BISCUIT",
+   "sec": "s2y",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c33",
+   "code": "C42",
+   "title": "PACKET MIX CAKE uniced and include the packet",
+   "sec": "s2y",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c35",
+   "code": "C43",
+   "title": "5 CHOCOLATE BALLS, presented on disposable bread & butter plate",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c36",
+   "code": "C44",
+   "title": "EDIBLE NECKLACE – eg using dried fruit, pasta, lollies, to be displayed on a 20cm plate or smaller",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c37",
+   "code": "C45",
+   "title": "DECORATED MILK ARROWROOT BISCUIT",
+   "sec": "s34",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c39",
+   "code": "X1",
+   "title": "VAS PATCHWORK COMPETITION",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "X2",
+   "title": "A QUILT, handmade",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "X3",
+   "title": "A QUILT, machine made.",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "X4",
+   "title": "A QUILT, hand pieced & hand quilted",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "X5",
+   "title": "A QUILT, handmade and machine quilted",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "X6",
+   "title": "A QUILT, mixed techniques (Machine, hand, appliqué, etc.)",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "X7",
+   "title": "PATCHWORK hand or machine pieced & quilted by Exhibitor",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "X8",
+   "title": "PATCHWORK BAG",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "X9",
+   "title": "APPLIQUED ARTICLE Hand or Machine sewn",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3i",
+   "code": "X10",
+   "title": "ARTICLE OF PATCHWORK hand made",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "X11",
+   "title": "ARTICLE OF PATCHWORK machine made",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "X12",
+   "title": "ARTICLE MADE BY 3 OR MORE PEOPLE",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "X13",
+   "title": "ARTICLE not mentioned in schedule",
+   "sec": "s38",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "X14",
+   "title": "ARTICLE OF PATCHWORK OR QUILTING",
+   "sec": "s3m",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c3p",
+   "code": "X15",
+   "title": "QUILT, handmade",
+   "sec": "s3o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "X16",
+   "title": "QUILT, machine made",
+   "sec": "s3o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "X17",
+   "title": "PATCHWORK BAG",
+   "sec": "s3o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3s",
+   "code": "X18",
+   "title": "ARTICLE OF QUILTING OR PATCHWORK",
+   "sec": "s3o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "X19",
+   "title": "AN ITEM OF KNITTING",
+   "sec": "s3o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "X20",
+   "title": "AN ITEM OF CROCHET",
+   "sec": "s3o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3w",
+   "code": "X21",
+   "title": "VAS KNITTING COMPETITION",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3x",
+   "code": "X22",
+   "title": "HAND KNITTED RUG",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "X23",
+   "title": "HAND KNITTED SCARF",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3z",
+   "code": "X24",
+   "title": "HAND KNITTED HEADWEAR",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c40",
+   "code": "X25",
+   "title": "ADULT’S JUMPER",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c41",
+   "code": "X26",
+   "title": "ADULT’S CARDIGAN",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c42",
+   "code": "X27",
+   "title": "KNITTED BABY’S GARMENT, 4ply or under",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c43",
+   "code": "X28",
+   "title": "HAND KNITTED WRAP, SHAWL OR PONCHO",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c44",
+   "code": "X29",
+   "title": "HAND KNITTED PAIR OF SOCKS",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c45",
+   "code": "X30",
+   "title": "MACHINE KNITTED ARTICLE",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c46",
+   "code": "X31",
+   "title": "KNITTED ARTICLE NOT MENTIONED IN SCHEDULE",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c48",
+   "code": "X32",
+   "title": "VAS CROCHET COMPETITION",
+   "sec": "s47",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c49",
+   "code": "X33",
+   "title": "CROCHET BLANKET",
+   "sec": "s47",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4a",
+   "code": "X34",
+   "title": "CROCHET BABY GARMENT, 4ply or under",
+   "sec": "s47",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4b",
+   "code": "X35",
+   "title": "CROCHET SCARF",
+   "sec": "s47",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4c",
+   "code": "X36",
+   "title": "CROCHET BEANIE",
+   "sec": "s47",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4d",
+   "code": "X37",
+   "title": "CROCHET TOY. Soft & safe, no larger than 30cm",
+   "sec": "s47",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4e",
+   "code": "X38",
+   "title": "CROCHET ARTICLE not mentioned in schedule",
+   "sec": "s47",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4g",
+   "code": "X39",
+   "title": "VAS Ltd CROSS STITCH COMPETITION",
+   "sec": "s4f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4h",
+   "code": "X40",
+   "title": "COUNTED CROSS STITCH, mounted",
+   "sec": "s4f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4i",
+   "code": "X41",
+   "title": "COMBINED THREADWORK",
+   "sec": "s4f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4j",
+   "code": "X42",
+   "title": "CROSS STITCH ARTICLE not mentioned in schedule",
+   "sec": "s4f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4k",
+   "code": "X43",
+   "title": "VAS HAND EMBROIDERY COMPETITION",
+   "sec": "s4f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4l",
+   "code": "X44",
+   "title": "OTHER NEEDLECRAFT including Sashiko, Swedish Weaving, Candlewicking, Longstitch and any other types of Embroidery eg. Tapestry",
+   "sec": "s4f",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4n",
+   "code": "X45",
+   "title": "1 SKEIN HANDSPUN, NATURAL",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4o",
+   "code": "X46",
+   "title": "1 SKEIN HANDSPUN, DYED",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4p",
+   "code": "X47",
+   "title": "ARTICLE MADE FROM HANDSPUN FIBRES",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4q",
+   "code": "X48",
+   "title": "ARTICLE OF FELTING",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4r",
+   "code": "X49",
+   "title": "FIRST SPIN BY A NOVICE",
+   "sec": "s4m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4t",
+   "code": "X50",
+   "title": "VAS SEWING COMPETITION",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4u",
+   "code": "X51",
+   "title": "CHRISTMAS DECORATION",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4v",
+   "code": "X52",
+   "title": "1 PIECE OF HAND BEADING",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4w",
+   "code": "X53",
+   "title": "PAGE OF SCRAPBOOKING",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4x",
+   "code": "X54",
+   "title": "HANDMADE CARD",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4y",
+   "code": "X55",
+   "title": "ARTICLE OF SEWING",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4z",
+   "code": "X56",
+   "title": "SOFT TOY. Soft & safe. No more than four (4) in a group",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c50",
+   "code": "X57",
+   "title": "HANDMADE FLOWER IN ANY MEDIUM",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c51",
+   "code": "X58",
+   "title": "DECORATED SHOPPING BAG, including embroidery & embellishments",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c52",
+   "code": "X59",
+   "title": "PAGE OF ADULT COLOURING",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c53",
+   "code": "X60",
+   "title": "ARTICLE OF METAL WORK",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c54",
+   "code": "X61",
+   "title": "ARTICLE OF POTTERY",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c55",
+   "code": "X62",
+   "title": "ITEM OF MOSIAC",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c56",
+   "code": "X63",
+   "title": "ITEM OF WOODWORK, maximum 1 metre on any given side",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c57",
+   "code": "X64",
+   "title": "ARTICLE OF CRAFT. Not mentioned in schedule",
+   "sec": "s4s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c59",
+   "code": "X65",
+   "title": "ARTICLE OF CRAFT",
+   "sec": "s58",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5a",
+   "code": "X66",
+   "title": "DRAWING A4 SHEET PAPER ONLY (name and age on back of drawing) not mounted",
+   "sec": "s58",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5b",
+   "code": "X67",
+   "title": "LEGO CONSTRUCTION, no bigger than A4 & displayed on a firm base",
+   "sec": "s58",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5c",
+   "code": "X68",
+   "title": "A PAINTING, no larger than A3",
+   "sec": "s58",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5e",
+   "code": "X69",
+   "title": "HANDMADE CARD",
+   "sec": "s5d",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5f",
+   "code": "X70",
+   "title": "LEGO CONSTRUCTION, no bigger than A4 & displayed on a firm base",
+   "sec": "s5d",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5g",
+   "code": "X71",
+   "title": "HANDMADE POM POM",
+   "sec": "s5d",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5h",
+   "code": "X72",
+   "title": "DRAWING A4 SHEET PAPER ONLY, (name & age on back of drawing), not mounted",
+   "sec": "s5d",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5i",
+   "code": "X73",
+   "title": "ARTICLE OF CRAFT",
+   "sec": "s5d",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5k",
+   "code": "X74",
+   "title": "HANDMADE POM POM",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5l",
+   "code": "X75",
+   "title": "LEGO CONSTRUCTION, no bigger than A4 & displayed on firm base",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5m",
+   "code": "X76",
+   "title": "DRAWING A4 SHEET PAPER ONLY (name and age on back of drawing) not mounted",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5n",
+   "code": "X77",
+   "title": "ARTICLE MADE OF RECYCLED MATERIAL",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5o",
+   "code": "X78",
+   "title": "ARTICLE OF CRAFT",
+   "sec": "s5j",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5q",
+   "code": "X79",
+   "title": "A4 DRAWING",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5r",
+   "code": "X80",
+   "title": "DECORATED EGG CARTON",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5s",
+   "code": "X81",
+   "title": "ARTICLE OF CRAFT",
+   "sec": "s5p",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5u",
+   "code": "P1",
+   "title": "VAS OPEN PHOTOGRAPHY COMPETITION Subject: “ARCHITECTURE (Bridge, Building or Structure in Australia)”",
+   "sec": "s5t",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5v",
+   "code": "P2",
+   "title": "VAS JUNIOR PHOTOGRAPHY COMPETITION Subject: “ARCHITECTURE (Bridge, Building or Structure in Australia)”",
+   "sec": "s5t",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c5x",
+   "code": "P3",
+   "title": "TREE BARK",
+   "sec": "s5w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5y",
+   "code": "P4",
+   "title": "INSECTS, BUTTERFLIES, BUGS, SPIDERS",
+   "sec": "s5w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5z",
+   "code": "P5",
+   "title": "BLACK & WHITE",
+   "sec": "s5w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c60",
+   "code": "P6",
+   "title": "FLOCK OF AUSTRALIAN BIRDS",
+   "sec": "s5w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c61",
+   "code": "P7",
+   "title": "FLORAL SUBJECT",
+   "sec": "s5w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c62",
+   "code": "P8",
+   "title": "FIRE/CHARRED LANDSCAPE",
+   "sec": "s5w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c63",
+   "code": "P9",
+   "title": "PHOTO OF A PERSON",
+   "sec": "s5w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c64",
+   "code": "P10",
+   "title": "ANY SUBJECT, not mentioned in schedule",
+   "sec": "s5w",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c66",
+   "code": "P11",
+   "title": "TREE BARK",
+   "sec": "s65",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c67",
+   "code": "P12",
+   "title": "INSECTS, BUTTERFLIES, BUGS, SPIDERS",
+   "sec": "s65",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c68",
+   "code": "P13",
+   "title": "BLACK & WHITE",
+   "sec": "s65",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c69",
+   "code": "P14",
+   "title": "PEOPLE WITH ANIMALS",
+   "sec": "s65",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6a",
+   "code": "P15",
+   "title": "A FLOWER",
+   "sec": "s65",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6b",
+   "code": "P16",
+   "title": "FIRE/CHARRED LANDSCAPE",
+   "sec": "s65",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6c",
+   "code": "P17",
+   "title": "ANY SUBJECT, not mentioned in schedule",
+   "sec": "s65",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6e",
+   "code": "P18",
+   "title": "TREE BARK",
+   "sec": "s6d",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6f",
+   "code": "P19",
+   "title": "INSECTS, BUTTERFLIES, BUGS, SPIDERS",
+   "sec": "s6d",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6g",
+   "code": "P20",
+   "title": "BLACK & WHITE",
+   "sec": "s6d",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6h",
+   "code": "P21",
+   "title": "PEOPLE WITH ANIMALS",
+   "sec": "s6d",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6i",
+   "code": "P22",
+   "title": "A FLOWER",
+   "sec": "s6d",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6j",
+   "code": "P23",
+   "title": "FIRE/CHARRED LANDSCAPE",
+   "sec": "s6d",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6k",
+   "code": "P24",
+   "title": "ANY SUBJECT, not mentioned in schedule",
+   "sec": "s6d",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6m",
+   "code": "P25",
+   "title": "TREE BARK",
+   "sec": "s6l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6n",
+   "code": "P26",
+   "title": "INSECTS, BUTTERFLIES, BUGS, SPIDERS",
+   "sec": "s6l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6o",
+   "code": "P27",
+   "title": "BLACK & WHITE",
+   "sec": "s6l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6p",
+   "code": "P28",
+   "title": "PEOPLE WITH ANIMALS",
+   "sec": "s6l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6q",
+   "code": "P29",
+   "title": "A FLOWER",
+   "sec": "s6l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6r",
+   "code": "P30",
+   "title": "FIRE/CHARRED LANDSCAPE",
+   "sec": "s6l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6s",
+   "code": "P31",
+   "title": "ANY SUBJECT, not mentioned in schedule",
+   "sec": "s6l",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6u",
+   "code": "P32",
+   "title": "ANY SUBJECT",
+   "sec": "s6t",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c6w",
+   "code": "P33",
+   "title": "PHOTO OF A DOG",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6x",
+   "code": "P34",
+   "title": "PHOTO TAKEN AT A LOCAL EVENT - OPEN",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6y",
+   "code": "P35",
+   "title": "PHOTO TAKEN AT A LOCAL EVENT - UNDER 15 YRS",
+   "sec": "s6v",
+   "money": null,
+   "fee": null,
+   "junior": true
+  },
+  {
+   "id": "c70",
+   "code": "S1",
+   "title": "GRADE 5/6: ESSAY – ‘Electronic devices ruin family time’",
+   "sec": "s6z",
+   "money": null,
+   "fee": null,
+   "junior": true
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 252,
+ "preset": {
+  "id": "alexandra-spring-2026",
+  "year": 2026,
+  "scope": "Whole Pavilion Section schedule (Ladies Pavilion, 7 pp): Fruit & Vegetables F1-F9, Eggs E1-E3, Horticulture H1-H41, Cooking C1-C45, Handcrafts X1-X81, Photography P1-P35, School Work S1. Left out: Club Entry (one display of 3 items per club), the unnumbered Open Art Competition and the Junior Group Level 'Ewe Can Do It' / Hobby Horse page (own numbering, no section letter), special/memorial awards and People's Choice.",
+  "src": [
+   "https://www.alexandrashow.com/_files/ugd/821609_7a76302e53c9437b828965a3d0dfbc21.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ssb-0001",
+  "utc": "2026-12-24T13:10Z"
+ }
+}

@@ -1,0 +1,2424 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Brigden Fair",
+  "date": "2026-10-09",
+  "cur": "CAD",
+  "fee": 0,
+  "juniorFee": 0,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "Letter",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 0,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 0,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 0,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "4th",
+    "money": 0,
+    "pts": 0,
+    "off": false
+   },
+   {
+    "label": "5th",
+    "money": 0,
+    "pts": 0,
+    "off": false
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Division 14 – Roots and Vegetables",
+   "money": [
+    1000,
+    800,
+    600,
+    500
+   ]
+  },
+  {
+   "id": "s15",
+   "code": "",
+   "name": "Division 14 – Roots and Vegetables: Specials",
+   "money": null
+  },
+  {
+   "id": "s1g",
+   "code": "",
+   "name": "Division 15 – Ontario Fruits",
+   "money": [
+    1000,
+    800,
+    600,
+    500
+   ]
+  },
+  {
+   "id": "s1y",
+   "code": "",
+   "name": "Division 15 – Ontario Fruits: Specials",
+   "money": [
+    1000,
+    800,
+    600,
+    500
+   ]
+  },
+  {
+   "id": "s25",
+   "code": "",
+   "name": "Division 49 – Flowers: Plants in Pots",
+   "money": [
+    700,
+    600,
+    500,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "s2b",
+   "code": "",
+   "name": "Division 49 – Flowers: Cut Flowers - Annuals",
+   "money": [
+    700,
+    600,
+    500,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "s2m",
+   "code": "",
+   "name": "Division 49 – Flowers: Cut Flowers - Perennials",
+   "money": [
+    700,
+    600,
+    500,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "s2p",
+   "code": "",
+   "name": "Division 49 – Flowers: Arrangements",
+   "money": [
+    700,
+    600,
+    500,
+    400,
+    300
+   ]
+  },
+  {
+   "id": "s2y",
+   "code": "",
+   "name": "Division 49 – Flowers: Specials",
+   "money": null
+  },
+  {
+   "id": "s3c",
+   "code": "",
+   "name": "Division 60 – Culinary Crafts: Breads",
+   "money": [
+    1200,
+    1000,
+    800
+   ]
+  },
+  {
+   "id": "s3i",
+   "code": "",
+   "name": "Division 60 – Culinary Crafts: Cookies",
+   "money": [
+    1200,
+    1000,
+    800
+   ]
+  },
+  {
+   "id": "s3n",
+   "code": "",
+   "name": "Division 60 – Culinary Crafts: Cakes",
+   "money": [
+    1200,
+    1000,
+    800
+   ]
+  },
+  {
+   "id": "s3s",
+   "code": "",
+   "name": "Division 60 – Culinary Crafts: Tarts",
+   "money": [
+    1200,
+    1000,
+    800
+   ]
+  },
+  {
+   "id": "s3v",
+   "code": "",
+   "name": "Division 60 – Culinary Crafts: Fruit Loaf",
+   "money": [
+    1200,
+    1000,
+    800
+   ]
+  },
+  {
+   "id": "s3z",
+   "code": "",
+   "name": "Division 60 – Culinary Crafts: Muffins",
+   "money": [
+    1200,
+    1000,
+    800
+   ]
+  },
+  {
+   "id": "s43",
+   "code": "",
+   "name": "Division 60 – Culinary Crafts: Specials",
+   "money": [
+    1500,
+    1200,
+    1000
+   ]
+  },
+  {
+   "id": "s4k",
+   "code": "",
+   "name": "Division 65 – Home Canning & Preserves: Pickles, Relishes & Juices",
+   "money": [
+    900,
+    700,
+    600
+   ]
+  },
+  {
+   "id": "s4v",
+   "code": "",
+   "name": "Division 65 – Home Canning & Preserves: Fruits & Sauces",
+   "money": [
+    900,
+    700,
+    600
+   ]
+  },
+  {
+   "id": "s58",
+   "code": "",
+   "name": "Division 65 – Home Canning & Preserves: Jams & Jellies",
+   "money": [
+    900,
+    700,
+    600
+   ]
+  },
+  {
+   "id": "s5j",
+   "code": "",
+   "name": "Division 65 – Home Canning & Preserves: Specials",
+   "money": null
+  },
+  {
+   "id": "s5n",
+   "code": "",
+   "name": "Division 66 – Country Harvest Cooking",
+   "money": [
+    1200,
+    1000,
+    800
+   ]
+  },
+  {
+   "id": "s5y",
+   "code": "",
+   "name": "Division 68 – Liquid Honey & Maple Syrup",
+   "money": [
+    2500,
+    2000,
+    1500,
+    1000
+   ]
+  },
+  {
+   "id": "s63",
+   "code": "",
+   "name": "Division 70 – Photographic Competition: Amateur – Coloured Prints",
+   "money": [
+    1200,
+    1000,
+    800
+   ]
+  },
+  {
+   "id": "s6g",
+   "code": "",
+   "name": "Division 70 – Photographic Competition: Amateur – Black & White Prints",
+   "money": [
+    1200,
+    1000,
+    800
+   ]
+  },
+  {
+   "id": "s6l",
+   "code": "",
+   "name": "Division 70 – Photographic Competition: Professional",
+   "money": [
+    1200,
+    1000,
+    800
+   ]
+  },
+  {
+   "id": "s6o",
+   "code": "",
+   "name": "Division 70 – Photographic Competition: Open Classes",
+   "money": [
+    2500,
+    1500,
+    1000
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "1401",
+   "title": "5 white potatoes, on plate",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "1402",
+   "title": "5 red potatoes, on plate",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "1403",
+   "title": "5 spanish onions on plate",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "1404",
+   "title": "5 cooking onions on plate",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "1405",
+   "title": "2 turnips, purple top, Swede",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "1406",
+   "title": "5 table beets, slicing",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "1407",
+   "title": "5 pickling beets",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "1408",
+   "title": "1 sugar beet",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cb",
+   "code": "1409",
+   "title": "5 tomatoes, red (not Tiny Tim or Roma brand)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "1410",
+   "title": "5 tomatoes, green (not Tiny Tim or Roma brand)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "1411",
+   "title": "5 tomatoes, Roma brand",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "1412",
+   "title": "5 Tiny Tim tomatoes",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "1413",
+   "title": "5 peppers, large HOT",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "1414",
+   "title": "5 sweet peppers",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "1415",
+   "title": "5 hot peppers, small chili",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "1416",
+   "title": "5 banana peppers, sweet",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "1417",
+   "title": "5 banana peppers, hot",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "1418",
+   "title": "5 table carrots",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "1419",
+   "title": "5 parsnips",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "1420",
+   "title": "2 pumpkins, pie",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "1421",
+   "title": "2 pumpkins, field",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "1422",
+   "title": "2 pepper squash",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "1423",
+   "title": "2 butternut squash (8-12 inches in length)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "1424",
+   "title": "2 buttercup squash",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "1425",
+   "title": "2 zucchini (under 25cm or 10”)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "1426",
+   "title": "Longest zucchini (must be over 25 cm)",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "1427",
+   "title": "1 spaghetti squash",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cu",
+   "code": "1428",
+   "title": "1 cauliflower",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "1429",
+   "title": "1 cabbage, red",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "1430",
+   "title": "1 cabbage, winter & hard",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "1431",
+   "title": "1 head of celery",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "1432",
+   "title": "2 cucumber, slicing",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "1433",
+   "title": "5 cucumbers, gherkin",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "1434",
+   "title": "1 eggplant, edible",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "1435",
+   "title": "5 brussel sprouts, on plate",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "1436",
+   "title": "5 heads of garlic",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c13",
+   "code": "1437",
+   "title": "2 Leeks",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "1438",
+   "title": "1 mature sunflower head with seeds. No stalk",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "1439S",
+   "title": "Best 12-15 potatoes displayed in a bowl.",
+   "sec": "s15",
+   "money": [
+    1000,
+    600,
+    400,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "1440S",
+   "title": "Best 12-15 cooking onions displayed in a bowl.",
+   "sec": "s15",
+   "money": [
+    1000,
+    600,
+    400,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "1441S",
+   "title": "Best 12-15 spanish onions displayed in a bowl.",
+   "sec": "s15",
+   "money": [
+    1000,
+    600,
+    400,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "1442S",
+   "title": "2 Kabocha squash.",
+   "sec": "s15",
+   "money": [
+    1000,
+    600,
+    400,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "1443S",
+   "title": "Heaviest Hubbard squash – must be weighed.",
+   "sec": "s15",
+   "money": [
+    1200,
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "1444S",
+   "title": "Display of gourds in a decorated Cornucopia, themed “Thru the Fair Gate”.",
+   "sec": "s15",
+   "money": [
+    1200,
+    1000,
+    800,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "1445S",
+   "title": "Fall Harvest Display: small crate consisting of items pertaining to Fall. (e.g. squash, pumpkins, fruit, flowers and vegetables). No larger than 18” x 18”, themed “Thru the Fair Gate”",
+   "sec": "s15",
+   "money": [
+    1200,
+    1000,
+    800,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "1446S",
+   "title": "Largest pumpkin under 100 lbs. – Must be grown in your garden.",
+   "sec": "s15",
+   "money": [
+    5000,
+    2500,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1e",
+   "code": "1447S",
+   "title": "Best looking pumpkin from special 1446S",
+   "sec": "s15",
+   "money": [
+    2000,
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "1448S",
+   "title": "Giant Pumpkin Competition – pumpkin must be over 100 lbs (45.36 kg); pre-register by September 25th",
+   "sec": "s15",
+   "money": [
+    25000,
+    10000,
+    5000,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "1501",
+   "title": "5 McIntosh",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "1502",
+   "title": "5 Spartan",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "1503",
+   "title": "5 Courtland",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "1504",
+   "title": "5 Red Delicious",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "1505",
+   "title": "5 Ida Red",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1m",
+   "code": "1506",
+   "title": "5 Golden Delicious",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "1507",
+   "title": "5 Empire",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "1508",
+   "title": "5 Mutsu",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "1509",
+   "title": "5 Late pears – to be displayed on a plate",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "1510",
+   "title": "Late pears – 3 quart basket",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "1511",
+   "title": "Any variety blue grapes – 3 clusters to be displayed on a plate",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1s",
+   "code": "1512",
+   "title": "Any variety green grapes – 3 clusters to be displayed on a plate",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "1513",
+   "title": "Any variety blue grapes – 3 quart basket",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "1514",
+   "title": "Any variety green grapes – 3 quart basket",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "1515",
+   "title": "Watermelon, round",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "1516",
+   "title": "Watermelon, long",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1x",
+   "code": "1517",
+   "title": "Watermelon, 2 mini on a plate",
+   "sec": "s1g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "1518S",
+   "title": "Fall Apples, 5 of each, at least 4 varieties named, displayed on a tray",
+   "sec": "s1y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "1519S",
+   "title": "Fall Apples, any variety - ½ bushel",
+   "sec": "s1y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "1520S",
+   "title": "Red Delicious Apples - ½ bushel",
+   "sec": "s1y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "1521S",
+   "title": "Red McIntosh Apples - ½ bushel",
+   "sec": "s1y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "1522S",
+   "title": "Spy Apples - ½ bushel",
+   "sec": "s1y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "1523S",
+   "title": "Mutsu Apples - ½ bushel",
+   "sec": "s1y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "4901",
+   "title": "African Violet.",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "4902",
+   "title": "Geraniums in bloom – well established. Check rules for measurements.",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "4903",
+   "title": "One small cactus garden under 12\" or 30.5 cm high",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "4904",
+   "title": "Chicks and Hens – must be well established. No more than 10” wide by 12” high.",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "4905",
+   "title": "Waxed Begonia - in bloom. Must be well established. Check rules for measurements.",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "4906",
+   "title": "Cosmos – 5 stems.",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "4907",
+   "title": "Petunias - single - 5 stems.",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "4908",
+   "title": "Marigolds - large type - 5 stems.",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "4909",
+   "title": "Marigolds - small type - 5 stems.",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "4910",
+   "title": "Zinnia - pom-pom type - 5 stems.",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "4911",
+   "title": "Zinnia - large type - 5 stems.",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "4912",
+   "title": "Mums in a suitable container. Check rules for measurements.",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "4913",
+   "title": "Salvia - 5 spikes.",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2k",
+   "code": "4914",
+   "title": "Black-eyed Susan (Rudbeckia Hirta)– 5 stems.",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "4915",
+   "title": "Snapdragons - 5 stems.",
+   "sec": "s2b",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "4916",
+   "title": "Single bloom of rose.",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "4917",
+   "title": "Bouquet of roses.",
+   "sec": "s2m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "4918",
+   "title": "“Sunshine” – a design using shades of yellow – not to exceed 12\" (30.5 cm) in height and width.",
+   "sec": "s2p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2r",
+   "code": "4919",
+   "title": "Roadside Ramble – not to exceed 14” (35.5 cm) in height and width.",
+   "sec": "s2p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "4920",
+   "title": "Arrangement in cup & saucer.",
+   "sec": "s2p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "4921",
+   "title": "“Thanksgiving Gem” – using fall flowers, accessories allowed.",
+   "sec": "s2p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "4922",
+   "title": "Table centre of mixed flowers, under 10\" (25.5 cm) high.",
+   "sec": "s2p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "4923",
+   "title": "On a 9” x 9” (23 cm x 23 cm) pan, decorate using small flowers and small accessories (i.e. small stones, acorns) in a pattern of a quilt block (pave). Must use real flowers.",
+   "sec": "s2p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "4924",
+   "title": "An arrangement of flowers for a Wedding Anniversary - not to exceed 10” high x 10” wide (25.5 cm x 25.5 cm) accessories allowed.",
+   "sec": "s2p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "4925",
+   "title": "Arrangement of flowers not using any of the above cut flowers listed in classes 4906-4915",
+   "sec": "s2p",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "4926S",
+   "title": "Christmas arrangement using fresh flowers and accessories, not to exceed 20\" or 51cm in height",
+   "sec": "s2y",
+   "money": [
+    0,
+    500,
+    300,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "4927S",
+   "title": "Display of Dahlias - no less than 9 blooms.",
+   "sec": "s2y",
+   "money": [
+    0,
+    500,
+    300,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "4928S",
+   "title": "\"A Squirrels Harvest” – a Fresh arrangement of flowers ONLY USING A FEW NUTS & CONES. This arrangement should contain mainly fresh flowers.",
+   "sec": "s2y",
+   "money": [
+    1000,
+    500,
+    300,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "4929S",
+   "title": "“From my Garden” - a bouquet of mixed flowers.",
+   "sec": "s2y",
+   "money": [
+    2000,
+    0,
+    0,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "4930S",
+   "title": "Arrangement of flowers for the “Breakfast Table”. Not to exceed 10\" (25.5 cm) in height and width.",
+   "sec": "s2y",
+   "money": [
+    2500,
+    1500,
+    1000,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "4931S",
+   "title": "“Snow White” - arrangement using white flowers and green foliage for dining room table, not to exceed 8\" (20 cm) in height.",
+   "sec": "s2y",
+   "money": [
+    1000,
+    500,
+    300,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c35",
+   "code": "4932S",
+   "title": "Potted Foliage in a container. Check rules for measurements.",
+   "sec": "s2y",
+   "money": [
+    1000,
+    500,
+    300,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "4933S",
+   "title": "Hanging indoor container. Check rules for measurements.",
+   "sec": "s2y",
+   "money": [
+    700,
+    500,
+    300,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "4934S",
+   "title": "Hanging outdoor container - no more than 3 varieties. Check rules for measurements.",
+   "sec": "s2y",
+   "money": [
+    700,
+    500,
+    300,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "4935S",
+   "title": "Hanging Ivy container. Check rules for measurements.",
+   "sec": "s2y",
+   "money": [
+    700,
+    500,
+    300,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c39",
+   "code": "4936S",
+   "title": "\"Little Jewels\" - a miniature arrangement in any design, not to exceed 5\" (12.5 cm).",
+   "sec": "s2y",
+   "money": [
+    700,
+    500,
+    300,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "4937S",
+   "title": "Arrangement of flowers reflecting this year’s Fair Theme “Thru the Fair Gate”. Home-made accessories only; measurements 10” high by 10” wide (25.5 x 25.5 cm).",
+   "sec": "s2y",
+   "money": [
+    0,
+    500,
+    300,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "4938S",
+   "title": "Three (3) different plants growing in a decorative container. Check rules for measurements.",
+   "sec": "s2y",
+   "money": [
+    0,
+    500,
+    300,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "6001",
+   "title": "Dinner rolls (3) white or brown - any type on a small white disposable plate",
+   "sec": "s3c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "6002",
+   "title": "Oven baked pretzel on a small white disposable plate",
+   "sec": "s3c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "6003",
+   "title": "Bread - any type, homemade, machine made - ½ loaf only",
+   "sec": "s3c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "6004",
+   "title": "Bread – any type, homemade – NO MACHINE - ½ loaf only",
+   "sec": "s3c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "6005",
+   "title": "Sourdough – ½ loaf only plain",
+   "sec": "s3c",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "6006",
+   "title": "Ginger cookie (3)",
+   "sec": "s3i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "6007",
+   "title": "Chocolate chip cookies (3)",
+   "sec": "s3i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "6008",
+   "title": "Oatmeal raisin cookies (3) with any extra’s added",
+   "sec": "s3i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "6009",
+   "title": "Peanut Butter (3)",
+   "sec": "s3i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "6010",
+   "title": "Spice cake – iced on top only",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "6011",
+   "title": "Applesauce cake",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3q",
+   "code": "6012",
+   "title": "Carrot cake - iced on top only",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3r",
+   "code": "6013",
+   "title": "Coffee cake, crumb-topping - no yeast",
+   "sec": "s3n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3t",
+   "code": "6014",
+   "title": "Jam tart (3)",
+   "sec": "s3s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3u",
+   "code": "6015",
+   "title": "Butter tart (3) – no nuts",
+   "sec": "s3s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3w",
+   "code": "6016",
+   "title": "Lemon loaf",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3x",
+   "code": "6017",
+   "title": "Zucchini loaf",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3y",
+   "code": "6018",
+   "title": "Pumpkin loaf",
+   "sec": "s3v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c40",
+   "code": "6019",
+   "title": "Bran muffins (3)",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c41",
+   "code": "6020",
+   "title": "Pumpkin muffins (3)",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c42",
+   "code": "6021",
+   "title": "Fruit muffins (3)",
+   "sec": "s3z",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c44",
+   "code": "6022S",
+   "title": "Decorated cupcakes (3) – using the Fair Theme “Thru the Fair Gate”. Appearance only to be judged.",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c45",
+   "code": "6023S",
+   "title": "Cookie mix in a mason jar - dry ingredients only - layered for a gift. Appearance only to be judged.",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c46",
+   "code": "6024S",
+   "title": "Single layer chocolate cake, iced on top only; 4” x 4” (10 cm x 10 cm) square, showing outside edge.",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c47",
+   "code": "6025S",
+   "title": "Chocolate Brownies with or without nuts(3) 2\" squares (5 cm).",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c48",
+   "code": "6026S",
+   "title": "Carrot cupcakes – (3) iced.",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c49",
+   "code": "6027S",
+   "title": "Shortbread cookies (3).",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4a",
+   "code": "6028S",
+   "title": "½ loaf of banana bread (plastic wrapped).",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4b",
+   "code": "6029S",
+   "title": "Cheddar cheese scones - (3) displayed on a small white disposable plate.",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4c",
+   "code": "6030S",
+   "title": "Lemon Meringue pie (slice) – displayed on a small white disposable plate.",
+   "sec": "s43",
+   "money": [
+    5000,
+    2500,
+    2500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4d",
+   "code": "6031S",
+   "title": "Pecan pie (slice).",
+   "sec": "s43",
+   "money": [
+    5000,
+    2500,
+    2500
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4e",
+   "code": "6032S",
+   "title": "Baking with a “Grandfriend”. Item to be a decorated or shaped Rice Krispie treat (3). Please include a picture (4 x 6) of the two (child and senior) working on the project.",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4f",
+   "code": "6033S",
+   "title": "No bake chocolate macaroons (3).",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4g",
+   "code": "6034S",
+   "title": "Peanut butter dessert, (3) on a plate.",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4h",
+   "code": "6035S",
+   "title": "Pumpkin Pie (slice).",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4i",
+   "code": "6036S",
+   "title": "Apple Pie (slice)",
+   "sec": "s43",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4j",
+   "code": "6041S",
+   "title": "O.A.A.S. Butter Tart Competition – no fruit, no nuts",
+   "sec": "s43",
+   "money": [
+    2000,
+    0,
+    0
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4l",
+   "code": "6501",
+   "title": "1 pint jar bread & butter pickles",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4m",
+   "code": "6502",
+   "title": "1 pint jar dill (cucumber) pickles with garlic",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4n",
+   "code": "6503",
+   "title": "1 pint jar sweet pickles",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4o",
+   "code": "6504",
+   "title": "1 pint jar mustard pickles",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4p",
+   "code": "6505",
+   "title": "1 pint jar beet pickles - whole",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4q",
+   "code": "6506",
+   "title": "1 pint jar of a pickled vegetable",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4r",
+   "code": "6507",
+   "title": "1 pint jar green relish",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4s",
+   "code": "6508",
+   "title": "1 pint jar zucchini relish",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4t",
+   "code": "6509",
+   "title": "1 250 ml jar corn relish",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4u",
+   "code": "6510",
+   "title": "1 250 ml jar vegetable juice – any variety",
+   "sec": "s4k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4w",
+   "code": "6511",
+   "title": "1 pint jar chili sauce",
+   "sec": "s4v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4x",
+   "code": "6512",
+   "title": "1 pint jar salsa sauce - mild",
+   "sec": "s4v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4y",
+   "code": "6513",
+   "title": "1 pint jar salsa sauce – hot",
+   "sec": "s4v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4z",
+   "code": "6514",
+   "title": "1 pint jar spaghetti sauce",
+   "sec": "s4v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c50",
+   "code": "6515",
+   "title": "1 pint jar stewed tomatoes",
+   "sec": "s4v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c51",
+   "code": "6516",
+   "title": "1 pint jar of peaches – halves/slices",
+   "sec": "s4v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c52",
+   "code": "6517",
+   "title": "1 pint jar of pears - sliced",
+   "sec": "s4v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c53",
+   "code": "6518",
+   "title": "1 pint jar of applesauce",
+   "sec": "s4v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c54",
+   "code": "6519",
+   "title": "1 250 ml jar of fruit cocktail",
+   "sec": "s4v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c55",
+   "code": "6520",
+   "title": "1 250 ml jar of strawberry rhubarb",
+   "sec": "s4v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c56",
+   "code": "6521",
+   "title": "1 pint jar of fruit or sauce – any other variety",
+   "sec": "s4v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c57",
+   "code": "6522",
+   "title": "1 pint jar of BBQ sauce – with attached ingredient list. Must be made with fresh tomatoes.",
+   "sec": "s4v",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c59",
+   "code": "6523",
+   "title": "1 250 ml jar raspberry jam – freezer type",
+   "sec": "s58",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5a",
+   "code": "6524",
+   "title": "1 250 ml jar strawberry jam – freezer type",
+   "sec": "s58",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5b",
+   "code": "6525",
+   "title": "1 250 ml jar peach jam - freezer type",
+   "sec": "s58",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5c",
+   "code": "6526",
+   "title": "1 250 ml jar blueberry jam – cooked type",
+   "sec": "s58",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5d",
+   "code": "6527",
+   "title": "1 250 ml jar raspberry jam – cooked type",
+   "sec": "s58",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5e",
+   "code": "6528",
+   "title": "1 250 ml jar jam – any other variety – labelled",
+   "sec": "s58",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5f",
+   "code": "6529",
+   "title": "1 125 ml jar of any chutney",
+   "sec": "s58",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5g",
+   "code": "6530",
+   "title": "1 250 ml jar apple jelly",
+   "sec": "s58",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5h",
+   "code": "6531",
+   "title": "1 250 ml jar grape jelly",
+   "sec": "s58",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5i",
+   "code": "6532",
+   "title": "1 250 ml jar sweet pepper jelly",
+   "sec": "s58",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5k",
+   "code": "6533S",
+   "title": "Decorated layered Mason jar Hostess Gift - Soup/stew or dessert recipe to be included",
+   "sec": "s5j",
+   "money": [
+    0,
+    800,
+    700
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5l",
+   "code": "6534S",
+   "title": "Gift Basket with homemade canned goods using Fair theme “Thru the Fair Gate”. Canned goods will not be opened. Judged on visual appeal, attractiveness of display & originality.",
+   "sec": "s5j",
+   "money": [
+    1000,
+    800,
+    700
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5m",
+   "code": "6535S",
+   "title": "Memories of Grandma’s Pantry – Homemade canned goods consisting of any 3 of Grandmas favourite canning or reserves.",
+   "sec": "s5j",
+   "money": [
+    1500,
+    1000,
+    700
+   ],
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5o",
+   "code": "6601",
+   "title": "3 butter tarts (plain) made with maple syrup.",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5p",
+   "code": "6602",
+   "title": "1 piece carrot cake – 4” x 4”.",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5q",
+   "code": "6603",
+   "title": "1 piece of honey cake – 4” x 4”.",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5r",
+   "code": "6604",
+   "title": "3 maple cookies.",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5s",
+   "code": "6605",
+   "title": "3 muffins, pumpkin spice - recipe attached.",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5t",
+   "code": "6606",
+   "title": "3 pieces of maple fudge.",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5u",
+   "code": "6607",
+   "title": "3 blonde brownies with maple icing – recipe attached.",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5v",
+   "code": "6608",
+   "title": "½ loaf - your choice (e.g. zucchini, banana, blueberry) made with honey – attach recipe.",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5w",
+   "code": "6609",
+   "title": "3 cookies incorporating the fair theme “Thru the Fair Gate”.",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5x",
+   "code": "6610",
+   "title": "3 pieces of Honey Nut Cheerios bars.",
+   "sec": "s5n",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5z",
+   "code": "6811",
+   "title": "500 ml honey displayed in a container of choice.",
+   "sec": "s5y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c60",
+   "code": "6812",
+   "title": "Novelty product made from wax from your nuc – e.g. candle, lip balm, cream etc. To be accompanied by photo of process.",
+   "sec": "s5y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c61",
+   "code": "6813S",
+   "title": "O.A.A.S. Liquid Honey Competition – 1 (one) clear glass container, with a capacity of 500 grams (375 ml).",
+   "sec": "s5y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c62",
+   "code": "6814S",
+   "title": "O.A.A.S. Maple Syrup Competition – 1 (one) 250 ml glass bottle of Maple Syrup – Canada Grade A, Amber.",
+   "sec": "s5y",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c64",
+   "code": "7001",
+   "title": "Fruit and/or Vegetables – Close up",
+   "sec": "s63",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c65",
+   "code": "7002",
+   "title": "Products made from Animals",
+   "sec": "s63",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c66",
+   "code": "7003",
+   "title": "People serving others.",
+   "sec": "s63",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c67",
+   "code": "7004",
+   "title": "Fair Theme “Thru the Fair Gate” in use.",
+   "sec": "s63",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c68",
+   "code": "7005",
+   "title": "Sunrise / Sunset.",
+   "sec": "s63",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c69",
+   "code": "7006",
+   "title": "Insect – close up.",
+   "sec": "s63",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6a",
+   "code": "7007",
+   "title": "As Seen from Below (photo taken looking up)",
+   "sec": "s63",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6b",
+   "code": "7008",
+   "title": "Birds",
+   "sec": "s63",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6c",
+   "code": "7009",
+   "title": "Waterfalls",
+   "sec": "s63",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6d",
+   "code": "7010",
+   "title": "Our amazing sky (e.g. eclipse, moon, Northern Lights, etc.).",
+   "sec": "s63",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6e",
+   "code": "7011",
+   "title": "Wild Flowers – close up.",
+   "sec": "s63",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6f",
+   "code": "7012",
+   "title": "Photo taken in Lambton County – Identify location on back of photo.",
+   "sec": "s63",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6h",
+   "code": "7014",
+   "title": "Antiques.",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6i",
+   "code": "7015",
+   "title": "Tools of a trade",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6j",
+   "code": "7016",
+   "title": "Abandoned house / barn.",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6k",
+   "code": "7017",
+   "title": "Unique Shot",
+   "sec": "s6g",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6m",
+   "code": "7020",
+   "title": "COLOUR: - Fire / Camp Fire",
+   "sec": "s6l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6n",
+   "code": "7021",
+   "title": "BLACK & WHITE: Candid Group Shot",
+   "sec": "s6l",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6p",
+   "code": "7023",
+   "title": "ROMANCE OF THE RUINS",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6q",
+   "code": "7024",
+   "title": "Ploughing – Shots Displaying Ploughs in Action",
+   "sec": "s6o",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 242,
+ "preset": {
+  "id": "brigden-2026",
+  "year": 2026,
+  "scope": "2026 Moore Agricultural Society Prize List (Brigden Fair), these divisions only: 14 Roots and Vegetables (1401-1448S), 15 Ontario Fruits (1501-1523S), 49 Flowers (4901-4938S), 60 Culinary Crafts (6001-6041S), 65 Home Canning & Preserves (6501-6535S), 66 Country Harvest Cooking (6601-6610), 68 Liquid Honey & Maple Syrup (6811-6814S), 70 Photographic Competition (7001-7024). Left out: Hay/Grain/Seeds, Quilts, Needlecraft, Knitting, Christmas Corner, Fine Arts, Crafts, Golden Age, Div 51, Wood/Metal, OAAS photo (Div 75), all Junior/Youth divisions, Baby Show, Schools, Town & Country, livestock/horses/poultry/rabbits; also judge's-choice and points awards not entered by exhibitors (4939S, 7013S, 7018S, 7019S, 7022S).",
+  "src": [
+   "https://www.brigdenfair.ca/wp-content/uploads/2026-Prize-Book-2.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ssb-0078",
+  "utc": "2026-12-24T13:15Z"
+ }
+}

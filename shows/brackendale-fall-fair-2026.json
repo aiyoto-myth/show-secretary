@@ -1,0 +1,1229 @@
+{
+ "v": 2,
+ "show": {
+  "name": "Brackendale Fall Fair",
+  "date": "2026-09-12",
+  "cur": "CAD",
+  "fee": 100,
+  "juniorFee": 100,
+  "nonMemberFee": null,
+  "feeCap": null,
+  "firstNo": 1,
+  "paper": "Letter",
+  "equal": "pool",
+  "places": [
+   {
+    "label": "1st",
+    "money": 300,
+    "pts": 3,
+    "off": false
+   },
+   {
+    "label": "2nd",
+    "money": 200,
+    "pts": 2,
+    "off": false
+   },
+   {
+    "label": "3rd",
+    "money": 100,
+    "pts": 1,
+    "off": false
+   },
+   {
+    "label": "VHC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "HC",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   },
+   {
+    "label": "C",
+    "money": 0,
+    "pts": 0,
+    "off": true
+   }
+  ],
+  "multi": false,
+  "closes": "2026-09-11"
+ },
+ "sections": [
+  {
+   "id": "s2",
+   "code": "",
+   "name": "Section A – Fruit & Berries",
+   "money": null
+  },
+  {
+   "id": "sb",
+   "code": "",
+   "name": "Section B – Vegetables",
+   "money": null
+  },
+  {
+   "id": "su",
+   "code": "",
+   "name": "Section C – Herbs",
+   "money": null
+  },
+  {
+   "id": "s13",
+   "code": "",
+   "name": "Section D – Flowers",
+   "money": null
+  },
+  {
+   "id": "s1e",
+   "code": "",
+   "name": "Section E – Canning and Preserves",
+   "money": null
+  },
+  {
+   "id": "s1m",
+   "code": "",
+   "name": "Section F – Honey and Eggs",
+   "money": null
+  },
+  {
+   "id": "s1s",
+   "code": "",
+   "name": "Section G – Wine, Homemade",
+   "money": null
+  },
+  {
+   "id": "s1x",
+   "code": "",
+   "name": "Section H – Wood Craft",
+   "money": null
+  },
+  {
+   "id": "s25",
+   "code": "",
+   "name": "Section I – Home Baking",
+   "money": null
+  },
+  {
+   "id": "s2k",
+   "code": "",
+   "name": "Section J – Photography",
+   "money": null
+  },
+  {
+   "id": "s2r",
+   "code": "",
+   "name": "Section K – Needlework and Textiles",
+   "money": null
+  },
+  {
+   "id": "s35",
+   "code": "",
+   "name": "Section L – Arts and Crafts",
+   "money": null
+  },
+  {
+   "id": "s3i",
+   "code": "",
+   "name": "Section M – Recycled",
+   "money": null
+  }
+ ],
+ "classes": [
+  {
+   "id": "c3",
+   "code": "A1",
+   "title": "Apples 3",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c4",
+   "code": "A2",
+   "title": "Pears 3",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c5",
+   "code": "A3",
+   "title": "Plums 3",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c6",
+   "code": "A4",
+   "title": "Tomatoes 3",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c7",
+   "code": "A5",
+   "title": "Cherry Tomatoes 6",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c8",
+   "code": "A6",
+   "title": "Berries 12",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c9",
+   "code": "A7",
+   "title": "Grapes 1 cluster",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ca",
+   "code": "A8",
+   "title": "Fruit basket Collection Min of six kinds",
+   "sec": "s2",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cc",
+   "code": "B1",
+   "title": "Potatoes 3",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cd",
+   "code": "B2",
+   "title": "Carrots 3",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ce",
+   "code": "B3",
+   "title": "Leeks 2",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cf",
+   "code": "B4",
+   "title": "Onions 2",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cg",
+   "code": "B5",
+   "title": "Beets 3",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ch",
+   "code": "B6",
+   "title": "Cucumber 2",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ci",
+   "code": "B7",
+   "title": "Peppers 2",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cj",
+   "code": "B8",
+   "title": "Beans 8",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ck",
+   "code": "B9",
+   "title": "Corn 2 ears",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cl",
+   "code": "B10",
+   "title": "Cabbage 1 head",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cm",
+   "code": "B11",
+   "title": "Kale bundle of 5 leaves",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cn",
+   "code": "B12",
+   "title": "Display of veggies min. of six kinds",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "co",
+   "code": "B13",
+   "title": "Squash, summer 1",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cp",
+   "code": "B14",
+   "title": "Squash, winter 1",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cq",
+   "code": "B15",
+   "title": "Pumpkin 1",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cr",
+   "code": "B16",
+   "title": "Weird shaped Veggie 1",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cs",
+   "code": "B17",
+   "title": "Biggest Zucchini 1",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "ct",
+   "code": "B18",
+   "title": "Biggest Pumpkin 1",
+   "sec": "sb",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cv",
+   "code": "C1",
+   "title": "Cooking, fresh 5 stems",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cw",
+   "code": "C2",
+   "title": "Medicinal, fresh 5 stems",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cx",
+   "code": "C3",
+   "title": "Cooking, dried 5 stems",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cy",
+   "code": "C4",
+   "title": "Medicinal, dried & teas",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "cz",
+   "code": "C5",
+   "title": "Edible flowers 5 stems",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c10",
+   "code": "C6",
+   "title": "Mixed Herb Basket Min. of six kinds",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c11",
+   "code": "C7",
+   "title": "Garlic 3 bulbs",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c12",
+   "code": "C8",
+   "title": "Garlic braid 1 braid",
+   "sec": "su",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c14",
+   "code": "D1",
+   "title": "Perennials in vase 5",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c15",
+   "code": "D2",
+   "title": "Annuals in vase 5",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c16",
+   "code": "D3",
+   "title": "Sunflowers in vase 5",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c17",
+   "code": "D4",
+   "title": "Dahlia in vase 3",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c18",
+   "code": "D5",
+   "title": "Roses in vase 6",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c19",
+   "code": "D6",
+   "title": "Arrangement in mason jar",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1a",
+   "code": "D7",
+   "title": "Floral center-piece",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1b",
+   "code": "D8",
+   "title": "Patio Planter 12”X12”",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1c",
+   "code": "D9",
+   "title": "Hanging basket 12”X12”",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1d",
+   "code": "D10",
+   "title": "Biggest Sunflower Head",
+   "sec": "s13",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1f",
+   "code": "E1",
+   "title": "Pickles, cucumbers 1 jar",
+   "sec": "s1e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1g",
+   "code": "E2",
+   "title": "Pickles, vegetables 1 jar",
+   "sec": "s1e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1h",
+   "code": "E3",
+   "title": "Jellies 1 jar",
+   "sec": "s1e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1i",
+   "code": "E4",
+   "title": "Jams 1 jar",
+   "sec": "s1e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1j",
+   "code": "E5",
+   "title": "Chutney, relish, salsa 1 jar",
+   "sec": "s1e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1k",
+   "code": "E6",
+   "title": "Sauces 1 jar",
+   "sec": "s1e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1l",
+   "code": "E7",
+   "title": "Preserves 1 jar",
+   "sec": "s1e",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1n",
+   "code": "F1",
+   "title": "Honey, white 1 jar",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1o",
+   "code": "F2",
+   "title": "Honey, amber 1 jar",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1p",
+   "code": "F3",
+   "title": "White eggs 1 doz.",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1q",
+   "code": "F4",
+   "title": "Brown eggs 1 doz.",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1r",
+   "code": "F5",
+   "title": "Eggs, other colors ½ doz",
+   "sec": "s1m",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1t",
+   "code": "G1",
+   "title": "Grape 1 bottle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1u",
+   "code": "G2",
+   "title": "Non grape 1 bottle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1v",
+   "code": "G3",
+   "title": "Grape from concentrate 1 bottle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1w",
+   "code": "G4",
+   "title": "Aperitif 1 bottle",
+   "sec": "s1s",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1y",
+   "code": "H1",
+   "title": "Hand carved",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c1z",
+   "code": "H2",
+   "title": "Machine assisted carved",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c20",
+   "code": "H3",
+   "title": "Turned",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c21",
+   "code": "H4",
+   "title": "Wood inlaying",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c22",
+   "code": "H5",
+   "title": "Toy",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c23",
+   "code": "H6",
+   "title": "Birdhouse",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c24",
+   "code": "H7",
+   "title": "Adult & Child Collaboration",
+   "sec": "s1x",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c26",
+   "code": "I1",
+   "title": "Bread 1",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c27",
+   "code": "I2",
+   "title": "Buns 3",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c28",
+   "code": "I3",
+   "title": "Scones 3",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c29",
+   "code": "I4",
+   "title": "Muffins 3",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2a",
+   "code": "I5",
+   "title": "Loaf 1",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2b",
+   "code": "I6",
+   "title": "Cake 1",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2c",
+   "code": "I7",
+   "title": "Gluten free product",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2d",
+   "code": "I8",
+   "title": "Cookies 3",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2e",
+   "code": "I9",
+   "title": "Bars 3",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2f",
+   "code": "I10",
+   "title": "Tarts 3",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2g",
+   "code": "I11",
+   "title": "Fruit Pie 1",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2h",
+   "code": "I12",
+   "title": "Cookies, decorated 3",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2i",
+   "code": "I13",
+   "title": "Cup Cakes, decorated 3",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2j",
+   "code": "I14",
+   "title": "Decorated cake 1",
+   "sec": "s25",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2l",
+   "code": "J1",
+   "title": "Nature (landscape, flora)",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2m",
+   "code": "J2",
+   "title": "People (portraits, individual or groups)",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2n",
+   "code": "J3",
+   "title": "Animals (pets or wildlife)",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2o",
+   "code": "J4",
+   "title": "Action (subject in motion)",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2p",
+   "code": "J5",
+   "title": "Black & White (nature,people, animals)",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2q",
+   "code": "J6",
+   "title": "Digitally enhanced for effect, more than standard processing",
+   "sec": "s2k",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2s",
+   "code": "K1",
+   "title": "Crochet and tatting",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2t",
+   "code": "K2",
+   "title": "Knitting",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2u",
+   "code": "K3",
+   "title": "Embroidery",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2v",
+   "code": "K4",
+   "title": "Cross stitch",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2w",
+   "code": "K5",
+   "title": "Needlepoint",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2x",
+   "code": "K6",
+   "title": "Weaving",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2y",
+   "code": "K7",
+   "title": "Felting",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c2z",
+   "code": "K8",
+   "title": "Beading on fabric",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c30",
+   "code": "K9",
+   "title": "Decorated Fabric",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c31",
+   "code": "K10",
+   "title": "Sewing",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c32",
+   "code": "K11",
+   "title": "Quilting, small Blanket",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c33",
+   "code": "K12",
+   "title": "Stuffed animal or doll",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c34",
+   "code": "K13",
+   "title": "Doll clothes",
+   "sec": "s2r",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c36",
+   "code": "L1",
+   "title": "Painting",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c37",
+   "code": "L2",
+   "title": "Drawing",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c38",
+   "code": "L3",
+   "title": "Sculpture",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c39",
+   "code": "L4",
+   "title": "Pottery & Ceramics",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3a",
+   "code": "L5",
+   "title": "Metal",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3b",
+   "code": "L6",
+   "title": "Basketry",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3c",
+   "code": "L7",
+   "title": "Glasswork + Resin",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3d",
+   "code": "L8",
+   "title": "Papercraft",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3e",
+   "code": "L9",
+   "title": "Beadwork",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3f",
+   "code": "L10",
+   "title": "Lego**NO KITS",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3g",
+   "code": "L11",
+   "title": "Adult and child collaboration",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3h",
+   "code": "L12",
+   "title": "Collection",
+   "sec": "s35",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3j",
+   "code": "M1",
+   "title": "Textile",
+   "sec": "s3i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3k",
+   "code": "M2",
+   "title": "Metal",
+   "sec": "s3i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3l",
+   "code": "M3",
+   "title": "Paper",
+   "sec": "s3i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3m",
+   "code": "M4",
+   "title": "Plastic",
+   "sec": "s3i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3n",
+   "code": "M5",
+   "title": "Wood",
+   "sec": "s3i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3o",
+   "code": "M6",
+   "title": "Glass",
+   "sec": "s3i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  },
+  {
+   "id": "c3p",
+   "code": "M7",
+   "title": "Mixed media",
+   "sec": "s3i",
+   "money": null,
+   "fee": null,
+   "junior": false
+  }
+ ],
+ "exhibitors": [],
+ "entries": {},
+ "results": {},
+ "trophies": [],
+ "retired": [],
+ "seq": 133,
+ "preset": {
+  "id": "brackendale-fall-fair-2026",
+  "year": 2026,
+  "scope": "2026 exhibit classes, Sections A-M (Fruit & Berries to Recycled), 119 classes; Section N Animals left out",
+  "src": [
+   "https://www.brackendalefarmersinstitute.org/s/Exhibit-Classes-4pal.pdf",
+   "https://www.brackendalefarmersinstitute.org/s/Exhibit-Rules.pdf",
+   "https://www.brackendalefarmersinstitute.org/s/Registration-and-Entering-Information-2026.pdf"
+  ]
+ },
+ "made": {
+  "by": "show_gift_1224_b2",
+  "queue_id": "ss2-ss280",
+  "utc": "2026-12-24T13:13Z"
+ }
+}
