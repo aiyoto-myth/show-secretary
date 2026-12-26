@@ -136,9 +136,8 @@ details summary{cursor:pointer;padding:4px 0;font-weight:700;color:var(--tent)}
 .rrow .ct b{font-family:"Young Serif",Georgia,serif;font-size:19px;margin-right:6px}
 .rrow .ct small{display:block;color:var(--soft)}
 .pbox{display:flex;flex-direction:column;gap:2px;min-width:0}
-.pbox input{min-width:0}
 .rrow .ct{min-width:0;overflow-wrap:anywhere}
-.pbox input{width:100%;min-height:40px;text-align:center;font-weight:700;font-size:18px;border-width:2px;border-left-width:8px}
+.pbox input{min-width:0;width:100%;min-height:40px;text-align:center;font-weight:700;font-size:18px;border-width:2px;border-left-width:8px}
 .pbox .who{font-size:13px;min-height:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .p0 input{border-left-color:var(--first)} .p1 input{border-left-color:var(--second)} .p2 input{border-left-color:var(--third)} .p3 input{border-left-color:var(--hc)} .p4 input{border-left-color:#5b7065} .p5 input{border-left-color:#7d8c82}
 .rrow.none{background:#f4efe1;border-style:dashed}
@@ -952,11 +951,12 @@ function shareLink(){
 var FUNNEL_EV = {'tool-start':1, 'example':1, 'schedule-read':1, 'exhibitor-added':1, 'ten-entries':1, 'print-cards':1, 'real-cards':1, 'print-receipts':1, 'print-sheets':1,
                  'result-entered':1, 'print-envelopes':1, 'print-payout':1, 'copy-results':1, 'print-results':1, 'cup-added':1, 'return-visit':1,
                  'pro-view':1, 'pro-limit':1, 'buy-click':1, 'bought-return':1, 'pro-unlocked':1, 'pro-gift':1, 'csv-export':1, 'share-copy':1, 'schedule-read-first':1};
-var ONCE = {}, QUEUE = [], SENDING = false, GC_READY = 0, SELFTEST = /^selftest/.test(SRC) || (function(){ try{ var t = +localStorage.getItem('sss.selftest'); return t > 0 && Date.now() - t < 60 * 864e5; }catch(e){ return false; } })();
+var ONCE = {}, QUEUE = [], SENDING = false, GC_READY = 0, GC_WAIT = 0, SELFTEST = /^selftest/.test(SRC) || (function(){ try{ var t = +localStorage.getItem('sss.selftest'); return t > 0 && Date.now() - t < 60 * 864e5; }catch(e){ return false; } })();
 var SKIPGC = (function(){ try{ return localStorage.getItem('skipgc') === 't'; }catch(e){ return false; } })();   // hand testing: count nothing
 function track(name){
   if(SKIPGC) return;
   try{
+    if(QUEUE.length >= 200) return;
     if(SELFTEST){ QUEUE.push(name + '.selftest'); drain(); return; }   // self-test: only '<event>.selftest' is ever sent (media-c ledger SELFTEST_SUFFIX_ONLY)
     if(SRC && FUNNEL_EV[name]) QUEUE.push(name + '.' + SRC);
     QUEUE.push(name); drain();
@@ -964,7 +964,7 @@ function track(name){
 }
 function drain(){
   if(SENDING || !QUEUE.length) return;
-  if(!(window.goatcounter && window.goatcounter.count)){ SENDING = true; setTimeout(function(){ SENDING = false; drain(); }, 400); return; }
+  if(!(window.goatcounter && window.goatcounter.count)){ if(++GC_WAIT > 60) return; SENDING = true; setTimeout(function(){ SENDING = false; drain(); }, 400); return; }
   if(!GC_READY){ GC_READY = Date.now(); }
   if(Date.now() - GC_READY < 1500){ SENDING = true; setTimeout(function(){ SENDING = false; drain(); }, 1500 - (Date.now() - GC_READY)); return; }
   var n = QUEUE.shift(); SENDING = true;
@@ -1000,7 +1000,8 @@ function uSize(n){   // every tier from the last one sent in this browser up to 
   for(var i = had + 1; i <= t; i++) uTrack('u-size-' + U_TIERS[i]);
   if(t > had) lsSet('sss.u.size', t);
 }
-function uDay(){ return new Date().toISOString().slice(0, 10); }
+function localIsoDate(){ var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+function uDay(){ return localIsoDate(); }
 function uOwn(){ if(HUSH) return; uTrack('u-start'); if(!lsGet('sss.u.day', '')) lsSet('sss.u.day', uDay()); }   // the day their own show was first saved, for u-return
 function uSizeNow(){ if(!S.example) uSize(C.entryCount(S)); }
 
@@ -1649,10 +1650,11 @@ $('onCopy').addEventListener('click', function(){
   if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){ say('Link copied.'); }, fallback); else fallback();
 });
 /* Delete a form and all its entries; the server does it a page at a time. */
-function deleteForm(f, done, again){
+function deleteForm(f, done, again, tries){
+  tries = tries || 0;
   onMsg('Deleting…');
   entryApi('POST', '/s/' + f.id + '/del', {key: f.key, all: true, again: !!again}).then(function(r){
-    if(r.s === 200 && r.j.more){ setTimeout(function(){ deleteForm(f, done, true); }, 4000); return; }
+    if(r.s === 200 && r.j.more && tries < 50){ setTimeout(function(){ deleteForm(f, done, true, tries + 1); }, 4000); return; }
     if(r.s === 200 || r.s === 404){ done(true); return; }
     onMsg('<span class="err">samsbench didn\'t finish deleting it (' + r.s + '). Try again' + (r.s === 429 || r.s === 400 ? ' tomorrow' : '') + '. The form is closed already.</span>'); done(false);
   }).catch(function(){ onMsg('<span class="err">No connection to samsbench. Try again when you\'re online.</span>'); done(false); });
@@ -1794,6 +1796,7 @@ function gate(what){
   return false;
 }
 function stamp(){ return '<div class="pa-foot">' + esc(S.show.name || 'Show') + ' · printed ' + esc(new Date().toLocaleDateString('en-US', {day: 'numeric', month: 'short', year: 'numeric'})) + ' · made with Show Secretary, samsbench.com/show-secretary</div>'; }
+window.addEventListener('afterprint', function(){ $('printArea').innerHTML = ''; });
 function doPrint(html, paper, ev){
   var a = $('printArea');
   var size = paper === 'Letter' ? 'letter' : 'A4';
@@ -1996,7 +1999,7 @@ function nm(e){
   if(!e) return '';
   var st = $('nmStyle').value;
   if(st === 'no') return 'No. ' + e.no;
-  if(e.junior && $('nmJun').checked) return e.name.trim().split(/\s+/)[0] + (e.no ? '' : '');
+  if(e.junior && $('nmJun').checked) return e.name.trim().split(/\s+/)[0];
   if(st === 'init' && !/&|\band\b/i.test(e.name)){
     var w = e.name.replace(/^(mr|mrs|ms|miss|mx|dr|rev|revd)\.?\s+/i, '').split(/\s+/).filter(Boolean);
     return w.length > 1 ? w[0].charAt(0).toUpperCase() + '. ' + w.slice(1).join(' ') : e.name;
@@ -2054,7 +2057,7 @@ $('pPay').addEventListener('click', function(){
 
 /* ---------- files ---------- */
 var lastFile = (function(){ try{ return +localStorage.getItem('sss.saved') || 0; }catch(e){ return 0; } })(), changes = 0;
-function fileName(ext){ return (S.show.name || 'show').replace(/[^\w\- ]+/g, '').trim().replace(/\s+/g, '-').toLowerCase() + '-' + new Date().toISOString().slice(0, 10) + ext; }
+function fileName(ext){ return (S.show.name || 'show').replace(/[^\w\- ]+/g, '').trim().replace(/\s+/g, '-').toLowerCase() + '-' + localIsoDate() + ext; }
 function download(text, name, type){
   var b = new Blob([text], {type: type}), a = document.createElement('a');
   a.href = URL.createObjectURL(b); a.download = name;
@@ -2099,6 +2102,7 @@ $('csvRes').addEventListener('click', function(){
 $('loadFile').addEventListener('change', function(){
   var f = this.files && this.files[0]; if(!f) return;
   var rd = new FileReader();
+  rd.onerror = function(){ say('Could not read that file.'); };
   rd.onload = function(){
     var next;
     try{
@@ -2282,8 +2286,8 @@ recheckPro();
   }).catch(function(){ say('That show link didn\'t open. You can still paste your schedule.'); });
 })();
 if(q0.get('bought') === '1' && !isPro()) setTimeout(function(){ $('proSec').scrollIntoView(); $('proKey').focus(); }, 400);
-try{ var seenPro = false; new IntersectionObserver(function(es){ es.forEach(function(x){ if(x.isIntersecting && !seenPro && !isPro()){ seenPro = true; track('pro-view'); } }); }).observe($('proSec')); }catch(e){}
-if(GC_CODE && !SKIPGC){ var gs = document.createElement('script'); gs.async = true; gs.src = '//gc.zgo.at/count.js'; gs.setAttribute('data-goatcounter', 'https://' + GC_CODE + '.goatcounter.com/count'); document.head.appendChild(gs); }
+try{ var seenPro = false, proObs = null; if(!isPro()){ proObs = new IntersectionObserver(function(es){ es.forEach(function(x){ if(x.isIntersecting && !seenPro && !isPro()){ seenPro = true; track('pro-view'); if(proObs){ proObs.disconnect(); proObs = null; } } }); }); proObs.observe($('proSec')); } }catch(e){}
+if(GC_CODE && !SKIPGC){ var gs = document.createElement('script'); gs.async = true; gs.src = '//gc.zgo.at/count.js'; gs.setAttribute('data-goatcounter', 'https://' + GC_CODE + '.goatcounter.com/count'); gs.onload = function(){ GC_WAIT = 0; drain(); }; document.head.appendChild(gs); }
 (function(){
   var af = (q0.get('a') || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40);
   if(VIA_EV) trackEver('via-' + VIA_EV);   // once per browser per code: "3+ visits on their link" means 3 browsers
