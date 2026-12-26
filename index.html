@@ -2144,24 +2144,26 @@ var unlocking = false;
 function unlock(){
   var v = $('proKey').value.trim(), msg = $('proMsg');
   if(unlocking) return;
-  if(!v){ msg.innerHTML = '<span class="err">Type the email you used at checkout, or your gift code.</span>'; return; }
+  if(!v){ msg.innerHTML = '<span class="err">Type the email you used at checkout, or your gift code.</span>'; $('proKey').focus(); return; }
   if(v.indexOf('@') < 0){
     if(!window.crypto || !crypto.subtle){ msg.innerHTML = '<span class="err">This browser can\'t check codes. Try another browser.</span>'; return; }
+    unlocking = true; $('proGo').disabled = true; msg.textContent = 'Checking…';
     sha256hex(v.toUpperCase().replace(/[^A-Z0-9]/g, '')).then(function(hx){ return giftAsk(hx).then(function(){ return hx; }); }).then(function(hx){
+      unlocking = false; $('proGo').disabled = false;
       if(GIFT.indexOf(hx) >= 0){ PRO = {gift: hx.slice(0, 12)}; lsSet(PROKEY, PRO); track('pro-gift'); track('gift-' + hx.slice(0, 8)); msg.textContent = ''; renderTab(); say('Pro unlocked. Enjoy the show!'); }
       else msg.innerHTML = '<span class="err">That code didn\'t match. Check the letters, or use the email you used at checkout.</span>';
-    }, function(){ msg.innerHTML = '<span class="err">Couldn\'t check that code right now. It may be fine: wait a few minutes and try again.</span>'; });
+    }, function(){ unlocking = false; $('proGo').disabled = false; msg.innerHTML = '<span class="err">Couldn\'t check that code right now. It may be fine: wait a few minutes and try again.</span>'; });
     return;
   }
-  unlocking = true; msg.textContent = 'Checking…';
+  unlocking = true; $('proGo').disabled = true; msg.textContent = 'Checking…';
   fetch(VERIFY_URL, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({app: APP_KEY, email: v})})
-    .then(function(r){ if(!r.ok) throw new Error('http ' + r.status); return r.json(); })
+    .then(function(r){ if(r.status === 429){ var er = new Error('rate'); er.rate = true; throw er; } if(!r.ok) throw new Error('http ' + r.status); return r.json(); })
     .then(function(j){
-      unlocking = false;
+      unlocking = false; $('proGo').disabled = false;
       if(j && j.ok && j.valid){ PRO = {email: v.toLowerCase(), checked: Date.now()}; lsSet(PROKEY, PRO); track('pro-unlocked'); msg.textContent = ''; renderTab(); say('Pro unlocked. Thank you!'); }
       else if(j && j.ok){ track('pro-notfound'); msg.innerHTML = '<span class="err">No Pro found for that email. Use the email you typed at checkout. Just paid? Wait a minute and try again.</span>'; }
       else throw new Error('bad reply');
-    }).catch(function(){ unlocking = false; msg.innerHTML = '<span class="err">Couldn\'t reach the checker right now. Check your connection, or wait a few minutes and try again.</span>'; });
+    }).catch(function(err){ unlocking = false; $('proGo').disabled = false; msg.innerHTML = '<span class="err">' + (err && err.rate ? 'Too many checks right now. Wait a minute and try again.' : 'Couldn\'t reach the checker right now. Check your connection, or wait a few minutes and try again.') + '</span>'; });
 }
 $('proGo').addEventListener('click', unlock);
 $('proKey').addEventListener('keydown', function(e){ if(e.key === 'Enter') unlock(); });
