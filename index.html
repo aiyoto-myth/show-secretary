@@ -857,7 +857,7 @@ var PRICE = '$5';
 /* 12-24 (user): a browser that opened a ready-made show link (?show=<id>) is offered SHOW_PRICE once for that show, full refund within
    30 days. It is a one-time Whop plan on the same product, so the email unlock and the weekly re-check below work for it unchanged.
    Remembered in sss.showlink; everyone else sees the monthly plan. */
-var SHOW_PRICE = 'US$29', SHOW_CHECKOUT = 'https://whop.com/checkout/plan_AP2gUS0RuTt6c', SHOW_DEAL = false;
+var SHOW_PRICE = 'US$29', SHOW_CHECKOUT = 'https://whop.com/checkout/ch_1mbNZdeGifi7Ipf/', SHOW_DEAL = false;
 /* 11-25 (attack fix #6, user approved): gift codes are checked by app-bizz-api; their fingerprints are no longer in this
    page, so they can't be cracked offline. build.py writes them to gift_hashes.json for the server (apps/_whop-api/sync_gifts.py).
    giftAsk(h) asks the server once; GIFT keeps the old call sites working. */
