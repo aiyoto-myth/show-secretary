@@ -18,10 +18,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&family=Young+Serif&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#f6f0e1; --card:#fffdf6; --ink:#1b2a20; --soft:#3c4a3f; --rule:#d6c9a8; --rule2:#e8dec5;
+  --paper:#f6f0e1; --card:#fffdf6; --ink:#1b2a20; --soft:#3c4a3f; --rule:#d6c9a8; --rule2:#e8dec5; --field:#857756;
   --tent:#21452f; --tent2:#2f5d40; --cream:#efe4c8;
-  --first:#b3261e; --second:#1d4f9c; --third:#c99a00; --hc:#2e7d32;
-  --ok:#1e6b34; --bad:#a3261b; --warnbg:#fff3cd; --focus:#c99a00;
+  --first:#b3261e; --first-dark:#941e17; --second:#1d4f9c; --third:#c99a00; --hc:#2e7d32;
+  --ok:#1e6b34; --bad:#a3261b; --warnbg:#fff3cd; --focus:#8c5e00;
   --r:10px;
 }
 *{box-sizing:border-box}
@@ -30,8 +30,14 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 "Public Sans",system-ui,sans-serif}
 h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.15;margin:0}
 a{color:var(--second)}
+a:hover{text-decoration-thickness:2px}
 button,input,select,textarea{font:inherit;color:inherit}
+::placeholder{color:#566259;opacity:1}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--tent);cursor:pointer;flex:none}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--tent);color:#fff;padding:10px 16px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--cream)}
+.skip-link:focus{left:12px}
 
 /* the marquee: striped canopy with a scalloped edge */
 .canopy{background:repeating-linear-gradient(90deg,var(--tent) 0 44px,var(--cream) 44px 88px);height:30px}
@@ -48,8 +54,9 @@ header.top{max-width:1120px;margin:0 auto;padding:18px 16px 8px;display:flex;gap
 
 nav.steps{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:2px solid var(--rule)}
 nav.steps .in{max-width:1120px;margin:0 auto;display:flex;gap:4px;overflow-x:auto;padding:8px 16px 0;scrollbar-width:none}
-nav.steps button{border:1px solid var(--rule);border-bottom:none;background:var(--rule2);border-radius:var(--r) var(--r) 0 0;padding:9px 14px 8px;
-  cursor:pointer;white-space:nowrap;font-weight:700;color:var(--soft)}
+nav.steps button{border:1px solid var(--rule);border-bottom:none;background:var(--rule2);border-radius:var(--r) var(--r) 0 0;padding:10px 14px 9px;min-height:44px;
+  cursor:pointer;white-space:nowrap;font-weight:700;color:var(--soft);transition:background-color .15s,color .15s}
+nav.steps button:hover{background:#f1ead8;color:var(--ink)}
 nav.steps button .n{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--soft);color:#fff;font-size:13px;margin-right:6px}
 nav.steps button[aria-selected=true]{background:var(--card);color:var(--ink);position:relative;top:2px;border-color:var(--rule)}
 nav.steps button[aria-selected=true] .n{background:var(--first)}
@@ -66,17 +73,24 @@ select{max-width:100%;min-width:0}
 .row > *{min-width:0;max-width:100%}
 #rSec{max-width:min(100%,60vw)}
 label.f small{font-weight:400}
-input[type=text],input[type=number],input[type=date],input[type=email],select,textarea{border:1.5px solid #b9ab88;border-radius:8px;padding:8px 10px;background:#fff;min-height:42px}
+input[type=text],input[type=number],input[type=date],input[type=email],select,textarea{border:1.5px solid var(--field);border-radius:8px;padding:8px 10px;background:#fff;min-height:44px}
 input.num{width:84px;font-variant-numeric:tabular-nums}
 input.money{width:92px}
 textarea{width:100%;min-height:170px;font-size:16px;line-height:1.4}
-.btn{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--tent);background:var(--tent);color:#fff;border-radius:999px;padding:9px 18px;font-weight:700;cursor:pointer;min-height:44px;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid var(--tent);background:var(--tent);color:#fff;border-radius:999px;padding:9px 18px;font-weight:700;cursor:pointer;min-height:44px;text-decoration:none;transition:background-color .15s,border-color .15s,box-shadow .15s}
+.btn:hover:not(:disabled){background:var(--tent2);border-color:var(--tent2)}
 .btn.ghost{background:transparent;color:var(--tent)}
+.btn.ghost:hover:not(:disabled){background:#edf2ea;border-color:var(--tent)}
 .btn.red{background:var(--first);border-color:var(--first)}
-.btn.small{padding:5px 12px;min-height:34px;font-size:15px}
-.btn:disabled{opacity:.5;cursor:not-allowed}
-.linkbtn{background:none;border:none;color:var(--second);text-decoration:underline;cursor:pointer;padding:4px}
-.del{background:none;border:none;color:var(--bad);cursor:pointer;font-size:20px;line-height:1;padding:4px 8px}
+.btn.red:hover:not(:disabled){background:var(--first-dark);border-color:var(--first-dark);box-shadow:0 2px 8px rgba(179,38,30,.24)}
+.btn.small{padding:6px 13px;min-height:38px;font-size:15px}
+.btn:disabled{opacity:.6;cursor:not-allowed}
+.file-btn{position:relative}
+.file-btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+.linkbtn{background:none;border:none;color:var(--second);text-decoration:underline;cursor:pointer;padding:6px 4px;min-height:36px;display:inline-flex;align-items:center}
+.del{background:none;border:none;color:var(--bad);cursor:pointer;font-size:20px;line-height:1;min-width:44px;min-height:44px;display:inline-grid;place-items:center;border-radius:8px;padding:0}
+.del:hover{background:#fde9e7}
+details summary{cursor:pointer;padding:4px 0;font-weight:700;color:var(--tent)}
 .ok{color:var(--ok);font-weight:700}
 .err{color:var(--bad);font-weight:700}
 .warnbox{background:var(--warnbg);border:1px solid #e3c766;border-radius:8px;padding:10px 14px;margin:10px 0}
@@ -127,8 +141,8 @@ textarea{width:100%;min-height:170px;font-size:16px;line-height:1.4}
 .pbox input{width:100%;min-height:40px;text-align:center;font-weight:700;font-size:18px;border-width:2px;border-left-width:8px}
 .pbox .who{font-size:13px;min-height:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .p0 input{border-left-color:var(--first)} .p1 input{border-left-color:var(--second)} .p2 input{border-left-color:var(--third)} .p3 input{border-left-color:var(--hc)} .p4 input{border-left-color:#5b7065} .p5 input{border-left-color:#7d8c82}
-.rrow.none{opacity:.6}
-.rrow label.na{font-size:13px;display:flex;gap:4px;align-items:center;white-space:nowrap}
+.rrow.none{background:#f4efe1;border-style:dashed}
+.rrow label.na{font-size:14px;display:flex;gap:6px;align-items:center;white-space:nowrap;min-height:44px}
 
 /* prizes */
 .cups{align-items:start;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:12px}
@@ -144,14 +158,19 @@ textarea{width:100%;min-height:170px;font-size:16px;line-height:1.4}
 .coins span{background:#fff;border:1px solid var(--rule);border-radius:999px;padding:3px 12px;font-variant-numeric:tabular-nums}
 
 /* pro */
-.pro{border:2px solid var(--third);background:#fffaf0}
-.pro .price{font-family:"Young Serif",Georgia,serif;font-size:30px}
-.pro-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0 14px}
-.pro-col{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:12px 14px;font-size:15px}
-.pro-col.hi{border-color:var(--third);background:#fffdf4}
-.pro-col b{display:block;margin-bottom:4px;font-size:16px}
+.pro{border:2px solid #b58900;background:#fffaf0}
+.pro-offer{background:#fff;border:1px solid var(--rule);border-left:5px solid var(--first);border-radius:8px;padding:12px 14px;margin:10px 0 12px}
+.pro-offer p{margin:0}
+.pro .price{font-family:"Young Serif",Georgia,serif;font-size:24px;line-height:1.1;color:var(--ink)}
+.pro-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0 16px}
+.pro-col{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:14px 16px;font-size:15px}
+.pro-col.hi{border:2px solid #b58900;background:#fffdf4}
+.pro-col b{display:block;margin-bottom:6px;font-size:16px}
 .pro-col ul{margin:4px 0 0;padding-left:18px}
-.pro-col li{margin:2px 0}
+.pro-col li{margin:4px 0}
+.pro-cta{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.pro-cta .btn.red{padding:11px 24px;font-size:17px}
+.pro-note{margin:10px 0 0;font-size:15px;color:var(--soft)}
 .gatebar{background:#fffaf0;border:1.5px solid var(--third);border-radius:var(--r);padding:12px 16px;margin:0 0 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .gatebar p{margin:0;flex:1 1 260px}
 .toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;z-index:20;max-width:92vw;opacity:0;transition:opacity .2s;pointer-events:none}
@@ -167,6 +186,11 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
   .welcome{grid-template-columns:1fr}
   .brand h1{font-size:25px}
   .tally{margin-left:0}
+  .btn.small{min-height:44px;padding:8px 14px}
+  .linkbtn{min-height:44px}
+  .tbl input[type=text],.tbl input[type=number],.tbl select{min-height:44px}
+  details summary{min-height:44px;display:flex;align-items:center}
+  footer a{display:inline-block;padding:4px 0}
   .rrow{grid-template-columns:repeat(auto-fit,minmax(92px,1fr));}
   .pro-grid{grid-template-columns:1fr}
   .rrow .ct{grid-column:1/-1}
@@ -195,27 +219,28 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <div class="canopy" aria-hidden="true"></div><div class="scallop" aria-hidden="true"></div>
 <header class="top">
   <div class="brand">
     <svg class="rosette" viewBox="0 0 48 48" aria-hidden="true"><g fill="#b3261e"><circle cx="24" cy="20" r="17"/></g><g fill="#fff3e0"><circle cx="24" cy="20" r="11"/></g><circle cx="24" cy="20" r="8" fill="#b3261e"/><path d="M17 34l-5 13 7-4 3 5 2-14zM31 34l5 13-7-4-3 5-2-14z" fill="#b3261e"/><text x="24" y="24" text-anchor="middle" font-size="10" font-family="Georgia" fill="#fff">1st</text></svg>
     <div><h1>Show Secretary</h1><p id="showLine">Entries, exhibit cards, prize money and cups for your show</p></div>
   </div>
-  <div class="tally"><span id="tally" style="display:contents"></span><button class="btn small ghost" id="saveTop" title="Download a copy of this show">Save file</button></div>
+  <div class="tally"><span id="tally" style="display:contents"></span><button type="button" class="btn small ghost" id="saveTop" title="Download a copy of this show">Save file</button></div>
 </header>
 <nav class="steps" aria-label="Steps"><div class="in" role="tablist" id="tabs">
-  <button role="tab" data-t="schedule"><span class="n">1</span>Schedule</button>
-  <button role="tab" data-t="entries"><span class="n">2</span>Entries</button>
-  <button role="tab" data-t="cards"><span class="n">3</span>Cards &amp; sheets</button>
-  <button role="tab" data-t="results"><span class="n">4</span>Results</button>
-  <button role="tab" data-t="prizes"><span class="n">5</span>Prize money &amp; cups</button>
+  <button type="button" role="tab" id="tab-schedule" aria-controls="t-schedule" data-t="schedule"><span class="n" aria-hidden="true">1</span>Schedule</button>
+  <button type="button" role="tab" id="tab-entries" aria-controls="t-entries" data-t="entries"><span class="n" aria-hidden="true">2</span>Entries</button>
+  <button type="button" role="tab" id="tab-cards" aria-controls="t-cards" data-t="cards"><span class="n" aria-hidden="true">3</span>Cards &amp; sheets</button>
+  <button type="button" role="tab" id="tab-results" aria-controls="t-results" data-t="results"><span class="n" aria-hidden="true">4</span>Results</button>
+  <button type="button" role="tab" id="tab-prizes" aria-controls="t-prizes" data-t="prizes"><span class="n" aria-hidden="true">5</span>Prize money &amp; cups</button>
 </div></nav>
 
-<main>
-<div id="exampleBar" class="example" hidden><b>This is an example show.</b> <span class="exMore">Click around, print a card. Nothing here is real.</span> <button class="btn small red" id="exampleClear">Start my own show</button></div>
+<main id="main-content">
+<div id="exampleBar" class="example" hidden><b>This is an example show.</b> <span class="exMore">Click around, print a card. Nothing here is real.</span> <button type="button" class="btn small red" id="exampleClear">Start my own show</button></div>
 
 <!-- 1 SCHEDULE -->
-<section class="tab" id="t-schedule">
+<section class="tab" id="t-schedule" role="tabpanel" aria-labelledby="tab-schedule">
   <div class="warnbox" id="presetNote" hidden></div>
   <div class="panel welcome" id="welcome" hidden>
     <div>
@@ -246,7 +271,7 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
       <label class="f">Paper<select id="sPaper"><option value="A4">A4</option><option value="Letter">US Letter</option></select></label>
     </div>
     <h3>Places, prize money and points</h3>
-    <div class="scroll"><table class="tbl" style="max-width:560px"><thead><tr><th>Place</th><th>Prize money</th><th>Points for cups</th><th>Used</th></tr></thead><tbody id="placesBody"></tbody></table></div>
+    <div class="scroll"><table class="tbl" style="max-width:560px"><thead><tr><th scope="col">Place</th><th scope="col">Prize money</th><th scope="col">Points for cups</th><th scope="col">Used</th></tr></thead><tbody id="placesBody"></tbody></table></div>
     <p style="font-size:15px;margin:6px 0 0">Classes or sections that pay more (a collection, a marrow) can have their own prize money below.</p>
     <label class="f" style="margin-top:12px;max-width:620px">Equal places (two exhibits judged equal 2nd)<select id="sEqual">
       <option value="pool">They share the money and points of the places they fill (2nd + 3rd); no 3rd is given</option>
@@ -258,21 +283,21 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
   <div class="panel" id="pastePanel">
     <h2>Paste your class list</h2>
     <p>Copy the classes out of your schedule (Word, PDF or the website) and paste them here. Lines like <b>12. Vase of sweet peas</b> become classes; lines like <b>SECTION B – FLOWERS</b> start a section.</p>
-    <textarea id="pasteBox" placeholder="SECTION A – VEGETABLES&#10;1. Three potatoes, one variety&#10;2. Five runner beans&#10;3. Heaviest marrow&#10;SECTION B – FLOWERS&#10;4. Vase of sweet peas&#10;..."></textarea>
-    <div class="row" style="margin-top:10px"><button class="btn" id="readSched">Read these classes</button><span id="readMsg"></span></div>
+    <textarea id="pasteBox" aria-label="Paste your class list from your schedule" placeholder="SECTION A – VEGETABLES&#10;1. Three potatoes, one variety&#10;2. Five runner beans&#10;3. Heaviest marrow&#10;SECTION B – FLOWERS&#10;4. Vase of sweet peas&#10;..."></textarea>
+    <div class="row" style="margin-top:10px"><button type="button" class="btn" id="readSched">Read these classes</button><span id="readMsg" aria-live="polite"></span></div>
   </div>
 
   <div class="panel">
-    <div class="row" style="justify-content:space-between"><h2 id="classHead">Classes</h2><button class="btn small ghost" id="addClass">+ Add a class</button></div>
-    <div class="scroll"><table class="tbl stack" id="classTbl"><thead><tr><th>Class</th><th>Title</th><th>Section</th><th>Prize money <small>(1st, 2nd, 3rd)</small></th><th>Fee</th><th>Junior</th><th></th></tr></thead><tbody id="classBody"></tbody></table></div>
+    <div class="row" style="justify-content:space-between"><h2 id="classHead">Classes</h2><button type="button" class="btn small ghost" id="addClass">+ Add a class</button></div>
+    <div class="scroll"><table class="tbl stack" id="classTbl"><thead><tr><th scope="col">Class</th><th scope="col">Title</th><th scope="col">Section</th><th scope="col">Prize money <small>(1st, 2nd, 3rd)</small></th><th scope="col">Fee</th><th scope="col">Junior</th><th scope="col"><span class="sr-only">Delete</span></th></tr></thead><tbody id="classBody"></tbody></table></div>
     <p id="noClasses" hidden>No classes yet. Paste them above, or add them one at a time.</p>
     <div id="secMoney"></div>
-    <button class="btn small ghost" id="addSec" style="margin-top:8px">+ Add a section</button>
+    <button type="button" class="btn small ghost" id="addSec" style="margin-top:8px">+ Add a section</button>
   </div>
 </section>
 
 <!-- 2 ENTRIES -->
-<section class="tab" id="t-entries" hidden>
+<section class="tab" id="t-entries" role="tabpanel" aria-labelledby="tab-entries" hidden>
   <div class="warnbox" id="entriesNoClasses" hidden><div class="row" style="align-items:center;justify-content:space-between"><span><b>Add your classes first.</b> Paste or add classes on Step 1 before typing entries.</span><div class="row"><button class="btn small" data-jump="schedule">Go to Step 1: Schedule</button><button class="btn small ghost" data-jump="example">Try an example show</button></div></div></div>
   <div class="panel" id="onPanel">
     <h2>Take entries online</h2>
@@ -312,22 +337,22 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
       <label class="f" style="flex-direction:row;gap:6px;align-items:center;min-height:42px"><input type="checkbox" id="eJun">Junior</label>
       <button class="btn" id="eAdd">Add, give a number</button>
     </div>
-    <div id="eHint" style="margin-top:8px;font-size:15px;min-height:22px"></div>
+    <div id="eHint" aria-live="polite" style="margin-top:8px;font-size:15px;min-height:22px"></div>
     <details style="margin-top:8px"><summary>Paste many at once</summary>
       <p style="font-size:15px">One exhibitor per line: name, a colon, then the classes. <b>Ann Pike: 1, 3, 12-14</b>. A child: <b>Sam Pike (junior): J1-J3</b>. Two columns copied from Excel (name, classes) work too. A name already on the list gets the classes added.</p>
-      <textarea id="bulkBox" style="min-height:110px"></textarea>
-      <button class="btn small" id="bulkAdd">Add all</button> <span id="bulkMsg"></span>
+      <textarea id="bulkBox" aria-label="Paste exhibitors and classes, one per line" style="min-height:110px"></textarea>
+      <button type="button" class="btn small" id="bulkAdd">Add all</button> <span id="bulkMsg" aria-live="polite"></span>
     </details>
   </div>
   <div class="panel">
-    <div class="row" style="justify-content:space-between"><h2 id="exHead">Exhibitors</h2><input type="text" id="exFind" placeholder="Find a name or number" style="max-width:240px"></div>
-    <div class="scroll"><table class="tbl stack"><thead><tr><th class="n">No.</th><th>Name</th><th>Classes</th><th class="n">Entries</th><th class="n">Fee</th><th>Paid</th><th>Junior</th><th>Member</th><th title="Gives prize money back to the society">Donates prizes</th><th title="For cups only some can win: resident, novice, under 12">Groups</th><th></th></tr></thead><tbody id="exBody"></tbody></table></div>
+    <div class="row" style="justify-content:space-between"><h2 id="exHead">Exhibitors</h2><input type="text" id="exFind" aria-label="Find an exhibitor by name or number" placeholder="Find a name or number" style="max-width:240px"></div>
+    <div class="scroll"><table class="tbl stack"><thead><tr><th scope="col" class="n">No.</th><th scope="col">Name</th><th scope="col">Classes</th><th scope="col" class="n">Entries</th><th scope="col" class="n">Fee</th><th scope="col">Paid</th><th scope="col">Junior</th><th scope="col">Member</th><th scope="col" title="Gives prize money back to the society">Donates prizes</th><th scope="col" title="For cups only some can win: resident, novice, under 12">Groups</th><th scope="col"><span class="sr-only">Delete</span></th></tr></thead><tbody id="exBody"></tbody></table></div>
     <p id="noEx" hidden>No exhibitors yet.</p>
   </div>
 </section>
 
 <!-- 3 CARDS -->
-<section class="tab" id="t-cards" hidden>
+<section class="tab" id="t-cards" role="tabpanel" aria-labelledby="tab-cards" hidden>
   <div class="gatebar" id="cardsGate" hidden><p id="cardsGateTxt"></p><button class="btn small red" data-jump="pro">See Pro &amp; unlock</button></div>
   <div class="panel">
     <h2>Exhibit cards</h2>
@@ -339,33 +364,33 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
       <label class="f" style="flex-direction:row;gap:6px;align-items:center;min-height:42px"><input type="checkbox" id="cName" checked>Name under the fold</label>
       <button class="btn" id="pCards">Print exhibit cards</button>
     </div>
-    <div class="row" style="margin-top:12px;gap:16px;align-items:flex-start"><div id="cardPreview" style="width:100%;max-width:340px"></div><p id="cardCount" style="margin:0"></p></div>
+    <div class="row" style="margin-top:12px;gap:16px;align-items:flex-start"><div id="cardPreview" style="width:100%;max-width:340px"></div><p id="cardCount" aria-live="polite" style="margin:0"></p></div>
   </div>
-  <div class="panel exOwn" hidden><div class="row" style="align-items:center;justify-content:space-between"><h2 style="margin:0">Now try it with your own show.</h2><button class="btn red" data-own>Paste my schedule</button></div></div>
+  <div class="panel exOwn" hidden><div class="row" style="align-items:center;justify-content:space-between"><h2 style="margin:0">Now try it with your own show.</h2><button type="button" class="btn red" data-own>Paste my schedule</button></div></div>
   <div class="panel">
     <h2>Receipts and judges' sheets</h2>
     <div class="row">
-      <button class="btn ghost" id="pReceipts">Print entry receipts</button>
-      <button class="btn ghost" id="pSheets">Print judges' sheets</button>
+      <button type="button" class="btn ghost" id="pReceipts">Print entry receipts</button>
+      <button type="button" class="btn ghost" id="pSheets">Print judges' sheets</button>
     </div>
     <p style="font-size:15px">Receipts: each exhibitor's number, classes and fee. Judges' sheets: each class with the exhibitor numbers on the bench and boxes for the placings.</p>
   </div>
 </section>
 
 <!-- 4 RESULTS -->
-<section class="tab" id="t-results" hidden>
+<section class="tab" id="t-results" role="tabpanel" aria-labelledby="tab-results" hidden>
   <div class="panel">
     <div class="row" style="justify-content:space-between"><h2>Placings</h2>
       <div class="row"><label class="f">Section<select id="rSec"></select></label><label class="f">Go to class<input type="text" id="rGo" style="width:110px" placeholder="12"></label></div>
     </div>
     <p style="font-size:15px">Type the exhibitor number from the judges' slip. Enter moves to the next box. Equal places: <b>12=15</b> (their prize money and points are shared).</p>
-    <div id="rWarn"></div>
+    <div id="rWarn" aria-live="polite"></div>
     <div class="rlist" id="rList"></div>
   </div>
 </section>
 
 <!-- 5 PRIZES -->
-<section class="tab" id="t-prizes" hidden>
+<section class="tab" id="t-prizes" role="tabpanel" aria-labelledby="tab-prizes" hidden>
   <div class="gatebar" id="prizesGate" hidden><p id="prizesGateTxt"></p><button class="btn small red" data-jump="pro">See Pro &amp; unlock ↓</button></div>
   <div class="panel">
     <h2>Prize money</h2>
@@ -393,42 +418,42 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
     <div class="row"><label class="f">Names as<select id="nmStyle"><option value="full">Full name</option><option value="init">Initial and surname</option><option value="no">Exhibitor number only</option></select></label>
       <label class="f" style="flex-direction:row;gap:6px;align-items:center;min-height:42px"><input type="checkbox" id="nmJun" checked>Juniors: first name only</label>
       <button class="btn" id="copyRes">Copy results</button><button class="btn ghost" id="pRes">Print results</button></div>
-    <textarea id="resText" readonly style="margin-top:10px;min-height:150px"></textarea>
+    <textarea id="resText" aria-label="Results formatted for your newsletter" readonly style="margin-top:10px;min-height:150px"></textarea>
   </div>
   <div class="panel">
     <h2>Keep a copy</h2>
     <p>Your show is saved in this browser only. Save a file to move it to another computer, hand it to the next secretary, or keep last year's show. The CSV files open in Excel.</p>
     <div class="row">
-      <button class="btn ghost" id="saveFile">Save show file</button>
-      <button class="btn ghost" id="csvEx">Exhibitors and money (CSV for Excel)</button>
-      <button class="btn ghost" id="csvRes">Results and cups (CSV for Excel)</button>
-      <label class="btn ghost" for="loadFile">Open a show file</label><input type="file" id="loadFile" accept=".json,application/json" hidden>
-      <button class="btn ghost" id="nextYear">Next year: keep classes and cups, clear entries</button>
+      <button type="button" class="btn ghost" id="saveFile">Save show file</button>
+      <button type="button" class="btn ghost" id="csvEx">Exhibitors and money (CSV for Excel)</button>
+      <button type="button" class="btn ghost" id="csvRes">Results and cups (CSV for Excel)</button>
+      <label class="btn ghost file-btn">Open a show file<input type="file" id="loadFile" accept=".json,application/json" class="sr-only"></label>
+      <button type="button" class="btn ghost" id="nextYear">Next year: keep classes and cups, clear entries</button>
     </div>
   </div>
-  <div class="panel exOwn" hidden><div class="row" style="align-items:center;justify-content:space-between"><h2 style="margin:0">Now try it with your own show.</h2><button class="btn red" data-own>Paste my schedule</button></div></div>
+  <div class="panel exOwn" hidden><div class="row" style="align-items:center;justify-content:space-between"><h2 style="margin:0">Now try it with your own show.</h2><button type="button" class="btn red" data-own>Paste my schedule</button></div></div>
   <div class="panel pro" id="proSec">
     <h2>Show Secretary Pro</h2>
     <div id="proBuy">
-      <p>Free covers a show with up to <b class="freeN2">60</b> entries. A bigger show needs Pro for the printouts, prize money and cups. <span id="proTermsMonth">First month free, then <span class="price" id="proPrice"></span> a month, for every show you run. Cancel any time.</span><span id="proTermsShow" hidden><span class="price" id="proPriceShow"></span> once for this show, full refund within 30 days. No subscription.</span> Checkout shows the price in your own currency and emails a receipt you can hand to your treasurer.</p>
+      <div class="pro-offer"><p>Free covers a show with up to <b class="freeN2">60</b> entries. A bigger show needs Pro for the printouts, prize money and cups. <span id="proTermsMonth">First month free, then <span class="price" id="proPrice"></span> a month for every show you run — cancel any time.</span><span id="proTermsShow" hidden><span class="price" id="proPriceShow"></span> once for this show, full refund within 30 days — no subscription.</span> Checkout shows your local currency and emails a receipt for your treasurer.</p></div>
       <div class="pro-grid">
         <div class="pro-col"><b>Free (up to <span class="freeN2">60</span> entries)</b><ul><li>Paste any schedule &amp; set fees/prize scales</li><li>Enter exhibitors, bulk paste &amp; online entry form</li><li>Print exhibit cards, receipts, judges' sheets &amp; results</li><li>Prize money, coin float, cup winners &amp; Excel CSVs</li></ul></div>
         <div class="pro-col hi"><b>Pro (unlimited entries — 61+ entries)</b><ul><li>Everything in Free with no entry limit</li><li>Print all exhibit cards, receipts &amp; judges' sheets</li><li>Exact coin &amp; note float + envelope slips &amp; pay-out sheet</li><li>All cup/trophy winners, newsletter write-up &amp; Excel CSVs</li></ul></div>
       </div>
-      <div class="row"><a class="btn red" id="buyLink" href="#" target="_blank" rel="noopener noreferrer">Start your free month</a></div>
-      <p class="muted" style="margin:8px 0 0;font-size:15px">After checkout, return to this tab and enter the email you paid with below to unlock immediately. Need help? Email <a href="mailto:sam@samsbench.com">sam@samsbench.com</a>.</p>
+      <div class="pro-cta"><a class="btn red" id="buyLink" href="#" target="_blank" rel="noopener noreferrer">Start your free month</a></div>
+      <p class="pro-note">After checkout, return to this tab and enter the email you paid with below to unlock immediately. Need help? Email <a href="mailto:sam@samsbench.com">sam@samsbench.com</a>.</p>
     </div>
-    <div id="proState"></div>
+    <div id="proState" aria-live="polite"></div>
     <div class="row" style="margin-top:12px">
       <label class="f" style="flex:1 1 260px" for="proKey" id="proLbl">Already have Pro? The email you used at checkout, or a gift code<input type="text" id="proKey" autocomplete="email"></label>
-      <button class="btn ghost" id="proGo">Unlock</button>
+      <button type="button" class="btn ghost" id="proGo">Unlock</button>
     </div>
-    <div id="proMsg" style="margin-top:6px"></div>
+    <div id="proMsg" aria-live="polite" style="margin-top:6px"></div>
   </div>
 </section>
 <section class="share" id="shareSec">
   <p><b>Know the secretary of another show?</b> Send them the tool. It works the same for their show, and their exhibitors' names stay on their computer unless they turn on online entries.</p>
-  <button class="btn ghost" id="bShare">Copy a link to send them</button> <span id="shareMsg" class="muted"></span>
+  <button type="button" class="btn ghost" id="bShare">Copy a link to send them</button> <span id="shareMsg" aria-live="polite"></span>
 </section>
 </main>
 <footer>Show Secretary is a small tool made by one person, part of <a href="https://samsbench.com/">samsbench</a>. Your show stays in this browser unless you save a file or make an online entry form. <a href="#t-prizes" id="footPro">Pro</a> · <a href="https://samsbench.com/">All tools at samsbench.com</a><p class="sb-contact" style="margin:10px 0 0;font-size:14px">Questions or refunds: <a href="mailto:sam@samsbench.com">sam@samsbench.com</a> · <a href="https://samsbench.com/privacy/">Privacy</a> · <a href="https://samsbench.com/terms/">Terms</a> · <a href="https://samsbench.com/refund/">Refunds (30 days)</a></p></footer>
@@ -1203,7 +1228,7 @@ function renderSchedule(){
   $('classBody').innerHTML = html;
   $('noClasses').hidden = !!S.classes.length;
   $('classHead').textContent = S.classes.length ? S.classes.length + ' classes in ' + S.sections.length + ' section' + (S.sections.length === 1 ? '' : 's') : 'Classes';
-  $('secMoney').innerHTML = S.sections.length ? '<h3>Sections and their prize money</h3><div class="scroll"><table class="tbl" style="max-width:640px"><thead><tr><th>Section</th><th>Prize money <small>(blank = usual)</small></th><th></th></tr></thead><tbody>' + S.sections.map(function(s){
+  $('secMoney').innerHTML = S.sections.length ? '<h3>Sections and their prize money</h3><div class="scroll"><table class="tbl" style="max-width:640px"><thead><tr><th scope="col">Section</th><th scope="col">Prize money <small>(blank = usual)</small></th><th scope="col"><span class="sr-only">Delete</span></th></tr></thead><tbody>' + S.sections.map(function(s){
     var used = S.classes.some(function(c){ return c.sec === s.id; });
     return '<tr><td><input type="text" data-sn="' + esc(s.id) + '" value="' + esc(s.name) + '" aria-label="Section name"></td><td><input type="text" data-sm="' + esc(s.id) + '" placeholder="usual" value="' + esc(moneyList(s.money)) + '" style="width:150px" aria-label="Prize money for ' + esc(s.name) + '"></td>' +
       '<td>' + (used ? '' : '<button class="del" data-sdel="' + esc(s.id) + '" aria-label="Delete empty section">×</button>') + '</td></tr>';
@@ -1445,16 +1470,16 @@ function renderEntries(){
   var list = S.exhibitors.slice().sort(function(a, b){ return a.no - b.no; }).filter(function(e){ return !q || String(e.no) === q || e.name.toLowerCase().indexOf(q) >= 0; });
   $('exBody').innerHTML = list.map(function(e){
     var p = o.per[e.id];
-    return '<tr data-e="' + e.id + '"><td class="n" data-l="No."><input type="number" class="num" data-ef="no" value="' + e.no + '" style="width:72px"></td>' +
-      '<td data-l="Name"><input type="text" data-ef="name" value="' + esc(e.name) + '"' + (e.email || e.phone || e.note ? ' title="' + esc([e.email, e.phone, e.note].filter(Boolean).join(' · ')) + '"' : '') + '></td>' +
-      '<td class="wide" data-l="Classes"><input type="text" data-ef="cls" value="' + esc(C.entriesText(S, e.id)) + '"></td>' +
+    return '<tr data-e="' + e.id + '"><td class="n" data-l="No."><input type="number" class="num" data-ef="no" aria-label="Exhibitor number for ' + esc(e.name || ('exhibitor ' + e.no)) + '" value="' + e.no + '" style="width:72px"></td>' +
+      '<td data-l="Name"><input type="text" data-ef="name" aria-label="Name for exhibitor ' + e.no + '" value="' + esc(e.name) + '"' + (e.email || e.phone || e.note ? ' title="' + esc([e.email, e.phone, e.note].filter(Boolean).join(' · ')) + '"' : '') + '></td>' +
+      '<td class="wide" data-l="Classes"><input type="text" data-ef="cls" aria-label="Classes for exhibitor ' + e.no + '" value="' + esc(C.entriesText(S, e.id)) + '"></td>' +
       '<td class="n" data-l="Entries">' + p.entries + '</td><td class="n" data-l="Fee">' + money(p.fee) + '</td>' +
-      '<td data-l="Paid"><input type="checkbox" data-ef="paid"' + (e.paid ? ' checked' : '') + ' aria-label="Paid"></td>' +
-      '<td data-l="Junior"><input type="checkbox" data-ef="junior"' + (e.junior ? ' checked' : '') + ' aria-label="Junior"></td>' +
-      '<td data-l="Member"><input type="checkbox" data-ef="member"' + (e.member !== false ? ' checked' : '') + ' aria-label="Member"></td>' +
-      '<td data-l="Donates prizes"><input type="checkbox" data-ef="donate"' + (e.donate ? ' checked' : '') + ' aria-label="Donates prize money"></td>' +
-      '<td data-l="Groups"><input type="text" data-ef="tags" value="' + esc(e.tags || '') + '" placeholder="resident" style="width:110px"></td>' +
-      '<td><button class="del" data-edel="' + e.id + '" aria-label="Delete exhibitor ' + e.no + '">×</button></td></tr>';
+      '<td data-l="Paid"><input type="checkbox" data-ef="paid"' + (e.paid ? ' checked' : '') + ' aria-label="Paid for exhibitor ' + e.no + '"></td>' +
+      '<td data-l="Junior"><input type="checkbox" data-ef="junior"' + (e.junior ? ' checked' : '') + ' aria-label="Junior for exhibitor ' + e.no + '"></td>' +
+      '<td data-l="Member"><input type="checkbox" data-ef="member"' + (e.member !== false ? ' checked' : '') + ' aria-label="Member for exhibitor ' + e.no + '"></td>' +
+      '<td data-l="Donates prizes"><input type="checkbox" data-ef="donate"' + (e.donate ? ' checked' : '') + ' aria-label="Donates prize money for exhibitor ' + e.no + '"></td>' +
+      '<td data-l="Groups"><input type="text" data-ef="tags" aria-label="Groups for exhibitor ' + e.no + '" value="' + esc(e.tags || '') + '" placeholder="resident" style="width:110px"></td>' +
+      '<td><button type="button" class="del" data-edel="' + e.id + '" aria-label="Delete exhibitor ' + e.no + '">×</button></td></tr>';
   }).join('');
   $('noEx').hidden = !!S.exhibitors.length;
   entriesHead(o);
@@ -1548,7 +1573,7 @@ function renderInbox(){
   }).join('');
   box.innerHTML = '<h3 style="margin:14px 0 6px;font-family:inherit;font-size:18px">' + on.inbox.length + ' online entr' + (on.inbox.length === 1 ? 'y' : 'ies') + ' waiting</h3>' +
     '<p style="margin:0 0 8px;font-size:15px">Check them, then Add (they get a number) or Reject (spam, a mistake, a second copy).' + (clean > 1 ? ' <button class="btn small" id="onAddAll">Add the ' + clean + ' with no questions</button>' : '') + '</p>' +
-    '<div class="scroll"><table class="tbl stack"><thead><tr><th>Sent</th><th>Name</th><th>Classes</th><th>Contact, note</th><th></th></tr></thead><tbody>' + rows + '</tbody></table></div>';
+    '<div class="scroll"><table class="tbl stack"><thead><tr><th scope="col">Sent</th><th scope="col">Name</th><th scope="col">Classes</th><th scope="col">Contact, note</th><th scope="col"><span class="sr-only">Actions</span></th></tr></thead><tbody>' + rows + '</tbody></table></div>';
 }
 function onDate(d){ return d ? niceDate(d) : ''; }
 function renderOnline(){
@@ -1919,9 +1944,9 @@ function cupHTML(r, locked){
     win += '<div class="why">' + why + '</div>';
   } else win = '<div class="win">—</div><div class="why">' + esc(r.note || 'No winner yet.') + '</div>';
   if(r.bad && r.bad.length && r.winners.length) win += '<div class="why err">Not classes in this schedule: ' + esc(r.bad.join(', ')) + '</div>';
-  var table = (!locked && r.table.length) ? '<details><summary>Full table</summary><table class="tbl">' + r.table.slice(0, 15).map(function(x){
+  var table = (!locked && r.table.length) ? '<details><summary>Full table</summary><table class="tbl"><thead><tr><th scope="col">No.</th><th scope="col">Name</th><th scope="col" class="n">Score</th><th scope="col">Places</th></tr></thead><tbody>' + r.table.slice(0, 15).map(function(x){
     return '<tr><td>' + x.ex.no + '</td><td>' + esc(x.ex.name) + '</td><td class="n">' + (t.kind === 'money' ? money(x.score) : t.kind === 'firsts' ? x.score : C.fmtPts(x.score)) + '</td><td>' + x.places.map(function(n, i){ return n ? n + '×' + esc(S.show.places[i].label) : ''; }).filter(Boolean).join(' ') + '</td></tr>';
-  }).join('') + '</table></details>' : '';
+  }).join('') + '</tbody></table></details>' : '';
   var secChips = S.sections.map(function(s){ return '<label><input type="checkbox" data-tsec="' + esc(s.id) + '"' + ((t.sections || []).indexOf(s.id) >= 0 ? ' checked' : '') + '>' + esc(s.name) + '</label>'; }).join('');
   var clsOpts = sortedClasses().map(function(c){ return '<option value="' + esc(c.id) + '"' + (t.cls === c.id ? ' selected' : '') + '>' + esc(c.code + ' ' + c.title) + '</option>'; }).join('');
   var hist = (t.history || []).slice().reverse().map(function(h){ return h.year + ': ' + esc(h.names.join(' & ')); }).join(' · ');
@@ -2196,7 +2221,18 @@ window.addEventListener('pointerdown', function(){ PRESSED = true; }, true);
 document.addEventListener('focusout', function(){ setTimeout(settle, 0); });
 
 /* ---------- start ---------- */
-Array.prototype.forEach.call(document.querySelectorAll('#tabs button'), function(b){ b.addEventListener('click', function(){ showTab(b.getAttribute('data-t')); }); });
+var tabBtns = Array.prototype.slice.call(document.querySelectorAll('#tabs button'));
+tabBtns.forEach(function(b, idx){
+  b.addEventListener('click', function(){ showTab(b.getAttribute('data-t')); });
+  b.addEventListener('keydown', function(e){
+    var k = e.key, next = null;
+    if(k === 'ArrowRight') next = tabBtns[(idx + 1) % tabBtns.length];
+    else if(k === 'ArrowLeft') next = tabBtns[(idx - 1 + tabBtns.length) % tabBtns.length];
+    else if(k === 'Home') next = tabBtns[0];
+    else if(k === 'End') next = tabBtns[tabBtns.length - 1];
+    if(next){ e.preventDefault(); showTab(next.getAttribute('data-t')); next.focus(); }
+  });
+});
 $('freeN').textContent = FREE_ENTRIES; Array.prototype.forEach.call(document.querySelectorAll('.freeN2'), function(x){ x.textContent = FREE_ENTRIES; });
 var h = (location.hash || '').replace('#t-', '');
 var q0 = new URLSearchParams(location.search);

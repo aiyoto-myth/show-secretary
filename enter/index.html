@@ -12,16 +12,22 @@
 <style>
 /* 12-15 media-a: the exhibitors' side of Show Secretary's online entries. The secretary's tool makes the form
    (entries-api.samsbench.com /s/<id>); entries wait there until the secretary presses Fetch. */
-:root{--paper:#f6f0e1;--card:#fffdf6;--ink:#1b2a20;--soft:#3c4a3f;--rule:#d6c9a8;--rule2:#e8dec5;--tent:#21452f;--cream:#efe4c8;
-  --first:#b3261e;--second:#1d4f9c;--ok:#1e6b34;--bad:#a3261b;--focus:#c99a00;--r:10px}
+:root{--paper:#f6f0e1;--card:#fffdf6;--ink:#1b2a20;--soft:#3c4a3f;--rule:#d6c9a8;--rule2:#e8dec5;--field:#857756;--tent:#21452f;--cream:#efe4c8;
+  --first:#b3261e;--first-dark:#941e17;--second:#1d4f9c;--ok:#1e6b34;--bad:#a3261b;--focus:#8c5e00;--r:10px}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 "Public Sans",system-ui,sans-serif}
-h1,h2{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.15;margin:0}
 a{color:var(--second)}
+a:hover{text-decoration-thickness:2px}
 button,input,select,textarea{font:inherit;color:inherit}
+::placeholder{color:#566259;opacity:1}
+input[type=checkbox]{accent-color:var(--tent);cursor:pointer}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--tent);color:#fff;padding:10px 16px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--cream)}
+.skip-link:focus{left:12px}
 .canopy{background:repeating-linear-gradient(90deg,var(--tent) 0 44px,var(--cream) 44px 88px);height:24px}
 .scallop{height:14px;background:radial-gradient(circle at 22px -6px,var(--tent) 21px,transparent 22px) 0 0/88px 14px repeat-x,
   radial-gradient(circle at 66px -6px,var(--cream) 21px,transparent 22px) 0 0/88px 14px repeat-x}
@@ -32,22 +38,26 @@ h1{font-size:32px;margin:6px 0 4px}
 .panel h2{font-size:22px;margin-bottom:10px}
 label.f{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:15px;margin-bottom:12px}
 label.f small{font-weight:400;color:var(--soft)}
-input[type=text],input[type=email],input[type=tel],input[type=search],textarea{width:100%;border:1px solid var(--rule);border-radius:8px;padding:9px 11px;background:#fff;font-weight:400;font-size:17px}
+input[type=text],input[type=email],input[type=tel],input[type=search],textarea{width:100%;border:1.5px solid var(--field);border-radius:8px;padding:9px 11px;background:#fff;font-weight:400;font-size:17px;min-height:44px}
 textarea{min-height:70px}
-.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:6px 0}
-.chk input{width:22px;height:22px;margin-top:2px;flex:none}
-.sec{margin:14px 0 4px;font-family:"Young Serif",Georgia,serif;font-size:19px}
-.cls{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:8px 6px;border-bottom:1px solid var(--rule2);cursor:pointer}
+.chk{display:flex;gap:10px;align-items:center;font-weight:400;margin:6px 0;min-height:44px;cursor:pointer}
+.chk input{width:22px;height:22px;flex:none}
+.sec{margin:16px 0 6px;font-family:"Young Serif",Georgia,serif;font-size:19px}
+.cls{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:10px 6px;min-height:48px;border-bottom:1px solid var(--rule2);cursor:pointer}
 .cls:hover{background:#fbf6e7}
 .cls input[type=checkbox]{width:22px;height:22px}
-.cls input[type=number]{width:62px;border:1px solid var(--rule);border-radius:8px;padding:6px;font-size:17px}
+.cls input[type=number]{width:66px;border:1.5px solid var(--field);border-radius:8px;padding:6px;font-size:17px;min-height:44px}
 .cls .code{font-weight:700;margin-right:6px}
 .cls .fee{color:var(--soft);font-size:15px;white-space:nowrap}
 .cls .jr{font-size:13px;background:var(--rule2);border-radius:999px;padding:1px 8px;margin-left:6px;white-space:nowrap}
 .total{position:sticky;bottom:0;background:var(--tent);color:#fff;border-radius:var(--r);padding:12px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.total :focus-visible{outline-color:#f4d03f}
 .total b{font-size:20px}
-.btn{border:none;border-radius:8px;background:var(--first);color:#fff;font-weight:700;padding:11px 18px;cursor:pointer;font-size:17px}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--rule)}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--first);border-radius:8px;background:var(--first);color:#fff;font-weight:700;padding:10px 18px;min-height:44px;cursor:pointer;font-size:17px;transition:background-color .15s,border-color .15s}
+.btn:hover:not(:disabled){background:var(--first-dark);border-color:var(--first-dark)}
+.btn.ghost{background:transparent;color:var(--tent);border:2px solid var(--tent)}
+.btn.ghost:hover:not(:disabled){background:#edf2ea}
+.btn:disabled{opacity:.6;cursor:not-allowed}
 .total .btn{margin-left:auto}
 .err{color:var(--bad);font-weight:700}
 .ok{color:var(--ok);font-weight:700}
@@ -61,10 +71,11 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--soft);font-
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <div class="canopy" aria-hidden="true"></div><div class="scallop" aria-hidden="true"></div>
-<main>
-  <p id="loading">Loading the entry form…</p>
-  <div id="fail" hidden><h1>Entry form</h1><p id="failMsg" class="err"></p></div>
+<main id="main-content">
+  <p id="loading" role="status" aria-live="polite">Loading the entry form…</p>
+  <div id="fail" hidden><h1>Entry form</h1><p id="failMsg" class="err" role="alert"></p></div>
 
   <div id="formWrap" hidden>
     <h1 id="showName"></h1>
@@ -86,7 +97,7 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--soft);font-
         <input type="search" id="find" placeholder="Find a class by number or name" hidden aria-label="Find a class">
         <div id="classes"></div>
         <label class="f" style="margin-top:14px">Anything the secretary should know <small>optional</small><textarea id="note" maxlength="300"></textarea></label>
-        <div class="total"><span><b id="tCount">0 entries</b> · <span id="tFee"></span></span><button class="btn" type="submit" id="send">Send my entry</button></div>
+        <div class="total"><span aria-live="polite" aria-atomic="true"><b id="tCount">0 entries</b> · <span id="tFee"></span></span><button class="btn" type="submit" id="send">Send my entry</button></div>
         <p id="sendMsg" aria-live="polite"></p>
       </div>
     </form>
@@ -97,7 +108,7 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--soft);font-
     <p class="sub" id="doneShow"></p>
     <div class="panel">
       <p class="ok">The secretary has your entry. Reference <span id="ref"></span>.</p>
-      <table><tbody id="doneList"></tbody></table>
+      <table><thead class="sr-only"><tr><th scope="col">Class</th><th scope="col">Fee</th></tr></thead><tbody id="doneList"></tbody></table>
       <p id="doneFee" style="margin-top:10px"></p>
       <div id="doneNoteWrap" hidden><h2 style="font-size:19px;margin-top:6px">From the secretary</h2><p class="note" id="doneNote"></p></div>
       <p class="sub">Your exhibitor number comes from the secretary. Changes or a mistake? Tell the secretary; a new form sent now arrives as a second entry.</p>
@@ -167,7 +178,7 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--soft);font-
     var secName = {}; F.sections.forEach(function(s){ secName[s.id] = s.name; });
     var html = '', last = null, member = true;
     F.classes.forEach(function(c, i){
-      if(c.sec !== last){ last = c.sec; if(secName[c.sec]) html += '<div class="sec" data-sec="' + esc(c.sec) + '">' + esc(secName[c.sec]) + '</div>'; }
+      if(c.sec !== last){ last = c.sec; if(secName[c.sec]) html += '<h3 class="sec" data-sec="' + esc(c.sec) + '">' + esc(secName[c.sec]) + '</h3>'; }
       var f = feeOf(c, member), inp = F.multi ? '<input type="number" id="c' + i + '" min="0" max="9" value="0" aria-label="How many in class ' + esc(c.code) + '">' : '<input type="checkbox" id="c' + i + '">';
       html += '<label class="cls" data-find="' + esc((c.code + ' ' + c.title).toLowerCase()) + '">' + inp + '<span><span class="code">' + esc(c.code) + '</span>' + esc(c.title) + (c.junior ? '<span class="jr">junior</span>' : '') + '</span><span class="fee" id="f' + i + '">' + (f ? money(f) : '') + '</span></label>';
     });
