@@ -126,7 +126,7 @@ textarea{width:100%;min-height:170px;font-size:16px;line-height:1.4}
 .rrow .ct{min-width:0;overflow-wrap:anywhere}
 .pbox input{width:100%;min-height:40px;text-align:center;font-weight:700;font-size:18px;border-width:2px;border-left-width:8px}
 .pbox .who{font-size:13px;min-height:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.p0 input{border-left-color:var(--first)} .p1 input{border-left-color:var(--second)} .p2 input{border-left-color:var(--third)} .p3 input{border-left-color:var(--hc)}
+.p0 input{border-left-color:var(--first)} .p1 input{border-left-color:var(--second)} .p2 input{border-left-color:var(--third)} .p3 input{border-left-color:var(--hc)} .p4 input{border-left-color:#5b7065} .p5 input{border-left-color:#7d8c82}
 .rrow.none{opacity:.6}
 .rrow label.na{font-size:13px;display:flex;gap:4px;align-items:center;white-space:nowrap}
 
@@ -146,6 +146,14 @@ textarea{width:100%;min-height:170px;font-size:16px;line-height:1.4}
 /* pro */
 .pro{border:2px solid var(--third);background:#fffaf0}
 .pro .price{font-family:"Young Serif",Georgia,serif;font-size:30px}
+.pro-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0 14px}
+.pro-col{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:12px 14px;font-size:15px}
+.pro-col.hi{border-color:var(--third);background:#fffdf4}
+.pro-col b{display:block;margin-bottom:4px;font-size:16px}
+.pro-col ul{margin:4px 0 0;padding-left:18px}
+.pro-col li{margin:2px 0}
+.gatebar{background:#fffaf0;border:1.5px solid var(--third);border-radius:var(--r);padding:12px 16px;margin:0 0 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.gatebar p{margin:0;flex:1 1 260px}
 .toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;z-index:20;max-width:92vw;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
 .share{margin:8px 0 16px;padding:14px 16px;border:1px dashed var(--tent);border-radius:var(--r)}
@@ -159,7 +167,8 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
   .welcome{grid-template-columns:1fr}
   .brand h1{font-size:25px}
   .tally{margin-left:0}
-  .rrow{grid-template-columns:repeat(var(--places),minmax(0,1fr));}
+  .rrow{grid-template-columns:repeat(auto-fit,minmax(92px,1fr));}
+  .pro-grid{grid-template-columns:1fr}
   .rrow .ct{grid-column:1/-1}
   .rrow label.na{grid-column:1/-1}
   .tbl.stack thead{display:none}
@@ -264,6 +273,7 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
 
 <!-- 2 ENTRIES -->
 <section class="tab" id="t-entries" hidden>
+  <div class="warnbox" id="entriesNoClasses" hidden><div class="row" style="align-items:center;justify-content:space-between"><span><b>Add your classes first.</b> Paste or add classes on Step 1 before typing entries.</span><div class="row"><button class="btn small" data-jump="schedule">Go to Step 1: Schedule</button><button class="btn small ghost" data-jump="example">Try an example show</button></div></div></div>
   <div class="panel" id="onPanel">
     <h2>Take entries online</h2>
     <div id="onSetup">
@@ -280,7 +290,7 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
     <div id="onLive" hidden>
       <div class="row">
         <label class="f" style="flex:3 1 320px">Send this link to exhibitors, or put it in your schedule<input type="text" id="onLink" readonly></label>
-        <button class="btn small ghost" id="onCopy">Copy link</button><a class="btn small ghost" id="onOpen" target="_blank" rel="noopener">Open the form</a>
+        <button class="btn small ghost" id="onCopy">Copy link</button><a class="btn small ghost" id="onOpen" target="_blank" rel="noopener noreferrer">Open the form</a>
       </div>
       <p id="onState" style="margin:10px 0"></p>
       <div id="onInbox"></div>
@@ -318,6 +328,7 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
 
 <!-- 3 CARDS -->
 <section class="tab" id="t-cards" hidden>
+  <div class="gatebar" id="cardsGate" hidden><p id="cardsGateTxt"></p><button class="btn small red" data-jump="pro">See Pro &amp; unlock</button></div>
   <div class="panel">
     <h2>Exhibit cards</h2>
     <p>One card per entry, eight to a page. Fold along the dashed line so the name faces down and the judges see only the numbers.</p>
@@ -355,6 +366,7 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
 
 <!-- 5 PRIZES -->
 <section class="tab" id="t-prizes" hidden>
+  <div class="gatebar" id="prizesGate" hidden><p id="prizesGateTxt"></p><button class="btn small red" data-jump="pro">See Pro &amp; unlock ↓</button></div>
   <div class="panel">
     <h2>Prize money</h2>
     <div class="row" style="gap:28px">
@@ -399,7 +411,11 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
     <h2>Show Secretary Pro</h2>
     <div id="proBuy">
       <p>Free covers a show with up to <b class="freeN2">60</b> entries. A bigger show needs Pro for the printouts, prize money and cups. <span id="proTermsMonth">First month free, then <span class="price" id="proPrice"></span> a month, for every show you run. Cancel any time.</span><span id="proTermsShow" hidden><span class="price" id="proPriceShow"></span> once for this show, full refund within 30 days. No subscription.</span> Checkout shows the price in your own currency and emails a receipt you can hand to your treasurer.</p>
-      <div class="row"><a class="btn red" id="buyLink" href="#" target="_blank" rel="noopener">Start your free month</a></div>
+      <div class="pro-grid">
+        <div class="pro-col"><b>Free (up to <span class="freeN2">60</span> entries)</b><ul><li>Paste any schedule &amp; set fees/prize scales</li><li>Enter exhibitors, bulk paste &amp; online entry form</li><li>Print exhibit cards, receipts, judges' sheets &amp; results</li><li>Prize money, coin float, cup winners &amp; Excel CSVs</li></ul></div>
+        <div class="pro-col hi"><b>Pro (unlimited entries — 61+ entries)</b><ul><li>Everything in Free with no entry limit</li><li>Print all exhibit cards, receipts &amp; judges' sheets</li><li>Exact coin &amp; note float + envelope slips &amp; pay-out sheet</li><li>All cup/trophy winners, newsletter write-up &amp; Excel CSVs</li></ul></div>
+      </div>
+      <div class="row"><a class="btn red" id="buyLink" href="#" target="_blank" rel="noopener noreferrer">Start your free month</a></div>
       <p class="muted" style="margin:8px 0 0;font-size:15px">After checkout, return to this tab and enter the email you paid with below to unlock immediately. Need help? Email <a href="mailto:sam@samsbench.com">sam@samsbench.com</a>.</p>
     </div>
     <div id="proState"></div>
@@ -415,7 +431,7 @@ footer{max-width:1120px;margin:0 auto;padding:10px 16px 40px;color:var(--soft);f
   <button class="btn ghost" id="bShare">Copy a link to send them</button> <span id="shareMsg" class="muted"></span>
 </section>
 </main>
-<footer>Show Secretary is a small tool made by one person, part of <a href="https://samsbench.com/">samsbench</a>. Your show stays in this browser unless you save a file or make an online entry form. <a href="#t-prizes" id="footPro">Pro</a><p class="sb-contact" style="margin:10px 0 0;font-size:14px">Questions or refunds: <a href="mailto:sam@samsbench.com">sam@samsbench.com</a> · <a href="https://samsbench.com/privacy/">Privacy</a> · <a href="https://samsbench.com/terms/">Terms</a> · <a href="https://samsbench.com/refund/">Refunds (30 days)</a></p></footer>
+<footer>Show Secretary is a small tool made by one person, part of <a href="https://samsbench.com/">samsbench</a>. Your show stays in this browser unless you save a file or make an online entry form. <a href="#t-prizes" id="footPro">Pro</a> · <a href="https://samsbench.com/">All tools at samsbench.com</a><p class="sb-contact" style="margin:10px 0 0;font-size:14px">Questions or refunds: <a href="mailto:sam@samsbench.com">sam@samsbench.com</a> · <a href="https://samsbench.com/privacy/">Privacy</a> · <a href="https://samsbench.com/terms/">Terms</a> · <a href="https://samsbench.com/refund/">Refunds (30 days)</a></p></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div id="printArea"></div>
 
@@ -1153,7 +1169,7 @@ function renderSchedule(){
   $('presetNote').hidden = !pr || !!S.example;
   if(pr && !S.example) $('presetNote').innerHTML = '<b>We set this up from your ' + (pr.year ? pr.year + ' ' : '') + 'schedule</b>' + (pr.scope ? ' (' + esc(pr.scope) + ')' : '') + '. ' +
     'Check the classes, fees and prize money against it before you take entries; anything your schedule didn\'t say is left at 0.' +
-    (pr.src.length ? (pr.src.length > 1 ? ' Source files: ' : ' Source: ') + pr.src.map(function(u, i){ return '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + (pr.src.length > 1 ? (i + 1) : 'your schedule') + '</a>'; }).join(', ') + '.' : '');
+    (pr.src.length ? (pr.src.length > 1 ? ' Source files: ' : ' Source: ') + pr.src.map(function(u, i){ return '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + (pr.src.length > 1 ? (i + 1) : 'your schedule') + '</a>'; }).join(', ') + '.' : '');
   var empty = !S.classes.length && !S.exhibitors.length;
   $('welcome').hidden = !empty;
   if(empty){
@@ -1198,17 +1214,39 @@ function onShowField(e){
   if(id === 'sName') S.show.name = $('sName').value.trim();
   if(id === 'sDate') S.show.date = $('sDate').value;
   if(id === 'sCur'){ S.show.cur = $('sCur').value; curManual = true; }
-  var f = C.parseMoney($('sFee').value), j = C.parseMoney($('sJFee').value), first = parseInt($('sFirst').value, 10);
-  if(f != null && !isNaN(f)){ if(id === 'sFee') S.show.fee = f; } else if(f !== null || $('sFee').value.trim()) say('Entry fee: type an amount like 0.50');
-  if(id === 'sJFee' && j != null && !isNaN(j)) S.show.juniorFee = j;
-  if(id === 'sFirst' && first > 0) S.show.firstNo = first;
-  var nf = C.parseMoney($('sNFee').value), cap = C.parseMoney($('sCap').value);
-  if(id === 'sNFee' && !(nf != null && isNaN(nf))) S.show.nonMemberFee = nf;
-  if(id === 'sCap' && !(cap != null && isNaN(cap))) S.show.feeCap = cap;
+  if(id === 'sFee'){
+    var f = C.parseMoney($('sFee').value);
+    if(f === null){ S.show.fee = 0; $('sFee').value = '0.00'; }
+    else if(!isNaN(f)){ S.show.fee = f; $('sFee').value = (f / 100).toFixed(2); }
+    else { say('Entry fee: type an amount like 0.50'); $('sFee').value = (S.show.fee / 100).toFixed(2); return; }
+  }
+  if(id === 'sJFee'){
+    var j = C.parseMoney($('sJFee').value);
+    if(j === null){ S.show.juniorFee = 0; $('sJFee').value = '0.00'; }
+    else if(!isNaN(j)){ S.show.juniorFee = j; $('sJFee').value = (j / 100).toFixed(2); }
+    else { say('Junior class fee: type an amount like 0.50'); $('sJFee').value = (S.show.juniorFee / 100).toFixed(2); return; }
+  }
+  if(id === 'sFirst'){
+    var first = parseInt($('sFirst').value, 10);
+    if(first > 0) S.show.firstNo = first;
+    else { say('First exhibitor no. must be 1 or more.'); $('sFirst').value = S.show.firstNo; return; }
+  }
+  if(id === 'sNFee'){
+    var nf = C.parseMoney($('sNFee').value);
+    if(nf === null){ S.show.nonMemberFee = null; $('sNFee').value = ''; }
+    else if(!isNaN(nf)){ S.show.nonMemberFee = nf; $('sNFee').value = (nf / 100).toFixed(2); }
+    else { say('Non-member fee: type an amount like 1.00, or leave blank'); $('sNFee').value = S.show.nonMemberFee == null ? '' : (S.show.nonMemberFee / 100).toFixed(2); return; }
+  }
+  if(id === 'sCap'){
+    var cap = C.parseMoney($('sCap').value);
+    if(cap === null){ S.show.feeCap = null; $('sCap').value = ''; }
+    else if(!isNaN(cap)){ S.show.feeCap = cap; $('sCap').value = (cap / 100).toFixed(2); }
+    else { say('Fee cap: type an amount like 10.00, or leave blank'); $('sCap').value = S.show.feeCap == null ? '' : (S.show.feeCap / 100).toFixed(2); return; }
+  }
   if(id === 'sPaper') S.show.paper = $('sPaper').value;
   if(id === 'sEqual') S.show.equal = $('sEqual').value;
   S.show.multi = id === 'sMulti' ? $('sMulti').checked : !!S.show.multi;
-  touched(); save(); renderTop();
+  touched(); save(); if(id === 'sCur') renderSchedule(); renderTop();
 }
 ['sName','sDate','sCur','sFee','sJFee','sFirst','sNFee','sCap','sPaper','sEqual','sMulti'].forEach(function(id){ $(id).addEventListener('change', onShowField); });
 $('placesBody').addEventListener('change', function(e){
@@ -1363,14 +1401,14 @@ $('eAdd').addEventListener('click', function(){
   var r = C.parseList(text, S.classes.map(function(c){ return c.code; }), !!S.show.multi);
   if(!r.codes.length){ say(r.bad.length ? 'Not in the schedule: ' + r.bad.join(', ') + '. Nothing added.' : 'Type the classes, like 1, 4, 12-14.'); $('eCls').focus(); return; }
   if(r.bad.length && !confirm('Not in the schedule: ' + r.bad.join(', ') + '. Add the rest?')) return;
-  var same = C.findByName(S, name)[0], msg;
+  var same = C.findByName(S, name)[0], msg, isJr;
   if(same && confirm(name + ' is already exhibitor ' + same.no + ' (' + C.entriesText(S, same.id) + '). Add these classes to number ' + same.no + '?\n\nOK = same person. Cancel = a different person with the same name.')){
-    var m = mergeInto(same, text); msg = same.name + ' (' + same.no + ') now has ' + m.codes.length + ' entries.';
+    var m = mergeInto(same, text); msg = same.name + ' (' + same.no + ') now has ' + m.codes.length + ' entries.'; isJr = !!same.junior;
   } else {
-    var x = addExhibitor(name, text, $('eJun').checked); msg = name + ' is exhibitor ' + x.e.no + ' with ' + x.r.codes.length + ' entr' + (x.r.codes.length === 1 ? 'y' : 'ies') + '.' + (x.e.junior && !$('eJun').checked ? ' Marked junior: only junior classes.' : '');
+    var x = addExhibitor(name, text, $('eJun').checked); msg = name + ' is exhibitor ' + x.e.no + ' with ' + x.r.codes.length + ' entr' + (x.r.codes.length === 1 ? 'y' : 'ies') + '.' + (x.e.junior && !$('eJun').checked ? ' Marked junior: only junior classes.' : ''); isJr = !!x.e.junior;
   }
   touched(); trackOnce('exhibitor-added'); save();
-  say(msg + juniorNote(r.codes, $('eJun').checked));
+  say(msg + juniorNote(r.codes, isJr));
   $('eName').value = ''; $('eCls').value = ''; $('eJun').checked = false; $('eHint').innerHTML = '';
   renderEntries(); renderTop(); $('eName').focus();
 });
@@ -1402,6 +1440,7 @@ $('bulkAdd').addEventListener('click', function(){
 });
 function renderEntries(){
   flush('exBody');
+  $('entriesNoClasses').hidden = !!S.classes.length;
   var o = C.compute(S), q = $('exFind').value.trim().toLowerCase();
   var list = S.exhibitors.slice().sort(function(a, b){ return a.no - b.no; }).filter(function(e){ return !q || String(e.no) === q || e.name.toLowerCase().indexOf(q) >= 0; });
   $('exBody').innerHTML = list.map(function(e){
@@ -1709,6 +1748,9 @@ function cardList(){
 }
 function renderCards(){
   $('cOneL').hidden = $('cWhich').value !== 'one';
+  var locked = overFree();
+  $('cardsGate').hidden = !locked;
+  if(locked) $('cardsGateTxt').innerHTML = '<b>Your show has ' + C.entryCount(S) + ' entries</b> (free covers up to ' + FREE_ENTRIES + '). Unlock Pro to print all exhibit cards, receipts and judges\' sheets. ' + esc(proTerms());
   var l = cardList();
   if(l.length && !S.example) uTrack('u-result');   // 12-06 unified funnel: exhibit cards for their own entries
   var first = l[0];
@@ -1798,7 +1840,7 @@ function renderResults(){
         var v = r.p && r.p[i] != null ? r.p[i] : '';
         return '<div class="pbox p' + i + '"><input type="text" inputmode="text" data-pi="' + i + '" value="' + esc(Array.isArray(v) ? v.join('=') : v) + '" aria-label="Class ' + esc(c.code) + ' ' + esc(places[i].label) + '" placeholder="' + esc(places[i].label) + '"' + (r.none ? ' disabled' : '') + '><span class="who">' + whoHTML(v) + '</span></div>';
       }).join('') + '<label class="na"><input type="checkbox" data-none' + (r.none ? ' checked' : '') + '>No award</label></div>';
-  }).join('') : '<p>No classes yet.</p>';
+  }).join('') : '<p>No classes yet. <button class="btn small ghost" data-jump="schedule">Add classes on Step 1</button> <button class="btn small ghost" data-jump="example">Try an example show</button></p>';
   renderWarn(o);
 }
 function whoHTML(v){
@@ -1844,6 +1886,8 @@ $('rGo').addEventListener('change', function(){
 function renderPrizes(){
   flush('cupList');
   var o = C.compute(S), locked = overFree();
+  $('prizesGate').hidden = !locked;
+  if(locked) $('prizesGateTxt').innerHTML = '<b>Your show has ' + C.entryCount(S) + ' entries</b> (free covers up to ' + FREE_ENTRIES + '). Unlock Pro below for the coin float, cup winners, newsletter results, printouts and Excel exports. ' + esc(proTerms());
   if(locked && !S.example) uTrack('u-wall');   // 12-06 unified funnel: step 5 shows "Pro shows ..." for a show over the free line
   $('payNote').textContent = o.maxPrize === 0 ? 'This show pays no prize money (all places are set to 0). Cups and results still work.' :
     o.rounded > 0 ? 'Equal places: each share was rounded up to the nearest ' + money(C.step(cur())) + ' so it can be paid in coins. That adds ' + money(o.rounded) + ' in total.' : '';
@@ -1953,13 +1997,15 @@ $('nmStyle').addEventListener('change', function(){ renderResText(C.compute(S), 
 $('nmJun').addEventListener('change', function(){ renderResText(C.compute(S), overFree()); });
 $('copyRes').addEventListener('click', function(){
   if(!gate('Results')) return;
+  var o = C.compute(S); if(!o.awards.length){ say('No placings yet. Type placings on step 4.'); return; }
   var t = $('resText').value;
   (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function(){ say('Copied. Paste it into your newsletter or website.'); }, function(){ $('resText').select(); document.execCommand('copy'); say('Copied.'); });
   track('copy-results'); if(!S.example) uTrack('u-export');
 });
 $('pRes').addEventListener('click', function(){
   if(!gate('Results')) return;
-  doPrint('<div class="sheet"><pre style="font:11pt/1.45 Georgia,serif;white-space:pre-wrap">' + esc(resultsText(C.compute(S))) + '</pre></div>' + stamp(), S.show.paper, 'print-results');
+  var o = C.compute(S); if(!o.awards.length){ say('No placings yet. Type placings on step 4.'); return; }
+  doPrint('<div class="sheet"><pre style="font:11pt/1.45 Georgia,serif;white-space:pre-wrap">' + esc(resultsText(o)) + '</pre></div>' + stamp(), S.show.paper, 'print-results');
 });
 $('pEnv').addEventListener('click', function(){
   var o = C.compute(S); if(!o.envelopes.length){ say('No prize money yet. Type placings on step 4.'); return; }
@@ -1999,6 +2045,7 @@ $('saveTop').addEventListener('click', saveFile);
 function csvCell(v){ v = String(v == null ? '' : v); if(/^[=+\-@\t\r]/.test(v)) v = "'" + v; return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
 function csv(rows){ return '﻿' + rows.map(function(r){ return r.map(csvCell).join(','); }).join('\r\n'); }
 $('csvEx').addEventListener('click', function(){
+  if(!S.exhibitors.length){ say('No exhibitors yet.'); return; }
   if(!gate('Excel export')) return;
   var o = C.compute(S), rows = [['No.', 'Name', 'Classes', 'Entries', 'Fee', 'Paid', 'Junior', 'Member', 'Groups', 'Prize money', 'Donates', 'Points', 'Places', 'Email', 'Phone', 'Note']];
   S.exhibitors.slice().sort(function(a, b){ return a.no - b.no; }).forEach(function(e){
@@ -2009,6 +2056,7 @@ $('csvEx').addEventListener('click', function(){
   download(csv(rows), fileName('-exhibitors.csv'), 'text/csv'); track('csv-export'); if(!S.example) uTrack('u-export');
 });
 $('csvRes').addEventListener('click', function(){
+  if(!S.classes.length){ say('No classes yet.'); return; }
   if(!gate('Excel export')) return;
   var exByNo = {}; S.exhibitors.forEach(function(e){ exByNo[e.no] = e; });
   var on = []; S.show.places.forEach(function(p, i){ if(!p.off) on.push(i); });
@@ -2020,7 +2068,7 @@ $('csvRes').addEventListener('click', function(){
     })));
   });
   rows.push([]); rows.push(['Cup', 'Winner', 'Score']);
-  o.trophies.forEach(function(t){ rows.push([t.t.name, cupWinText(t), t.table.length ? (t.t.kind === 'money' ? (t.table[0].score / 100).toFixed(2) : C.fmtPts(t.table[0].score)) : '']); });
+  o.trophies.forEach(function(t){ rows.push([t.t.name, cupWinText(t), t.table.length ? (t.t.kind === 'money' ? (t.table[0].score / 100).toFixed(2) : t.t.kind === 'firsts' ? t.table[0].score : C.fmtPts(t.table[0].score)) : '']); });
   download(csv(rows), fileName('-results.csv'), 'text/csv'); track('csv-export'); if(!S.example) uTrack('u-export');
 });
 $('loadFile').addEventListener('change', function(){
@@ -2169,6 +2217,13 @@ $('bShare').addEventListener('click', function(){
   trackEver('share-copy');
 });
 $('footPro').addEventListener('click', function(e){ e.preventDefault(); track('footer-pro'); showTab('prizes'); $('proSec').scrollIntoView({behavior: 'smooth'}); });
+document.addEventListener('click', function(e){
+  var b = e.target.closest && e.target.closest('[data-jump]'); if(!b) return;
+  var j = b.getAttribute('data-jump');
+  if(j === 'pro'){ showTab('prizes'); setTimeout(function(){ $('proSec').scrollIntoView({behavior: 'smooth'}); }, 40); }
+  else if(j === 'schedule'){ showTab('schedule'); $('pastePanel').scrollIntoView({behavior: 'smooth'}); $('pasteBox').focus(); }
+  else if(j === 'example'){ $('loadExample').click(); }
+});
 recheckPro();
 /* 12-24 "set up before we ask": ?show=<id> opens shows/<id>.json, a show file made from that show's own published schedule.
    Opened once: coming back to the link keeps whatever they changed. Their own work in this browser is replaced only if they say so. */

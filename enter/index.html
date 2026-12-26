@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Show entry form</title>
 <meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='2' width='28' height='28' rx='6' fill='%2321452f'/%3E%3Cpath d='M12 18l-2 10 6-3 6 3-2-10' fill='%23c99a00'/%3E%3Ccircle cx='16' cy='13' r='7' fill='%23b3261e' stroke='%23efe4c8' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&family=Young+Serif&display=swap" rel="stylesheet">
@@ -139,6 +140,14 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--soft);font-
     if(F.fees.feeCap != null && fee > F.fees.feeCap) fee = F.fees.feeCap;
     return fee;
   }
+  function updateFees(){
+    var member = !$('memRow').hidden ? $('member').checked : true;
+    F.classes.forEach(function(c, i){
+      var el = $('f' + i); if(!el) return;
+      var f = feeOf(c, member);
+      el.textContent = f ? money(f) : '';
+    });
+  }
   function update(){
     var list = picked(), fee = total(list);
     $('tCount').textContent = list.length + (list.length === 1 ? ' entry' : ' entries');
@@ -160,15 +169,15 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--soft);font-
     F.classes.forEach(function(c, i){
       if(c.sec !== last){ last = c.sec; if(secName[c.sec]) html += '<div class="sec" data-sec="' + esc(c.sec) + '">' + esc(secName[c.sec]) + '</div>'; }
       var f = feeOf(c, member), inp = F.multi ? '<input type="number" id="c' + i + '" min="0" max="9" value="0" aria-label="How many in class ' + esc(c.code) + '">' : '<input type="checkbox" id="c' + i + '">';
-      html += '<label class="cls" data-find="' + esc((c.code + ' ' + c.title).toLowerCase()) + '">' + inp + '<span><span class="code">' + esc(c.code) + '</span>' + esc(c.title) + (c.junior ? '<span class="jr">junior</span>' : '') + '</span><span class="fee">' + (f ? money(f) : '') + '</span></label>';
+      html += '<label class="cls" data-find="' + esc((c.code + ' ' + c.title).toLowerCase()) + '">' + inp + '<span><span class="code">' + esc(c.code) + '</span>' + esc(c.title) + (c.junior ? '<span class="jr">junior</span>' : '') + '</span><span class="fee" id="f' + i + '">' + (f ? money(f) : '') + '</span></label>';
     });
     $('classes').innerHTML = html;
     $('loading').hidden = true; $('formWrap').hidden = false;
-    update();
+    updateFees(); update();
   }
   $('classes').addEventListener('change', update);
   $('classes').addEventListener('input', update);
-  $('member').addEventListener('change', function(){ update(); });
+  $('member').addEventListener('change', function(){ updateFees(); update(); });
   $('find').addEventListener('input', function(){
     var t = this.value.trim().toLowerCase();
     Array.prototype.forEach.call(document.querySelectorAll('#classes .cls'), function(el){ el.hidden = !!t && el.getAttribute('data-find').indexOf(t) < 0; });
@@ -216,7 +225,7 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--soft);font-
   $('print').addEventListener('click', function(){ window.print(); });
   $('again').addEventListener('click', function(){
     $('f').reset(); $('member').checked = true; $('sendMsg').textContent = ''; NONCE = '';
-    $('find').dispatchEvent(new Event('input')); update();
+    $('find').dispatchEvent(new Event('input')); updateFees(); update();
     $('done').hidden = true; $('formWrap').hidden = false; window.scrollTo(0, 0); $('name').focus();
   });
   if(!/^[a-z0-9]{10}$/.test(id)){ fail('This link is missing a part. Ask the show secretary for the entry form link again.'); return; }
